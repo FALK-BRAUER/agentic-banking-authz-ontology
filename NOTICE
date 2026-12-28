@@ -1,0 +1,13 @@
+Agentic banking authorisation reference ontology
+Copyright 2026 rAInvent
+
+This product includes software and data developed by rAInvent.
+Code is licensed under the Apache License, Version 2.0 (LICENSE).
+Ontology data is licensed under CC BY 4.0 (LICENSE-DATA).
+
+Quoted excerpts from standards, specifications and regulations remain the property of their respective owners and
+are not licensed under either licence. See THIRD-PARTY-NOTICES.md.
+
+Bundled software:
+- MiniSearch 7.1.0, Copyright 2022 Luca Ongaro, MIT (site/vendor/minisearch/LICENSE.txt)
+- Oxigraph 0.5.14, MIT OR Apache-2.0 (site/vendor/oxigraph/)
