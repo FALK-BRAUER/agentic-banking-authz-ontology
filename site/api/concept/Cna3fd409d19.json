@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna3fd409d19",
+ "localName": "Cna3fd409d19",
+ "label": "Fixing order",
+ "definition": "An order that is to be transacted at a particular fixing rate",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMarketsConduct",
+    "targetLabel": "Client (FX)",
+    "targetUrl": "ClientMarketsConduct.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE-C08#1070",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Client’s order to transact at a particular fixing rate"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#5",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Fixing Order",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Fixing Order: An order to transact at a particular fixing rate."
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

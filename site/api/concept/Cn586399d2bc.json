@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn586399d2bc",
+ "localName": "Cn586399d2bc",
+ "label": "Direct relationship",
+ "definition": "An authority relationship between a user and an object that holds because the matching relationship tuple exists",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+   "label": "Relationship",
+   "url": "RelationshipPolicyEngines.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#6",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **direct relationship** (R) between user X and object Y means the relationship tuple (user=X, relation=R, object=Y) exists"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+    "fromLabel": "Relationship tuple",
+    "fromUrl": "Cn435613fa4b.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#6",
+   "source": "OPENFGA",
+   "section": "term: direct relationship",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **direct relationship** (R) between user X and object Y means the relationship tuple (user=X, relation=R, object=Y) exists"
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

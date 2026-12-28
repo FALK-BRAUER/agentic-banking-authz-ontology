@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd202e06ae8",
+ "localName": "Cnd202e06ae8",
+ "label": "Authentication code",
+ "definition": "A code that strong customer authentication generates from two or more elements and that the payer presents to the payment service provider",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#2",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "the authentication shall be based on two or more elements which are categorised as knowledge, possession and inherence and shall result in the generation of an authentication code."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+    "fromLabel": "SCA",
+    "fromUrl": "StrongCustomerAuthentication.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#2",
+   "source": "EU-RTS-SCA",
+   "section": "term: authentication code",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the authentication shall be based on two or more elements which are categorised as knowledge, possession and inherence and shall result in the generation of an authentication code."
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

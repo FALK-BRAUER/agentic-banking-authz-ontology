@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientNotificationEndpoint",
+ "localName": "ClientNotificationEndpoint",
+ "label": "Client notification endpoint",
+ "definition": null,
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAdministrativeAuthorityOver",
+    "label": "hasAdministrativeAuthorityOver",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#664",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd4cfa88812",
+    "fromLabel": "Push callback",
+    "fromUrl": "Cnd4cfa88812.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#623",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfcb2c4d9fb",
+    "fromLabel": "Ping callback",
+    "fromUrl": "Cnfcb2c4d9fb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CIBA#9",
+   "source": "CIBA",
+   "section": null,
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#9",
+   "source": "CIBA",
+   "section": "term: Client Notification Endpoint",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#132",
+   "source": "CIBA",
+   "section": "9 Client Notification Endpoint",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#133",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#134",
+   "source": "CIBA",
+   "section": "9 Client Notification Endpoint",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#135",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#136",
+   "source": "CIBA",
+   "section": "9 Client Notification Endpoint",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

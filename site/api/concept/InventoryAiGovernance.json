@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InventoryAiGovernance",
+ "localName": "InventoryAiGovernance",
+ "label": "inventory [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedTo",
+    "label": "linked to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+    "fromLabel": "AI inventory",
+    "fromUrl": "AiInventory.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#129",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM"
+ ]
+}

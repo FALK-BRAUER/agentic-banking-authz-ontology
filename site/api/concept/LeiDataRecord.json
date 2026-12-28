@@ -1,0 +1,110 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LeiDataRecord",
+ "localName": "LeiDataRecord",
+ "label": "LEI data record",
+ "definition": "A record that describes a single LEI registration",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceData",
+    "targetLabel": "Registration",
+    "targetUrl": "RegistrationLegalEntityReferenceData.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#3",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI Data Record describes a single LEI registration."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Lei",
+    "targetLabel": "LEI",
+    "targetUrl": "Lei.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#2",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "The ISO 17442-compliant LEI of the legal entity described by this LEI Data Record. The LEI is assigned by the LOU."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entity",
+   "label": "entity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lei",
+   "label": "lei",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registration",
+   "label": "registration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#3",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#3",
+   "source": "GLEIF-L2",
+   "section": "term: LEI Data Record",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "An LEI Data Record describes a single LEI registration."
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#98",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / LEI Data Record · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "Each LEI Data record in a file conforming to this standard SHALL include data elements as described below:",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

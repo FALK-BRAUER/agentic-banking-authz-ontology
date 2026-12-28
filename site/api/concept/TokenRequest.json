@@ -1,0 +1,95 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenRequest",
+ "localName": "TokenRequest",
+ "label": "token request",
+ "definition": "**MUST** be included in both authorization requests and token requests.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TokenRequestState",
+    "targetLabel": "TokenRequestState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/auth_req_id",
+   "label": "auth_req_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_assertion",
+   "label": "client_assertion",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#19",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#171",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "MCP-AUTHZ"
+ ]
+}

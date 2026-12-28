@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ActorAiGovernance",
+ "localName": "ActorAiGovernance",
+ "label": "Value chain actor",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAutonomyTo",
+    "label": "grantsAutonomyTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgenticSystem",
+    "targetLabel": "Agentic system",
+    "targetUrl": "AgenticSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#3",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractAiGovernance",
+    "fromLabel": "contract [AI governance]",
+    "fromUrl": "ContractAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#26",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#26",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: actor",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#26",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 3 How a strict liability regime may operate",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "could",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#27",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 3 How a fault-based (negligence) regime may operate Breach",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#28",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Tort of Negligence - Standard of care",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#29",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 3 How a fault-based (negligence) regime may operate Breach",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#30",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 3 How a fault-based (negligence) regime may operate Breach",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "can",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

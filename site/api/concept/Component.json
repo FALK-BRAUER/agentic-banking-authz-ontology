@@ -1,0 +1,678 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Component",
+ "localName": "Component",
+ "label": "Component",
+ "definition": "A software item that is created, distributed, modified, redistributed or combined with other components in a supply chain (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7dc8b5b013",
+   "label": "Machine learning model",
+   "url": "Cn7dc8b5b013.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describedBy",
+    "label": "described by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelCard",
+    "targetLabel": "Model card",
+    "targetUrl": "ModelCard.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEvidence",
+    "label": "has evidence",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Evidence",
+    "targetLabel": "Evidence",
+    "targetUrl": "Evidence.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasHash",
+    "label": "hasHash",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Hash",
+    "targetLabel": "Hash",
+    "targetUrl": "Hash.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "targetLabel": "Component",
+    "targetUrl": "Component.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPedigree",
+    "label": "hasPedigree",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "targetLabel": "Pedigree",
+    "targetUrl": "Pedigree.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSignature",
+    "label": "has signature",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignatureSoftwareBillOfMaterials",
+    "targetLabel": "Digital signature (BOM)",
+    "targetUrl": "SignatureSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ComponentState",
+    "targetLabel": "ComponentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manufacturedBy",
+    "label": "manufacturedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ComponentManufacturer",
+    "targetLabel": "Component manufacturer",
+    "targetUrl": "ComponentManufacturer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ExternalReference",
+    "targetLabel": "External reference",
+    "targetUrl": "ExternalReference.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suppliedBy",
+    "label": "supplied by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ComponentSupplier",
+    "targetLabel": "Component supplier",
+    "targetUrl": "ComponentSupplier.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM-C08#2547",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The organization that created the component."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Manufacturer",
+    "fromLabel": "manufacturer",
+    "fromUrl": "Manufacturer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Metadata",
+    "fromLabel": "metadata",
+    "fromUrl": "Metadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#30",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "Component pedigree is a way to document complex supply chain scenarios where components are created, distributed, modified, redistributed, combined with other components, etc."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "fromLabel": "Pedigree",
+    "fromUrl": "Pedigree.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAncestor",
+    "label": "hasAncestor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "fromLabel": "Pedigree",
+    "fromUrl": "Pedigree.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasDescendant",
+    "label": "hasDescendant",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "fromLabel": "Pedigree",
+    "fromUrl": "Pedigree.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "fromLabel": "Component",
+    "fromUrl": "Component.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasVariant",
+    "label": "hasVariant",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "fromLabel": "Pedigree",
+    "fromUrl": "Pedigree.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM-C08#2543",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The organization that supplied the component."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Supplier",
+    "fromLabel": "supplier",
+    "fromUrl": "Supplier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Dataset",
+    "fromLabel": "Dataset",
+    "fromUrl": "Dataset.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets__component",
+    "label": "targets",
+    "min": null,
+    "max": null,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "fromLabel": "Declaration",
+    "fromUrl": "Declaration.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/author",
+   "label": "author",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bom_ref",
+   "label": "bom_ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/component",
+   "label": "component",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cpe",
+   "label": "cpe",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/data",
+   "label": "data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/evidence",
+   "label": "evidence",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/externalreference",
+   "label": "externalreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/group",
+   "label": "group",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hashe",
+   "label": "hashe",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/isexternal",
+   "label": "isexternal",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/manufacturer",
+   "label": "manufacturer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mime_type",
+   "label": "mime_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/modelcard",
+   "label": "modelcard",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/omniborid",
+   "label": "omniborid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/pedigree",
+   "label": "pedigree",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/property",
+   "label": "property",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/publisher",
+   "label": "publisher",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purl",
+   "label": "purl",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/releasenote",
+   "label": "releasenote",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/supplier",
+   "label": "supplier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/swhid",
+   "label": "swhid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tag",
+   "label": "tag",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/versionrange",
+   "label": "versionrange",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#8",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#8",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: component",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Component pedigree is a way to document complex supply chain scenarios where components are created, distributed, modified, redistributed, combined with other components, etc."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#360",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.15 Component Scope",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Components that are installed but due to configuration or other restrictions are prohibited from being called shall be scoped as 'required'.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#361",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.16 Component Hashes",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be a Hash Objects object.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#362",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.3 BOM Reference",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Every bom-ref shall be unique within the BOM.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#363",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.13 Component Is External",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "For $.metadata.component, it shall be set to false.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#364",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "/components/[]/versionRange",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "For an external component, this specifies the accepted version range. The value shall adhere to the Package URL Version Range syntax (vers), as defined at https://github.com/package-url/vers-spec May only be used if .isExternal is set to true.",
+   "verb": "May",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#365",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.1 Component Type",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "For software components, classify as application if no more specific appropriate classification is available or cannot be determined for the component.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#366",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.15 Component Scope",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "If scope is not specified, 'required' scope should be assumed by the consumer of the BOM.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#367",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "/components/[]/versionRange",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Shall be used exclusively, either 'version' or 'versionRange', but not both.",
+   "verb": "Shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#368",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.21 Package URL (purl)",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The purl, if specified, shall be valid and conform to the specification defined at: https://github.com/package-url/purl-spec.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#369",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.12 Component Version Range",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The value shall adhere to the Package URL Version Range syntax (vers)",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#370",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.11 Component Version",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The version should ideally comply with semantic versioning but is not enforced.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#371",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1 Component",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "This object should be specified for any component of type machine-learning-model and shall not be specified for other component types.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#372",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.3 BOM Reference",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Value should not start with the BOM-Link intro 'urn:cdx:' to avoid conflicts with BOM-Links.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#373",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.6 Component Authors",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be an Organizational Person object.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#374",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.20 Common Platform Enumeration (CPE)",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The CPE shall conform to the CPE 2.2 or 2.3 specification.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#375",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.27 External References",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be an External Reference object.",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#376",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.9 Component Group",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Whitespace and special characters should be avoided.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#377",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1 Component",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "This object should be specified for any component of type machine-learning-model and shall not be specified for other component types.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#378",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.22 OmniBOR Artifact Identifier (gitoid)",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The OmniBOR, if specified, shall be valid and conform to the specification defined at: https://www.iana.org/assignments/uri-schemes/prov/gitoid.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#379",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.23 Software Heritage Identifier",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The SWHID, if specified, shall be valid and conform to the specification defined at: https://docs.softwareheritage.org/devel/ swh-model/persistent-identifiers.html.",
+   "verb": "shall",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

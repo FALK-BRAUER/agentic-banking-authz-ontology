@@ -1,0 +1,153 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+ "localName": "LegalEntityLegalEntityReferenceData",
+ "label": "legal entity [Legal entity reference data]",
+ "definition": "The next date by which the relationship information SHALL be renewed and re-certified by the legal entity.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/branchOf",
+    "label": "branchOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/directlyConsolidatedBy",
+    "label": "directlyConsolidatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/fundManagedBy",
+    "label": "fundManagedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/succeededBy",
+    "label": "succeededBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SuccessorEntity",
+    "targetLabel": "Successor entity",
+    "targetUrl": "SuccessorEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/ultimatelyConsolidatedBy",
+    "label": "ultimatelyConsolidatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/branchOf",
+    "label": "branchOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "fromLabel": "legal entity [Legal entity reference data]",
+    "fromUrl": "LegalEntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/directlyConsolidatedBy",
+    "label": "directlyConsolidatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "fromLabel": "legal entity [Legal entity reference data]",
+    "fromUrl": "LegalEntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/fundManagedBy",
+    "label": "fundManagedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "fromLabel": "legal entity [Legal entity reference data]",
+    "fromUrl": "LegalEntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suppliedBy",
+    "label": "supplied by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "fromLabel": "LEI entity data",
+    "fromUrl": "EntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suppliedBy",
+    "label": "supplied by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceData",
+    "fromLabel": "Relationship (LEI)",
+    "fromUrl": "RelationshipLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/ultimatelyConsolidatedBy",
+    "label": "ultimatelyConsolidatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "fromLabel": "legal entity [Legal entity reference data]",
+    "fromUrl": "LegalEntityLegalEntityReferenceData.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#93",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#93",
+   "source": "GLEIF-L2",
+   "section": "RR-CDF 2.1 XSD",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The next date by which the relationship information SHALL be renewed and re-certified by the legal entity.",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

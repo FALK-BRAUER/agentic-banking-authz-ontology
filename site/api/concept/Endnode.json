@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Endnode",
+ "localName": "Endnode",
+ "label": "End node",
+ "definition": "An identifier that designates the entity at the end node of an LEI relationship (our wording: the quote is shared with the start node; end is from the term)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "targetLabel": "Legal entity",
+    "targetUrl": "LegalEntitySemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3104",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI or ISO 17442-compatible ID for the entity at the \"end\" of a directional relationship."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nodeid",
+   "label": "nodeid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#12",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#12",
+   "source": "GLEIF-L2",
+   "section": "term: EndNode",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The identifier for the entity designated by this node."
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#89",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / RelationshipTypeEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The <code>EndNode</code> is legally responsible for the constitution and operation of the fund.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#90",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / RelationshipTypeEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The <code>EndNode</code> is the Head Office and SHALL be an LEI.",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

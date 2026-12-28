@@ -1,0 +1,112 @@
+{
+ "id": "PRA-SS2-21",
+ "title": "PRA SS2/21 Outsourcing and third party risk management",
+ "issuer": "PRA",
+ "version": "SS2/21 November 2024 (updating March 2021)",
+ "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Board",
+   "label": "board",
+   "url": "../concept/Board.json",
+   "records": [
+    "PRA-SS2-21#35",
+    "PRA-SS2-21#36"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "PRA-SS2-21#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn171c9ad841",
+   "label": "Outsourcing register",
+   "url": "../concept/Cn171c9ad841.json",
+   "records": [
+    "PRA-SS2-21#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cdabe1fc0",
+   "label": "SMF24",
+   "url": "../concept/Cn4cdabe1fc0.json",
+   "records": [
+    "PRA-SS2-21#79"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8b7d7d3657",
+   "label": "Cloud register",
+   "url": "../concept/Cn8b7d7d3657.json",
+   "records": [
+    "PRA-SS2-21#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8da170149f",
+   "label": "Access, audit and information rights",
+   "url": "../concept/Cn8da170149f.json",
+   "records": [
+    "PRA-SS2-21#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna0ca3b8f0f",
+   "label": "PRA",
+   "url": "../concept/Cna0ca3b8f0f.json",
+   "records": [
+    "PRA-SS2-21#71"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna225baf87d",
+   "label": "Written agreement for material outsourcing",
+   "url": "../concept/Cna225baf87d.json",
+   "records": [
+    "PRA-SS2-21#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaec933e2c0",
+   "label": "SMF",
+   "url": "../concept/Cnaec933e2c0.json",
+   "records": [
+    "PRA-SS2-21#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfdc2f5f56d",
+   "label": "Prescribed responsibility for outsourcing",
+   "url": "../concept/Cnfdc2f5f56d.json",
+   "records": [
+    "PRA-SS2-21#5",
+    "PRA-SS2-21#79"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+   "label": "Outsourcing arrangement",
+   "url": "../concept/OutsourcingArrangement.json",
+   "records": [
+    "PRA-SS2-21-C08#1116"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+   "label": "Service provider",
+   "url": "../concept/ServiceProviderOperationalResilience.json",
+   "records": [
+    "PRA-SS2-21#72",
+    "PRA-SS2-21#73",
+    "PRA-SS2-21#74"
+   ]
+  }
+ ]
+}

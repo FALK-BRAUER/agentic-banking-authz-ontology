@@ -1,0 +1,11 @@
+{
+ "id": "PROV-O-SPEC",
+ "title": "spec text for PROV-O",
+ "issuer": "W3C",
+ "version": "W3C Recommendation",
+ "url": "https://www.w3.org/TR/prov-o/",
+ "licence": "W3C Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Excerpts unmodified; link to the original specification.",
+ "concepts": []
+}

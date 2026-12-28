@@ -1,0 +1,83 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Aal2",
+ "localName": "Aal2",
+ "label": "AAL2",
+ "definition": "An authentication assurance level that provides high confidence that the claimant controls one or more authenticators bound to the subscriber account",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationAssuranceLevel",
+   "label": "AAL",
+   "url": "AuthenticationAssuranceLevel.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assurance_that_claimant_is_the_registered_individual",
+   "label": "assurance_that_claimant_is_the_registered_individual",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#3",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#3",
+   "source": "NIST-800-63-4",
+   "section": "term: aal2",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "AAL2 provides high confidence that the claimant controls one or more authenticators that are bound to the subscriber account."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#39",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level — Table 2. AAL Summary",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Offer phishing-    can be viewed or modified                    resistant options.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#40",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level — Table 2. AAL Summary",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Require multifactor                Individual personal information                    authentication.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#41",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Proof of the possession and control of two distinct authentication factors is required through the use of secure authentication protocols. Approved cryptographic techniques are required.",
+   "verb": "required",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

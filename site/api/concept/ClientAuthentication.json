@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientAuthentication",
+ "localName": "ClientAuthentication",
+ "label": "Client authentication",
+ "definition": "An event in which an OAuth client proves its identity to the authorization server",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9449#8",
+   "source": "RFC9449",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#8",
+   "source": "RFC9449",
+   "section": "term: client authentication",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "In cases where DPoP is used with client authentication, it is only bound to authentication by being coincident in the same TLS tunnel."
+  }
+ ],
+ "sources": [
+  "RFC9449"
+ ]
+}

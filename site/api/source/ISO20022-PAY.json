@@ -1,0 +1,340 @@
+{
+ "id": "ISO20022-PAY",
+ "title": "ISO 20022 pain.001 / pain.002 message definitions and status code sets",
+ "issuer": "ISO 20022 RA (Payments SEG)",
+ "version": "Payments Initiation Maintenance 2025-2026, MDR Part 2 v1; pain.001.001.13, pain.002.001.15",
+ "url": "https://www.iso20022.org/iso-20022-message-definitions",
+ "licence": "ISO 20022 RA terms of use",
+ "policy": "quote",
+ "attribution": "Source: ISO 20022 Registration Authority (iso20022.org). This repository is not the official ISO 20022 site.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Activeorhistoriccurrencyandamount",
+   "label": "Currency and amount",
+   "url": "../concept/Activeorhistoriccurrencyandamount.json",
+   "records": [
+    "ISO20022-PAY#1",
+    "ISO20022-PAY#119",
+    "ISO20022-PAY#120"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Activeorhistoriccurrencycode",
+   "label": "Currency code",
+   "url": "../concept/Activeorhistoriccurrencycode.json",
+   "records": [
+    "ISO20022-PAY#121",
+    "ISO20022-PAY#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIso20022",
+   "label": "Agent (ISO 20022)",
+   "url": "../concept/AgentIso20022.json",
+   "records": [
+    "ISO20022-PAY#122"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Amounttype4choice",
+   "label": "Amount type choice",
+   "url": "../concept/Amounttype4choice.json",
+   "records": [
+    "ISO20022-PAY#3",
+    "ISO20022-PAY-C08#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationIso20022",
+   "label": "Authorisation (ISO 20022)",
+   "url": "../concept/AuthorizationIso20022.json",
+   "records": [
+    "ISO20022-PAY#123",
+    "ISO20022-PAY#4",
+    "ISO20022-PAY-C08#36356"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Batchbookingindicator",
+   "label": "Batch booking indicator",
+   "url": "../concept/Batchbookingindicator.json",
+   "records": [
+    "ISO20022-PAY#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cashaccount40",
+   "label": "Cash account identification block",
+   "url": "../concept/Cashaccount40.json",
+   "records": [
+    "ISO20022-PAY#124",
+    "ISO20022-PAY#125",
+    "ISO20022-PAY#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Categorypurpose",
+   "label": "Category purpose",
+   "url": "../concept/Categorypurpose.json",
+   "records": [
+    "ISO20022-PAY#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn99e6e7f153",
+   "label": "Forwarding agent",
+   "url": "../concept/Cn99e6e7f153.json",
+   "records": [
+    "ISO20022-PAY#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbb8eb7e6ea",
+   "label": "pain.001",
+   "url": "../concept/Cnbb8eb7e6ea.json",
+   "records": [
+    "ISO20022-PAY#8",
+    "ISO20022-PAY-C08#2581"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+   "label": "Credit transfer transaction information",
+   "url": "../concept/Credittransfertransactioninformation.json",
+   "records": [
+    "ISO20022-PAY#7",
+    "ISO20022-PAY-C08#272"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+   "label": "Debtor agent",
+   "url": "../concept/DebtorAgent.json",
+   "records": [
+    "ISO20022-PAY#10",
+    "ISO20022-PAY#133"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Equivalentamount",
+   "label": "Equivalent amount",
+   "url": "../concept/Equivalentamount.json",
+   "records": [
+    "ISO20022-PAY#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Exchangerateinformation",
+   "label": "Exchange rate information",
+   "url": "../concept/Exchangerateinformation.json",
+   "records": [
+    "ISO20022-PAY#11",
+    "ISO20022-PAY-C08#445"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Exchangeratetype1code",
+   "label": "Exchange rate type code",
+   "url": "../concept/Exchangeratetype1code.json",
+   "records": [
+    "ISO20022-PAY#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Externalpaymentgroupstatus1code",
+   "label": "Payment group status code",
+   "url": "../concept/Externalpaymentgroupstatus1code.json",
+   "records": [
+    "ISO20022-PAY#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Externalpaymenttransactionstatus1code",
+   "label": "Payment transaction status code",
+   "url": "../concept/Externalpaymenttransactionstatus1code.json",
+   "records": [
+    "ISO20022-PAY#13",
+    "ISO20022-PAY-C08#38998"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Externalstatusreason1code",
+   "label": "Status reason",
+   "url": "../concept/Externalstatusreason1code.json",
+   "records": [
+    "ISO20022-PAY#104",
+    "ISO20022-PAY#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ForeignExchangeContract",
+   "label": "Foreign exchange contract",
+   "url": "../concept/ForeignExchangeContract.json",
+   "records": [
+    "ISO20022-PAY#165"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Groupheader",
+   "label": "Group header",
+   "url": "../concept/Groupheader.json",
+   "records": [
+    "ISO20022-PAY#137",
+    "ISO20022-PAY#138",
+    "ISO20022-PAY#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+   "label": "Initiating party",
+   "url": "../concept/InitiatingParty.json",
+   "records": [
+    "ISO20022-PAY#139",
+    "ISO20022-PAY#140",
+    "ISO20022-PAY#141",
+    "ISO20022-PAY#17",
+    "ISO20022-PAY-C08#2647",
+    "ISO20022-PAY-C08#27284"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+   "label": "Payment status report",
+   "url": "../concept/MessageIso20022.json",
+   "records": [
+    "ISO20022-PAY#144",
+    "ISO20022-PAY#18",
+    "ISO20022-PAY#20",
+    "ISO20022-PAY#21",
+    "ISO20022-PAY#23",
+    "ISO20022-PAY#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Numberoftransactionsperstatus5",
+   "label": "Number of transactions per status",
+   "url": "../concept/Numberoftransactionsperstatus5.json",
+   "records": [
+    "ISO20022-PAY#19",
+    "ISO20022-PAY-C08#2069"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Originalgroupinformationandstatus",
+   "label": "Original group information and status",
+   "url": "../concept/Originalgroupinformationandstatus.json",
+   "records": [
+    "ISO20022-PAY#145",
+    "ISO20022-PAY#20",
+    "ISO20022-PAY-C08#11614"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Originalpaymentinformationandstatus",
+   "label": "Original payment information and status",
+   "url": "../concept/Originalpaymentinformationandstatus.json",
+   "records": [
+    "ISO20022-PAY#146",
+    "ISO20022-PAY#147",
+    "ISO20022-PAY#148",
+    "ISO20022-PAY#149",
+    "ISO20022-PAY#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Originaltransactionreference",
+   "label": "Original transaction reference",
+   "url": "../concept/Originaltransactionreference.json",
+   "records": [
+    "ISO20022-PAY#78",
+    "ISO20022-PAY-C08#2112"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Paymentidentification6",
+   "label": "Payment identification",
+   "url": "../concept/Paymentidentification6.json",
+   "records": [
+    "ISO20022-PAY#22",
+    "ISO20022-PAY-C08#901"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Paymentinformation",
+   "label": "Payment information",
+   "url": "../concept/Paymentinformation.json",
+   "records": [
+    "ISO20022-PAY#150",
+    "ISO20022-PAY#151",
+    "ISO20022-PAY#152",
+    "ISO20022-PAY#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+   "label": "Payment type information",
+   "url": "../concept/Paymenttypeinformation.json",
+   "records": [
+    "ISO20022-PAY#153",
+    "ISO20022-PAY#24",
+    "ISO20022-PAY-C08#945"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation26",
+   "label": "Category purpose (proprietary)",
+   "url": "../concept/Paymenttypeinformation26.json",
+   "records": [
+    "ISO20022-PAY#98"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Servicelevel",
+   "label": "Service level",
+   "url": "../concept/Servicelevel.json",
+   "records": [
+    "ISO20022-PAY#102"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Statusreason6choice",
+   "label": "Status reason choice",
+   "url": "../concept/Statusreason6choice.json",
+   "records": [
+    "ISO20022-PAY#104"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Statusreasoninformation",
+   "label": "Status reason information",
+   "url": "../concept/Statusreasoninformation.json",
+   "records": [
+    "ISO20022-PAY#106",
+    "ISO20022-PAY#155",
+    "ISO20022-PAY#156",
+    "ISO20022-PAY-C08#2347"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Transactioninformationandstatus",
+   "label": "Transaction information and status",
+   "url": "../concept/Transactioninformationandstatus.json",
+   "records": [
+    "ISO20022-PAY#157",
+    "ISO20022-PAY#158",
+    "ISO20022-PAY#159",
+    "ISO20022-PAY#160",
+    "ISO20022-PAY#161",
+    "ISO20022-PAY#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Uuidv4identifier",
+   "label": "UUIDv4 identifier",
+   "url": "../concept/Uuidv4identifier.json",
+   "records": [
+    "ISO20022-PAY#26"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "EU-GDPR",
+ "title": "Regulation (EU) 2016/679 (General Data Protection Regulation), consolidated text 02016R0679 EN 04.05.2016",
+ "issuer": "EU (Publications Office of the EU, EUR-Lex)",
+ "version": "Regulation (EU) 2016/679 (GDPR), consolidated text 02016R0679 - EN - 04.05.2016 - 000.002",
+ "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Controller",
+   "label": "Controller",
+   "url": "../concept/Controller.json",
+   "records": [
+    "EU-GDPR#1",
+    "EU-GDPR#29",
+    "EU-GDPR#30",
+    "EU-GDPR#31",
+    "EU-GDPR#32",
+    "EU-GDPR#33",
+    "EU-GDPR#34",
+    "EU-GDPR#35",
+    "EU-GDPR#36",
+    "EU-GDPR#37",
+    "EU-GDPR#38",
+    "EU-GDPR#39",
+    "EU-GDPR#40",
+    "EU-GDPR#41",
+    "EU-GDPR#42",
+    "EU-GDPR#43",
+    "EU-GDPR#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DataSubject",
+   "label": "Data subject",
+   "url": "../concept/DataSubject.json",
+   "records": [
+    "EU-GDPR#2",
+    "EU-GDPR#45",
+    "EU-GDPR#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LawfulBasis",
+   "label": "Lawful basis",
+   "url": "../concept/LawfulBasis.json",
+   "records": [
+    "EU-GDPR#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+   "label": "Personal data",
+   "url": "../concept/PersonalData.json",
+   "records": [
+    "EU-GDPR#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Processing",
+   "label": "Processing",
+   "url": "../concept/Processing.json",
+   "records": [
+    "EU-GDPR#46",
+    "EU-GDPR#47",
+    "EU-GDPR#48",
+    "EU-GDPR#49",
+    "EU-GDPR#5",
+    "EU-GDPR#50",
+    "EU-GDPR#51",
+    "EU-GDPR#52",
+    "EU-GDPR#53"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Processor",
+   "label": "Processor",
+   "url": "../concept/Processor.json",
+   "records": [
+    "EU-GDPR#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Recipient",
+   "label": "Recipient",
+   "url": "../concept/Recipient.json",
+   "records": [
+    "EU-GDPR#54",
+    "EU-GDPR#55",
+    "EU-GDPR#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RecordOfProcessingActivity",
+   "label": "Record of processing activities",
+   "url": "../concept/RecordOfProcessingActivity.json",
+   "records": [
+    "EU-GDPR#56",
+    "EU-GDPR#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RightToErasure",
+   "label": "Right to erasure",
+   "url": "../concept/RightToErasure.json",
+   "records": [
+    "EU-GDPR#9"
+   ]
+  }
+ ]
+}

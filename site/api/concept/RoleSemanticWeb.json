@@ -1,0 +1,120 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+ "localName": "RoleSemanticWeb",
+ "label": "Organisational role",
+ "definition": "A role that a person or other agent can take in an organisation, described abstractly apart from who plays it",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__rolesemanticweb",
+    "label": "disjoint with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__rolesemanticweb",
+    "label": "disjoint with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__rolesemanticweb",
+    "label": "disjoint with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-ORG#6",
+      "source": "W3C-ORG",
+      "section": null,
+      "url": "https://www.w3.org/ns/org.ttl",
+      "quote": "Represents an n-ary relation between an Agent, an Organization and a Role."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4f6061f0bf",
+    "fromLabel": "Membership",
+    "fromUrl": "Cn4f6061f0bf.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs__rolesemanticweb",
+    "label": "performs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PROV-O#10",
+   "source": "PROV-O",
+   "section": null,
+   "url": "https://www.w3.org/ns/prov-o.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-ORG#11",
+   "source": "W3C-ORG",
+   "section": "term: Role",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Denotes a role that a Person or other Agent can take in an organization. Instances of this class describe the abstract role"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#20",
+   "source": "W3C-ORG",
+   "section": "org:Role",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Additional descriptive properties for the Role, such as a Salary band, may be added by extension vocabularies.",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#21",
+   "source": "W3C-ORG",
+   "section": "org:Role",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "The normal SKOS lexical properties should be used when labelling the Role.",
+   "verb": "should",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "PROV-O",
+  "W3C-ORG"
+ ]
+}

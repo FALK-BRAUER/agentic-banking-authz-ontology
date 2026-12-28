@@ -1,0 +1,47 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyReferenceDataDirectory",
+ "localName": "PartyReferenceDataDirectory",
+ "label": "Party reference data directory",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#10",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#10",
+   "source": "BIAN-SL",
+   "section": "term: party reference data directory",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#179",
+   "source": "BIAN-SL",
+   "section": "08-PartyReferenceDataDirectory-v14 / Party Reference Data Directory",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

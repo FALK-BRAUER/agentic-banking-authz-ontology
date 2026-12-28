@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RequestUri",
+ "localName": "RequestUri",
+ "label": "request_uri",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnb575b2d9fc",
+    "targetLabel": "PAR",
+    "targetUrl": "Cnb575b2d9fc.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FAPI2-SEC#44",
+      "source": "FAPI2-SEC",
+      "section": null,
+      "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/expires_in",
+   "label": "expires_in",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FAPI2-SEC#44",
+   "source": "FAPI2-SEC",
+   "section": null,
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#44",
+   "source": "FAPI2-SEC",
+   "section": "term: request uri",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC"
+ ]
+}

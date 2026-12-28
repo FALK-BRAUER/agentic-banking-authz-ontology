@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/KeyAgentProtocols",
+ "localName": "KeyAgentProtocols",
+ "label": "key [Agent protocols]",
+ "definition": "Expired or revoked keys **MUST NOT** be used for verification",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/KeyAgentProtocolsState",
+    "targetLabel": "KeyAgentProtocolsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#267",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

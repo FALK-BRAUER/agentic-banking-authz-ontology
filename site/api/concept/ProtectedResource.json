@@ -1,0 +1,415 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+ "localName": "ProtectedResource",
+ "label": "Protected resource",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna4238bd610",
+   "label": "Software API deployment",
+   "url": "Cna4238bd610.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptsToken",
+    "label": "acceptsToken",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/can_be_used_with__authorizationserver",
+    "label": "can be used with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describedBy",
+    "label": "described by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+    "targetLabel": "Protected resource metadata",
+    "targetUrl": "ProtectedResourceMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hostedAt",
+    "label": "hostedAt",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+    "targetLabel": "Resource identifier",
+    "targetUrl": "ResourceIdentifier.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assertsMetadataAbout",
+    "label": "assertsMetadataAbout",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "fromLabel": "Signed metadata",
+    "fromUrl": "SignedMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#7",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "URL of the protected resource's JSON Web Key (JWK) Set [JWK] document."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnc657072f24",
+    "fromLabel": "JWK set",
+    "fromUrl": "Cnc657072f24.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongs_to__protectedresource",
+    "label": "belongs to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/KeyOauth",
+    "fromLabel": "key [OAuth]",
+    "fromUrl": "KeyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#5",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used in an authorization request to the authorization endpoint, it indicates the identity of the protected resource(s) to which access is being requested."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+    "fromLabel": "Authorization request",
+    "fromUrl": "AuthorizationRequestMcpOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#10",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "Protected resources can have metadata describing their configuration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+    "fromLabel": "Protected resource metadata",
+    "fromUrl": "ProtectedResourceMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#14",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An entity capable of granting access to a protected resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "fromLabel": "Resource owner",
+    "fromUrl": "ResourceOwner.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grants_access_to__protectedresource",
+    "label": "grants access to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "fromLabel": "Resource owner",
+    "fromUrl": "ResourceOwner.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hosts",
+    "label": "hosts",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#21",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The server hosting the protected resources, capable of accepting and responding to protected resource requests using access tokens."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#11",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "The protected resource's resource identifier, which is a URL that uses the https scheme and has no fragment component."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+    "fromLabel": "Resource identifier",
+    "fromUrl": "ResourceIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lists",
+    "label": "lists",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+    "fromLabel": "AS metadata",
+    "fromUrl": "AuthorizationServerMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restricted_to_audience__protectedresource",
+    "label": "restricted to audience",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restricted_to_audience__protectedresource",
+    "label": "restricted to audience",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FAPI2-SEC#16",
+   "source": "FAPI2-SEC",
+   "section": null,
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#9",
+   "source": "RFC9728",
+   "section": "term: protected resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "This specification uses the terms \"access token\", \"authorization code\", \"authorization server\", \"client\", \"client authentication\", \"client identifier\", \"protected resource\", and \"resource server\""
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#11",
+   "source": "RFC9470",
+   "section": "term: protected resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "insufficient_user_authentication: The authentication event associated with the access token presented with the request does not meet the authentication requirements of the protected resource."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#10",
+   "source": "RFC8707",
+   "section": "term: protected resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Knowing the protected resource (a.k.a. resource server, application, API, etc.) that will process the access token enables the authorization server to construct the token as necessary for that entity."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#16",
+   "source": "FAPI2-SEC",
+   "section": "term: protected resource",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#6",
+   "source": "RFC7009",
+   "section": "term: protected resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The access tokens may be self-contained so that a resource server needs no further interaction with an authorization server issuing these tokens to perform an authorization decision"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#94",
+   "source": "RFC9449",
+   "section": "term: protected resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Specifically, such a protected resource MUST reject a DPoP- bound access token received as a bearer token per [RFC6750]."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#94",
+   "source": "RFC9449",
+   "section": "7.2 Compatibility with the Bearer Authentication Scheme",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Specifically, such a protected resource MUST reject a DPoP- bound access token received as a bearer token per [RFC6750].",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#38",
+   "source": "RFC9470",
+   "section": "3 Authentication Requirements Challenge",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The protected resource requires one of these values for the authentication event associated with the access token.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#55",
+   "source": "RFC9728",
+   "section": "5 Use of WWW-Authenticate for Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "A protected resource MAY use the WWW-Authenticate HTTP response header field, as discussed in [RFC9110], to return a URL to its protected resource metadata to the client.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#56",
+   "source": "RFC9728",
+   "section": "3.2 Protected Resource Metadata Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Parameters with zero values MUST be omitted from the response.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#57",
+   "source": "RFC9728",
+   "section": "3 Obtaining Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Protected resources supporting metadata MUST make a JSON document containing metadata as specified in Section 2 available at a URL formed by inserting a well-known URI string into the protected resource's resource identifier between the host component and the path and/or query components, if any.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#58",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Protected resources MAY choose not to advertise some supported authorization servers even when this parameter is used.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#59",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Protected resources MAY choose not to advertise some scope values supported even when this parameter is used.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#60",
+   "source": "RFC9728",
+   "section": "3 Obtaining Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The same protected resource MAY choose to publish its metadata at multiple well-known locations derived from its resource identifier",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#61",
+   "source": "RFC9728",
+   "section": "5.2 Changes to Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "At any point, for any reason determined by the resource server, the protected resource MAY respond with a new WWW-Authenticate challenge that includes a value for the protected resource metadata URL to indicate that its metadata may have changed.",
+   "verb": "MAY",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "RFC7009",
+  "RFC8707",
+  "RFC9449",
+  "RFC9470",
+  "RFC9728"
+ ]
+}

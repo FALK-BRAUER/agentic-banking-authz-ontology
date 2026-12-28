@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne959b71dcc",
+ "localName": "Cne959b71dcc",
+ "label": "Environment",
+ "definition": "A set of attributes that are relevant to an authorization decision and independent of a particular subject, resource or action",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#13",
+   "source": "XACML3",
+   "section": "term: environment",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The set of attributes that are relevant to an authorization decision and are independent of a particular subject, resource or action"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

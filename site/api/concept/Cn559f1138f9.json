@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn559f1138f9",
+ "localName": "Cn559f1138f9",
+ "label": "ICT policy",
+ "definition": "A documented policy of a bank, including cyber security, that stipulates governance and oversight requirements, risk ownership and accountability, and ICT security measures",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES#5",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+      "quote": "Banks should have a documented ICT policy, including cyber security"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "fromLabel": "Bank",
+    "fromUrl": "BankOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#5",
+   "source": "BCBS-OPRES",
+   "section": "term: ICT policy",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should have a documented ICT policy, including cyber security"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

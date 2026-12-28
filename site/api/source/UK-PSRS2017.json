@@ -1,0 +1,310 @@
+{
+ "id": "UK-PSRS2017",
+ "title": "The Payment Services Regulations 2017 (SI 2017/752), revised",
+ "issuer": "UK Treasury (legislation.gov.uk)",
+ "version": "revised, up to date with changes in force on or before 28 April 2026",
+ "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+ "licence": "Open Government Licence v3.0",
+ "policy": "quote",
+ "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+   "label": "AIS",
+   "url": "../concept/AccountInformationService.json",
+   "records": [
+    "UK-PSRS2017#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "../concept/AccountInformationServiceProvider.json",
+   "records": [
+    "UK-PSRS2017#2",
+    "UK-PSRS2017#48",
+    "UK-PSRS2017#49",
+    "UK-PSRS2017#50",
+    "UK-PSRS2017#51",
+    "UK-PSRS2017#52",
+    "UK-PSRS2017#53",
+    "UK-PSRS2017#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "UK-PSRS2017#3",
+    "UK-PSRS2017#55",
+    "UK-PSRS2017#56",
+    "UK-PSRS2017#57",
+    "UK-PSRS2017#58",
+    "UK-PSRS2017#59",
+    "UK-PSRS2017#60",
+    "UK-PSRS2017#61",
+    "UK-PSRS2017#62",
+    "UK-PSRS2017#63",
+    "UK-PSRS2017#64",
+    "UK-PSRS2017#65",
+    "UK-PSRS2017#66",
+    "UK-PSRS2017#67",
+    "UK-PSRS2017#68",
+    "UK-PSRS2017#69",
+    "UK-PSRS2017#70",
+    "UK-PSRS2017#71"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentOperationalResilienceSingaporePaymentsUkPayments",
+   "label": "Payment agent",
+   "url": "../concept/AgentOperationalResilienceSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-PSRS2017#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPsd2AndOpenBankingEuUkPayments",
+   "label": "Authentication (PSD2)",
+   "url": "../concept/AuthenticationPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "UK-PSRS2017#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Charity",
+   "label": "Charity",
+   "url": "../concept/Charity.json",
+   "records": [
+    "UK-PSRS2017#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+   "label": "Payment consent",
+   "url": "../concept/ConsentUkPayments.json",
+   "records": [
+    "UK-PSRS2017#7",
+    "UK-PSRS2017#72",
+    "UK-PSRS2017#73",
+    "UK-PSRS2017#74",
+    "UK-PSRS2017#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerPsd2AndOpenBankingEuUkPayments",
+   "label": "Consumer",
+   "url": "../concept/ConsumerPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "UK-PSRS2017#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Fca",
+   "label": "FCA",
+   "url": "../concept/Fca.json",
+   "records": [
+    "UK-PSRS2017#76"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FrameworkContract",
+   "label": "Framework contract",
+   "url": "../concept/FrameworkContract.json",
+   "records": [
+    "UK-PSRS2017#77",
+    "UK-PSRS2017#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MicroEnterprise",
+   "label": "Micro-enterprise",
+   "url": "../concept/MicroEnterprise.json",
+   "records": [
+    "UK-PSRS2017#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Payee",
+   "label": "Payee",
+   "url": "../concept/Payee.json",
+   "records": [
+    "UK-PSRS2017#11",
+    "UK-PSRS2017#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "../concept/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-PSRS2017#12",
+    "UK-PSRS2017#79",
+    "UK-PSRS2017#80",
+    "UK-PSRS2017#81",
+    "UK-PSRS2017#82",
+    "UK-PSRS2017#83",
+    "UK-PSRS2017#84",
+    "UK-PSRS2017#85",
+    "UK-PSRS2017-C08#4422"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "../concept/PaymentAccount.json",
+   "records": [
+    "UK-PSRS2017#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+   "label": "PIS",
+   "url": "../concept/PaymentInitiationService.json",
+   "records": [
+    "UK-PSRS2017#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "UK-PSRS2017#15",
+    "UK-PSRS2017#86",
+    "UK-PSRS2017#87",
+    "UK-PSRS2017#88",
+    "UK-PSRS2017#89",
+    "UK-PSRS2017#90",
+    "UK-PSRS2017#91",
+    "UK-PSRS2017#92",
+    "UK-PSRS2017#93",
+    "UK-PSRS2017#94"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+   "label": "Payment instrument",
+   "url": "../concept/PaymentInstrument.json",
+   "records": [
+    "UK-PSRS2017#16",
+    "UK-PSRS2017#95",
+    "UK-PSRS2017#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-PSRS2017#17",
+    "UK-PSRS2017#97",
+    "UK-PSRS2017#98",
+    "UK-PSRS2017#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "../concept/PaymentServiceProvider.json",
+   "records": [
+    "UK-PSRS2017#100",
+    "UK-PSRS2017#101",
+    "UK-PSRS2017#102",
+    "UK-PSRS2017#103",
+    "UK-PSRS2017#104",
+    "UK-PSRS2017#105",
+    "UK-PSRS2017#106",
+    "UK-PSRS2017#107",
+    "UK-PSRS2017#108",
+    "UK-PSRS2017#109",
+    "UK-PSRS2017#110",
+    "UK-PSRS2017#111",
+    "UK-PSRS2017#112",
+    "UK-PSRS2017#113",
+    "UK-PSRS2017#114",
+    "UK-PSRS2017#115",
+    "UK-PSRS2017#116",
+    "UK-PSRS2017#117",
+    "UK-PSRS2017#118",
+    "UK-PSRS2017#119",
+    "UK-PSRS2017#120",
+    "UK-PSRS2017#121",
+    "UK-PSRS2017#122",
+    "UK-PSRS2017#123",
+    "UK-PSRS2017#124",
+    "UK-PSRS2017#125",
+    "UK-PSRS2017#126",
+    "UK-PSRS2017#127",
+    "UK-PSRS2017#128",
+    "UK-PSRS2017#129",
+    "UK-PSRS2017#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-PSRS2017#130",
+    "UK-PSRS2017#131",
+    "UK-PSRS2017#132",
+    "UK-PSRS2017#133",
+    "UK-PSRS2017#134",
+    "UK-PSRS2017#135",
+    "UK-PSRS2017#136",
+    "UK-PSRS2017#137",
+    "UK-PSRS2017#138",
+    "UK-PSRS2017#139",
+    "UK-PSRS2017#140",
+    "UK-PSRS2017#141",
+    "UK-PSRS2017#142",
+    "UK-PSRS2017#143",
+    "UK-PSRS2017#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "../concept/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-PSRS2017#144",
+    "UK-PSRS2017#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+   "label": "Personalised security credentials",
+   "url": "../concept/PersonalizedSecurityCredential.json",
+   "records": [
+    "UK-PSRS2017#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SensitivePaymentData",
+   "label": "Sensitive payment data",
+   "url": "../concept/SensitivePaymentData.json",
+   "records": [
+    "UK-PSRS2017#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+   "label": "SCA",
+   "url": "../concept/StrongCustomerAuthentication.json",
+   "records": [
+    "UK-PSRS2017#145",
+    "UK-PSRS2017#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+   "label": "Unique identifier",
+   "url": "../concept/UniqueIdentifier.json",
+   "records": [
+    "UK-PSRS2017#24"
+   ]
+  }
+ ]
+}

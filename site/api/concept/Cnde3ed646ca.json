@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnde3ed646ca",
+ "localName": "Cnde3ed646ca",
+ "label": "High-risk AI operation",
+ "definition": "An operation on an AI system, such as model deployment, weight export, training data access or production configuration change, that requires step-up authentication",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "Action.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#2",
+   "source": "OWASP-AISVS",
+   "section": "term: high-risk ai operation",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that high-risk AI operations (model deployment, weight export, training data access, production configuration changes) require step-up authentication."
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS"
+ ]
+}

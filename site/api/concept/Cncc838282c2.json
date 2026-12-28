@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc838282c2",
+ "localName": "Cncc838282c2",
+ "label": "Mandate suspension request",
+ "definition": "A record that is a message requesting the suspension of an existing mandate until the suspension is lifted",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suspends",
+    "label": "suspends",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#14",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateSuspensionRequest message is used to request the suspension of an existing mandate until the suspension is lifted."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#14",
+   "source": "ISO20022-MANDATE",
+   "section": "term: mandate suspension request",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "A MandateSuspensionRequest message is used to request the suspension of an existing mandate until the suspension is lifted."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

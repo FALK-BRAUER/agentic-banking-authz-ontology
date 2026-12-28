@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9176ab1a74",
+ "localName": "Cn9176ab1a74",
+ "label": "Consent token",
+ "definition": "A token that results from the PSU's authorisation of a consent and that third party providers use to access the accounts",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-MCM#2",
+      "source": "BERLIN-MCM",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "a consent token which is then used for getting access to the accounts by the TPPs"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#2",
+   "source": "BERLIN-MCM",
+   "section": "term: Consent token",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "After authorisation by the PSU, this results in a consent token which is then used for getting access to the accounts by the TPPs"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM"
+ ]
+}

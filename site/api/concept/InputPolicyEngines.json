@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InputPolicyEngines",
+ "localName": "InputPolicyEngines",
+ "label": "Input",
+ "definition": "An OPA base document that is pushed synchronously",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BaseDocument",
+   "label": "Base document",
+   "url": "BaseDocument.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPA#4",
+   "source": "OPA",
+   "section": null,
+   "url": "https://www.openpolicyagent.org/docs/philosophy"
+  },
+  {
+   "kind": "term",
+   "record": "OPA#4",
+   "source": "OPA",
+   "section": "term: input",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "Base documents pushed synchronously are called \"input\"."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

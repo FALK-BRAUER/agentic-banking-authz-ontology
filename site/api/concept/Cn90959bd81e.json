@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn90959bd81e",
+ "localName": "Cn90959bd81e",
+ "label": "Data steward",
+ "definition": "A party role whose holder is responsible for data content, context and associated business rules",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#14",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: data steward",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Data stewards are responsible for data content, context, and associated business rules."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

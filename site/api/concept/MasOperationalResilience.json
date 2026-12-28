@@ -1,0 +1,149 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+ "localName": "MasOperationalResilience",
+ "label": "MAS",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "targetLabel": "Bank",
+    "targetUrl": "BankOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#6",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appointedBy",
+    "label": "appointedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Auditor",
+    "fromLabel": "Auditor",
+    "fromUrl": "Auditor.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appointed_to_act_on_behalf_of__masoperationalresilience",
+    "label": "appointed to act on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentOperationalResilienceSingaporePaymentsUkPayments",
+    "fromLabel": "Payment agent",
+    "fromUrl": "AgentOperationalResilienceSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#6",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#38",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: MAS",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#6",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: MAS",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#38",
+   "source": "MAS-AIRM-RTF",
+   "section": "12.9 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#39",
+   "source": "MAS-AIRM-RTF",
+   "section": "12.7 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#118",
+   "source": "MAS-OUTSOURCING",
+   "section": "2.1",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#119",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.5(f)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "will consider",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#120",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.5 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#121",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.3 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#122",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.5 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM-RTF",
+  "MAS-OUTSOURCING"
+ ]
+}

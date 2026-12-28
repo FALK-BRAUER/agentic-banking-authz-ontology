@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn529753b107",
+ "localName": "Cn529753b107",
+ "label": "Compliance check",
+ "definition": "A check of a payment transaction for compliance whose details can be retrieved (our wording from usage in the BIAN service operation)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BIAN-SL#3",
+   "source": "BIAN-SL",
+   "section": "term: compliance check",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

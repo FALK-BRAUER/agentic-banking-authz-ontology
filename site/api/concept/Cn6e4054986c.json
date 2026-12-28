@@ -1,0 +1,110 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6e4054986c",
+ "localName": "Cn6e4054986c",
+ "label": "Debtor",
+ "definition": "A party role that signs the mandate and owes an amount of money to the (ultimate) creditor",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/owesMoneyTo",
+    "label": "owes money to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+    "targetLabel": "Creditor",
+    "targetUrl": "Cne31b1b432a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#3",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate and owes an amount of money to the (ultimate) creditor."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#3",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2647",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The message can also be used by an initiating party that has authority to send the message on behalf of the debtor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#4",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the debtor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+    "fromLabel": "Debtor agent",
+    "fromUrl": "DebtorAgent.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#3",
+   "source": "ISO20022-MANDATE",
+   "section": "term: debtor",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Party that signs the mandate and owes an amount of money to the (ultimate) creditor."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

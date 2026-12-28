@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Processor",
+ "localName": "Processor",
+ "label": "Processor",
+ "definition": "A party role in which a natural or legal person, public authority, agency or other body processes personal data on behalf of the controller",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Controller",
+    "targetLabel": "Controller",
+    "targetUrl": "Controller.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#6",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "‘processor’ means a natural or legal person, public authority, agency or other body which processes personal data on behalf of the controller"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/processesOnBehalfOf",
+    "label": "processesOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Controller",
+    "targetLabel": "Controller",
+    "targetUrl": "Controller.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#6",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#6",
+   "source": "EU-GDPR",
+   "section": "term: processor",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "‘processor’ means a natural or legal person, public authority, agency or other body which processes personal data on behalf of the controller"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

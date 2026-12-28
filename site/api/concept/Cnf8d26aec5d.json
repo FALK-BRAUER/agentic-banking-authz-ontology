@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf8d26aec5d",
+ "localName": "Cnf8d26aec5d",
+ "label": "SAFR",
+ "definition": "A reference approach that an industry white paper introduces for the runtime governance layer of agentic AI in finance",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna650db8d0e",
+    "targetLabel": "SAFR gateway",
+    "targetUrl": "Cna650db8d0e.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#17",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf4d9fab83d",
+    "targetLabel": "SAFR validator",
+    "targetUrl": "Cnf4d9fab83d.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#18",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#16",
+   "source": "MAS-SAFR",
+   "section": "term: SAFR",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

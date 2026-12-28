@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn171aa2c157",
+ "localName": "Cn171aa2c157",
+ "label": "Risk and compliance leadership",
+ "definition": "A party role whose holders in an institution own the configuration of the controls (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Control",
+    "targetLabel": "Control",
+    "targetUrl": "Control.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#15",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#15",
+   "source": "MAS-SAFR",
+   "section": "term: risk and compliance leadership",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

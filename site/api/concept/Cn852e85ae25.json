@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn852e85ae25",
+ "localName": "Cn852e85ae25",
+ "label": "Trust algorithm",
+ "definition": "A constraint that is the process the zero trust policy engine uses to ultimately grant or deny access to a resource",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#14",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "The trust algorithm (TA) is the process used by the policy engine to ultimately grant or deny access to a resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cncaa188afcf",
+    "fromLabel": "Policy engine (PE)",
+    "fromUrl": "Cncaa188afcf.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#14",
+   "source": "NIST-800-207",
+   "section": "term: trust algorithm",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The trust algorithm (TA) is the process used by the policy engine to ultimately grant or deny access to a resource."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

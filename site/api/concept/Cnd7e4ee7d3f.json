@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd7e4ee7d3f",
+ "localName": "Cnd7e4ee7d3f",
+ "label": "Notification threshold",
+ "definition": "A threshold that the account holder of a protected account sets for transaction alerts; EUPG scope covers accounts of individuals and sole proprietors only",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#11",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+    "fromLabel": "Account holder (EUPG)",
+    "fromUrl": "AccountHolderSingaporePayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#11",
+   "source": "MAS-EUPG",
+   "section": "term: transaction notification threshold",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

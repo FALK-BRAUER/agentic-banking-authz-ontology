@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgreementPolicyEngines",
+ "localName": "AgreementPolicyEngines",
+ "label": "Agreement",
+ "definition": "A policy that grants the assignee a rule over an asset from an assigner",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "Policy.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+    "targetLabel": "Asset",
+    "targetUrl": "AssetPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "targetLabel": "Rule",
+    "targetUrl": "Rule.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "targetLabel": "Rule party",
+    "targetUrl": "PartyPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#3",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#3",
+   "source": "ODRL22",
+   "section": "term: agreement",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+  },
+  {
+   "kind": "obligation",
+   "record": "ODRL22#44",
+   "source": "ODRL22",
+   "section": ":Agreement",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "An Agreement Policy MUST contain at least one Permission or Prohibition rule, a Party with Assigner function, and a Party with Assignee function (in the same Permission or Prohibition).",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

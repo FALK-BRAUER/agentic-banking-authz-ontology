@@ -1,0 +1,1033 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+ "localName": "FinancialEntity",
+ "label": "Financial entity",
+ "definition": "An organisation that is subject to DORA, submits ICT-related incident notifications and reports, and must be able to terminate its ICT service arrangements (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn9346d0b9af",
+    "targetLabel": "Legacy ICT system",
+    "targetUrl": "Cn9346d0b9af.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#2096",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "Financial entities, other than microenterprises, shall on a regular basis, and at least yearly, conduct a specific ICT risk assessment on all legacy ICT systems"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasParent",
+    "label": "hasParent",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ParentUndertaking",
+    "targetLabel": "Parent undertaking",
+    "targetUrl": "ParentUndertaking.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ManagementBody",
+    "targetLabel": "Management body",
+    "targetUrl": "ManagementBody.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#1899",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "The management body of the financial entity shall define, approve, oversee and be responsible for the"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/outsourcesTo",
+    "label": "outsourcesTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+    "targetLabel": "Third party",
+    "targetUrl": "ThirdParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportTo",
+    "label": "submitsReportTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+    "targetLabel": "Competent authority",
+    "targetUrl": "CompetentAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne21ff17e7b",
+    "targetLabel": "ICT asset",
+    "targetUrl": "Cne21ff17e7b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08R#1642",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "‘ICT asset’ means a software or hardware asset in the network and information systems used by the financial entity"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-RTS#2",
+      "source": "EU-DORA-INC-RTS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "the name and identification code of the entity that submits the initial notification, or intermediate or final report, for                the financial entity;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn36c1d6ccb4",
+    "fromLabel": "Submitting entity",
+    "fromUrl": "Cn36c1d6ccb4.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#2",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "a function, the disruption of which would materially impair the financial performance of a financial entity"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn064c01e1e3",
+    "fromLabel": "Critical or important function",
+    "fromUrl": "Cn064c01e1e3.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-ITS#3",
+      "source": "EU-DORA-INC-ITS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "Financial entities shall use the template laid down in Annex I to submit the initial notification"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialNotification",
+    "fromLabel": "Initial notification",
+    "fromUrl": "InitialNotification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportsOnBehalfOf",
+    "label": "submits reports on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+    "fromLabel": "Third party",
+    "fromUrl": "ThirdParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportsOnBehalfOf",
+    "label": "submits reports on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyServiceProvider",
+    "fromLabel": "third-party service provider",
+    "fromUrl": "ThirdPartyServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "DORA#38",
+   "source": "DORA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#4",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: financial entity",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall include in the initial notification, the intermediate report, and the final report,"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#3",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: financial entity",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall use the template laid down in Annex I to submit the initial notification"
+  },
+  {
+   "kind": "term",
+   "record": "DORA#38",
+   "source": "DORA",
+   "section": "term: financial entity",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall ensure that contractual arrangements on the use of ICT services may be terminated in any of the following circumstances:"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#38",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall ensure that contractual arrangements on the use of ICT services may be terminated in any of the following circumstances:",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#39",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall identify and document all processes that are dependent on ICT third-party service providers,",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#40",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall identify, classify and adequately document all ICT supported business functions, roles and responsibilities, the information assets and ICT assets supporting those functions",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#41",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "financial entities shall maintain and update at entity level, and at sub-consolidated and consolidated levels, a register of information in relation to all contractual arrangements on the use of ICT services provided by ICT third-party service providers.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#42",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "For ICT services supporting critical or important functions, financial entities shall put in place exit strategies.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#43",
+   "source": "DORA",
+   "section": "Article 9 Protection and prevention",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "implement policies and protocols for strong authentication mechanisms, based on relevant standards and dedicated control systems",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#44",
+   "source": "DORA",
+   "section": "Article 9 Protection and prevention",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "implement policies that limit the physical or logical access to information assets and ICT assets to what is required for legitimate and approved functions and activities only, and establish to that end a set of policies, procedures and controls that address access rights and ensure a sound administration thereof;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#45",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "In exercising access, inspection and audit rights over the ICT third-party service provider, financial entities shall, on the basis of a risk-based approach, pre-determine the frequency of audits and inspections",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#46",
+   "source": "DORA",
+   "section": "Article 9 Protection and prevention",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "in order to ensure that all changes to ICT systems are recorded, tested, assessed, approved, implemented and verified in a controlled manner;",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#47",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall, at all times, remain fully responsible for compliance with, and the discharge of, all obligations under this Regulation and applicable financial services law;",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#48",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall adopt, and regularly review, a strategy on ICT third-party risk",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#49",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "identify and assess conflicts of interest that the contractual arrangement may cause.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#50",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "identify and assess all relevant risks in relation to the contractual arrangement, including the possibility that such contractual arrangement may contribute to reinforcing ICT concentration risk",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#51",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "assess if supervisory conditions for contracting are met;",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#52",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "assess whether the contractual arrangement covers the use of ICT services supporting a critical or important function;",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#53",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall ensure that they are able to exit contractual arrangements without:",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#54",
+   "source": "DORA",
+   "section": "Article 30 Key contractual provisions",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "financial entities and ICT third-party service providers shall consider the use of standard contractual clauses developed by public authorities for specific services.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#55",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities may only enter into contractual arrangements with ICT third-party service providers that comply with appropriate information security standards.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#56",
+   "source": "DORA",
+   "section": "Article 30 Key contractual provisions",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "the financial entity’s rights of access, inspection and audit can be delegated to an independent third party, appointed by the ICT third-party service provider",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#57",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall be appropriately documented, distinguishing between those that cover ICT services supporting critical or important functions and those that do not.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#58",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "undertake all due diligence on prospective ICT third-party service providers and ensure throughout the selection and",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#59",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Exit plans shall be comprehensive, documented and, in accordance with the criteria set out in Article 4(2), shall be sufficiently tested and reviewed periodically.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#60",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "and, in any case before and after connecting technologies, applications or systems.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#61",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall identify all information assets and ICT assets, including those on remote sites, network resources and hardware equipment, and shall map those considered critical.",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#62",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall identify alternative solutions and develop transition plans enabling them to remove the contracted",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#63",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall identify interconnections with ICT third-party service providers that provide services that support critical or important functions",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#64",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall inform the competent authority in a timely manner about any planned contractual arrangement on the use of ICT services supporting critical or important functions",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#65",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "financial entities shall maintain relevant inventories and update them periodically and every time any major change as referred to in paragraph 3 occurs.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#66",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall make available to the competent authority, upon its request, the full register of information or, as requested, specified sections thereof",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#67",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall manage ICT third-party risk as an integral component of ICT risk within their ICT risk management framework",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#68",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "They shall map the configuration of the information assets and ICT assets and the links and interdependencies between the different information assets and ICT assets.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#69",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "The strategy on ICT third-party risk shall include a policy on the use of ICT services supporting critical or important functions",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#70",
+   "source": "DORA",
+   "section": "Article 9 Protection and prevention",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "and protection measures of cryptographic keys whereby data is encrypted based on results of approved data classification and ICT risk assessment processes",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#71",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall report at least yearly to the competent authorities on the number of new arrangements on the use of ICT services",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#72",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "Financial entities shall review as needed, and at least yearly, the adequacy of this classification and of any relevant documentation.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#73",
+   "source": "DORA",
+   "section": "Article 8 Identification",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "shall perform a risk assessment upon each major change in the network and information system infrastructure",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#74",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "ICT third-party service provider’s evidenced weaknesses pertaining to its overall ICT risk management",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#75",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "significant breach by the ICT third-party service provider of applicable laws, regulations or contractual terms;",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#76",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "where the competent authority can no longer effectively supervise the financial entity as a result of the conditions of, or circumstances related to, the respective contractual arrangement.",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#77",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "circumstances identified throughout the monitoring of ICT third-party risk that are deemed capable of altering the performance of the functions",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#78",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "the financial entity shall verify that auditors, whether internal or external, or a pool of auditors, possess appropriate skills and knowledge",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#103",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II 3.11",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "A financial entity shall report the monetary amount as a positive value.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#104",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II 3.4",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "A financial entity that cannot determine the actual number of clients impacted shall use estimates based on available data",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#105",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1(1)(a)",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "and may, where they already have that information, complete those data fields the completion of which is not required for an initial notification",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#106",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 2",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities may combine the submission of the initial notification, the intermediate report, and the final report",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#107",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II 2.4",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall provide a high-level overview of the following information such as possible causes, immediate impacts, systems affected, and others.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#108",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II 3.34",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "shall indicate the date and the time of the",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#109",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II 3.16",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "shall measure the service downtime from the earlier between",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#110",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7(2)",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "which shall only use the template in Annex I to submit major ICT-related incident notifications or reports individually to their competent authority.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#111",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 3 Recurring ICT-related incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities that provide information on non-major recurring ICT-related incidents that cumulatively meet the conditions for one major ICT-related incident […] shall provide that information in an aggregated form.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#112",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 2 Joint submission",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities may combine the submission of the initial notification, the intermediate report, and the final report to provide two or all of those at the same time,",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#113",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall ensure that the information contained in the initial notification, and in the intermediate and final report, is complete and accurate.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#114",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "financial entities that submit a final report shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 4 of Delegated Regulation (EU) 2025/301.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#115",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "financial entities that submit an initial notification shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 2 of Commission Delegated Regulation (EU) 2025/301",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#116",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "financial entities that submit an intermediate report shall complete the data fields of the template which correspond to the information to be provided in accordance with Article 3 of Delegated Regulation (EU) 2025/301",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#117",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 8 Notification of significant cyber threats",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall ensure that the information contained in the notification of significant cyber threats is complete and accurate.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#118",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 8 Notification of significant cyber threats",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "shall use the template laid down in Annex III to this Regulation and follow the data glossary and instructions set out Annex IV to this Regulation.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#119",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall provide estimated values based on other available data and information, to the extent possible, where accurate data are not available at the time of reporting",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#120",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall follow the data glossary and instructions set out in Annex II when completing the template laid down in Annex I.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#121",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 6 Notification of outsourcing of the reporting obligations",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall provide the competent authority with the name, contact details, and identification code of the third-party that will submit the major ICT-related incident notifications or reports for them.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#122",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II Data glossary and instructions",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall indicate whether the major ICT-related",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#123",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "upon request of the competent authority, the financial entity shall submit an individual notification or a report on the major ICT-related incident.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#124",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 6 Notification of outsourcing of the reporting obligations",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities that have outsourced the obligation to report major ICT-related incidents […] shall inform their competent authority of that outsourcing arrangement as soon as the outsourcing arrangement has been concluded",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#125",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 6 Notification of outsourcing of the reporting obligations",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall inform their competent authority as soon as they no longer outsource their reporting obligations",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#126",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 5 Reclassification of major ICT-related incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the financial entity shall notify to the competent authority that it has reclassified the ICT-related incident from major to non- major",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#127",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 4 Use of secure electronic channels",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities that are unable to use the secure electronic channels as made available by their competent authority shall inform their competent authority about a major ICT-related incident through other secure means",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#128",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 4 Use of secure electronic channels",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "If required by the competent authority, financial entities shall resubmit the initial notification, or intermediate or final report, through the secure electronic channel",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#129",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "financial entities shall use the template laid down in Annex I to submit all required information and update, where applicable, the information that was previously provided in the initial notification or in the intermediate report.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#130",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 1 Template for reporting ICT-related major incidents",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall use the template laid down in Annex I to submit the initial notification, the intermediate report, and the final report",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#131",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 4 Use of secure electronic channels",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall use secure electronic channels as made available by their competent authority to submit the initial notification and the intermediate and final reports.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#113",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall submit the initial notification and the intermediate and final reports […] (c) for the final report: no later than one month after either the submission of the intermediate report, or, where applicable, after the latest updated intermediate report.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#114",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5(3)",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "shall inform the competent authority thereof without undue delay, but no later than the       respective time limits for the submission of the notification or report",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#115",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 1 General information in initial notifications and intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall include in the initial notification, the intermediate report, and the final report, as referred to in Article 19(4) of Regulation (EU) 2022/2554, the following general information:",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#116",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "shall inform the competent authority thereof without undue delay, but no later than the respective time limits for the submission of the notification or report, and shall explain the reasons for the delay.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#117",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall submit the initial notification and the intermediate and final reports […] and no later than 24 hours from the moment the financial entity has become aware of the ICT-related incident;",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#118",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall submit the initial notification and the intermediate and final reports […] (a) for the initial report: as early as possible, but in any case, within four hours from the classification of the ICT-related incident as a major ICT-related incident",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#119",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "for the intermediate report: at the latest within 72 hours from the submission of the initial notification, even where              the status or the handling of the incident have not changed as referred to in Article 19(4), point (b), of Regulation              (EU) 2022/2554.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#120",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the financial entity shall submit the initial notification within four hours from the classification of the ICT-related incident as a major incident.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#121",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5(1)",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall submit the initial notification and the intermediate and final reports as referred to in       Article 19(4), points (a), (b) and (c), of Regulation (EU) 2022/2554 within the following time limits:",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#122",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall submit an updated intermediate report without undue delay, and in any case when the regular activities have been recovered;",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#123",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "falls on a       weekend day or a bank holiday in the Member State of the reporting financial entity, the financial entity may submit the       initial notification, intermediate or final reports by noon of the next working day.",
+   "verb": "may",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "DORA",
+  "EU-DORA-INC-ITS",
+  "EU-DORA-INC-RTS"
+ ]
+}

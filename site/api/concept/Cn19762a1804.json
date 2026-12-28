@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19762a1804",
+ "localName": "Cn19762a1804",
+ "label": "ID management system",
+ "definition": "A system that is responsible for creating, storing and managing enterprise user accounts and identity records",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#5",
+   "source": "NIST-800-207",
+   "section": "term: ID management system",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "ID management system: This is responsible for creating, storing, and managing enterprise user accounts and identity records"
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

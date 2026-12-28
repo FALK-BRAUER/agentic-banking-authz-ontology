@@ -1,0 +1,281 @@
+{
+ "id": "RFC9449",
+ "title": "OAuth 2.0 DPoP",
+ "issuer": "IETF",
+ "version": "RFC 9449",
+ "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC9449#1",
+    "RFC9449#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "RFC9449#159",
+    "RFC9449#2",
+    "RFC9449#42"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+   "label": "Token response",
+   "url": "../concept/AccessTokenResponse.json",
+   "records": [
+    "RFC9449#3",
+    "RFC9449#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+   "label": "Authorization code",
+   "url": "../concept/AuthorizationCodeOauth.json",
+   "records": [
+    "RFC9449#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "RFC9449#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC9449#44",
+    "RFC9449#45",
+    "RFC9449#46",
+    "RFC9449#47",
+    "RFC9449#48",
+    "RFC9449#49",
+    "RFC9449#50",
+    "RFC9449#51",
+    "RFC9449#52",
+    "RFC9449#53",
+    "RFC9449#54",
+    "RFC9449#55",
+    "RFC9449#56",
+    "RFC9449#57",
+    "RFC9449#58",
+    "RFC9449#59",
+    "RFC9449#6",
+    "RFC9449#60",
+    "RFC9449#61",
+    "RFC9449#62"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "RFC9449#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientAuthentication",
+   "label": "Client authentication",
+   "url": "../concept/ClientAuthentication.json",
+   "records": [
+    "RFC9449#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "RFC9449#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC9449#63",
+    "RFC9449#64",
+    "RFC9449#65",
+    "RFC9449#66",
+    "RFC9449#67",
+    "RFC9449#68",
+    "RFC9449#69",
+    "RFC9449#7",
+    "RFC9449#70",
+    "RFC9449#71",
+    "RFC9449#72",
+    "RFC9449#73",
+    "RFC9449#74"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+   "label": "Confidential client",
+   "url": "../concept/ConfidentialClient.json",
+   "records": [
+    "RFC9449#75",
+    "RFC9449#76",
+    "RFC9449#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+   "label": "DPoP proof",
+   "url": "../concept/DpopProof.json",
+   "records": [
+    "RFC9449#10",
+    "RFC9449#77",
+    "RFC9449#78",
+    "RFC9449#79",
+    "RFC9449#80",
+    "RFC9449#81",
+    "RFC9449#82",
+    "RFC9449#83",
+    "RFC9449#84",
+    "RFC9449#85",
+    "RFC9449#86",
+    "RFC9449#87",
+    "RFC9449#88",
+    "RFC9449#89",
+    "RFC9449#90",
+    "RFC9449#91",
+    "RFC9449#92",
+    "RFC9449#93"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DpopProofPublicKey",
+   "label": "DPoP proof public key",
+   "url": "../concept/DpopProofPublicKey.json",
+   "records": [
+    "RFC9449#157"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "RFC9449#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivateKey",
+   "label": "Private key",
+   "url": "../concept/PrivateKey.json",
+   "records": [
+    "RFC9449#10",
+    "RFC9449#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "../concept/ProtectedResource.json",
+   "records": [
+    "RFC9449#94"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicClient",
+   "label": "Public client",
+   "url": "../concept/PublicClient.json",
+   "records": [
+    "RFC9449#12",
+    "RFC9449#95",
+    "RFC9449#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+   "label": "Public key",
+   "url": "../concept/PublicKey.json",
+   "records": [
+    "RFC9449#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "RFC9449#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC9449#101",
+    "RFC9449#102",
+    "RFC9449#103",
+    "RFC9449#104",
+    "RFC9449#105",
+    "RFC9449#106",
+    "RFC9449#107",
+    "RFC9449#108",
+    "RFC9449#109",
+    "RFC9449#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerOauth",
+   "label": "Server (DPoP)",
+   "url": "../concept/ServerOauth.json",
+   "records": [
+    "RFC9449#110",
+    "RFC9449#111",
+    "RFC9449#112",
+    "RFC9449#113",
+    "RFC9449#114",
+    "RFC9449#115",
+    "RFC9449#116",
+    "RFC9449#117",
+    "RFC9449#118",
+    "RFC9449#119",
+    "RFC9449#120",
+    "RFC9449#121",
+    "RFC9449#122",
+    "RFC9449#123",
+    "RFC9449#124",
+    "RFC9449#125",
+    "RFC9449#126",
+    "RFC9449#127",
+    "RFC9449#128",
+    "RFC9449#129",
+    "RFC9449#130",
+    "RFC9449#131",
+    "RFC9449#132",
+    "RFC9449#133",
+    "RFC9449#134",
+    "RFC9449#135",
+    "RFC9449#136",
+    "RFC9449#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIntrospectionResponseOauth",
+   "label": "token introspection response [OAuth]",
+   "url": "../concept/TokenIntrospectionResponseOauth.json",
+   "records": [
+    "RFC9449#137"
+   ]
+  }
+ ]
+}

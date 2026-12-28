@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DigitalAssetServiceProvider",
+ "localName": "DigitalAssetServiceProvider",
+ "label": "digital asset service provider",
+ "definition": "'crypto-asset service provider' means a legal person or other undertaking whose occupation or business is the provision of one or more crypto-asset services",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+   "source": "MiCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+  }
+ ],
+ "sources": [
+  "MiCA"
+ ]
+}

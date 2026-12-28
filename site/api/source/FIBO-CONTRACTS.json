@@ -1,0 +1,20 @@
+{
+ "id": "FIBO-CONTRACTS",
+ "title": "FIBO module",
+ "issuer": "EDM Council",
+ "version": "master latest",
+ "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Agreements/Contracts.rdf",
+ "licence": "MIT",
+ "policy": "quote",
+ "attribution": "Copyright (c) 2020 Enterprise Data Management Council; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn047e7fc70a",
+   "label": "Date",
+   "url": "../concept/Cn047e7fc70a.json",
+   "records": [
+    "FIBO-CONTRACTS-C08#817"
+   ]
+  }
+ ]
+}

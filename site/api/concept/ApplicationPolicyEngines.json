@@ -1,0 +1,128 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationPolicyEngines",
+ "localName": "ApplicationPolicyEngines",
+ "label": "Protected application",
+ "definition": "A system role in which an application generates an authorisation request when a principal attempts an action in it",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "targetLabel": "Authorization request (policy engine)",
+    "targetUrl": "AuthorizationRequestPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+    "targetLabel": "Decision request",
+    "targetUrl": "Cn2e746f7962.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#2",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "When a principal attempts to do something in an application, the application generates an authorization request."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnbdbeae84f0",
+    "targetLabel": "Cedar authorization engine",
+    "targetUrl": "Cnbdbeae84f0.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-AUTHZ-C08#5",
+      "source": "CEDAR-AUTHZ",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/auth/authorization.html",
+      "quote": "the application needs to invoke the Cedar authorization engine"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#2",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#2",
+   "source": "CEDAR",
+   "section": "term: application",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "When a principal attempts to do something in an application, the application generates an authorization request."
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#46",
+   "source": "CEDAR",
+   "section": "Policy evaluation",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Your application must gather all of the relevant information and provide it to Cedar’s authorization engine when making the request.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#47",
+   "source": "CEDAR",
+   "section": "Policy evaluation",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "These details must include all of the entity data that are relevant to the request.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#48",
+   "source": "CEDAR",
+   "section": "Policy evaluation",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Other details that are useful to the decision, including the transient or session-specific details, such as the IP address of the requesting computer and the list of valid IP ranges that make up the company’s internal network, or whether the user authenticated using a multi-factor authentication (MFA) device.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#49",
+   "source": "CEDAR",
+   "section": "Policy evaluation",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "All of the policies that match any one or more of the principal, actions, and the resource specified in the request.",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

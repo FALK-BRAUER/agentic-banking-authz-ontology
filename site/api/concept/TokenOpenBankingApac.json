@@ -1,0 +1,57 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOpenBankingApac",
+ "localName": "TokenOpenBankingApac",
+ "label": "Token",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn5a5caf21aa",
+    "targetLabel": "FIP",
+    "targetUrl": "Cn5a5caf21aa.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA-C08#311",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IN-AA#12",
+   "source": "IN-AA",
+   "section": null,
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "IN-AA#12",
+   "source": "IN-AA",
+   "section": "term: token",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

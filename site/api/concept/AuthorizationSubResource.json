@@ -1,0 +1,301 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+ "localName": "AuthorizationSubResource",
+ "label": "Authorisation sub-resource",
+ "definition": "A record associated with a transaction resource that tracks one authorisation or cancellation process of that transaction",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePsd2AndOpenBankingEu",
+    "targetLabel": "Transaction resource",
+    "targetUrl": "ResourcePsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#3",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "to each transaction to be authorised an authorisation sub-resource is associated."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "targetLabel": "Signing basket",
+    "targetUrl": "SigningBasket.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#1347",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This results in a basket resource with the corresponding authorisation sub-resource."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionResource",
+    "targetLabel": "transaction resource",
+    "targetUrl": "TransactionResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_associated_with__paymentserviceuserpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "is associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResourceState",
+    "targetLabel": "AuthorizationSubResourceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/repeated_per_psu__paymentserviceuserpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "repeated per psu",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#2776",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This request is used to create an authorisation sub-resource after the submitting of payment initiations or consent data or grouping a signing basket."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPsd2AndOpenBankingEu",
+    "fromLabel": "Start authorisation request",
+    "fromUrl": "AuthorizationRequestPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationSubResource",
+    "label": "has authorization sub resource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationSubResource",
+    "label": "has authorization sub resource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiation",
+    "fromLabel": "Payment initiation",
+    "fromUrl": "PaymentInitiation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__authorizationsubresource",
+    "label": "has authorizationsubresource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__authorizationsubresource",
+    "label": "has authorizationsubresource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#17",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Unique resource identification of the created authorisation sub-resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePsd2AndOpenBankingEu",
+    "fromLabel": "Start authorisation response",
+    "fromUrl": "AuthorizationResponsePsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authentication_method_choice",
+   "label": "authentication_method_choice",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorisationid",
+   "label": "authorisationid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/available_authentication_method",
+   "label": "available_authentication_method",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/challenge_data",
+   "label": "challenge_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/corporate_identification",
+   "label": "corporate_identification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/link",
+   "label": "link",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/proprietary_data",
+   "label": "proprietary_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psu_authentication_data",
+   "label": "psu_authentication_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psu_identification",
+   "label": "psu_identification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psu_password",
+   "label": "psu_password",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psuname",
+   "label": "psuname",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scastatus",
+   "label": "scastatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#3",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#3",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: authorization sub-resource",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The start authorisation process is a process which is needed for creating a new authorisation or cancellation sub-resource."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#3",
+   "source": "BERLIN-OPRULES",
+   "section": "term: authorization sub-resource",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "To enable such a uniform authorisation, to each transaction to be authorised an authorisation sub-resource is associated."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#162",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "so that the start of the authorisation process is context free.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES"
+ ]
+}

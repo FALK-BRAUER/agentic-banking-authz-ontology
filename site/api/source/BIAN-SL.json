@@ -1,0 +1,416 @@
+{
+ "id": "BIAN-SL",
+ "title": "BIAN Service Landscape: Payment Order Initiation, Payment Order, Payment Confirmation, Payment Orchestration, Payment Execution, Payment Settlement, Customer Agreement, Party Reference Data Directory, Account Reconciliation",
+ "issuer": "BIAN",
+ "version": "BIAN 14.0.0 semantic APIs + portal pages (Payment Order and Payment Execution: 13.0.0, Obsolete in 14.0)",
+ "url": "https://bian.org/deliverables/service-landscape/",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountReconciliation",
+   "label": "Account reconciliation",
+   "url": "../concept/AccountReconciliation.json",
+   "records": [
+    "BIAN-SL#1",
+    "BIAN-SL#151"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgreementBankingServiceStandardsSemanticWeb",
+   "label": "Agreement",
+   "url": "../concept/AgreementBankingServiceStandardsSemanticWeb.json",
+   "records": [
+    "BIAN-SL#250"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationBankingServiceStandards",
+   "label": "authorization [Banking service standards]",
+   "url": "../concept/AuthorizationBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#163"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+   "label": "Authorisation evaluation",
+   "url": "../concept/AuthorizationPolicyEngines.json",
+   "records": [
+    "BIAN-SL#163"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientInstructionToTheBank",
+   "label": "Instruction",
+   "url": "../concept/ClientInstructionToTheBank.json",
+   "records": [
+    "BIAN-SL#273"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14526cefbc",
+   "label": "Open date",
+   "url": "../concept/Cn14526cefbc.json",
+   "records": [
+    "BIAN-SL-C08#1881"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn165f14ab14",
+   "label": "Payment order procedure",
+   "url": "../concept/Cn165f14ab14.json",
+   "records": [
+    "BIAN-SL#27"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn529753b107",
+   "label": "Compliance check",
+   "url": "../concept/Cn529753b107.json",
+   "records": [
+    "BIAN-SL#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna3c861eb35",
+   "label": "Limit",
+   "url": "../concept/Cna3c861eb35.json",
+   "records": [
+    "BIAN-SL#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc448b716ab",
+   "label": "Ultimate debtor",
+   "url": "../concept/Cnc448b716ab.json",
+   "records": [
+    "BIAN-SL#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConditionBankingServiceStandards",
+   "label": "Condition (lifecycle value)",
+   "url": "../concept/ConditionBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#262"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+   "label": "Customer agreement",
+   "url": "../concept/CustomerAgreement.json",
+   "records": [
+    "BIAN-SL#164",
+    "BIAN-SL#165",
+    "BIAN-SL#166",
+    "BIAN-SL#171",
+    "BIAN-SL#172",
+    "BIAN-SL#173",
+    "BIAN-SL#174",
+    "BIAN-SL#175",
+    "BIAN-SL#176",
+    "BIAN-SL#177",
+    "BIAN-SL#178",
+    "BIAN-SL#234",
+    "BIAN-SL#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+   "label": "Debtor agent",
+   "url": "../concept/DebtorAgent.json",
+   "records": [
+    "BIAN-SL#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+   "label": "Direct debit",
+   "url": "../concept/DirectDebit.json",
+   "records": [
+    "BIAN-SL#270"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+   "label": "Initiating party",
+   "url": "../concept/InitiatingParty.json",
+   "records": [
+    "BIAN-SL#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InstructionBankingServiceStandards",
+   "label": "instruction [Banking service standards]",
+   "url": "../concept/InstructionBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#273"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InvolvedParty",
+   "label": "involved party",
+   "url": "../concept/InvolvedParty.json",
+   "records": [
+    "BIAN-SL#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalTerm",
+   "label": "Legal term",
+   "url": "../concept/LegalTerm.json",
+   "records": [
+    "BIAN-SL#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+   "label": "Mandate (direct debit)",
+   "url": "../concept/MandateIso20022.json",
+   "records": [
+    "BIAN-SL#270"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyBankingServiceStandards",
+   "label": "Representative",
+   "url": "../concept/PartyBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#236"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyReferenceDataDirectory",
+   "label": "Party reference data directory",
+   "url": "../concept/PartyReferenceDataDirectory.json",
+   "records": [
+    "BIAN-SL#10",
+    "BIAN-SL#179"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+   "label": "Party role",
+   "url": "../concept/Partyrole.json",
+   "records": [
+    "BIAN-SL#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerBankingServiceStandards",
+   "label": "payer [Banking service standards]",
+   "url": "../concept/PayerBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "../concept/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BIAN-SL#13",
+    "BIAN-SL#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentBankingServiceStandards",
+   "label": "payment [Banking service standards]",
+   "url": "../concept/PaymentBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#238"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentConfirmation",
+   "label": "Payment confirmation",
+   "url": "../concept/PaymentConfirmation.json",
+   "records": [
+    "BIAN-SL#16",
+    "BIAN-SL#191",
+    "BIAN-SL#192",
+    "BIAN-SL#193",
+    "BIAN-SL#194",
+    "BIAN-SL#195",
+    "BIAN-SL#196",
+    "BIAN-SL#197",
+    "BIAN-SL-C08#4268"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentExecution",
+   "label": "Payment execution",
+   "url": "../concept/PaymentExecution.json",
+   "records": [
+    "BIAN-SL#17",
+    "BIAN-SL#198"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentExecutionProcedure",
+   "label": "Payment execution procedure",
+   "url": "../concept/PaymentExecutionProcedure.json",
+   "records": [
+    "BIAN-SL#218",
+    "BIAN-SL#219",
+    "BIAN-SL#220",
+    "BIAN-SL#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrchestration",
+   "label": "Payment orchestration",
+   "url": "../concept/PaymentOrchestration.json",
+   "records": [
+    "BIAN-SL#19",
+    "BIAN-SL#199",
+    "BIAN-SL#200",
+    "BIAN-SL#201",
+    "BIAN-SL#202",
+    "BIAN-SL#203",
+    "BIAN-SL#204",
+    "BIAN-SL#205",
+    "BIAN-SL#206",
+    "BIAN-SL#207",
+    "BIAN-SL#208",
+    "BIAN-SL#209",
+    "BIAN-SL#210",
+    "BIAN-SL#211",
+    "BIAN-SL-C08R#4340",
+    "BIAN-SL-C08R2#4340"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderBankingServiceStandards",
+   "label": "Payment order (BIAN)",
+   "url": "../concept/PaymentOrderBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#20",
+    "BIAN-SL#212"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiation",
+   "label": "Payment order initiation",
+   "url": "../concept/PaymentOrderInitiation.json",
+   "records": [
+    "BIAN-SL#21",
+    "BIAN-SL#213",
+    "BIAN-SL-C08#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+   "label": "Payment order initiation transaction",
+   "url": "../concept/PaymentOrderInitiationTransaction.json",
+   "records": [
+    "BIAN-SL#22",
+    "BIAN-SL#221",
+    "BIAN-SL#222",
+    "BIAN-SL#223"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BIAN-SL#238"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentSettlement",
+   "label": "Payment settlement",
+   "url": "../concept/PaymentSettlement.json",
+   "records": [
+    "BIAN-SL#214",
+    "BIAN-SL#215",
+    "BIAN-SL#216",
+    "BIAN-SL#217",
+    "BIAN-SL#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionBankingServiceStandards",
+   "label": "payment transaction [Banking service standards]",
+   "url": "../concept/PaymentTransactionBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#109"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "../concept/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BIAN-SL#109"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyTerm",
+   "label": "Policy term",
+   "url": "../concept/PolicyTerm.json",
+   "records": [
+    "BIAN-SL#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProductAgreement",
+   "label": "Product agreement",
+   "url": "../concept/ProductAgreement.json",
+   "records": [
+    "BIAN-SL#136"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegulatoryAuthority",
+   "label": "Regulatory authority",
+   "url": "../concept/RegulatoryAuthority.json",
+   "records": [
+    "BIAN-SL#138"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegulatoryTerm",
+   "label": "Regulatory term",
+   "url": "../concept/RegulatoryTerm.json",
+   "records": [
+    "BIAN-SL#29"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RuleSet",
+   "label": "Rule set",
+   "url": "../concept/RuleSet.json",
+   "records": [
+    "BIAN-SL#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SalesProductAgreement",
+   "label": "Sales product agreement",
+   "url": "../concept/SalesProductAgreement.json",
+   "records": [
+    "BIAN-SL#234"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StatusBankingServiceStandards",
+   "label": "Status (banking)",
+   "url": "../concept/StatusBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#144"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionBankingServiceStandards",
+   "label": "Transaction",
+   "url": "../concept/TransactionBankingServiceStandards.json",
+   "records": [
+    "BIAN-SL#308"
+   ]
+  }
+ ]
+}

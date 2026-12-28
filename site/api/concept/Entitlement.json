@@ -1,0 +1,198 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+ "localName": "Entitlement",
+ "label": "Entitlement",
+ "definition": "An authority relationship that allows an identity or user to access a system resource, application function or data, granted, modified and withdrawn under approval",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+    "targetLabel": "Subject",
+    "targetUrl": "SubjectNistPolicyEnginesSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PermissionPolicyEngines",
+    "targetLabel": "Permission",
+    "targetUrl": "PermissionPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes",
+    "label": "establishes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#14",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "fromLabel": "Role (access control)",
+    "fromUrl": "RoleAiGovernanceNistPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiAgentOauth",
+    "fromLabel": "AI agent as a client that must be authenticated",
+    "fromUrl": "AiAgentOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL#41",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "accounts with elevated system access entitlements"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+    "fromLabel": "Privileged account",
+    "fromUrl": "PrivilegedAccount.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA#3",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "Entitlements data pulled asynchronously and located under `data.entitlements`."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn789296bbe3",
+    "fromLabel": "Entitlements data",
+    "fromUrl": "Cn789296bbe3.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#111",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#1",
+   "source": "MAS-TRM",
+   "section": "term: access right",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#2",
+   "source": "HKMA-TMG1",
+   "section": "term: access right",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#13",
+   "source": "EBA-ICT-GL",
+   "section": "term: access right",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "access rights should be granted, withdrawn or modified in a timely manner, according to predefined approval workflows that involve the business owner of the information being accessed"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#111",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: entitlement",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the permanent and complete removal of the agent’s identity and its associated entitlements."
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#14",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: permission",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Bind permissions to subject, resource, purpose, and duration."
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "HKMA-TMG1",
+  "MAS-TRM",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

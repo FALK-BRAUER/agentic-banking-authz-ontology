@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CreatedResource",
+ "localName": "CreatedResource",
+ "label": "Created resource",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#90",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/permitsCreationOf",
+    "label": "permitsCreationOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OAUTH-GM#90",
+   "source": "OAUTH-GM",
+   "section": null,
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#90",
+   "source": "OAUTH-GM",
+   "section": "term: created resource",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  }
+ ],
+ "sources": [
+  "OAUTH-GM"
+ ]
+}

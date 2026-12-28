@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c717d0197",
+ "localName": "Cn8c717d0197",
+ "label": "Register of information",
+ "definition": "A register of information that covers all contractual arrangements on the use of ICT services provided by ICT third-party service providers",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+    "targetLabel": "Third-party provider (ICT)",
+    "targetUrl": "ThirdPartyProviderOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#17",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "a register of information in relation to all contractual arrangements on the use of ICT services provided by ICT third-party service providers"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#17",
+   "source": "DORA",
+   "section": "term: register of information",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "a register of information in relation to all contractual arrangements on the use of ICT services provided by ICT third-party service providers"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

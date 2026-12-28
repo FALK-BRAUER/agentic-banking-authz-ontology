@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2f858a2f1c",
+ "localName": "Cn2f858a2f1c",
+ "label": "Status code",
+ "definition": "An element that contains a major status code value and an optional sequence of minor status codes",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#4845",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "However, if a PDP returns one of the following XACML-defined \\<StatusCode\\> values and includes a \\<StatusDetail\\> element, then the following rules apply."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#4755",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "\\<xs:complexType name=\"StatusType\"\\> \\<xs:sequence\\> \\<xs:element ref=\"xacml:StatusCode\"/\\>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StatusPolicyEngines",
+    "fromLabel": "Status",
+    "fromUrl": "StatusPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#30",
+   "source": "XACML3",
+   "section": "term: StatusCode",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<StatusCode\\> element contains a major status code value and an optional sequence of minor status codes."
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

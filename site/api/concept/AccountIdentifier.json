@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountIdentifier",
+ "localName": "AccountIdentifier",
+ "label": "Account identifier",
+ "definition": "An identifier that denotes an account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#3",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "identifier that denotes an account"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#3",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#3",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: account identifier",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "identifier that denotes an account"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#3",
+   "source": "FIBO",
+   "section": "term: account identifier",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "identifier that denotes an account"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS"
+ ]
+}

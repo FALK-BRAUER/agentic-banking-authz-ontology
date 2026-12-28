@@ -1,0 +1,108 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthenticationExemption",
+ "localName": "StrongCustomerAuthenticationExemption",
+ "label": "SCA exemption",
+ "definition": "A constraint under which a payment service provider may skip strong customer authentication when stated conditions hold",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exemptsFrom",
+    "label": "exempts from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+    "targetLabel": "SCA",
+    "targetUrl": "StrongCustomerAuthentication.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-2022-C08#37",
+      "source": "EU-RTS-SCA-2022",
+      "section": null,
+      "url": "https://publications.europa.eu/resource/cellar/2506ba15-7440-11ed-9887-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "provides for an exemption from the requirement laid down in Article 97 of Directive (EU) 2015/2366 to apply strong customer authentication"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-C08#738",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "This field allows a PISP to request specific SCA Exemption for a Payment Initiation."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/last_access_with_sca_more_than_90_days_ago",
+   "label": "last_access_with_sca_more_than_90_days_ago",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/number_and_percentage_of_transactions_per_exemption_applied",
+   "label": "number_and_percentage_of_transactions_per_exemption_applied",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/read_only_scope",
+   "label": "read_only_scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/transaction_history_window",
+   "label": "transaction_history_window",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#38",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#38",
+   "source": "EU-RTS-SCA",
+   "section": "term: strong customer authentication exemption",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "more than 90 days have elapsed since the last time the payment service user accessed online the information specified in paragraph 1(b) and strong customer authentication was applied"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

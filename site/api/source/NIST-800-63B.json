@@ -1,0 +1,157 @@
+{
+ "id": "NIST-800-63B",
+ "title": "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management",
+ "issuer": "NIST",
+ "version": "SP 800-63B-4 (July 2025)",
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "NIST-800-63B#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenNist",
+   "label": "access token [NIST]",
+   "url": "../concept/AccessTokenNist.json",
+   "records": [
+    "NIST-800-63B#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgencyNist",
+   "label": "Agency (government)",
+   "url": "../concept/AgencyNist.json",
+   "records": [
+    "NIST-800-63B#16",
+    "NIST-800-63B-C08#2874"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+   "label": "Authenticator",
+   "url": "../concept/Authenticator.json",
+   "records": [
+    "NIST-800-63B#56",
+    "NIST-800-63B-C08#2025"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5ca417523c",
+   "label": "Authenticator binding",
+   "url": "../concept/Cn5ca417523c.json",
+   "records": [
+    "NIST-800-63B#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc5f18e4696",
+   "label": "Session monitoring",
+   "url": "../concept/Cnc5f18e4696.json",
+   "records": [
+    "NIST-800-63B#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InactivityTimeout",
+   "label": "Inactivity timeout",
+   "url": "../concept/InactivityTimeout.json",
+   "records": [
+    "NIST-800-63B#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OverallTimeout",
+   "label": "Overall timeout",
+   "url": "../concept/OverallTimeout.json",
+   "records": [
+    "NIST-800-63B#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+   "label": "relying party [NIST]",
+   "url": "../concept/RelyingPartyNist.json",
+   "records": [
+    "NIST-800-63B#22",
+    "NIST-800-63B#23",
+    "NIST-800-63B#24",
+    "NIST-800-63B#25",
+    "NIST-800-63B#26",
+    "NIST-800-63B#27",
+    "NIST-800-63B#28",
+    "NIST-800-63B#29"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyOauth.json",
+   "records": [
+    "NIST-800-63B#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Session",
+   "label": "Session",
+   "url": "../concept/Session.json",
+   "records": [
+    "NIST-800-63B#30",
+    "NIST-800-63B#31",
+    "NIST-800-63B#32",
+    "NIST-800-63B#33",
+    "NIST-800-63B#34",
+    "NIST-800-63B#35",
+    "NIST-800-63B#36",
+    "NIST-800-63B#37",
+    "NIST-800-63B#38",
+    "NIST-800-63B#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SessionHost",
+   "label": "Session host",
+   "url": "../concept/SessionHost.json",
+   "records": [
+    "NIST-800-63B#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SessionSecret",
+   "label": "Session secret",
+   "url": "../concept/SessionSecret.json",
+   "records": [
+    "NIST-800-63B#40",
+    "NIST-800-63B#41",
+    "NIST-800-63B#42",
+    "NIST-800-63B#43",
+    "NIST-800-63B#44",
+    "NIST-800-63B#45",
+    "NIST-800-63B#46",
+    "NIST-800-63B#47",
+    "NIST-800-63B#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VerifierNist",
+   "label": "Verifier",
+   "url": "../concept/VerifierNist.json",
+   "records": [
+    "NIST-800-63B#48",
+    "NIST-800-63B#49",
+    "NIST-800-63B#50",
+    "NIST-800-63B#51",
+    "NIST-800-63B#52",
+    "NIST-800-63B#53",
+    "NIST-800-63B#54",
+    "NIST-800-63B#55"
+   ]
+  }
+ ]
+}

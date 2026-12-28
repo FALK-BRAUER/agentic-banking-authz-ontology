@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorisedAccountModifier",
+ "localName": "AuthorisedAccountModifier",
+ "label": "authorised account modifier",
+ "definition": "Authorised sender of a message related to the life cycle of an account",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM · https://www.iso20022.org/",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

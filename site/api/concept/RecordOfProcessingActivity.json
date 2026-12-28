@@ -1,0 +1,119 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RecordOfProcessingActivity",
+ "localName": "RecordOfProcessingActivity",
+ "label": "Record of processing activities",
+ "definition": "A record that a controller maintains of the processing activities under its responsibility",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describesCategoriesOf",
+    "label": "describesCategoriesOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DataSubject",
+    "targetLabel": "Data subject",
+    "targetUrl": "DataSubject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes_categories_of__personaldata",
+    "label": "describes categories of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+    "targetLabel": "Personal data",
+    "targetUrl": "PersonalData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listsCategoriesOf",
+    "label": "listsCategoriesOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Recipient",
+    "targetLabel": "Recipient",
+    "targetUrl": "Recipient.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintainedBy",
+    "label": "maintained by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Controller",
+    "targetLabel": "Controller",
+    "targetUrl": "Controller.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/categories_of_data_subject",
+   "label": "categories_of_data_subject",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/categories_of_personal_data",
+   "label": "categories_of_personal_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/categories_of_recipient",
+   "label": "categories_of_recipient",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purposes_of_the_processing",
+   "label": "purposes_of_the_processing",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#8",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#8",
+   "source": "EU-GDPR",
+   "section": "term: record of processing activities",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility."
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#56",
+   "source": "EU-GDPR",
+   "section": "Article 30 Records of processing activities",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "That record shall contain all of the following information:",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

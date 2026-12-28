@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn07dd9d6382",
+ "localName": "Cn07dd9d6382",
+ "label": "MCP registry",
+ "definition": "An open catalog that standardizes how MCP servers are published and discovered by clients",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "targetLabel": "MCP server",
+    "targetUrl": "McpServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#16",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "MCP Registries, an open catalog designed to standardize how MCP servers are published and discovered by clients."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#16",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: MCP Registry",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "MCP Registries, an open catalog designed to standardize how MCP servers are published and discovered by clients."
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

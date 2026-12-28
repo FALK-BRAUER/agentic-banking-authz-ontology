@@ -1,0 +1,119 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentInterface",
+ "localName": "AgentInterface",
+ "label": "Agent interface",
+ "definition": "A declaration that states a combination of target URL, transport and protocol version for interacting with the agent",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protocol_binding",
+   "label": "protocol_binding",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protocol_version",
+   "label": "protocol_version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tenant",
+   "label": "tenant",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/url",
+   "label": "url",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#8",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#8",
+   "source": "A2A-SPEC",
+   "section": "term: agent interface",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Declares a combination of a target URL, transport and protocol version for interacting with the agent."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#182",
+   "source": "A2A-SPEC",
+   "section": "8.3.1 Supported Interfaces Declaration",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Each interface MUST accurately declare its transport protocol and URL",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#202",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.3.1. Supported Interfaces Declaration · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "URLs **MAY** be reused if multiple transports are available at the same endpoint",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#203",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · AgentInterface · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Must be a valid absolute HTTPS URL in production.",
+   "verb": "Must",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#204",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · AgentInterface · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Use the latest supported minor version per major version.",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

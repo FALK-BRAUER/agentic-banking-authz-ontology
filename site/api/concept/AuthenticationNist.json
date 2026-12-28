@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+ "localName": "AuthenticationNist",
+ "label": "Authentication",
+ "definition": "An event in which a claimant proves possession and control of authenticators bound to a subscriber account, giving sufficient confidence in the binding between the entity and the presented identity",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9b59415839",
+   "label": "CIBA",
+   "url": "Cn9b59415839.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MultiFactorAuthentication",
+   "label": "MFA",
+   "url": "MultiFactorAuthentication.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+    "targetLabel": "Authenticator",
+    "targetUrl": "Authenticator.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#7",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The process by which a claimant proves possession and control of one or more authenticators bound to a subscriber account"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#7",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#2",
+   "source": "OIDC-CORE",
+   "section": "term: authentication",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#7",
+   "source": "NIST-800-63-4",
+   "section": "term: authentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The process by which a claimant proves possession and control of one or more authenticators bound to a subscriber account to demonstrate that they are the subscriber associated with that account."
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#57",
+   "source": "CEDAR",
+   "section": "term: authentication",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Authorization is preceded by *authentication*."
+  }
+ ],
+ "sources": [
+  "CEDAR",
+  "NIST-800-63-4",
+  "OIDC-CORE"
+ ]
+}

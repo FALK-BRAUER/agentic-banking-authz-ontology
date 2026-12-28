@@ -1,0 +1,247 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+ "localName": "IdJag",
+ "label": "ID-JAG",
+ "definition": "A JWT that the IdP issues and signs and that grants a client delegated access to a resource in another trust domain on behalf of a user without a direct approval step at the authorization server",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+   "label": "Authorization grant",
+   "url": "AuthorizationGrant.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+   "label": "JWT",
+   "url": "Jwt.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormat",
+    "label": "has format",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+    "targetLabel": "JWT",
+    "targetUrl": "Jwt.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#7",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The ID-JAG is a JWT issued and signed by the IdP"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn392a081a3b",
+    "targetLabel": "Authentication context",
+    "targetUrl": "Cn392a081a3b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#600",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#7",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The ID-JAG is a JWT issued and signed by the IdP"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#1",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes an access token request to the Resource Authorization Server's token endpoint using the previously obtained Identity Assertion JWT Authorization Grant as a JWT Bearer Assertion"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "fromLabel": "Token request",
+    "fromUrl": "AccessTokenRequest.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/act",
+   "label": "act",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud_sub",
+   "label": "aud_sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tenant",
+   "label": "tenant",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#7",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#10",
+   "source": "ID-JAG",
+   "section": "term: id-jag",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "grants a client delegated access to a resource, typically in another trust domain, on behalf of a user without a direct user-approval step at the authorization server."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#7",
+   "source": "MCP-EXT-EMA",
+   "section": "term: id-jag",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The ID-JAG is a JWT issued and signed by the IdP"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#108",
+   "source": "ID-JAG",
+   "section": "9.4 Cross-Domain Use",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When a deployment involves additional downstream hops, the same ID-JAG MUST NOT be reused as the authorization grant for a different downstream Resource Authorization Server.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#109",
+   "source": "ID-JAG",
+   "section": "3.1 ID-JAG Claims",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The typ of the JWT indicated in the JWT header MUST be oauth-id- jag+jwt.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#26",
+   "source": "MCP-EXT-EMA",
+   "section": "4.3 Identity Assertion JWT Authorization Grant",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "In this profile, the `resource` claim **MUST** contain the Resource Identifier of the MCP Server if present.",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "MCP-EXT-EMA"
+ ]
+}

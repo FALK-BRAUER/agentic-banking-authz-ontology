@@ -1,0 +1,76 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SensitivePaymentData",
+ "localName": "SensitivePaymentData",
+ "label": "Sensitive payment data",
+ "definition": "A record of data, including personalised security credentials, that can be used to carry out fraud",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "targetLabel": "Personalised security credentials",
+    "targetUrl": "PersonalizedSecurityCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#24",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "including personalised security credentials"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exclusion_for_pis_and_ais",
+   "label": "exclusion_for_pis_and_ais",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#24",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#24",
+   "source": "PSD2",
+   "section": "term: sensitive payment data",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘sensitive payment data’ means data, including personalised security credentials which can be used to carry out fraud."
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#22",
+   "source": "UK-PSRS2017",
+   "section": "term: sensitive payment data",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“sensitive payment data” means information, including personalised security credentials, which could be used to carry out fraud;"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

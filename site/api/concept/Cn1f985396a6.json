@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f985396a6",
+ "localName": "Cn1f985396a6",
+ "label": "Transaction (XS2A)",
+ "definition": "An event that a third party provider initiates and that can be grouped with other transactions",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1482",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The TPP can use transactions according to this use case to group other transactions into a signing basket."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1231",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The transaction at the XS2A interface is initiated by the TPP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#2607",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "During the first request/response interaction, the ASPSP generates a new resource representing this transaction."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourcePsd2AndOpenBankingEu",
+    "fromLabel": "Transaction resource",
+    "fromUrl": "ResourcePsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#44",
+   "source": "BERLIN-OPRULES",
+   "section": "term: transaction",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The initiation of the transactions to be grouped has to be done by the TPP using the attribute TPP-Explicit-Authorisation-Preferred."
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

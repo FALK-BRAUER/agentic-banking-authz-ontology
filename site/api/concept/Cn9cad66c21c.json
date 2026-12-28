@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9cad66c21c",
+ "localName": "Cn9cad66c21c",
+ "label": "Autonomous AI system",
+ "definition": "An AI system that independently executes tasks that would otherwise have required human involvement",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/liableFor",
+    "label": "liable for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI-C08#2265",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs must remain liable for the actions and outcomes of the autonomous AI systems they deploy"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+    "fromLabel": "Regulated entity",
+    "fromUrl": "RegulatedEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#2",
+   "source": "RBI-FREE-AI",
+   "section": "term: autonomous ai system",
+   "url": "https://www.rbi.org.in/",
+   "quote": "increasingly autonomous systems that allow AI applications to independently execute tasks that would otherwise have required human involvement"
+  }
+ ],
+ "sources": [
+  "RBI-FREE-AI"
+ ]
+}

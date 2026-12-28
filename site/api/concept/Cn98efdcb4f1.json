@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98efdcb4f1",
+ "localName": "Cn98efdcb4f1",
+ "label": "Web application",
+ "definition": "A confidential client that runs on a web server",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+   "label": "Confidential client",
+   "url": "ConfidentialClient.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC6749#23",
+   "source": "RFC6749",
+   "section": "term: web application",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "A web application is a confidential client running on a web server."
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

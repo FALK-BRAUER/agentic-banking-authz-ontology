@@ -1,0 +1,21 @@
+{
+ "id": "NIST-RBAC-TSAPPS",
+ "title": "The NIST Model for Role-Based Access Control (NIST publication 916402)",
+ "issuer": "NIST",
+ "version": null,
+ "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916402",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessReview",
+   "label": "access review",
+   "url": "../concept/AccessReview.json",
+   "records": [
+    "Flat RBAC",
+    "NIST-RBAC-TSAPPS-C08#448"
+   ]
+  }
+ ]
+}

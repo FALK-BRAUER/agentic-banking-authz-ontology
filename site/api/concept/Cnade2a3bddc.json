@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnade2a3bddc",
+ "localName": "Cnade2a3bddc",
+ "label": "Disposition engine",
+ "definition": "A system role that evaluates each in-scope action against controls from a controls repository and resolves it to a disposition",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnd8c4d0fefe",
+    "targetLabel": "Disposition",
+    "targetUrl": "Cnd8c4d0fefe.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#7",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#7",
+   "source": "MAS-SAFR",
+   "section": "term: Disposition Engine",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SeriesOfRecurringTransaction",
+ "localName": "SeriesOfRecurringTransaction",
+ "label": "Recurring transactions",
+ "definition": "A series of payment transactions that recur with the same amount and the same payee",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#7",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "a series of recurring transactions with the same amount and with the same payee"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/same_amount_and_same_payee",
+   "label": "same_amount_and_same_payee",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#7",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#7",
+   "source": "EU-RTS-SCA",
+   "section": "term: series of recurring transaction",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "a series of recurring transactions with the same amount and with the same payee"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

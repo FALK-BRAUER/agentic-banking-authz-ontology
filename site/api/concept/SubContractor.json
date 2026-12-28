@@ -1,0 +1,133 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+ "localName": "SubContractor",
+ "label": "Sub-contractor",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "targetLabel": "Service provider",
+    "targetUrl": "ServiceProviderOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#15",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/processes",
+    "label": "processes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "targetLabel": "Customer information",
+    "targetUrl": "CustomerInformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08#713",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/NotificationOfSubContractorEngagement",
+    "fromLabel": "Sub-contractor engagement notification",
+    "fromUrl": "NotificationOfSubContractorEngagement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/liableFor",
+    "label": "liable for",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses__subcontractor",
+    "label": "uses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#15",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#15",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: sub-contractor",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#153",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5.3(b)(iv)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#154",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#155",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5.3(b)(v)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

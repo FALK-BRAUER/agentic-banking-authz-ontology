@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndc5e302c36",
+ "localName": "Cndc5e302c36",
+ "label": "Trust anchor",
+ "definition": "A trust anchor that a transparency service keeps in a list in order to check the signatures of signed statements (our wording from usage; the source defers to RFC 4949 for the definition)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#16",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "TSs MUST maintain a list of trust anchors (see definition of trust anchor in [RFC4949]) in order to check the signatures of Signed Statements either separately or inside Registration Policies."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "fromLabel": "Transparency service",
+    "fromUrl": "TransparencyService.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#16",
+   "source": "IETF-SCITT",
+   "section": "term: trust anchor",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST maintain a list of trust anchors (see definition of trust anchor in [RFC4949]) in order to check the signatures of Signed Statements either separately or inside Registration Policies."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

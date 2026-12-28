@@ -1,0 +1,1148 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+ "localName": "McpClient",
+ "label": "MCP client",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#10",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "An _MCP client_ acts as an [OAuth 2.1 client]"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Oauth21Client",
+    "targetLabel": "oauth 2 1 client",
+    "targetUrl": "Oauth21Client.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserMcp",
+    "targetLabel": "Enterprise user",
+    "targetUrl": "UserMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationRelationshipWith",
+    "label": "hasAuthorizationRelationshipWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "targetLabel": "MCP server",
+    "targetUrl": "McpServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hosts",
+    "label": "hosts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+    "targetLabel": "Client ID metadata document",
+    "targetUrl": "ClientIdMetadataDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+    "targetLabel": "Client ID metadata document",
+    "targetUrl": "ClientIdMetadataDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PerRequestRecord",
+    "targetLabel": "Per-request record",
+    "targetUrl": "PerRequestRecord.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08R#196",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "associate it with the same per-request record used to store the PKCE code verifier"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientRegistration",
+    "targetLabel": "Client registration",
+    "targetUrl": "ClientRegistration.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#40",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP clients MUST specify an appropriate application_type during Dynamic Client Registration."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredWith",
+    "label": "registered with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "targetLabel": "Resource AS",
+    "targetUrl": "ResourceAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_enterprise_single_sign_on__idpauthorizationserver",
+    "label": "uses enterprise single sign on idpauthorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/connectsTo",
+    "label": "connects to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#13",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the host (e.g., Claude Desktop or coding IDEs like Cursor) that the user interacts with connects to an MCP Client to manage communication with a specific MCP server"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Host",
+    "fromLabel": "Host",
+    "fromUrl": "Host.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+    "fromLabel": "Identity assertion",
+    "fromUrl": "IdentityAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+    "fromLabel": "SAML assertion",
+    "fromUrl": "SamlAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Host",
+    "fromLabel": "Host",
+    "fromUrl": "Host.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#2",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The MCP Client presents the ID-JAG to the Resource Authorization Server's token endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "fromLabel": "Token request",
+    "fromUrl": "AccessTokenRequest.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/redirect_uri",
+   "label": "redirect_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-CSA-AGENTIC#52",
+   "source": "SG-CSA-AGENTIC",
+   "section": null,
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#68",
+   "source": "MCP-SCHEMA",
+   "section": "term: client",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Keys MUST follow the {@link MetaObject | `_meta` key naming rules}, with a mandatory prefix."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#3",
+   "source": "MCP-ARCH",
+   "section": "term: client",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Each client is created by the host and communicates with exactly one server:"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#4",
+   "source": "MCP-EXT-CC",
+   "section": "term: client",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Clients **MUST** authenticate using one of these methods:"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#10",
+   "source": "MCP-EXT-EMA",
+   "section": "term: mcp client",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The **Client** is the MCP Client."
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#52",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: mcp client",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#10",
+   "source": "MCP-AUTHZ",
+   "section": "term: mcp client",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "An _MCP client_ acts as an [OAuth 2.1 client]"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#15",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: mcp client",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "authorization governs the relationship between the MCP client and the MCP server."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#2",
+   "source": "MCP-TOOLS",
+   "section": "term: client",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers that declare the `tools` capability **MUST** respond to `tools/list` requests with the set of tools currently available to the requesting client."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#100",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Advertising CIMD Support",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **SHOULD** check for this capability",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#101",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients acting on their own behalf (client_credentials clients) MAY attempt the step-up authorization flow or abort the request immediately.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#102",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Access token handling when making requests to MCP servers **MUST** conform to the requirements defined in",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#103",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **MAY** also consult the [Scope Selection Strategy](#scope-selection-strategy) for initial scope selection guidance.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#104",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Advertising CIMD Support",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MAY** fall back to [Dynamic Client Registration](#dynamic-client-registration) or [pre-registration](#pre-registration) if unavailable.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#105",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Protected Resource Metadata Discovery Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "otherwise, they **MUST** fall back to constructing and requesting the well-known URIs in the order listed above.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#106",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "During the initial authorization handshake, MCP clients **SHOULD** follow this priority order for scope selection:",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#107",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Client Registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients supporting all options **SHOULD** use the following priority order:",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#108",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **SHOULD** respond to these errors by requesting a new access token with an increased set of scopes via a step-up authorization flow or handle the errors in other, appropriate ways.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#109",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **MUST** host their metadata document at an HTTPS URL following RFC requirements",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#110",
+   "source": "MCP-AUTHZ",
+   "section": "index > Resource Parameter Implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** identify the MCP server that the client intends to use the token with.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#111",
+   "source": "MCP-AUTHZ",
+   "section": "index > Authorization Response Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "This validation applies equally to error responses - on mismatch the client **MUST NOT** act on or display `error`, `error_description`, or `error_uri`.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#112",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** implement and use the `resource` parameter as defined in [RFC 8707 - Resource Indicators for OAuth 2.0](https://www.rfc-editor.org/rfc/rfc8707.html) to explicitly specify the target resource for which the token is being requested.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#113",
+   "source": "MCP-AUTHZ",
+   "section": "index > Resource Parameter Implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** implement Resource Indicators for OAuth 2.0 as defined in [RFC 8707](https://www.rfc-editor.org/rfc/rfc8707.html) to explicitly specify the target resource for which the token is being requested.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#114",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Token Audience Binding and Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** include the `resource` parameter in authorization and token requests as specified in the [Resource Parameter Implementation](/specification/2026-07-28/basic/authorization#resource-parameter-implementation) section",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#115",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "When implementing authorization flows, MCP clients **SHOULD** follow the principle of least privilege by requesting only the scopes necessary for their intended operations.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#116",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**Retry the original request** with the new authorization no more than a few times. If it still fails, treat this as a permanent authorization failure",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#117",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **MUST** ensure the `client_id` value in the metadata matches the document URL exactly",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#118",
+   "source": "MCP-AUTHZ",
+   "section": "index > Refresh Tokens",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MUST NOT assume refresh tokens will be issued; the AS retains discretion",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#119",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Authorization Server Binding",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "clients MUST NOT reuse client credentials from a different authorization server and MUST re-register with the new authorization server.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#120",
+   "source": "MCP-AUTHZ",
+   "section": "index > Client Registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Before initiating the authorization flow, MCP clients **MUST** obtain a client ID through one of three registration mechanisms: Client ID Metadata Documents, pre-registration, or Dynamic Client Registration, following the requirements and selection priority defined in",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#121",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients MUST NOT send tokens to the MCP server other than ones issued by the MCP server's authorization server.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#122",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Protected Resource Metadata Discovery Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** be able to parse `WWW-Authenticate` headers and respond appropriately to `HTTP 401 Unauthorized` responses from the MCP server.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#123",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**Parse error information** from the authorization server response or `WWW-Authenticate` header",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#124",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** implement PKCE according to [OAuth 2.1 Section 7.5.2](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-7.5.2)",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#125",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Client Registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients supporting all options **SHOULD** use the following priority order: […] Use pre-registered client information for the server if the client has it available",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#126",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "During the initial authorization handshake, MCP clients **SHOULD** follow this priority order for scope selection: […] **Use `scope` parameter** from the initial `WWW-Authenticate` header in the 401 response, if provided",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#127",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Client Registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients supporting all options **SHOULD** use the following priority order: […] Use Client ID Metadata Documents if the Authorization Server indicates that it supports them (via `client_id_metadata_document_supported` in OAuth Authorization Server Metadata)",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#128",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "When re-authorizing, clients **SHOULD** include these scopes alongside any previously granted scopes to avoid losing permissions needed for other operations",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#129",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Client Registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients supporting all options **SHOULD** use the following priority order: […] Prompt the user to enter the client information if no other option is available",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#130",
+   "source": "MCP-AUTHZ",
+   "section": "index > Canonical Server URI",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **SHOULD** provide the most specific URI that they can for the MCP server they intend to access",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#131",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**Initiate (re-)authorization** with the determined scope set",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#132",
+   "source": "MCP-AUTHZ",
+   "section": "index > Authorization Response Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Before redirecting the user-agent, the client **MUST** record the `issuer` value from the selected authorization server's validated metadata document",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#133",
+   "source": "MCP-AUTHZ",
+   "section": "index > Refresh Tokens",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** keep refresh tokens confidential in transit and storage as specified in [OAuth 2.1 Section 4.3](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-4.3)",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#134",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "If `code_challenge_methods_supported` is absent, the authorization server does not support PKCE and MCP clients **MUST** refuse to proceed.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#135",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "If the field is absent, MCP clients **MUST** refuse to proceed.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#136",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Open Redirection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** have redirect URIs registered with the authorization server.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#137",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "If they differ, the client MUST NOT use the metadata.",
+   "verb": "MUST NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#138",
+   "source": "MCP-AUTHZ",
+   "section": "index > Refresh Tokens",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MAY** add `offline_access` to the `scope` parameter of the authorization and token requests when the Authorization Server metadata contains it in `scopes_supported`",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#139",
+   "source": "MCP-AUTHZ",
+   "section": "index > Resource Parameter Implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MUST be included in both authorization requests and token requests.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#140",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients SHOULD implement retry limits and SHOULD track scope upgrade attempts",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#141",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Location",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The responsibility for selecting which authorization server to use lies with the MCP client, following the guidelines specified in",
+   "verb": "responsibility",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#142",
+   "source": "MCP-AUTHZ",
+   "section": "index > Resource Parameter Implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients MUST send this parameter regardless of whether authorization servers support it.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#143",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Location",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients MUST maintain separate registration state (client credentials, tokens) per authorization server",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#144",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients acting on behalf of a user SHOULD attempt the step-up authorization flow.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#145",
+   "source": "MCP-AUTHZ",
+   "section": "index > Overview",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** support both [discovery mechanisms](/specification/2026-07-28/basic/authorization/authorization-server-discovery#authorization-server-metadata-discovery) to obtain the information required to interact with the authorization server.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#146",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Protected Resource Metadata Discovery Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** support both discovery mechanisms and use the resource metadata URL from the parsed `WWW-Authenticate` headers when present",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#147",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Pre-registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **SHOULD** support an option for static client credentials such as those supplied by a pre-registration flow.",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#148",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Authorization Server Binding",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "clients **SHOULD** surface an error rather than silently attempting to use mismatched credentials.",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#149",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**SHOULD** track scope upgrade attempts to avoid repeated failures for the same resource and operation combination.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#150",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**Determine required scopes** by computing the union of the client's previously requested scope set and the scopes from the current challenge.",
+   "verb": "required",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#151",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP client **MUST** use the Authorization request header field defined in [OAuth 2.1 Section 5.1.1](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-5.1.1):",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#152",
+   "source": "MCP-AUTHZ",
+   "section": "index > Resource Parameter Implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** use the canonical URI of the MCP server as defined in [RFC 8707 Section 2](https://www.rfc-editor.org/rfc/rfc8707.html#name-access-token-request).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#153",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The `client_id` URL **MUST** use the \"https\" scheme and contain a path component, e.g. `https://example.com/client.json`",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#154",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Communication Security",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "All redirect URIs **MUST** be either `localhost` or use HTTPS.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#155",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "For issuer URLs with path components (e.g., `https://auth.example.com/tenant1`), clients **MUST** try endpoints in the following priority order:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#156",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "For issuer URLs without path components (e.g., `https://auth.example.com`), clients **MUST** try:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#157",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **MAY** use `private_key_jwt` for client authentication (e.g., for requests to the token endpoint) with appropriate JWKS configuration",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#158",
+   "source": "MCP-AUTHZ",
+   "section": "index > Overview",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** use OAuth 2.0 Protected Resource Metadata for [authorization server discovery]",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#159",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** use the `S256` code challenge method when technically capable, as required by [OAuth 2.1 Section 4.1.1](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-4.1.1).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#160",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Since OAuth 2.1 and PKCE specifications do not define a mechanism for clients to discover PKCE support, MCP clients **MUST** rely on authorization server metadata to verify this capability:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#161",
+   "source": "MCP-AUTHZ",
+   "section": "index > Authorization Response Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "On receiving the authorization response, MCP clients **MUST** apply the validation in [RFC9207 Section 2.4](https://datatracker.ietf.org/doc/html/rfc9207#section-2.4) before transmitting the authorization code to any token endpoint:",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#162",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "After retrieving a metadata document, MCP clients **MUST** validate it as required by",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#163",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** verify the presence of `code_challenge_methods_supported` in the provider metadata response.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#164",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Code Protection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** verify PKCE support before proceeding with authorization.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#165",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Open Redirection",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **SHOULD** use and verify state parameters in the authorization code flow and discard any results that do not include or have a mismatch with the original state.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#90",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Scope accumulation across operations is a client-side responsibility.",
+   "verb": "responsibility",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#91",
+   "source": "MCP-AUTHZ",
+   "section": "index > Refresh Tokens",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**SHOULD** include `refresh_token` in their `grant_types` client metadata",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#92",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients **MUST** attempt multiple well-known endpoints when discovering authorization server metadata.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#93",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Note that authorization MUST be included in every HTTP request from client to server.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#94",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Location",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST NOT** assume that credentials valid for one authorization server will be accepted by another.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#95",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients **MUST NOT** assume any particular set relationship between the challenged scope set and `scopes_supported`.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#96",
+   "source": "MCP-AUTHZ",
+   "section": "index > Authorization Response Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "clients **MUST NOT** apply scheme or host case folding, default-port elision, trailing-slash, or percent-encoding normalization",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#97",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Authorization Server Binding",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "clients **MUST NOT** reuse client credentials from a different authorization server",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#98",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Authorization Server Binding",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients that use pre-registered credentials, or persist client credentials obtained via Dynamic Client Registration, **MUST** associate those credentials with the specific authorization server that issued them, keyed by the authorization server's `issuer` identifier.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#99",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Clients MUST treat the scopes provided in the challenge as authoritative for the current operation.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#31",
+   "source": "MCP-EXT-EMA",
+   "section": "4 Token Exchange",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "audience MUST be the issuer identifier of the Resource Authorization Server.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#32",
+   "source": "MCP-EXT-EMA",
+   "section": "5 Access Token Request",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The MCP Client authenticates with its credentials as registered with the Resource Authorization Server.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#33",
+   "source": "MCP-EXT-EMA",
+   "section": "4 Token Exchange",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "If the IdP requires client authentication when the MCP Client performs OpenID Connect for single sign-on, then client authentication of the Token Exchange request is also required.",
+   "verb": "required",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#34",
+   "source": "MCP-EXT-EMA",
+   "section": "4 Token Exchange",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "`resource` is **OPTIONAL** and if set, **MUST** be the Resource Identifier of the MCP Server as defined in [RFC9728](https://datatracker.ietf.org/doc/html/rfc9728).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#52",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 3. Deployment, 3.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#53",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 3. Deployment, 3.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "MCP-SCHEMA",
+  "MCP-TOOLS",
+  "OIDF-AGENTIC-IAM",
+  "SG-CSA-AGENTIC"
+ ]
+}

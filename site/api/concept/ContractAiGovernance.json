@@ -1,0 +1,103 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractAiGovernance",
+ "localName": "ContractAiGovernance",
+ "label": "contract [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ActorAiGovernance",
+    "targetLabel": "Value chain actor",
+    "targetUrl": "ActorAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#3",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractPartyAiGovernance",
+    "targetLabel": "contract party [AI governance]",
+    "targetUrl": "ContractPartyAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY-C08#368",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+    "targetLabel": "Contract party",
+    "targetUrl": "ContractPartySemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#33",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/right_of_rescission",
+   "label": "right_of_rescission",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#3",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#32",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 3 Exploring the solution space Contract allocation of risk",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

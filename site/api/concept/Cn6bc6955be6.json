@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6bc6955be6",
+ "localName": "Cn6bc6955be6",
+ "label": "IAL",
+ "definition": "A constraint that is a category describing the robustness of the identity proofing process for an individual",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#16",
+   "source": "NIST-800-63-4",
+   "section": "term: identity assurance level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "IAL: The robustness of the identity proofing process to determine the identity of an individual."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

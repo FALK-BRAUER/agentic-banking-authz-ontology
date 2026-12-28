@@ -1,0 +1,82 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyTerm",
+ "localName": "PolicyTerm",
+ "label": "Policy term",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RuleSet",
+    "targetLabel": "Rule set",
+    "targetUrl": "RuleSet.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPolicyTerm",
+    "label": "hasPolicyTerm",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+    "fromLabel": "Customer agreement",
+    "fromUrl": "CustomerAgreement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/applicablebankpolicy_ruleinterpretation",
+   "label": "applicablebankpolicy_ruleinterpretation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/applicablebankpolicy_rulereference",
+   "label": "applicablebankpolicy_rulereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bankpolicy_ruletype",
+   "label": "bankpolicy_ruletype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#28",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#28",
+   "source": "BIAN-SL",
+   "section": "term: PolicyTerm",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

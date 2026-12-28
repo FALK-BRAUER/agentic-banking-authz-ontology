@@ -1,0 +1,389 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+ "localName": "AccountAccessConsent",
+ "label": "Account access consent",
+ "definition": "A record that the account servicer creates at a third party provider's request, stating the accounts and data the payment service user consents to share, with its own status",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0859a1ca8b",
+    "targetLabel": "Account access",
+    "targetUrl": "Cn0859a1ca8b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#7284",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This object contains a.o. the detailed access rights, the current validity and a Consent-ID token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsentState",
+    "targetLabel": "AccountAccessConsentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#6",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/status",
+    "label": "status",
+    "target": "http://www.w3.org/2001/XMLSchema#string",
+    "targetLabel": "string",
+    "targetUrl": null,
+    "min": 1,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approves",
+    "label": "approves",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#8",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The PSU **must** authenticate with the ASPSP and authorise the account-access-consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+    "fromLabel": "PSU (open banking)",
+    "fromUrl": "Cn8c7f4cb421.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#5",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW-C08#182",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| ConsentId | 1..1 | OBReadConsentResponse1/Data/ConsentId | Unique identification as assigned to identify the account access consent resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3dd4df46a6",
+    "fromLabel": "Account access consent response payload",
+    "fromUrl": "Cn3dd4df46a6.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#1345",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "After having grouped the related payment and consent resources by using a grouping command through the signing-baskets endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#6",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Creates an account information consent resource at the ASPSP"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#3",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "used by an AISP to request an ASPSP to create a new account-access-consent resource, retrieve the status of account-access-consent resource and delete the account-ac"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna0ba3d6d1c",
+    "fromLabel": "Account Access Consents API",
+    "fromUrl": "Cna0ba3d6d1c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#231",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The Read Account Data Request is addressing the corresponding consent resource by using the above mentioned link to this resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ReadAccountDataRequest",
+    "fromLabel": "Read account data request",
+    "fromUrl": "ReadAccountDataRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#2",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     },
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#4",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentid",
+   "label": "consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creationdatetime",
+   "label": "creationdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/expirationdatetime",
+   "label": "expirationdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/permission",
+   "label": "permission",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk",
+   "label": "risk",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusreason",
+   "label": "statusreason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusupdatedatetime",
+   "label": "statusupdatedatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/transactionfromdatetime",
+   "label": "transactionfromdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/transactiontodatetime",
+   "label": "transactiontodatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-RW#2",
+   "source": "UK-OB-RW",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#7",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: Consent object",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Returns the content of an account information consent object."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#6",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#2",
+   "source": "UK-OB-RW",
+   "section": "term: Account access consent",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource, retrieve the status of account-access-consent resource and delete the account-ac"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#1",
+   "source": "BERLIN-MCM",
+   "section": "term: Consent resource",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#29",
+   "source": "UK-OB-RW",
+   "section": "Account Access Consent Status (GET)",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Changes to the Status, such as being rejected, should be captured in `StatusReason`, an array of `StatusReasonCode`, `StatusReasonDescription` and `Path`.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#30",
+   "source": "UK-OB-RW",
+   "section": "POST /account-access-consents > Account Access Consent Status",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The account-access-consent resource that is created successfully must have the following Status code-list enumeration:",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#31",
+   "source": "UK-OB-RW",
+   "section": "POST /account-access-consents > Account Access Consent Status",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "After authorisation has taken place the account-access-consent resource may have these following statuses.",
+   "verb": "may",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "UK-OB-RW"
+ ]
+}

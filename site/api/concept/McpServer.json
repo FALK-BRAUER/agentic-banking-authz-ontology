@@ -1,0 +1,883 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+ "localName": "McpServer",
+ "label": "MCP server",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accessesResourcesOnBehalfOf",
+    "label": "accessesResourcesOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "targetLabel": "user [OAuth]",
+    "targetUrl": "UserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Oauth21ResourceServer",
+    "targetLabel": "oauth 2 1 resource server",
+    "targetUrl": "Oauth21ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#12",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+     },
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#211",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/clientOf",
+    "label": "client of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UpstreamApi",
+    "targetLabel": "Upstream API",
+    "targetUrl": "UpstreamApi.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/connectsTo",
+    "label": "connects to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UpstreamApi",
+    "targetLabel": "Upstream API",
+    "targetUrl": "UpstreamApi.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#212",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "If the MCP server makes requests to upstream APIs, it may act as an OAuth client to them."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Servercapability",
+    "targetLabel": "Server capabilities",
+    "targetUrl": "Servercapability.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#9",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Capabilities that a server may support."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Prompt",
+    "targetLabel": "Prompt",
+    "targetUrl": "Prompt.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH#5",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Expose resources, tools and prompts via MCP primitives"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "targetLabel": "MCP resource",
+    "targetUrl": "ResourceMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH#9",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Expose resources, tools and prompts via MCP primitives"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS#9",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__protectedresourcemetadata",
+    "label": "has",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+    "targetLabel": "Protected resource metadata",
+    "targetUrl": "ProtectedResourceMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServerState",
+    "targetLabel": "McpServerState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CapabilityMcp",
+    "targetLabel": "MCP capability",
+    "targetUrl": "CapabilityMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH#8",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Servers provide specialized context and capabilities:"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returns",
+    "label": "returns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadataDocument",
+    "targetLabel": "protected resource metadata document",
+    "targetUrl": "ProtectedResourceMetadataDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_enterprise_single_sign_on__idpauthorizationserver",
+    "label": "uses enterprise single sign on idpauthorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#57",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to_resource__mcpserver",
+    "label": "bound to resource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to_resource__mcpserver",
+    "label": "bound to resource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationRelationshipWith",
+    "label": "hasAuthorizationRelationshipWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#7",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "the canonical URI of an MCP server is defined as the resource identifier"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CanonicalServerUri",
+    "fromLabel": "Canonical server URI",
+    "fromUrl": "CanonicalServerUri.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#16",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "MCP Registries, an open catalog designed to standardize how MCP servers are published and discovered by clients."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn07dd9d6382",
+    "fromLabel": "MCP registry",
+    "fromUrl": "Cn07dd9d6382.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesTokensFor",
+    "label": "issues tokens for",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesTokensFor",
+    "label": "issues tokens for",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#15",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The Resource Authorization Server is the authorization server that issues access tokens for the MCP Server"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08#176",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`]"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Inputrequiredresult",
+    "fromLabel": "Input required result",
+    "fromUrl": "Inputrequiredresult.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#11",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#17",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: mcp server",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "authorization governs the relationship between the MCP client and the MCP server."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#12",
+   "source": "MCP-AUTHZ",
+   "section": "term: mcp server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#8",
+   "source": "MCP-ARCH",
+   "section": "term: server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Servers provide specialized context and capabilities:"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#9",
+   "source": "MCP-TOOLS",
+   "section": "term: server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#73",
+   "source": "MCP-SCHEMA",
+   "section": "term: server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "declare in `clientCapabilities`. For HTTP, the response status code MUST be"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#57",
+   "source": "OWASP-AISVS",
+   "section": "term: mcp server",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied."
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#10",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: mcp server",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#10",
+   "source": "MCP-EXT-CC",
+   "section": "term: mcp server",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "participant M as MCP Server (Resource Server)"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#11",
+   "source": "MCP-EXT-EMA",
+   "section": "term: mcp server",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The **Resource Server** is the MCP Server."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#11",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: mcp server",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#47",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3.1 During design and development, use technical controls",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#171",
+   "source": "MCP-AUTHZ",
+   "section": "index > Error Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Servers MUST return appropriate HTTP status codes for authorization errors: […] 403 | Forbidden | Invalid scopes or insufficient permissions",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#172",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers MUST only accept tokens that are valid for use with their own resources.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#173",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** only accept tokens specifically intended for themselves",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#174",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Whatever scope-inclusion strategy a server adopts, servers **SHOULD** include all scopes required for the current operation in a single challenge.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#175",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Servers **SHOULD** consider the user experience impact when determining which scopes to include in the response, as misconfigured scopes may require frequent user interaction.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#176",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Servers **SHOULD** strive for consistency in how they construct scope sets but they are not required to surface every dynamically issued scope through `scopes_supported`.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#177",
+   "source": "MCP-AUTHZ",
+   "section": "index > Refresh Tokens",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MCP Servers** (Protected Resources) **SHOULD NOT** include `offline_access` in `WWW-Authenticate` scope or Protected Resource Metadata `scopes_supported`, as refresh tokens are not a resource requirement.",
+   "verb": "SHOULD NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#178",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "A MCP server **MUST** follow the guidelines in [OAuth 2.1 - Section 5.2](https://www.ietf.org/archive/id/draft-ietf-oauth-v2-1-13.html#section-5.2) to validate inbound tokens.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#179",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "If validation fails, servers **MUST** respond according to [OAuth 2.1 Section 5.3](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-5.3) error handling requirements.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#180",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the server **SHOULD** respond with: […] `scope=\"required_scope1 required_scope2\"` - specifying the minimum scopes needed for the operation",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#181",
+   "source": "MCP-AUTHZ",
+   "section": "index > Overview",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** implement the OAuth 2.0 Protected Resource Metadata ([RFC9728](https://datatracker.ietf.org/doc/html/rfc9728)) specification to indicate the locations of authorization servers.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#182",
+   "source": "MCP-AUTHZ",
+   "section": "index > Overview",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** implement OAuth 2.0 Protected Resource Metadata ([RFC9728](https://datatracker.ietf.org/doc/html/rfc9728)).",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#183",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the server **SHOULD** respond with: […] `error=\"insufficient_scope\"` - indicating the specific type of authorization failure",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#184",
+   "source": "MCP-AUTHZ",
+   "section": "index > Scope Selection Strategy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **SHOULD** include a `scope` parameter in the `WWW-Authenticate` header as defined in",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#185",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the server **SHOULD** respond with: […] `resource_metadata` - the URI of the Protected Resource Metadata document (for consistency with 401 responses)",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#186",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "When responding with insufficient scope errors, servers **SHOULD** include the scopes needed to satisfy the current operation in the `scope` parameter",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#187",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The MCP server MUST NOT pass through the token it received from the MCP client.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#188",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers MUST NOT accept or transit any other tokens.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#189",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Protected Resource Metadata Discovery Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** implement one of the following discovery mechanisms to provide authorization server location information to MCP clients:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#190",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** reject tokens that do not include them in the audience claim or otherwise verify that they are the intended recipient of the token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#191",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "When a client makes a request with an access token with insufficient scope during runtime operations, the server **SHOULD** respond with:",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#192",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Invalid or expired tokens **MUST** receive an HTTP 401 response.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#193",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the server **SHOULD** respond with: […] `HTTP 403 Forbidden` status code (per [RFC 6750 Section 3.1](https://datatracker.ietf.org/doc/html/rfc6750#section-3.1))",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#194",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the server **SHOULD** respond with: […] `WWW-Authenticate` header with the `Bearer` scheme and additional parameters:",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#195",
+   "source": "MCP-AUTHZ",
+   "section": "index > Step-Up Authorization Flow",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Servers MUST account for scope hierarchies, where a broader scope implies narrower ones, when deciding whether a token is sufficient for an operation.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#196",
+   "source": "MCP-AUTHZ",
+   "section": "index > Runtime Insufficient Scope Errors",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Servers **SHOULD** be consistent in their scope inclusion strategy to provide predictable behavior for clients.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#197",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers, acting in their role as an OAuth 2.1 resource server, **MUST** validate access tokens as described in [OAuth 2.1 Section 5.2](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-5.2).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#198",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Handling",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** validate that access tokens were issued specifically for them as the intended audience, according to [RFC 8707 Section 2](https://www.rfc-editor.org/rfc/rfc8707.html#section-2).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#199",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Access Token Privilege Restriction",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers MUST validate access tokens before processing the request, ensuring the access token is issued specifically for the MCP server, and take all necessary steps to ensure no data is returned to unauthorized parties.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#200",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Token Audience Binding and Validation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP servers **MUST** validate that tokens presented to them were specifically issued for their use",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#92",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.4 Authentication",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "After the agent authenticates to the MCP server, that server must then make its own authenticated API request to the final tool",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#93",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.7 Asynchronous Authorization for Agents",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "This mechanism allows an MCP server to direct a user to an external, trusted URL via their browser for sensitive interactions that must not pass through the MCP client itself.",
+   "verb": "must not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#57",
+   "source": "OWASP-AISVS",
+   "section": "C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#58",
+   "source": "OWASP-AISVS",
+   "section": "C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Callers must be authenticated and access to MCP servers authorized, following protocol best practices.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#59",
+   "source": "OWASP-AISVS",
+   "section": "10.2.7 C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers do not pass through access tokens received from clients to downstream APIs.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#60",
+   "source": "OWASP-AISVS",
+   "section": "10.2.3 C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers acting as OAuth 2.1 resource servers do not store or persist access tokens or user credentials.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#61",
+   "source": "OWASP-AISVS",
+   "section": "10.2.6 C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers ensure all session artifacts are removed when a session terminates.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#62",
+   "source": "OWASP-AISVS",
+   "section": "10.2.1 C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers validate access tokens for each request and do not rely on transport security alone.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#63",
+   "source": "OWASP-AISVS",
+   "section": "10.2.2 C10.2 Authentication & Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers validate the presented access token's issuer, audience, expiration, and scope claims in accordance with OAuth 2.1.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#54",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 3. Deployment, 3.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#55",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 3. Deployment, 3.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC",
+  "MCP-ARCH",
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "MCP-SCHEMA",
+  "MCP-TOOLS",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AISVS",
+  "SG-CSA-AGENTIC"
+ ]
+}

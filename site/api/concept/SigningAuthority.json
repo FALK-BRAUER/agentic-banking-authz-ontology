@@ -1,0 +1,169 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+ "localName": "SigningAuthority",
+ "label": "Signing authority",
+ "definition": "A system role that signs identity documents in a trust domain and carries an identity document of its own",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/carries",
+    "label": "carries",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "targetLabel": "SVID",
+    "targetUrl": "Svid.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/existsIn",
+    "label": "existsIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "targetLabel": "Trust domain",
+    "targetUrl": "TrustDomain.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/formsBasisOfTrustFor",
+    "label": "formsBasisOfTrustFor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "targetLabel": "Trust domain",
+    "targetUrl": "TrustDomain.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "targetLabel": "SVID",
+    "targetUrl": "Svid.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#4",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "this signing authority MUST carry an SVID of its own."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#4",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "A signing authority MUST exist in each trust domain"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "fromLabel": "Trust domain",
+    "fromUrl": "TrustDomain.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "fromLabel": "SVID",
+    "fromUrl": "Svid.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#4",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#4",
+   "source": "SPIFFE",
+   "section": "term: signing authority",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "A signing authority MUST exist in each trust domain, and this signing authority MUST carry an SVID of its own."
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#76",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.2 Scope and Influence · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The authority of one trust domain should not be making assertions about entities in other trust domains",
+   "verb": "should not",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#77",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.1 SVID Trust · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "A signing authority MUST exist in each trust domain, and this signing authority MUST carry an SVID of its own.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#78",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.3 Interpretation · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "When arbitrary SVID information is consumed as part of a security decision (such as whether to allow a request or connection), it is critical that the authority issuing the SVID has the same meaning or interpretation of the information as the entity consuming the SVID.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#79",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.1 SVID Trust · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The SPIFFE ID of the signing authority SHOULD reside in the trust domain in which it is authoritative, and SHOULD NOT have a path component.",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#80",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.2 Scope and Influence · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "It is the responsibility of the signing authority to validate all information in the SVIDs it signs, and assertions included in an SVID are in fact assertions made by the signing authority.",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

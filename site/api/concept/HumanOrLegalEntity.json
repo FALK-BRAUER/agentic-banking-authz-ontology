@@ -1,0 +1,86 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOrLegalEntity",
+ "localName": "HumanOrLegalEntity",
+ "label": "Human or legal entity",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/liableFor",
+    "label": "liable for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#65",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#65",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+    "fromLabel": "ai agent [AI governance]",
+    "fromUrl": "AiAgentAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__humanorlegalentity",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+    "fromLabel": "ai agent [AI governance]",
+    "fromUrl": "AiAgentAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#65",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#65",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: human or legal entity",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

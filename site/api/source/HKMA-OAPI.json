@@ -1,0 +1,133 @@
+{
+ "id": "HKMA-OAPI",
+ "title": "HKMA Open API Framework",
+ "issuer": "HKMA",
+ "version": "Framework",
+ "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Assessor",
+   "label": "Assessor",
+   "url": "../concept/Assessor.json",
+   "records": [
+    "HKMA-OAPI#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+   "label": "bank [Open banking APAC]",
+   "url": "../concept/BankOpenBankingApac.json",
+   "records": [
+    "HKMA-OAPI#10",
+    "HKMA-OAPI#11",
+    "HKMA-OAPI#12",
+    "HKMA-OAPI#13",
+    "HKMA-OAPI#14",
+    "HKMA-OAPI#15",
+    "HKMA-OAPI#16",
+    "HKMA-OAPI#17",
+    "HKMA-OAPI#18",
+    "HKMA-OAPI#19",
+    "HKMA-OAPI#20",
+    "HKMA-OAPI#21",
+    "HKMA-OAPI#22",
+    "HKMA-OAPI#23",
+    "HKMA-OAPI#24",
+    "HKMA-OAPI#25",
+    "HKMA-OAPI#26",
+    "HKMA-OAPI#27",
+    "HKMA-OAPI#28",
+    "HKMA-OAPI#29",
+    "HKMA-OAPI#30",
+    "HKMA-OAPI#31",
+    "HKMA-OAPI#32",
+    "HKMA-OAPI#33",
+    "HKMA-OAPI#34",
+    "HKMA-OAPI#35",
+    "HKMA-OAPI#36",
+    "HKMA-OAPI#37",
+    "HKMA-OAPI#38",
+    "HKMA-OAPI#39",
+    "HKMA-OAPI#5",
+    "HKMA-OAPI#6",
+    "HKMA-OAPI#7",
+    "HKMA-OAPI#8",
+    "HKMA-OAPI#9",
+    "HKMA-OAPI-C08#387",
+    "HKMA-OAPI-C08#489"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+   "label": "Bank",
+   "url": "../concept/BankOperationalResilience.json",
+   "records": [
+    "HKMA-OAPI#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6d81bb5973",
+   "label": "TSP governance process",
+   "url": "../concept/Cn6d81bb5973.json",
+   "records": [
+    "HKMA-OAPI#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractOpenBankingApac",
+   "label": "contract [Open banking APAC]",
+   "url": "../concept/ContractOpenBankingApac.json",
+   "records": [
+    "HKMA-OAPI#45",
+    "HKMA-OAPI#46",
+    "HKMA-OAPI#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "../concept/ContractSemanticWeb.json",
+   "records": [
+    "HKMA-OAPI#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Customer",
+   "label": "Customer",
+   "url": "../concept/Customer.json",
+   "records": [
+    "HKMA-OAPI#48",
+    "HKMA-OAPI#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationOpenBankingApac",
+   "label": "registration [Open banking APAC]",
+   "url": "../concept/RegistrationOpenBankingApac.json",
+   "records": [
+    "HKMA-OAPI#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Tsp",
+   "label": "tsp",
+   "url": "../concept/Tsp.json",
+   "records": [
+    "HKMA-OAPI#3",
+    "HKMA-OAPI#55",
+    "HKMA-OAPI#56",
+    "HKMA-OAPI#57",
+    "HKMA-OAPI#58",
+    "HKMA-OAPI#59",
+    "HKMA-OAPI#60",
+    "HKMA-OAPI#61",
+    "HKMA-OAPI#62",
+    "HKMA-OAPI#63",
+    "HKMA-OAPI#64"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimOauth",
+ "localName": "ClaimOauth",
+ "label": "Claim",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a3f4310f0",
+   "label": "Essential claim",
+   "url": "Cn6a3f4310f0.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn83d913d447",
+   "label": "Voluntary claim",
+   "url": "Cn83d913d447.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#12",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDC-CORE#8",
+   "source": "OIDC-CORE",
+   "section": null,
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#8",
+   "source": "OIDC-CORE",
+   "section": "term: claim",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-VC2#1",
+   "source": "W3C-VC2",
+   "section": "term: claim",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "An assertion made about a [subject](#dfn-subjects)."
+  }
+ ],
+ "sources": [
+  "OIDC-CORE",
+  "W3C-VC2"
+ ]
+}

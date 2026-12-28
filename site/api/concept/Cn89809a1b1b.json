@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn89809a1b1b",
+ "localName": "Cn89809a1b1b",
+ "label": "Relation definition",
+ "definition": "A constraint that lists the conditions or requirements under which a relationship is possible",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "targetLabel": "Relationship",
+    "targetUrl": "RelationshipPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#13",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relation definition** lists the conditions or requirements under which a relationship is possible."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#13",
+   "source": "OPENFGA",
+   "section": "term: Relation definition",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **relation definition** lists the conditions or requirements under which a relationship is possible."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

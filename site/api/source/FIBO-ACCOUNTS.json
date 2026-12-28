@@ -1,0 +1,77 @@
+{
+ "id": "FIBO-ACCOUNTS",
+ "title": "FIBO module",
+ "issuer": "EDM Council",
+ "version": "master latest",
+ "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+ "licence": "MIT",
+ "policy": "quote",
+ "attribution": "Copyright (c) 2020 Enterprise Data Management Council; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+   "label": "Account holder",
+   "url": "../concept/AccountHolderSemanticWeb.json",
+   "records": [
+    "FIBO-ACCOUNTS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountIdentifier",
+   "label": "Account identifier",
+   "url": "../concept/AccountIdentifier.json",
+   "records": [
+    "FIBO-ACCOUNTS#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountOwnership",
+   "label": "Account ownership",
+   "url": "../concept/AccountOwnership.json",
+   "records": [
+    "FIBO-ACCOUNTS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountProvider",
+   "label": "Account provider",
+   "url": "../concept/AccountProvider.json",
+   "records": [
+    "FIBO-ACCOUNTS#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "../concept/AccountSemanticWeb.json",
+   "records": [
+    "FIBO-ACCOUNTS#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSpecificServiceAgreement",
+   "label": "Account-specific service agreement",
+   "url": "../concept/AccountSpecificServiceAgreement.json",
+   "records": [
+    "FIBO-ACCOUNTS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+   "label": "Customer account",
+   "url": "../concept/CustomerAccount.json",
+   "records": [
+    "FIBO-ACCOUNTS#11",
+    "FIBO-ACCOUNTS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+   "label": "Customer account holder",
+   "url": "../concept/CustomerAccountHolder.json",
+   "records": [
+    "FIBO-ACCOUNTS#8"
+   ]
+  }
+ ]
+}

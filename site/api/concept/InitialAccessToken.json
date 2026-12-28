@@ -1,0 +1,126 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+ "localName": "InitialAccessToken",
+ "label": "Initial access token",
+ "definition": "An OAuth access token that an authorization server optionally issues to a developer or client to authorize calls to the client registration endpoint",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationEndpoint",
+    "targetLabel": "Registration endpoint",
+    "targetUrl": "ClientRegistrationEndpoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#13",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "used to authorize calls to the client registration endpoint."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizesAccessTo",
+    "label": "authorizesAccessTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationEndpoint",
+    "targetLabel": "Registration endpoint",
+    "targetUrl": "ClientRegistrationEndpoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientDeveloper",
+    "targetLabel": "Client developer",
+    "targetUrl": "ClientDeveloper.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC7591#13",
+   "source": "RFC7591",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#13",
+   "source": "RFC7591",
+   "section": "term: initial access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "OAuth 2.0 access token optionally issued by an authorization server to a developer or client and used to authorize calls to the client registration endpoint."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#118",
+   "source": "RFC7591",
+   "section": "1.2 Terminology",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "Use of an initial access token is required when the authorization server limits the parties that can register a client.",
+   "verb": "required",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

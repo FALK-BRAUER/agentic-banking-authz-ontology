@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4a48a7115c",
+ "localName": "Cn4a48a7115c",
+ "label": "Independent audit",
+ "definition": "An audit that is conducted by internal or external auditors free to make decisions not influenced by the covered entity being audited",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CoveredEntity",
+    "targetLabel": "Covered entity",
+    "targetUrl": "CoveredEntity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#104",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NYDFS-500#5",
+   "source": "NYDFS-500",
+   "section": "term: independent audit",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

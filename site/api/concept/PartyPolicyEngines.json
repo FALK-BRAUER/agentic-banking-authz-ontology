@@ -1,0 +1,254 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+ "localName": "PartyPolicyEngines",
+ "label": "Rule party",
+ "definition": "A party that is an entity or a collection of entities undertaking roles such as assigner or assignee in a policy rule",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partycollection",
+   "label": "Party collection",
+   "url": "Partycollection.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_part_of__partycollection",
+    "label": "is part of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partycollection",
+    "targetLabel": "Party collection",
+    "targetUrl": "Partycollection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/partOf",
+    "label": "part of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+    "targetLabel": "Asset collection",
+    "targetUrl": "AssetCollection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgreementPolicyEngines",
+    "fromLabel": "Agreement",
+    "fromUrl": "AgreementPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assignee__partypolicyengines",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assignee__partypolicyengines",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assignee__partypolicyengines",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assignee__partypolicyengines",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assignee__partypolicyengines",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uid",
+   "label": "uid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#13",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#13",
+   "source": "ODRL22",
+   "section": "term: party",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "An entity or a collection of entities that undertake Roles in a Rule."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

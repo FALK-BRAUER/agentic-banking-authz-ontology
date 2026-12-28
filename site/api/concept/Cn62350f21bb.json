@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn62350f21bb",
+ "localName": "Cn62350f21bb",
+ "label": "Resource search request",
+ "definition": "A request object of the AuthZEN search API that asks for resources (our wording from the term; the quote only introduces its entities)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+    "targetLabel": "Subject",
+    "targetUrl": "SubjectNistPolicyEnginesSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1315",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "targetLabel": "PEP",
+    "targetUrl": "PolicyEnforcementPoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1066",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1209",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnae15e4f19c",
+    "fromLabel": "Search API response",
+    "fromUrl": "Cnae15e4f19c.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AUTHZEN#14",
+   "source": "AUTHZEN",
+   "section": "term: Resource Search request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

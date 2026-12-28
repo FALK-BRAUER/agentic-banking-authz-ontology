@@ -1,0 +1,210 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentDataProtection",
+ "localName": "ConsentDataProtection",
+ "label": "Consent (personal data)",
+ "definition": "An authority relationship in which an individual agrees to an organisation's collection, use or disclosure of personal data for a purpose",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IndividualDataProtection",
+    "targetLabel": "individual [Data protection]",
+    "targetUrl": "IndividualDataProtection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenOnBehalfBy",
+    "label": "givenOnBehalfBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonValidlyActingOnThatIndividualSBehalf",
+    "targetLabel": "Person acting for an individual",
+    "targetUrl": "PersonValidlyActingOnThatIndividualSBehalf.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentDataProtectionState",
+    "targetLabel": "ConsentDataProtectionState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/disclosure_by_a_to_b",
+   "label": "disclosure_by_a_to_b",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/disclosure_by_b_to_another_organization",
+   "label": "disclosure_by_b_to_another_organization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/disclosure_reasonably_necessary_for_performance_of_contract",
+   "label": "disclosure_reasonably_necessary_for_performance_of_contract",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/information_provided_under_section_20",
+   "label": "information_provided_under_section_20",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purpose",
+   "label": "purpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reasonable_that_the_individual_would_voluntarily_provide_the_data",
+   "label": "reasonable_that_the_individual_would_voluntarily_provide_the_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/voluntarily_provides_the_personal_data_for_that_purpose",
+   "label": "voluntarily_provides_the_personal_data_for_that_purpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#1",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PDPA#1",
+   "source": "SG-PDPA",
+   "section": "term: Consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "An individual has not given consent under this Act for the collection, use or disclosure of personal data about the individual by an organisation for a purpose unless"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#22",
+   "source": "SG-PDPA",
+   "section": "s14 Provision of consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "Any consent given in any of the circumstances in subsection (2) is not validly given for the purposes of this Act.",
+   "verb": "must not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#23",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "do not affect any obligation under the contract between P and A that specifies or restricts — […] the purposes for which A may disclose the personal data provided by P to another organisation.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#24",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "An individual is deemed to consent to the collection, use or disclosure of personal data about the individual by an organisation for a purpose if — […] the individual, without actually giving consent mentioned in section 14, voluntarily provides the personal data to the organisation for that purpose; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#25",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "An individual is deemed to consent to the collection, use or disclosure of personal data about the individual by an organisation for a purpose if — […] it is reasonable that the individual would voluntarily provide the data.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#26",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "the individual is deemed to consent to the collection, use or disclosure of the personal data for that particular purpose by that other organisation.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#27",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "is deemed to consent to the following where reasonably necessary for the conclusion of the contract between P and A:",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#28",
+   "source": "SG-PDPA",
+   "section": "s15 Deemed consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "an individual (P) who enters into a contract with an organisation (A) and provides personal data to A pursuant or in relation to that contract is deemed to consent to the following:",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#29",
+   "source": "SG-PDPA",
+   "section": "s14 Provision of consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "An individual has not given consent under this Act for the collection, use or disclosure of personal data about the individual by an organisation for a purpose unless — […] the individual has been provided with the information required under section 20; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#30",
+   "source": "SG-PDPA",
+   "section": "s14 Provision of consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "An individual has not given consent under this Act for the collection, use or disclosure of personal data about the individual by an organisation for a purpose unless — […] the individual provided his or her consent for that purpose in accordance with this Act.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd7e2d69c70",
+ "localName": "Cnd7e2d69c70",
+ "label": "Query",
+ "definition": "A request to OPA whose evaluation against policies and data produces query results that are sent back to the client (our wording from usage)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BaseDocument",
+    "targetLabel": "Base document",
+    "targetUrl": "BaseDocument.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA-C08#51",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "OPA lets you query for both base and virtual documents"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VirtualDocument",
+    "targetLabel": "Virtual document",
+    "targetUrl": "VirtualDocument.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA-C08#51",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "OPA lets you query for both base and virtual documents"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA-C08R2#55",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "On the other hand, base documents can also be pushed or pulled into OPA *synchronously* when your software queries OPA for policy decisions."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPA#8",
+   "source": "OPA",
+   "section": "term: query",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "OPA evaluates policies and data to produce query results (which are sent back to the client)."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

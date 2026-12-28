@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Missingrequiredclientcapabilityerror",
+ "localName": "Missingrequiredclientcapabilityerror",
+ "label": "Missing required client capability error",
+ "definition": "An error that is returned when processing a request requires a capability the client did not declare in clientCapabilities",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsMissing",
+    "label": "reportsMissing",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Clientcapability",
+    "targetLabel": "Client capabilities",
+    "targetUrl": "Clientcapability.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error",
+   "label": "error",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error_code",
+   "label": "error_code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error_data",
+   "label": "error_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requiredcapability",
+   "label": "requiredcapability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#7",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#7",
+   "source": "MCP-SCHEMA",
+   "section": "term: MissingRequiredClientCapabilityError",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Returned when processing a request requires a capability the client did not declare in `clientCapabilities`."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Messageimprint",
+ "localName": "Messageimprint",
+ "label": "Message imprint",
+ "definition": "A record element whose hashAlgorithm field should indicate a known one-way and collision-resistant hash algorithm (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161-C08#1115",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "The value of messageImprint field within TimeStampToken shall be a hash"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "fromLabel": "Time-stamp token",
+    "fromUrl": "Timestamptoken.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hashalgorithm",
+   "label": "hashalgorithm",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hashedmessage",
+   "label": "hashedmessage",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#16",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#16",
+   "source": "RFC3161",
+   "section": "term: MessageImprint",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The hash algorithm indicated in the hashAlgorithm field SHOULD be a known hash algorithm (one-way and collision resistant)."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#48",
+   "source": "RFC3161",
+   "section": "2.4.1 Request Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "Its length MUST match the length of the hash value for that algorithm",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

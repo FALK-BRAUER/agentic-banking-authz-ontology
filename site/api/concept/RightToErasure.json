@@ -1,0 +1,122 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RightToErasure",
+ "localName": "RightToErasure",
+ "label": "Right to erasure",
+ "definition": "A right of the data subject that lets it obtain from the controller the erasure of personal data concerning it without undue delay",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Controller",
+    "targetLabel": "Controller",
+    "targetUrl": "Controller.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#9",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#9",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DataSubject",
+    "fromLabel": "Data subject",
+    "fromUrl": "DataSubject.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_consent_withdrawn",
+   "label": "ground_consent_withdrawn",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_information_society_service",
+   "label": "ground_information_society_service",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_legal_obligation_to_erase",
+   "label": "ground_legal_obligation_to_erase",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_no_longer_necessary",
+   "label": "ground_no_longer_necessary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_objection",
+   "label": "ground_objection",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ground_unlawful_processing",
+   "label": "ground_unlawful_processing",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#9",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#9",
+   "source": "EU-GDPR",
+   "section": "term: right to erasure",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

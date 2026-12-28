@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne17ea5ecdf",
+ "localName": "Cne17ea5ecdf",
+ "label": "AI tool",
+ "definition": "An AI software tool that staff may use once it is on the institution's approved list",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#4",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn677ecf3936",
+    "fromLabel": "Approved list of AI tools",
+    "fromUrl": "Cn677ecf3936.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#132",
+   "source": "MAS-AIRM",
+   "section": "term: ai tool",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM"
+ ]
+}

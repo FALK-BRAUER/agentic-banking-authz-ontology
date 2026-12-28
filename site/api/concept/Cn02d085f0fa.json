@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn02d085f0fa",
+ "localName": "Cn02d085f0fa",
+ "label": "Access code",
+ "definition": "An identity artefact such as a password or code that an account user of a protected account must keep secret and that may be required to authenticate a payment transaction or the user",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#1",
+   "source": "MAS-EUPG",
+   "section": "term: access code",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

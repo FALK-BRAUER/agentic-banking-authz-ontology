@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd9badca455",
+ "localName": "Cnd9badca455",
+ "label": "Asset database",
+ "definition": "A database that contains the known status of each enterprise-owned asset",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetNist",
+    "targetLabel": "asset [NIST]",
+    "targetUrl": "AssetNist.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#2",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Asset database (and observable status): This is the database that contains the known status of each enterprise-owned"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#2",
+   "source": "NIST-800-207",
+   "section": "term: asset database",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Asset database (and observable status): This is the database that contains the known status of each enterprise-owned"
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+ "localName": "AuthorizationServerMetadata",
+ "label": "AS metadata",
+ "definition": "A record in which an authorization server publishes its issuer, endpoints and supported features, such as grant types, token types and authorization details types",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#20",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "The presence of acr_values_supported in the authorization server metadata document signals that the authorization server will understand and honor the acr_values and max_age parameters"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lists",
+    "label": "lists",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr_values_supported",
+   "label": "acr_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_details_types_supported",
+   "label": "authorization_details_types_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_grant_profiles_supported",
+   "label": "authorization_grant_profiles_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop_signing_alg_values_supported",
+   "label": "dpop_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_management_action_required",
+   "label": "grant_management_action_required",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_management_actions_supported",
+   "label": "grant_management_actions_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_management_endpoint",
+   "label": "grant_management_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_types_supported",
+   "label": "grant_types_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identity_chaining_requested_token_types_supported",
+   "label": "identity_chaining_requested_token_types_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/issuer",
+   "label": "issuer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwks_uri",
+   "label": "jwks_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protected_resource",
+   "label": "protected_resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_methods_supported",
+   "label": "token_endpoint_auth_methods_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_signing_alg_values_supported",
+   "label": "token_endpoint_auth_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#25",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#20",
+   "source": "RFC9470",
+   "section": "term: authorization server metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The presence of acr_values_supported in the authorization server metadata document signals that the authorization server will understand and honor the acr_values and max_age parameters in incoming aut"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#4",
+   "source": "MCP-EXT-EMA",
+   "section": "term: authorization server metadata",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "the server's authorization server metadata"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#24",
+   "source": "OAUTH-GM",
+   "section": "term: authorization server metadata",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#25",
+   "source": "RFC9396",
+   "section": "term: authorization server metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "the supported list of authorization details types is included in the AS metadata response [RFC8414] using the metadata parameter authorization_details_types_supported, which is a JSON array."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#24",
+   "source": "RFC9449",
+   "section": "term: authorization server metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "dpop_signing_alg_values_supported:  A JSON array containing a list of the JWS alg values (from the [IANA.JOSE.ALGS] registry) supported by the authorization server for DPoP proof JWTs."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#33",
+   "source": "FAPI2-SEC",
+   "section": "term: authorization server metadata",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#3",
+   "source": "ID-JAG",
+   "section": "term: authorization server metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "identity_chaining_requested_token_types_supported indicates which token types an IdP Authorization Server can issue for identity chaining, while authorization_grant_profiles_supported indicates which"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#6",
+   "source": "MCP-AUTHZ",
+   "section": "term: authorization server metadata document",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the `issuer` value from the selected authorization server's validated metadata document"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#3",
+   "source": "MCP-EXT-CC",
+   "section": "term: authorization server metadata",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "When supporting the client credentials flow, Authorization Server metadata **MUST** include the following fields:"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#4",
+   "source": "RFC9728",
+   "section": "term: authorization server metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "this specification defines the authorization server metadata parameter protected_resources, which enables the authorization server to explicitly list the protected resources."
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#79",
+   "source": "ID-JAG",
+   "section": "7.2 Resource Authorization Server Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Each string MUST identify a supported authorization grant profile.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-CC#24",
+   "source": "MCP-EXT-CC",
+   "section": "Server Metadata Requirements",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "`token_endpoint_auth_methods_supported`: **MUST** include at least one of:   - `\"private_key_jwt\"`   - `\"client_secret_basic\"`",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "OAUTH-GM",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470",
+  "RFC9728"
+ ]
+}

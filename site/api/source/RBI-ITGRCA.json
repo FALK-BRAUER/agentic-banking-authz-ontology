@@ -1,0 +1,372 @@
+{
+ "id": "RBI-ITGRCA",
+ "title": "RBI Master Direction IT governance risk controls and assurance 2023",
+ "issuer": "RBI",
+ "version": "Master Direction RBI/2023-24/107",
+ "url": "https://www.rbi.org.in/",
+ "licence": "RBI website copyright policy",
+ "policy": "quote",
+ "attribution": "Source: Reserve Bank of India; reproduced unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+   "label": "Audit trail",
+   "url": "../concept/AuditTrail.json",
+   "records": [
+    "RBI-ITGRCA#2",
+    "RBI-ITGRCA#49",
+    "RBI-ITGRCA#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "RBI-ITGRCA#4",
+    "RBI-ITGRCA#51",
+    "RBI-ITGRCA#52"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+   "label": "CISO",
+   "url": "../concept/ChiefInformationSecurityOfficer.json",
+   "records": [
+    "RBI-ITGRCA#169",
+    "RBI-ITGRCA#27",
+    "RBI-ITGRCA#5",
+    "RBI-ITGRCA#54",
+    "RBI-ITGRCA#55",
+    "RBI-ITGRCA#56",
+    "RBI-ITGRCA#57",
+    "RBI-ITGRCA#58",
+    "RBI-ITGRCA#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0c5345f5db",
+   "label": "IS audit function",
+   "url": "../concept/Cn0c5345f5db.json",
+   "records": [
+    "RBI-ITGRCA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn172e50963a",
+   "label": "Cyber incident",
+   "url": "../concept/Cn172e50963a.json",
+   "records": [
+    "RBI-ITGRCA#8",
+    "RBI-ITGRCA-C08R8#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn203b67e1b0",
+   "label": "IT governance framework",
+   "url": "../concept/Cn203b67e1b0.json",
+   "records": [
+    "RBI-ITGRCA#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20be7dc862",
+   "label": "Security operations centre",
+   "url": "../concept/Cn20be7dc862.json",
+   "records": [
+    "RBI-ITGRCA#27"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2534529de9",
+   "label": "IT risk",
+   "url": "../concept/Cn2534529de9.json",
+   "records": [
+    "RBI-ITGRCA#21",
+    "RBI-ITGRCA-C08R9#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn305d2f5629",
+   "label": "Cyber event",
+   "url": "../concept/Cn305d2f5629.json",
+   "records": [
+    "RBI-ITGRCA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn366067ce08",
+   "label": "Risk Management Committee of the Board",
+   "url": "../concept/Cn366067ce08.json",
+   "records": [
+    "RBI-ITGRCA#26",
+    "RBI-ITGRCA-C08R10#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4039ae40bd",
+   "label": "Cyber-attack",
+   "url": "../concept/Cn4039ae40bd.json",
+   "records": [
+    "RBI-ITGRCA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4140563efc",
+   "label": "Cyber security",
+   "url": "../concept/Cn4140563efc.json",
+   "records": [
+    "RBI-ITGRCA#10",
+    "RBI-ITGRCA-C08R11#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a19fa5045",
+   "label": "Information Security Committee",
+   "url": "../concept/Cn6a19fa5045.json",
+   "records": [
+    "RBI-ITGRCA#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn78a74e7361",
+   "label": "Audit Committee of the Board",
+   "url": "../concept/Cn78a74e7361.json",
+   "records": [
+    "RBI-ITGRCA#1",
+    "RBI-ITGRCA#166"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bd6487d75",
+   "label": "Cyber",
+   "url": "../concept/Cn7bd6487d75.json",
+   "records": [
+    "RBI-ITGRCA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ce25c369b",
+   "label": "IS audit",
+   "url": "../concept/Cn8ce25c369b.json",
+   "records": [
+    "RBI-ITGRCA#166"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9591518f8c",
+   "label": "IS audit policy",
+   "url": "../concept/Cn9591518f8c.json",
+   "records": [
+    "RBI-ITGRCA#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd26c55b119",
+   "label": "De-militarized zone",
+   "url": "../concept/Cnd26c55b119.json",
+   "records": [
+    "RBI-ITGRCA#12",
+    "RBI-ITGRCA-C08R12#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd58e8a6000",
+   "label": "Information security policy",
+   "url": "../concept/Cnd58e8a6000.json",
+   "records": [
+    "RBI-ITGRCA#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnddbf10962c",
+   "label": "Information asset",
+   "url": "../concept/Cnddbf10962c.json",
+   "records": [
+    "RBI-ITGRCA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3097da849",
+   "label": "Cyber incident response and recovery policy",
+   "url": "../concept/Cne3097da849.json",
+   "records": [
+    "RBI-ITGRCA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Director",
+   "label": "Director",
+   "url": "../concept/Director.json",
+   "records": [
+    "RBI-ITGRCA#180"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ExecutiveDirectorOverseeingRiskManagement",
+   "label": "Executive director overseeing risk management",
+   "url": "../concept/ExecutiveDirectorOverseeingRiskManagement.json",
+   "records": [
+    "RBI-ITGRCA#169"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HeadOfItFunction",
+   "label": "Head of IT Function",
+   "url": "../concept/HeadOfItFunction.json",
+   "records": [
+    "RBI-ITGRCA#13",
+    "RBI-ITGRCA#67",
+    "RBI-ITGRCA#68",
+    "RBI-ITGRCA#69"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+   "label": "Information system",
+   "url": "../concept/InformationSystem.json",
+   "records": [
+    "RBI-ITGRCA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ItControlsAndItRisk",
+   "label": "it controls and it risk",
+   "url": "../concept/ItControlsAndItRisk.json",
+   "records": [
+    "RBI-ITGRCA#172"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+   "label": "IT Steering Committee",
+   "url": "../concept/ItSteeringCommittee.json",
+   "records": [
+    "RBI-ITGRCA#22",
+    "RBI-ITGRCA#80",
+    "RBI-ITGRCA#81",
+    "RBI-ITGRCA#82",
+    "RBI-ITGRCA#83",
+    "RBI-ITGRCA-C08R#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+   "label": "IT Strategy Committee",
+   "url": "../concept/ItStrategyCommittee.json",
+   "records": [
+    "RBI-ITGRCA#15",
+    "RBI-ITGRCA#180",
+    "RBI-ITGRCA#23",
+    "RBI-ITGRCA#84",
+    "RBI-ITGRCA#85",
+    "RBI-ITGRCA#86",
+    "RBI-ITGRCA#87",
+    "RBI-ITGRCA#88",
+    "RBI-ITGRCA#89",
+    "RBI-ITGRCA#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+   "label": "Privileged user",
+   "url": "../concept/PrivilegedUser.json",
+   "records": [
+    "RBI-ITGRCA#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+   "label": "Regulated entity",
+   "url": "../concept/RegulatedEntity.json",
+   "records": [
+    "RBI-ITGRCA#100",
+    "RBI-ITGRCA#101",
+    "RBI-ITGRCA#102",
+    "RBI-ITGRCA#103",
+    "RBI-ITGRCA#104",
+    "RBI-ITGRCA#105",
+    "RBI-ITGRCA#106",
+    "RBI-ITGRCA#107",
+    "RBI-ITGRCA#108",
+    "RBI-ITGRCA#109",
+    "RBI-ITGRCA#110",
+    "RBI-ITGRCA#111",
+    "RBI-ITGRCA#112",
+    "RBI-ITGRCA#113",
+    "RBI-ITGRCA#114",
+    "RBI-ITGRCA#115",
+    "RBI-ITGRCA#116",
+    "RBI-ITGRCA#117",
+    "RBI-ITGRCA#118",
+    "RBI-ITGRCA#119",
+    "RBI-ITGRCA#120",
+    "RBI-ITGRCA#121",
+    "RBI-ITGRCA#122",
+    "RBI-ITGRCA#123",
+    "RBI-ITGRCA#124",
+    "RBI-ITGRCA#125",
+    "RBI-ITGRCA#126",
+    "RBI-ITGRCA#127",
+    "RBI-ITGRCA#128",
+    "RBI-ITGRCA#129",
+    "RBI-ITGRCA#130",
+    "RBI-ITGRCA#131",
+    "RBI-ITGRCA#132",
+    "RBI-ITGRCA#133",
+    "RBI-ITGRCA#134",
+    "RBI-ITGRCA#135",
+    "RBI-ITGRCA#136",
+    "RBI-ITGRCA#137",
+    "RBI-ITGRCA#138",
+    "RBI-ITGRCA#139",
+    "RBI-ITGRCA#140",
+    "RBI-ITGRCA#141",
+    "RBI-ITGRCA#142",
+    "RBI-ITGRCA#143",
+    "RBI-ITGRCA#144",
+    "RBI-ITGRCA#145",
+    "RBI-ITGRCA#146",
+    "RBI-ITGRCA#147",
+    "RBI-ITGRCA#148",
+    "RBI-ITGRCA#149",
+    "RBI-ITGRCA#150",
+    "RBI-ITGRCA#151",
+    "RBI-ITGRCA#152",
+    "RBI-ITGRCA#153",
+    "RBI-ITGRCA#154",
+    "RBI-ITGRCA#155",
+    "RBI-ITGRCA#156",
+    "RBI-ITGRCA#157",
+    "RBI-ITGRCA#158",
+    "RBI-ITGRCA#159",
+    "RBI-ITGRCA#25",
+    "RBI-ITGRCA#91",
+    "RBI-ITGRCA#92",
+    "RBI-ITGRCA#93",
+    "RBI-ITGRCA#94",
+    "RBI-ITGRCA#95",
+    "RBI-ITGRCA#96",
+    "RBI-ITGRCA#97",
+    "RBI-ITGRCA#98",
+    "RBI-ITGRCA#99",
+    "RBI-ITGRCA-C08R13#13",
+    "RBI-ITGRCA-C08R14#13",
+    "RBI-ITGRCA-C08R4#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "RBI-ITGRCA#161",
+    "RBI-ITGRCA#162",
+    "RBI-ITGRCA#163",
+    "RBI-ITGRCA#164",
+    "RBI-ITGRCA#165",
+    "RBI-ITGRCA#28"
+   ]
+  }
+ ]
+}

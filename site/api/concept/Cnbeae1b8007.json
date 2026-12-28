@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbeae1b8007",
+ "localName": "Cnbeae1b8007",
+ "label": "Foreign trust domain authority",
+ "definition": "A signing authority of another trust domain whose private key can sign an authority's SVID to chain trust (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "targetLabel": "SVID",
+    "targetUrl": "Svid.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#129",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "Chaining of trust, if desired, can be achieved by signing the authority's SVID with the private key of a foreign trust domain's authority."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SPIFFE#129",
+   "source": "SPIFFE",
+   "section": "term: foreign trust domain authority",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Chaining of trust, if desired, can be achieved by signing the authority's SVID with the private key of a foreign trust domain's authority."
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

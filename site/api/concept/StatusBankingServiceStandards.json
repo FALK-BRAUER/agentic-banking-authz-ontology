@@ -1,0 +1,53 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/StatusBankingServiceStandards",
+ "localName": "StatusBankingServiceStandards",
+ "label": "Status (banking)",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusinvolvedpartyreference",
+   "label": "statusinvolvedpartyreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusreason",
+   "label": "statusreason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#144",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#144",
+   "source": "BIAN-SL",
+   "section": "term: Status",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

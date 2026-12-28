@@ -1,0 +1,140 @@
+{
+ "id": "EU-DORA-INC-ITS",
+ "title": "Implementing Regulation (EU) 2025/302 ITS on forms and templates for major ICT-related incident reports",
+ "issuer": "EU",
+ "version": "Commission Implementing Regulation (EU) 2025/302 of 23 October 2024, OJ L 20.2.2025",
+ "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+   "label": "Competent authority",
+   "url": "../concept/CompetentAuthority.json",
+   "records": [
+    "EU-DORA-INC-ITS#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinalReport",
+   "label": "Final report",
+   "url": "../concept/FinalReport.json",
+   "records": [
+    "EU-DORA-INC-ITS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+   "label": "Financial entity",
+   "url": "../concept/FinancialEntity.json",
+   "records": [
+    "EU-DORA-INC-ITS#103",
+    "EU-DORA-INC-ITS#104",
+    "EU-DORA-INC-ITS#105",
+    "EU-DORA-INC-ITS#106",
+    "EU-DORA-INC-ITS#107",
+    "EU-DORA-INC-ITS#108",
+    "EU-DORA-INC-ITS#109",
+    "EU-DORA-INC-ITS#110",
+    "EU-DORA-INC-ITS#111",
+    "EU-DORA-INC-ITS#112",
+    "EU-DORA-INC-ITS#113",
+    "EU-DORA-INC-ITS#114",
+    "EU-DORA-INC-ITS#115",
+    "EU-DORA-INC-ITS#116",
+    "EU-DORA-INC-ITS#117",
+    "EU-DORA-INC-ITS#118",
+    "EU-DORA-INC-ITS#119",
+    "EU-DORA-INC-ITS#120",
+    "EU-DORA-INC-ITS#121",
+    "EU-DORA-INC-ITS#122",
+    "EU-DORA-INC-ITS#123",
+    "EU-DORA-INC-ITS#124",
+    "EU-DORA-INC-ITS#125",
+    "EU-DORA-INC-ITS#126",
+    "EU-DORA-INC-ITS#127",
+    "EU-DORA-INC-ITS#128",
+    "EU-DORA-INC-ITS#129",
+    "EU-DORA-INC-ITS#130",
+    "EU-DORA-INC-ITS#131",
+    "EU-DORA-INC-ITS#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncident",
+   "label": "ICT-related incident",
+   "url": "../concept/IctRelatedIncident.json",
+   "records": [
+    "EU-DORA-INC-ITS#147"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IncidentReport",
+   "label": "incident report",
+   "url": "../concept/IncidentReport.json",
+   "records": [
+    "EU-DORA-INC-ITS#132",
+    "EU-DORA-INC-ITS#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitialNotification",
+   "label": "Initial notification",
+   "url": "../concept/InitialNotification.json",
+   "records": [
+    "EU-DORA-INC-ITS#3",
+    "EU-DORA-INC-ITS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntermediateReport",
+   "label": "Intermediate report",
+   "url": "../concept/IntermediateReport.json",
+   "records": [
+    "EU-DORA-INC-ITS#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MajorIncidentReport",
+   "label": "Major incident report",
+   "url": "../concept/MajorIncidentReport.json",
+   "records": [
+    "EU-DORA-INC-ITS#133",
+    "EU-DORA-INC-ITS#134",
+    "EU-DORA-INC-ITS#81"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Report",
+   "label": "report",
+   "url": "../concept/Report.json",
+   "records": [
+    "EU-DORA-INC-ITS#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+   "label": "Third party",
+   "url": "../concept/ThirdParty.json",
+   "records": [
+    "EU-DORA-INC-ITS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyServiceProvider",
+   "label": "third-party service provider",
+   "url": "../concept/ThirdPartyServiceProvider.json",
+   "records": [
+    "EU-DORA-INC-ITS#135",
+    "EU-DORA-INC-ITS#136",
+    "EU-DORA-INC-ITS#137",
+    "EU-DORA-INC-ITS#138",
+    "EU-DORA-INC-ITS#139",
+    "EU-DORA-INC-ITS#140",
+    "EU-DORA-INC-ITS#141",
+    "EU-DORA-INC-ITS#8"
+   ]
+  }
+ ]
+}

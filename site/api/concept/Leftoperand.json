@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Leftoperand",
+ "localName": "Leftoperand",
+ "label": "Left operand",
+ "definition": "A constraint element that is the left operand in a constraint expression",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasLeftOperand",
+    "label": "hasLeftOperand",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "fromLabel": "Constraint",
+    "fromUrl": "Constraint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#59",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "The left operand in a constraint expression."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "fromLabel": "Constraint",
+    "fromUrl": "Constraint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#59",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#59",
+   "source": "ODRL22",
+   "section": "term: leftOperand",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "The left operand in a constraint expression."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

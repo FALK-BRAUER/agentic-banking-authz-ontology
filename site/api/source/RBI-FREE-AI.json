@@ -1,0 +1,118 @@
+{
+ "id": "RBI-FREE-AI",
+ "title": "RBI FREE-AI framework (verify status)",
+ "issuer": "RBI",
+ "version": "FREE-AI Committee report (August 2025)",
+ "url": "https://www.rbi.org.in/",
+ "licence": "RBI website copyright policy",
+ "policy": "quote",
+ "attribution": "Source: Reserve Bank of India; reproduced unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+   "label": "AI inventory",
+   "url": "../concept/AiInventory.json",
+   "records": [
+    "RBI-FREE-AI#1",
+    "RBI-FREE-AI#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+   "label": "AI system",
+   "url": "../concept/AiSystemAiGovernance.json",
+   "records": [
+    "RBI-FREE-AI#35",
+    "RBI-FREE-AI#36",
+    "RBI-FREE-AI#37",
+    "RBI-FREE-AI#38",
+    "RBI-FREE-AI#39",
+    "RBI-FREE-AI#40",
+    "RBI-FREE-AI#87"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+   "label": "AI use case",
+   "url": "../concept/AiUseCase.json",
+   "records": [
+    "RBI-FREE-AI#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4badf70d7c",
+   "label": "Customer asset",
+   "url": "../concept/Cn4badf70d7c.json",
+   "records": [
+    "RBI-FREE-AI#87"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9cad66c21c",
+   "label": "Autonomous AI system",
+   "url": "../concept/Cn9cad66c21c.json",
+   "records": [
+    "RBI-FREE-AI#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbd4293ffa5",
+   "label": "Board-approved AI policy",
+   "url": "../concept/Cnbd4293ffa5.json",
+   "records": [
+    "RBI-FREE-AI#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerAiGovernance",
+   "label": "Consumer (AI interaction)",
+   "url": "../concept/ConsumerAiGovernance.json",
+   "records": [
+    "RBI-FREE-AI#46",
+    "RBI-FREE-AI#47",
+    "RBI-FREE-AI#48",
+    "RBI-FREE-AI#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+   "label": "Human oversight",
+   "url": "../concept/HumanOversight.json",
+   "records": [
+    "RBI-FREE-AI#55",
+    "RBI-FREE-AI#56"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelInventory",
+   "label": "Model inventory",
+   "url": "../concept/ModelInventory.json",
+   "records": [
+    "RBI-FREE-AI#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+   "label": "Regulated entity",
+   "url": "../concept/RegulatedEntity.json",
+   "records": [
+    "RBI-FREE-AI#65",
+    "RBI-FREE-AI#66",
+    "RBI-FREE-AI#67",
+    "RBI-FREE-AI#68",
+    "RBI-FREE-AI#69",
+    "RBI-FREE-AI#70",
+    "RBI-FREE-AI#71",
+    "RBI-FREE-AI#72",
+    "RBI-FREE-AI#73",
+    "RBI-FREE-AI#74",
+    "RBI-FREE-AI#75",
+    "RBI-FREE-AI#76",
+    "RBI-FREE-AI#77",
+    "RBI-FREE-AI#78",
+    "RBI-FREE-AI-C08#2192",
+    "RBI-FREE-AI-C08#2265"
+   ]
+  }
+ ]
+}

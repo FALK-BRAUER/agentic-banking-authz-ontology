@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7853e77520",
+ "localName": "Cn7853e77520",
+ "label": "Agent instance",
+ "definition": "A running instance of an AI agent that has its own cryptographic identity and authenticates as a principal to downstream systems",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn93af347268",
+    "targetLabel": "Cryptographic agent identity",
+    "targetUrl": "Cn93af347268.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#719",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "| **9.4.1** | **Verify that** each agent instance has a unique cryptographic identity and authenticates as a first-class principal to downstream systems. | 2 |"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM-C08#600",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "This enables the PEP to generate enriched audit logs that unambiguously record not only who authorized an action but also which specific agent instance performed it."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+    "fromLabel": "Audit log",
+    "fromUrl": "Cna2d0d7ad0e.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/halts",
+    "label": "halts",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#673",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "| **9.1.3** | **Verify that** a swarm-level kill-switch exists that can halt all active agent instances. | 2 |"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/KillSwitchAiGovernance",
+    "fromLabel": "Kill switch",
+    "fromUrl": "KillSwitchAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#1",
+   "source": "OWASP-AISVS",
+   "section": "term: agent instance",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that each agent instance has a unique cryptographic identity and authenticates as a first-class principal to downstream systems."
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS"
+ ]
+}

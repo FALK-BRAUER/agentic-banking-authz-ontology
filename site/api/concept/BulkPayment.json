@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/BulkPayment",
+ "localName": "BulkPayment",
+ "label": "Bulk payment",
+ "definition": "A record in which several payments are uploaded and initiated together at the bank's access interface",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__paymentinitiation",
+    "label": "contains paymentinitiation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiation",
+    "targetLabel": "Payment initiation",
+    "targetUrl": "PaymentInitiation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/batchbookingpreferred",
+   "label": "batchbookingpreferred",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/groupstatus",
+   "label": "groupstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payment",
+   "label": "payment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentinformationid",
+   "label": "paymentinformationid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requestedexecutiondate",
+   "label": "requestedexecutiondate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requestedexecutiontime",
+   "label": "requestedexecutiontime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#5",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#5",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: bulk payment",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This function supports the upload of bulk payments. This function is an optional function of the ASPSP in the XS2A interface."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#164",
+   "source": "BERLIN-NGPSD2",
+   "section": "11.3 Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "not be used together with the field                                                                                      requestedExecutionDate.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#165",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.5 Get Bulk Extended Status Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Can check the overall status of a bulk payment initiation together with reporting rejected transactions.",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

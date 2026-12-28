@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnda9e0ec4ac",
+ "localName": "Cnda9e0ec4ac",
+ "label": "Threat intelligence feed",
+ "definition": "A feed that provides information from internal or external sources that helps the policy engine make access decisions",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#13",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Threat intelligence feed(s): This provides information from internal or external sources that help the policy engine make access decisions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+    "fromLabel": "Policy engine",
+    "fromUrl": "PolicyEngine.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#13",
+   "source": "NIST-800-207",
+   "section": "term: threat intelligence feed",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Threat intelligence feed(s): This provides information from internal or external sources that help the policy engine make access decisions."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

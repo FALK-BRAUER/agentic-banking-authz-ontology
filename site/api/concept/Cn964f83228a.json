@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn964f83228a",
+ "localName": "Cn964f83228a",
+ "label": "Txn-Token request",
+ "definition": "A record that a workload sends to the OAuth token endpoint with token exchange parameters to request a transaction token",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1b1d98f063",
+    "targetLabel": "Txn-Token",
+    "targetUrl": "Cn1b1d98f063.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#11",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "To request a Txn-Token the workload invokes the OAuth 2.0 [RFC6749] token endpoint"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2318a505ba",
+    "targetLabel": "Token endpoint",
+    "targetUrl": "Cn2318a505ba.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#11",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "To request a Txn-Token the workload invokes the OAuth 2.0 [RFC6749] token endpoint with the following parameters:"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#11",
+   "source": "TXN-TOKENS",
+   "section": "term: txn-token request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "To request a Txn-Token the workload invokes the OAuth 2.0 [RFC6749] token endpoint with the following parameters:"
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

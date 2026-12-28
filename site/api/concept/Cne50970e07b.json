@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne50970e07b",
+ "localName": "Cne50970e07b",
+ "label": "Risk owner",
+ "definition": "A party role whose holder explicitly assesses, accepts and owns residual risks",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7a10c86d0b",
+    "targetLabel": "Residual risk",
+    "targetUrl": "Cn7a10c86d0b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENTIC-TESTKIT#11",
+      "source": "IMDA-AGENTIC-TESTKIT",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#11",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: risk owner",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT"
+ ]
+}

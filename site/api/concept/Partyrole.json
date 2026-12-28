@@ -1,0 +1,476 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+ "localName": "Partyrole",
+ "label": "Party role",
+ "definition": "A role that is played by an organisation or individual, possibly for a bounded time",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Agentrole",
+   "label": "Agent role",
+   "url": "Agentrole.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+   "label": "Relationship actor",
+   "url": "ActorSemanticWeb.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+   "label": "Contract party",
+   "url": "ContractPartySemanticWeb.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractThirdParty",
+   "label": "Contract third party",
+   "url": "ContractThirdParty.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OMG-COMMONS#22",
+      "source": "OMG-COMMONS",
+      "section": null,
+      "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+      "quote": "role played by an organization or individual that may be time bound"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ROLES#2",
+      "source": "FIBO-ROLES",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+      "quote": "system for allocating identifiers to roles that parties play"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentificationScheme",
+    "fromLabel": "Party role identification scheme",
+    "fromUrl": "PartyRoleIdentificationScheme.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+    "fromLabel": "Relationship actor",
+    "fromUrl": "ActorSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "fromLabel": "Authorized party",
+    "fromUrl": "Authorizedparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+    "fromLabel": "Legally delegated authority",
+    "fromUrl": "Legallydelegatedauthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+    "fromLabel": "Responsible party",
+    "fromUrl": "Responsibleparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+    "fromLabel": "Relationship actor",
+    "fromUrl": "ActorSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "fromLabel": "Authorized party",
+    "fromUrl": "Authorizedparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+    "fromLabel": "Legally delegated authority",
+    "fromUrl": "Legallydelegatedauthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+    "fromLabel": "Responsible party",
+    "fromUrl": "Responsibleparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#19",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "capable of uniquely identifying a party based on a specific role that they play in some context"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentifier",
+    "fromLabel": "Party role identifier",
+    "fromUrl": "PartyRoleIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+    "fromLabel": "Relationship actor",
+    "fromUrl": "ActorSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "fromLabel": "Authorized party",
+    "fromUrl": "Authorizedparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+    "fromLabel": "Legally delegated authority",
+    "fromUrl": "Legallydelegatedauthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+    "fromLabel": "Responsible party",
+    "fromUrl": "Responsibleparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/plays",
+    "label": "plays",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+    "fromLabel": "Relationship actor",
+    "fromUrl": "ActorSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "fromLabel": "Authorized party",
+    "fromUrl": "Authorizedparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+    "fromLabel": "Legally delegated authority",
+    "fromUrl": "Legallydelegatedauthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+    "fromLabel": "Responsible party",
+    "fromUrl": "Responsibleparty.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hasapplicableperiod",
+   "label": "hasapplicableperiod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#22",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#63",
+   "source": "BIAN-SL",
+   "section": "term: involved party",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#22",
+   "source": "OMG-COMMONS",
+   "section": "term: partyrole",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "role played by an organization or individual that may be time bound"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "OMG-COMMONS"
+ ]
+}

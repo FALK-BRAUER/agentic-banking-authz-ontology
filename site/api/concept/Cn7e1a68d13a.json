@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7e1a68d13a",
+ "localName": "Cn7e1a68d13a",
+ "label": "Consumption device",
+ "definition": "A device that helps the user consume the service",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#19",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "fromLabel": "End user",
+    "fromUrl": "EndUserOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#10",
+   "source": "CIBA",
+   "section": "term: consumption device",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

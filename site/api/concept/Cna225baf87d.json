@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna225baf87d",
+ "localName": "Cna225baf87d",
+ "label": "Written agreement for material outsourcing",
+ "definition": "A written agreement that governs a material outsourcing and sets out at least the content the PRA lists (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8df3394779",
+   "label": "Outsourcing agreement",
+   "url": "Cn8df3394779.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#6",
+   "source": "PRA-SS2-21",
+   "section": "term: written agreement for material outsourcing",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS2-21"
+ ]
+}

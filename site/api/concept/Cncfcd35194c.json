@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncfcd35194c",
+ "localName": "Cncfcd35194c",
+ "label": "AA client",
+ "definition": "An authorised software application, provided by the account aggregator, that interacts with the aggregator service",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA#1",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndc2b2e274c",
+    "fromLabel": "Account aggregator",
+    "fromUrl": "Cndc2b2e274c.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IN-AA#1",
+   "source": "IN-AA",
+   "section": "term: aa client",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

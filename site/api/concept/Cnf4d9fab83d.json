@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf4d9fab83d",
+ "localName": "Cnf4d9fab83d",
+ "label": "SAFR validator",
+ "definition": "A component that evaluates governance envelopes against the institution's controls repository and returns an outcome decision before the agent takes any action",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#18",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf8d26aec5d",
+    "fromLabel": "SAFR",
+    "fromUrl": "Cnf8d26aec5d.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#18",
+   "source": "MAS-SAFR",
+   "section": "term: SAFR validator",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

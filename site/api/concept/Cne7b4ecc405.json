@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne7b4ecc405",
+ "localName": "Cne7b4ecc405",
+ "label": "Prime broker",
+ "definition": "A party role in which an entity provides credit intermediation to one or more parties to a trade based on pre-agreed terms and conditions",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6afa46bf54",
+   "label": "Prime brokerage participant",
+   "url": "Cn6afa46bf54.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#11",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Prime Broker",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Prime Broker (PB): An entity that provides credit intermediation to one or more parties to a trade based on pre-agreed terms and conditions governing the provision of such credit."
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

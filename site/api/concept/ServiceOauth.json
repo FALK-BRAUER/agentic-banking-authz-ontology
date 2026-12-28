@@ -1,0 +1,41 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceOauth",
+ "localName": "ServiceOauth",
+ "label": "service [OAuth]",
+ "definition": "The central question for any service is one of authorization: is this agent permitted to perform this action on behalf of this entity at this time?",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#105",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#105",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.4 Authentication",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The central question for any service is one of authorization: is this agent permitted to perform this action on behalf of this entity at this time?",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

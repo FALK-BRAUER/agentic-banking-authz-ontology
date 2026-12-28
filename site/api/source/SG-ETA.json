@@ -1,0 +1,176 @@
+{
+ "id": "SG-ETA",
+ "title": "Electronic Transactions Act 2010",
+ "issuer": "Singapore Statutes",
+ "version": "2020 Revised Edition, current SSO text (latest amending act seen: Act 20 of 2025)",
+ "url": "https://sso.agc.gov.sg/Act/ETA2010",
+ "licence": "Singapore Statutes Online terms cl 13",
+ "policy": "quote",
+ "attribution": "Subject to Singapore Government copyright, used with the permission of the Attorney-General's Chambers; check sso.agc.gov.sg for the latest version.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+   "label": "Addressee",
+   "url": "../concept/Addressee.json",
+   "records": [
+    "SG-ETA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+   "label": "Automated message system",
+   "url": "../concept/AutomatedMessageSystem.json",
+   "records": [
+    "SG-ETA#2",
+    "SG-ETA#41",
+    "SG-ETA#42",
+    "SG-ETA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1353c8d1e9",
+   "label": "Secure electronic signature",
+   "url": "../concept/Cn1353c8d1e9.json",
+   "records": [
+    "SG-ETA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn74d91e6981",
+   "label": "Secure electronic record",
+   "url": "../concept/Cn74d91e6981.json",
+   "records": [
+    "SG-ETA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa9b91fe95",
+   "label": "Specified security procedure",
+   "url": "../concept/Cnaa9b91fe95.json",
+   "records": [
+    "SG-ETA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cneeeb4af417",
+   "label": "Security procedure",
+   "url": "../concept/Cneeeb4af417.json",
+   "records": [
+    "SG-ETA#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf4445aedb5",
+   "label": "Specified security procedure provider",
+   "url": "../concept/Cnf4445aedb5.json",
+   "records": [
+    "SG-ETA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Communication",
+   "label": "Communication",
+   "url": "../concept/Communication.json",
+   "records": [
+    "SG-ETA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSingaporePayments",
+   "label": "Contract",
+   "url": "../concept/ContractSingaporePayments.json",
+   "records": [
+    "SG-ETA#43",
+    "SG-ETA#44",
+    "SG-ETA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicAddress",
+   "label": "Electronic address",
+   "url": "../concept/ElectronicAddress.json",
+   "records": [
+    "SG-ETA#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+   "label": "Electronic communication",
+   "url": "../concept/ElectronicCommunication.json",
+   "records": [
+    "SG-ETA#45",
+    "SG-ETA#46",
+    "SG-ETA#47",
+    "SG-ETA#48",
+    "SG-ETA#49",
+    "SG-ETA#50",
+    "SG-ETA#51",
+    "SG-ETA#52",
+    "SG-ETA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicRecord",
+   "label": "Electronic record",
+   "url": "../concept/ElectronicRecord.json",
+   "records": [
+    "SG-ETA#53",
+    "SG-ETA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+   "label": "Information system",
+   "url": "../concept/InformationSystem.json",
+   "records": [
+    "SG-ETA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonSingaporePayments",
+   "label": "natural person [Singapore payments]",
+   "url": "../concept/NaturalPersonSingaporePayments.json",
+   "records": [
+    "SG-ETA#10",
+    "SG-ETA#54",
+    "SG-ETA#55",
+    "SG-ETA#56",
+    "SG-ETA#57",
+    "SG-ETA#58",
+    "SG-ETA#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Originator",
+   "label": "Originator",
+   "url": "../concept/Originator.json",
+   "records": [
+    "SG-ETA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyWhoSentItOnBehalfOfTheOriginator",
+   "label": "Party who sent it on behalf of the originator",
+   "url": "../concept/PartyWhoSentItOnBehalfOfTheOriginator.json",
+   "records": [
+    "SG-ETA#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "../concept/Person.json",
+   "records": [
+    "SG-ETA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureSingaporePayments",
+   "label": "Signature",
+   "url": "../concept/SignatureSingaporePayments.json",
+   "records": [
+    "SG-ETA#16"
+   ]
+  }
+ ]
+}

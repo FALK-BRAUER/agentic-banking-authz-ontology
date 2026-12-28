@@ -1,0 +1,264 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+ "localName": "AiUseCase",
+ "label": "AI use case",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/impacts",
+    "label": "impacts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "targetLabel": "Customer",
+    "targetUrl": "Customer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCaseState",
+    "targetLabel": "AiUseCaseState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContingencyPlan",
+    "targetLabel": "Contingency plan",
+    "targetUrl": "ContingencyPlan.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-RTF#3",
+      "source": "MAS-AIRM-RTF",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyAi",
+    "targetLabel": "Third-party AI",
+    "targetUrl": "ThirdPartyAi.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#125",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assessedAgainst",
+    "label": "assessedAgainst",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChangeAiGovernance",
+    "fromLabel": "Change",
+    "fromUrl": "ChangeAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#60",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContingencyPlan",
+    "fromLabel": "Contingency plan",
+    "fromUrl": "ContingencyPlan.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#10",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RiskMaterialityAssessment",
+    "fromLabel": "Risk materiality assessment",
+    "fromUrl": "RiskMaterialityAssessment.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#10",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RiskMaterialityAssessment",
+    "fromLabel": "Risk materiality assessment",
+    "fromUrl": "RiskMaterialityAssessment.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#3",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+    "fromLabel": "AI inventory",
+    "fromUrl": "AiInventory.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+    "fromLabel": "AI inventory",
+    "fromUrl": "AiInventory.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/degree_of_autonomy",
+   "label": "degree_of_autonomy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/degree_of_human_oversight",
+   "label": "degree_of_human_oversight",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/extent_of_dependence_on_third_party_provider",
+   "label": "extent_of_dependence_on_third_party_provider",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/level_of_autonomy_granted",
+   "label": "level_of_autonomy_granted",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/level_of_human_oversight",
+   "label": "level_of_human_oversight",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/material_adverse_impact_on_fi_customers_or_other_stakeholder",
+   "label": "material_adverse_impact_on_fi_customers_or_other_stakeholder",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_classification",
+   "label": "risk_classification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_materiality",
+   "label": "risk_materiality",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#26",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#14",
+   "source": "RBI-FREE-AI",
+   "section": "term: AI use case",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The policy should also include a clear risk classification framework for AI use cases, categorizing them as low risk, medium risk, or high risk"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#2",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: AI use case",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#21",
+   "source": "MAS-AIRM-RTF",
+   "section": "10.49 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM",
+  "MAS-AIRM-RTF",
+  "RBI-FREE-AI"
+ ]
+}

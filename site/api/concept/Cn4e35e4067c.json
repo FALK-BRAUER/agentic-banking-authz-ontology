@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4e35e4067c",
+ "localName": "Cn4e35e4067c",
+ "label": "Revocation endpoint",
+ "definition": "An endpoint at which a client asks by HTTP POST for the revocation of a particular token",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009#13",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+      "quote": "The client requests the revocation of a particular token by making an HTTP POST request to the token revocation endpoint URL."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOauth",
+    "fromLabel": "Revocation request",
+    "fromUrl": "RevocationRequestOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7009#13",
+   "source": "RFC7009",
+   "section": "term: token revocation endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The client requests the revocation of a particular token by making an HTTP POST request to the token revocation endpoint URL."
+  }
+ ],
+ "sources": [
+  "RFC7009"
+ ]
+}

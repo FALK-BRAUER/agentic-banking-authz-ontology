@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5d17108b26",
+ "localName": "Cn5d17108b26",
+ "label": "Metaattribute",
+ "definition": "An information item about attributes that is necessary to implement policy processing within an access control mechanism",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+    "targetLabel": "Attribute",
+    "targetUrl": "Attribute.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#10",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "Metaattributes: Information about attributes necessary to implement MP and DP processing within an ACM."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#10",
+   "source": "NIST-800-162",
+   "section": "term: metaattribute",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Metaattributes: Information about attributes necessary to implement MP and DP processing within an ACM."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

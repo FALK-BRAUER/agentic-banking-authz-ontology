@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EligibleAssignmentAndActivation",
+ "localName": "EligibleAssignmentAndActivation",
+ "label": "eligible assignment and activation",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Terminology",
+   "source": "MS-PIM-CONFIGURE",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-configure"
+  }
+ ],
+ "sources": [
+  "MS-PIM-CONFIGURE"
+ ]
+}

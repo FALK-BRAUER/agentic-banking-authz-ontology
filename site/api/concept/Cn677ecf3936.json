@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn677ecf3936",
+ "localName": "Cn677ecf3936",
+ "label": "Approved list of AI tools",
+ "definition": "A list of approved AI tools that is maintained together with a defined process for requesting approval of new AI tools",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne17ea5ecdf",
+    "targetLabel": "AI tool",
+    "targetUrl": "Cne17ea5ecdf.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#4",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#4",
+   "source": "MAS-AIRM",
+   "section": "term: approved list of AI tools",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM"
+ ]
+}

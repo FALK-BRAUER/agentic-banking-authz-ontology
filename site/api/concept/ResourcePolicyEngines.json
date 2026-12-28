@@ -1,0 +1,351 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+ "localName": "ResourcePolicyEngines",
+ "label": "Resource",
+ "definition": "An entity role, held by data, a service or a system component, that is the target of an access request and about which the authorization decision is made",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#32",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of decision requests, identified by definitions for resource, subject and action that a rule, policy, or policy set is intended to evaluate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+    "fromLabel": "Target",
+    "fromUrl": "TargetPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "fromLabel": "Entitlement",
+    "fromUrl": "Entitlement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "fromLabel": "Authorization request (policy engine)",
+    "fromUrl": "AuthorizationRequestPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#10",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all users of a given type that have a specified relationship with an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf3eaa6a339",
+    "fromLabel": "List users request",
+    "fromUrl": "Cnf3eaa6a339.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#42",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+    "fromLabel": "Resource identifier",
+    "fromUrl": "ResourceIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operatesOn",
+    "label": "operatesOn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "fromLabel": "Action",
+    "fromUrl": "Action.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#4",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "fromLabel": "Action",
+    "fromUrl": "Action.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#14",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "An operation is the execution of a function at the request of a subject upon an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn107d8a958b",
+    "fromLabel": "Operation",
+    "fromUrl": "Cn107d8a958b.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/id",
+   "label": "id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/property",
+   "label": "property",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tag",
+   "label": "tag",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#15",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#11",
+   "source": "OPENFGA",
+   "section": "term: object",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "An **object** represents an entity in the system. Users’ relationships to it are defined by relationship tuples and the authorization model."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#13",
+   "source": "NIST-800-162",
+   "section": "term: object",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "An object is a system resource for which access is managed by the ABAC system,"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-207#58",
+   "source": "NIST-800-207",
+   "section": "term: resource",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "All data sources and computing services are considered resources."
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#25",
+   "source": "XACML3",
+   "section": "term: resource",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Data, service or system component"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#15",
+   "source": "CEDAR",
+   "section": "term: resource",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "which principals are allowed to perform which *actions*, on which *resources*, and in a specific *context*."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#13",
+   "source": "AUTHZEN",
+   "section": "term: resource",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#121",
+   "source": "AUTHZEN",
+   "section": "8.5.1 The Resource Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#122",
+   "source": "AUTHZEN",
+   "section": "8.5.1 The Resource Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#123",
+   "source": "AUTHZEN",
+   "section": "5.2 Resource",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#124",
+   "source": "AUTHZEN",
+   "section": "5.2 Resource",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "CEDAR",
+  "NIST-800-162",
+  "NIST-800-207",
+  "OPENFGA",
+  "XACML3"
+ ]
+}

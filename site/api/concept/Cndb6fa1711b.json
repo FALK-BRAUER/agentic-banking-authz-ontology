@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb6fa1711b",
+ "localName": "Cndb6fa1711b",
+ "label": "Non-binding term",
+ "definition": "A contractual element that is not legally binding on any party to the agreement",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+   "label": "Contractual element",
+   "url": "ContractualElement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#18",
+   "source": "FIBO",
+   "section": "term: non-binding term",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "contractual element that is not legally binding on any party to the agreement"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

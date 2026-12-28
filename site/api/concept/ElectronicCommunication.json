@@ -1,0 +1,232 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+ "localName": "ElectronicCommunication",
+ "label": "Electronic communication",
+ "definition": "A communication that the parties make by means of electronic records",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Communication",
+   "label": "Communication",
+   "url": "Communication.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunicationState",
+    "targetLabel": "ElectronicCommunicationState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/madeByMeansOf",
+    "label": "madeByMeansOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicRecord",
+    "targetLabel": "Electronic record",
+    "targetUrl": "ElectronicRecord.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/originatedBy",
+    "label": "originatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originator",
+    "targetLabel": "Originator",
+    "targetUrl": "Originator.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicRecord",
+    "targetLabel": "Electronic record",
+    "targetUrl": "ElectronicRecord.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#6",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "“electronic communication” means any communication that the parties make by means of electronic records"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/intendedRecipientOf",
+    "label": "intendedRecipientOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+    "fromLabel": "Addressee",
+    "fromUrl": "Addressee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sendsOrGenerates",
+    "label": "sendsOrGenerates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Originator",
+    "fromLabel": "Originator",
+    "fromUrl": "Originator.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/despatched_at",
+   "label": "despatched_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/place_of_despatch",
+   "label": "place_of_despatch",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/place_of_receipt",
+   "label": "place_of_receipt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/received_at",
+   "label": "received_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/time_of_receipt_at_an_undesignated_electronic_address",
+   "label": "time_of_receipt_at_an_undesignated_electronic_address",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#6",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#6",
+   "source": "SG-ETA",
+   "section": "term: electronic communication",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“electronic communication” means any communication that the parties make by means of electronic records"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#45",
+   "source": "SG-ETA",
+   "section": "13 Time and place of despatch and receipt",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "An electronic communication is deemed to be despatched at the place where the originator has its place of business and is deemed to be received at the place where the addressee has its place of business",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#46",
+   "source": "SG-ETA",
+   "section": "13 Time and place of despatch and receipt",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "an electronic communication is presumed to be capable of being retrieved by the addressee when it reaches the electronic address of the addressee",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#47",
+   "source": "SG-ETA",
+   "section": "12 Effectiveness between parties",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "As between the originator and the addressee of an electronic communication, a declaration of intent or other statement is not to be denied legal effect, validity or enforceability",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#48",
+   "source": "SG-ETA",
+   "section": "11 Formation and validity of contracts",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "in the context of the formation of contracts, an offer and the acceptance of an offer may be expressed by means of electronic communications",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#49",
+   "source": "SG-ETA",
+   "section": "14 Invitation to make offer",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "is to be considered as an invitation to make offers, unless it clearly indicates the intention of the party making the proposal to be bound in case of acceptance",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#50",
+   "source": "SG-ETA",
+   "section": "13 Time and place of despatch and receipt",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "The time of despatch of an electronic communication is",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#51",
+   "source": "SG-ETA",
+   "section": "12 Effectiveness between parties",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "As between the originator and the addressee of an electronic communication, a declaration of intent or other statement is not to be denied legal effect, validity or enforceability solely on the ground that it is in the form of an electronic communication.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#52",
+   "source": "SG-ETA",
+   "section": "11 Formation and validity of contracts",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "in the context of the formation of contracts, an offer and the acceptance of an offer may be expressed by means of electronic communications.",
+   "verb": "may",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna85ca82b92",
+ "localName": "Cna85ca82b92",
+ "label": "Written contract",
+ "definition": "A contract that is the primary contract referenced by a subordinate agreement, such as a collateral agreement",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "ContractSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#57",
+   "source": "FIBO",
+   "section": "term: written contract",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "indicates the primary contract referenced by a subordinate agreement, such as a collateral agreement"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

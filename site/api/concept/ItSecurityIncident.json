@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ItSecurityIncident",
+ "localName": "ItSecurityIncident",
+ "label": "IT security incident",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compromises",
+    "label": "compromises",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "targetLabel": "Customer information",
+    "targetUrl": "CustomerInformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+    "targetLabel": "Critical system",
+    "targetUrl": "CriticalSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#6",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#6",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#6",
+   "source": "MAS-N644",
+   "section": "term: IT security incident",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

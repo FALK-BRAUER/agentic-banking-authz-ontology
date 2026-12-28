@@ -1,0 +1,39 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIntrospectionResponseOpenBankingApac",
+ "localName": "TokenIntrospectionResponseOpenBankingApac",
+ "label": "token introspection response [Open banking APAC]",
+ "definition": "The expiration value is provided in the *exp* field in the response.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exp",
+   "label": "exp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDR#22",
+   "source": "AU-CDR",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/"
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

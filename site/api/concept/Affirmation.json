@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Affirmation",
+ "localName": "Affirmation",
+ "label": "Affirmation",
+ "definition": "A concise statement that an individual affirms regarding all declarations, often used for third-party auditor acceptance or recipient acknowledgment",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Signatory",
+    "targetLabel": "Signatory",
+    "targetUrl": "Signatory.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAffirmation",
+    "label": "hasAffirmation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "fromLabel": "Declaration",
+    "fromUrl": "Declaration.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signatory",
+   "label": "signatory",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statement",
+   "label": "statement",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#1",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#1",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: affirmation",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "A concise statement affirmed by an individual regarding all declarations, often used for third-party auditor acceptance or recipient acknowledgment."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#349",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.14.6 Affirmation",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "It includes a list of authorized signatories who assert the validity of the document on behalf of the organization.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

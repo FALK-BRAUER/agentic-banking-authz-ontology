@@ -1,0 +1,135 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+ "localName": "CustomerAccount",
+ "label": "Customer account",
+ "definition": "A record that is an account representing a named collection of balances and totals summarising customer transaction activity over a period",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "AccountSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPrimaryAccountHolder",
+    "label": "hasPrimaryAccountHolder",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+    "targetLabel": "Customer account holder",
+    "targetUrl": "CustomerAccountHolder.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSecondaryAccountHolder",
+    "label": "hasSecondaryAccountHolder",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+    "targetLabel": "Customer account holder",
+    "targetUrl": "CustomerAccountHolder.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1caa3ab38d",
+    "targetLabel": "Balance",
+    "targetUrl": "Cn1caa3ab38d.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ACCOUNTS#7",
+      "source": "FIBO-ACCOUNTS",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+      "quote": "account that represents an identified, named collection of balances and cumulative totals"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedTo",
+    "label": "linked to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "targetLabel": "Customer account",
+    "targetUrl": "CustomerAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+    "fromLabel": "Customer account holder",
+    "fromUrl": "CustomerAccountHolder.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedTo",
+    "label": "linked to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "fromLabel": "Customer account",
+    "fromUrl": "CustomerAccount.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tax_identifier_of_primary_owner",
+   "label": "tax_identifier_of_primary_owner",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#44",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#7",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: customer account",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "account that represents an identified, named collection of balances and cumulative totals used to summarize customer transaction-related activity over a designated period of time"
+  },
+  {
+   "kind": "obligation",
+   "record": "FIBO-ACCOUNTS#11",
+   "source": "FIBO-ACCOUNTS",
+   "section": "ClientsAndAccounts: hasPrimaryAccountHolder",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "Note that for many financial institutions, there must be a client or customer designated as the primary owner.",
+   "verb": "must",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS"
+ ]
+}

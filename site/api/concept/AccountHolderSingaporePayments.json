@@ -1,0 +1,176 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+ "localName": "AccountHolderSingaporePayments",
+ "label": "Account holder (EUPG)",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnd7e4ee7d3f",
+    "targetLabel": "Notification threshold",
+    "targetUrl": "Cnd7e4ee7d3f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#11",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#3",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08#1154",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedBy",
+    "label": "authorized by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountUser",
+    "fromLabel": "Account user (EUPG)",
+    "fromUrl": "AccountUser.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#2",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn991d4ccf5d",
+    "fromLabel": "Account agreement",
+    "fromUrl": "Cn991d4ccf5d.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-EUPG#3",
+   "source": "MAS-EUPG",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#3",
+   "source": "MAS-EUPG",
+   "section": "term: account holder",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#29",
+   "source": "MAS-EUPG",
+   "section": "3.7",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#30",
+   "source": "MAS-EUPG",
+   "section": "5.2",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#31",
+   "source": "MAS-EUPG",
+   "section": "3.17",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#32",
+   "source": "MAS-EUPG",
+   "section": "5.3",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#33",
+   "source": "MAS-EUPG",
+   "section": "5.3",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#34",
+   "source": "MAS-EUPG",
+   "section": "3.14",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

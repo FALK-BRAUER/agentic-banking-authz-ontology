@@ -1,0 +1,150 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+ "localName": "PersonalData",
+ "label": "Personal data",
+ "definition": "An item of information, whether true or not, that relates to an identified or identifiable natural person",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disclosedTo",
+    "label": "disclosedTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Recipient",
+    "targetLabel": "Recipient",
+    "targetUrl": "Recipient.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isAbout",
+    "label": "is about",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IndividualDataProtection",
+    "targetLabel": "individual [Data protection]",
+    "targetUrl": "IndividualDataProtection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesTo",
+    "label": "relatesTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DataSubject",
+    "targetLabel": "Data subject",
+    "targetUrl": "DataSubject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA#11",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "the personal data provided by P that A may disclose to another organisation"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractDataProtection",
+    "fromLabel": "contract [Data protection]",
+    "fromUrl": "ContractDataProtection.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes_categories_of__personaldata",
+    "label": "describes categories of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RecordOfProcessingActivity",
+    "fromLabel": "Record of processing activities",
+    "fromUrl": "RecordOfProcessingActivity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#5",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "‘processing’ means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Processing",
+    "fromLabel": "Processing",
+    "fromUrl": "Processing.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifiable_from_that_data",
+   "label": "identifiable_from_that_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifiable_from_that_data_and_other_accessible_information",
+   "label": "identifiable_from_that_data_and_other_accessible_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#4",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PDPA#3",
+   "source": "SG-PDPA",
+   "section": "term: personal data",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "“personal data” means data, whether true or not, about an individual who can be identified —"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#4",
+   "source": "EU-GDPR",
+   "section": "term: personal data",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "‘personal data’ means any information relating to an identified or identifiable natural person (‘data subject’)"
+  }
+ ],
+ "sources": [
+  "EU-GDPR",
+  "SG-PDPA"
+ ]
+}

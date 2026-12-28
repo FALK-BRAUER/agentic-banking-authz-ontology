@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerSoftwareBillOfMaterials",
+ "localName": "ConsumerSoftwareBillOfMaterials",
+ "label": "BOM consumer",
+ "definition": "A software implementation that interprets and processes the contents of CycloneDX bills of materials",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#380",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#380",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: consumer",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "It shall interpret and process the contents of CycloneDX BOMs in a manner conforming to this Standard."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#380",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "2 Conformance",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "It shall interpret and process the contents of CycloneDX BOMs in a manner conforming to this Standard.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#381",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "2 Conformance",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "It shall not instantiate an error condition in response to a CycloneDX BOM conforming to this Standard.",
+   "verb": "shall not",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#382",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "2 Conformance",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "It should instantiate a warning or error condition when a CycloneDX BOM is not conforming to this Standard.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#383",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "2 Conformance",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "When optional or recommended features contained within CycloneDX BOMs are accessed by a consumer, the consumer shall interpret and process those features in a manner conforming to this Standard.",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

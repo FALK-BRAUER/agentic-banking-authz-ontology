@@ -1,0 +1,74 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Servicelevel",
+ "localName": "Servicelevel",
+ "label": "Service level",
+ "definition": "A code that specifies a pre-agreed service or level of service between the parties, as published in an external service level code list",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#945",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"PaymentTypeInformation26\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"InstrPrty\" type=\"Priority2Code\"/> <xs:element maxOccurs=\"unbounded\" minOccurs=\"0\" name=\"SvcLvl\" type=\"ServiceLevel8Choice\"/>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+    "fromLabel": "Payment type information",
+    "fromUrl": "Paymenttypeinformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/code",
+   "label": "code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/proprietary",
+   "label": "proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#102",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#102",
+   "source": "ISO20022-PAY",
+   "section": "term: ServiceLevel",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Specifies a pre-agreed service or level of service between the parties, as published in an external service level code list."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

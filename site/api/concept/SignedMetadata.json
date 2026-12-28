@@ -1,0 +1,203 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+ "localName": "SignedMetadata",
+ "label": "Signed metadata",
+ "definition": "A JSON Web Token that asserts metadata values about the protected resource as a bundle of claims",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assertsMetadataAbout",
+    "label": "assertsMetadataAbout",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+    "targetLabel": "Protected resource metadata",
+    "targetUrl": "ProtectedResourceMetadata.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#13",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "metadata values MAY also be provided as a signed_metadata value, which is a JSON Web Token (JWT) [JWT] that asserts metadata values about the protected resource as a bundle."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attestsTo",
+    "label": "attestsTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__signedmetadata",
+    "label": "includes signedmetadata",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPointMetadata",
+    "fromLabel": "PDP metadata",
+    "fromUrl": "PolicyDecisionPointMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__signedmetadata",
+    "label": "includes signedmetadata",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+    "fromLabel": "Protected resource metadata",
+    "fromUrl": "ProtectedResourceMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9728#13",
+   "source": "RFC9728",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#13",
+   "source": "RFC9728",
+   "section": "term: signed metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "metadata values MAY also be provided as a signed_metadata value, which is a JSON Web Token (JWT) [JWT] that asserts metadata values about the protected resource as a bundle."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#16",
+   "source": "AUTHZEN",
+   "section": "term: signed metadata",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#129",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#130",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#131",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#76",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The signed metadata MUST be digitally signed or MACed (protected with a Message Authentication Code) using a JSON Web Signature (JWS) [JWS] and MUST contain an iss (issuer) claim denoting the party attesting to the claims in the signed metadata.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#77",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The signed metadata MUST be digitally signed or MACed (protected with a Message Authentication Code) using a JSON Web Signature (JWS) [JWS]",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#78",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "A signed_metadata parameter SHOULD NOT appear as a claim in the JWT",
+   "verb": "SHOULD NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#79",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "A signed_metadata parameter SHOULD NOT appear as a claim in the JWT; it is RECOMMENDED to reject any metadata in which this occurs.",
+   "verb": "RECOMMENDED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#80",
+   "source": "RFC9728",
+   "section": "3.3 Protected Resource Metadata Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If the signature does not validate or the issuer is not trusted, the recipient SHOULD treat this as an error condition.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "RFC9728"
+ ]
+}

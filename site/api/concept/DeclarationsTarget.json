@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DeclarationsTarget",
+ "localName": "DeclarationsTarget",
+ "label": "Declarations target",
+ "definition": "A target against which conformance claims are made",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/claimsMadeAgainst",
+    "label": "claimsMadeAgainst",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "fromLabel": "Declaration",
+    "fromUrl": "Declaration.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#18",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The list of targets which claims are made against."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClaimSoftwareBillOfMaterials",
+    "fromLabel": "Claim",
+    "fromUrl": "ClaimSoftwareBillOfMaterials.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#18",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#18",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: declarations target",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The list of targets which claims are made against."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

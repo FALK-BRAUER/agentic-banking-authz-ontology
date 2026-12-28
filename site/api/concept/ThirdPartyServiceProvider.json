@@ -1,0 +1,202 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyServiceProvider",
+ "localName": "ThirdPartyServiceProvider",
+ "label": "third-party service provider",
+ "definition": "A third-party service provider to whom reporting obligations have been outsourced",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CoveredEntity",
+    "targetLabel": "Covered entity",
+    "targetUrl": "CoveredEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportsOnBehalfOf",
+    "label": "submits reports on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "targetLabel": "Financial entity",
+    "targetUrl": "FinancialEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI#45",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractOpenBankingApac",
+    "fromLabel": "contract [Open banking APAC]",
+    "fromUrl": "ContractOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_to_nonpublic_information",
+   "label": "access_to_nonpublic_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/not_an_affiliate",
+   "label": "not_an_affiliate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#8",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#135",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7(1)(d)",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the aggregated report relates to financial entities which are supervised by the same competent authority;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#136",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "A third-party service provider to whom reporting obligations have been outsourced […] may use the template set out in Annex I to this Regulation to provide aggregated information about a major ICT-related incident impacting multiple financial entities",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#137",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "provided that all of the following conditions are met: […] (c) the ICT-related incident is classified as major by each financial entity covered in the aggregated notification or report;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#138",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "provided that all of the following conditions are met: […] (e) competent authorities have explicitly permitted this type of financial entities to aggregate their reporting.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#139",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "provided that all of the following conditions are met: […] (a) the major ICT-related incident to be reported originates from or is being caused by a third-party ICT service provider;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#140",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "provided that all of the following conditions are met: […] (b) that third-party service provider provides the relevant ICT service to more than one financial entity, or to a group;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#141",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Article 7 Aggregated reporting",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "provided that all of the following conditions are met: […] (d) the major ICT-related incident affects financial entities within a single Member State",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#193",
+   "source": "NYDFS-500",
+   "section": "500.11 Third-party service provider security policy.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#194",
+   "source": "NYDFS-500",
+   "section": "500.11 Third-party service provider security policy.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#195",
+   "source": "NYDFS-500",
+   "section": "500.11 Third-party service provider security policy.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#196",
+   "source": "NYDFS-500",
+   "section": "500.11 Third-party service provider security policy.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#197",
+   "source": "NYDFS-500",
+   "section": "500.11 Third-party service provider security policy.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS",
+  "NYDFS-500"
+ ]
+}

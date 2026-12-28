@@ -1,0 +1,289 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+ "localName": "SubjectNistPolicyEnginesSemanticWeb",
+ "label": "Subject",
+ "definition": "A system role in which a human user or non-person entity issues an access request whose attributes an authorisation decision evaluates",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb81ff878e",
+   "label": "Human subject",
+   "url": "Cndb81ff878e.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attempts",
+    "label": "attempts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAttribute",
+    "label": "hasAttribute",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+    "targetLabel": "Attribute",
+    "targetUrl": "Attribute.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "fromLabel": "Entitlement",
+    "fromUrl": "Entitlement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClaimSemanticWeb",
+    "fromLabel": "claim [Semantic web]",
+    "fromUrl": "ClaimSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "fromLabel": "Verifiable credential",
+    "fromUrl": "VerifiableCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1315",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn62350f21bb",
+    "fromLabel": "Resource search request",
+    "fromUrl": "Cn62350f21bb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/attributes_to_assume_access_permission",
+   "label": "attributes_to_assume_access_permission",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/behavioral_attribute",
+   "label": "behavioral_attribute",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/id",
+   "label": "id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/property",
+   "label": "property",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security_attribute",
+   "label": "security_attribute",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#31",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-207#20",
+   "source": "NIST-800-207",
+   "section": "term: subject",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Behavioral attributes include, but not limited to, automated subject analytics, device analytics, and measured deviations from observed usage patterns."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#17",
+   "source": "AUTHZEN",
+   "section": "term: subject",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#31",
+   "source": "XACML3",
+   "section": "term: subject",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "An actor whose attributes may be referenced by a predicate"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#16",
+   "source": "NIST-800-162",
+   "section": "term: subject",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "A subject is a human user or NPE, such as a device that issues access requests to perform operations on objects."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#31",
+   "source": "NIST-800-53",
+   "section": "term: subject",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "control access based upon [Assignment: organization-defined attributes to assume access permissions]."
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#132",
+   "source": "AUTHZEN",
+   "section": "5.1.1 Subject Properties",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#133",
+   "source": "AUTHZEN",
+   "section": "5.1 Subject",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#134",
+   "source": "AUTHZEN",
+   "section": "8.4.1 The Subject Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#135",
+   "source": "AUTHZEN",
+   "section": "8.4.1 The Subject Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#58",
+   "source": "NIST-800-162",
+   "section": "2.3 Basic ABAC concepts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Each subject that uses the system must be assigned specific attributes.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#59",
+   "source": "NIST-800-162",
+   "section": "3.1.3.6 Access Control Rules",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "subjects that are denied access should have a method to verify or rectify the circumstances that caused the denial.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#64",
+   "source": "NIST-800-207",
+   "section": "3.3 Trust Algorithm",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "privileges should be assigned to a subject on an individual basis and not simply because they may fit into a particular role in the organization.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#65",
+   "source": "NIST-800-207",
+   "section": "3.1.1 ZTA Using Enhanced Identity Governance",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The primary requirement for resource access is based on the access privileges granted to the given subject.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#63",
+   "source": "W3C-VC2",
+   "section": "4.8 Credential Subject",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Each object *MAY* also contain an `id` [property](#dfn-property) to identify the [subject](#dfn-subjects), as described in Section [4.4 Identifiers](#identifiers).",
+   "verb": "MAY",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "NIST-800-162",
+  "NIST-800-207",
+  "NIST-800-53",
+  "W3C-VC2",
+  "XACML3"
+ ]
+}

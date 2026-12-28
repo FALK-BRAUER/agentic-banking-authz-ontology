@@ -1,0 +1,438 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+ "localName": "AiSystemAiGovernance",
+ "label": "AI system",
+ "definition": "A machine-based system that operates with varying levels of autonomy, may adapt after deployment, and can make or support decisions",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HighRiskAiSystem",
+   "label": "High-risk AI system",
+   "url": "HighRiskAiSystem.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4badf70d7c",
+    "targetLabel": "Customer asset",
+    "targetUrl": "Cn4badf70d7c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#87",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "access to real-world customer assets like bank accounts or financial data"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/interactsWith",
+    "label": "interactsWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonAiGovernance",
+    "targetLabel": "natural person [AI governance]",
+    "targetUrl": "NaturalPersonAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceAccount",
+    "targetLabel": "Service account",
+    "targetUrl": "ServiceAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#1900",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "AI systems run with scoped, non-human identities (service accounts, workload identities, OIDC-issued ephemeral tokens)"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-C08#1282",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChangeControl",
+    "fromLabel": "Change control",
+    "fromUrl": "ChangeControl.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08#1069",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘substantial modification’ means a change to an AI system after its placing on the market or putting into service"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubstantialModification",
+    "fromLabel": "Substantial modification",
+    "fromUrl": "SubstantialModification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#8",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "automatic recording of events (logs) over the lifetime of the system"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Log",
+    "fromLabel": "Log",
+    "fromUrl": "Log.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/informedOf",
+    "label": "informedOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonAiGovernance",
+    "fromLabel": "natural person [AI governance]",
+    "fromUrl": "NaturalPersonAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/modifies",
+    "label": "modifies",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#12",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘substantial modification’ means a change to an AI system after its placing on the market or putting into service which is not foreseen or planned in the initial conformity assessment carried out by t"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubstantialModification",
+    "fromLabel": "Substantial modification",
+    "fromUrl": "SubstantialModification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/placesOnMarket",
+    "label": "placesOnMarket",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+    "fromLabel": "Provider",
+    "fromUrl": "ProviderAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08#1027",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "places on the market an AI system that bears the name or trademark"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn2b4d89d38d",
+    "fromLabel": "Importer",
+    "fromUrl": "Cn2b4d89d38d.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08#1021",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+    "fromLabel": "Provider",
+    "fromUrl": "ProviderAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#46",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Consumers must be explicitly informed whenever they are interacting with AI systems"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsumerAiGovernance",
+    "fromLabel": "Consumer (AI interaction)",
+    "fromUrl": "ConsumerAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#3",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘deployer’ means a natural or legal person, public authority, agency or other body using an AI system under its authority"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+    "fromLabel": "Deployer",
+    "fromUrl": "Deployer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY-C08#282",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EndUserAiGovernance",
+    "fromLabel": "end user [AI governance]",
+    "fromUrl": "EndUserAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-AIRMF#7",
+      "source": "NIST-AIRMF",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "quote": "End users of an AI system"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EndUserNist",
+    "fromLabel": "AI system end user",
+    "fromUrl": "EndUserNist.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/level_of_autonomy",
+   "label": "level_of_autonomy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#1",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#1",
+   "source": "EU-AIA",
+   "section": "term: ai system",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘AI system’ means a machine-based system that is designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#35",
+   "source": "RBI-FREE-AI",
+   "section": "term: ai system",
+   "url": "https://www.rbi.org.in/",
+   "quote": "AI should augment human decision-making but defer to human judgment and citizen interest"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#39",
+   "source": "OWASP-AISVS",
+   "section": "term: ai system",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that a manual kill-switch mechanism exists to immediately halt AI model inference and outputs."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#13",
+   "source": "NIST-AIRMF",
+   "section": "term: ai system",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "AI systems can autonomously make decisions, defer decision making to a human expert, or be used by a human decision maker as an additional opinion."
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#23",
+   "source": "EU-AIA",
+   "section": "Art. 14 Human oversight",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#24",
+   "source": "EU-AIA",
+   "section": "Art. 12 Record-keeping",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#39",
+   "source": "OWASP-AISVS",
+   "section": "C9.6 Shutdown and Graceful Degradation",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that a manual kill-switch mechanism exists to immediately halt AI model inference and outputs.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#40",
+   "source": "OWASP-AISVS",
+   "section": "C12.1 Request & Response Logging",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that safety filtering and policy decisions are logged with sufficient detail to support audit, debugging, and forensic analysis of content moderation systems.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#35",
+   "source": "RBI-FREE-AI",
+   "section": "Sutra 2: People First",
+   "url": "https://www.rbi.org.in/",
+   "quote": "AI should augment human decision-making but defer to human judgment and citizen interest",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#36",
+   "source": "RBI-FREE-AI",
+   "section": "Sutra 7: Safety, Resilience, and Sustainability",
+   "url": "https://www.rbi.org.in/",
+   "quote": "These systems should have capabilities to detect anomalies and provide early warnings to limit harmful outcomes.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#37",
+   "source": "RBI-FREE-AI",
+   "section": "Sutra 1: Trust is the Foundation",
+   "url": "https://www.rbi.org.in/",
+   "quote": "AI systems should enhance and not erode public trust in the financial system.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#38",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.58",
+   "url": "https://www.rbi.org.in/",
+   "quote": "AI systems should be capable of being terminated instantly if there is a risk of significant harm.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#39",
+   "source": "RBI-FREE-AI",
+   "section": "Sutra 6: Understandable by Design",
+   "url": "https://www.rbi.org.in/",
+   "quote": "AI systems must have disclosures, and the outcomes should be understood by the entities deploying them.",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#40",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.57",
+   "url": "https://www.rbi.org.in/",
+   "quote": "identify vulnerabilities, adversarial weaknesses, and potential security risks before deployment",
+   "verb": null,
+   "stage": null
+  }
+ ],
+ "sources": [
+  "EU-AIA",
+  "NIST-AIRMF",
+  "OWASP-AISVS",
+  "RBI-FREE-AI"
+ ]
+}

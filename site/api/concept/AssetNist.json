@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AssetNist",
+ "localName": "AssetNist",
+ "label": "asset [NIST]",
+ "definition": "Assets that are discovered to be subverted, have known vulnerabilities, and/or are not managed by the enterprise may be treated differently (including denial of all connections to enterprise resources",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#3",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Continuous diagnostics and mitigation (CDM) system: This gathers information about the enterprise asset’s current state and applies updates to configuration and software components."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn14e6d45c79",
+    "fromLabel": "CDM system",
+    "fromUrl": "Cn14e6d45c79.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#2",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Asset database (and observable status): This is the database that contains the known status of each enterprise-owned"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd9badca455",
+    "fromLabel": "Asset database",
+    "fromUrl": "Cnd9badca455.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-207#27",
+   "source": "NIST-800-207",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#27",
+   "source": "NIST-800-207",
+   "section": "2.1 Tenets of Zero Trust",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Assets that are discovered to be subverted, have known vulnerabilities, and/or are not managed by the enterprise may be treated differently (including denial of all connections to enterprise resources)",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

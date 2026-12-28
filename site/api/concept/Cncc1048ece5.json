@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc1048ece5",
+ "localName": "Cncc1048ece5",
+ "label": "Result",
+ "definition": "A record that represents an authorization decision result in a response message",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#26",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The \\<Result\\> element represents an authorization decision result."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#29",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The \\<Status\\> element represents the status of the authorization decision result."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StatusPolicyEngines",
+    "fromLabel": "Status",
+    "fromUrl": "StatusPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#26",
+   "source": "XACML3",
+   "section": "term: Result",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<Result\\> element represents an authorization decision result."
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

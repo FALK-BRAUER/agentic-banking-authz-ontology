@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SignificantCyberThreat",
+ "localName": "SignificantCyberThreat",
+ "label": "Significant cyber threat",
+ "definition": "An event that is a cyber threat which a financial entity may describe in a voluntary notification under DORA (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-RTS#9",
+      "source": "EU-DORA-INC-RTS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "a description of the significant cyber threat;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VoluntaryNotification",
+    "fromLabel": "Voluntary notification",
+    "fromUrl": "VoluntaryNotification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isAbout",
+    "label": "is about",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VoluntaryNotification",
+    "fromLabel": "Voluntary notification",
+    "fromUrl": "VoluntaryNotification.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-RTS#9",
+   "source": "EU-DORA-INC-RTS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#9",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: significant cyber threat",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "a description of the significant cyber threat;"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-RTS"
+ ]
+}

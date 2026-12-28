@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InheritablePermission",
+ "localName": "InheritablePermission",
+ "label": "inheritable permission",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-INHERITABLE-C08R#69",
+      "source": "MS-AID-INHERITABLE",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/concept-inheritable-permissions"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityTemplate",
+    "fromLabel": "agent identity template",
+    "fromUrl": "AgentIdentityTemplate.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Inheritable permissions and required resource access",
+   "source": "MS-AID-BLUEPRINT",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint"
+  }
+ ],
+ "sources": [
+  "MS-AID-BLUEPRINT"
+ ]
+}

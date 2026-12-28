@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInvestigationCase",
+ "localName": "PaymentInvestigationCase",
+ "label": "payment investigation case",
+ "definition": "Set of activities performed to handle an exception to a normal payment transaction flow",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM:486",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

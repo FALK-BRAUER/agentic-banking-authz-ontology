@@ -1,0 +1,184 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+ "localName": "SubjectAttribute",
+ "label": "Subject attribute",
+ "definition": "A record that is an attribute of the subject, such as name, role or organisation affiliation",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+   "label": "Attribute",
+   "url": "Attribute.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+    "targetLabel": "Attribute authority",
+    "targetUrl": "AttributeAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provisionedBy",
+    "label": "provisionedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+    "targetLabel": "Attribute authority",
+    "targetUrl": "AttributeAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bindsAttribute",
+    "label": "bindsAttribute",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+    "fromLabel": "Access control rule",
+    "fromUrl": "AccessControlRule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#5",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "Subject attributes are provisioned by attribute authorities"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+    "fromLabel": "Attribute authority",
+    "fromUrl": "AttributeAuthority.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name_role_organization_affiliation",
+   "label": "name_role_organization_affiliation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-162#20",
+   "source": "NIST-800-162",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#20",
+   "source": "NIST-800-162",
+   "section": "term: Subject attribute",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "This subject may have a name, a role, and an organization affiliation."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#60",
+   "source": "NIST-800-162",
+   "section": "2.4.2 Attribute Management in Enterprise ABAC",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "This should be managed by a central authority.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#61",
+   "source": "NIST-800-162",
+   "section": "2.4.2 Attribute Management in Enterprise ABAC",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Subject attributes that need to be shared to allow subjects from one organization to access objects in another organization must be consistent, comparable, or mapped",
+   "verb": "must",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#62",
+   "source": "NIST-800-162",
+   "section": "2.4.2 Attribute Management in Enterprise ABAC",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Subject attributes need to be established, issued, stored, and managed under an authority.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#63",
+   "source": "NIST-800-162",
+   "section": "3.2.2.8 Minimum Attribute Assignments",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "In some enterprises, a minimum set of attributes may be defined.",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#64",
+   "source": "NIST-800-162",
+   "section": "3.1.3.3 Subject Attributes",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "an individual should not be able to alter his or her own clearance attribute value.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#65",
+   "source": "NIST-800-162",
+   "section": "2.4.2 Attribute Management in Enterprise ABAC",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Organizations must normalize subject attribute names and values, or maintain a mapping of equivalent terms for all organizations.",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#66",
+   "source": "NIST-800-162",
+   "section": "3.1.3.3 Subject Attributes",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "processes need to be developed to assess and assure the quality of such subject attribute data.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#67",
+   "source": "NIST-800-162",
+   "section": "2.3 Basic ABAC Concepts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "As new users arrive, old users leave, and characteristics of subjects change, these subject attributes may need to be updated.",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

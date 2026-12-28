@@ -1,0 +1,188 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ManagementBody",
+ "localName": "ManagementBody",
+ "label": "Management body",
+ "definition": "A governing body role of a financial entity whose holder has overall accountability for setting, approving and overseeing its arrangements (our wording from usage; DORA refers to Directive 2014/65/EU for the definition)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#1899",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "The management body of the financial entity shall define, approve, oversee and be responsible for the"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "fromLabel": "Financial entity",
+    "fromUrl": "FinancialEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "DORA#15",
+   "source": "DORA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  },
+  {
+   "kind": "term",
+   "record": "DORA#15",
+   "source": "DORA",
+   "section": "term: management body",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "a management body as defined in Article 4(1), point (36), of Directive 2014/65/EU"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#1",
+   "source": "EBA-ICT-GL",
+   "section": "term: management body",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "The management body has overall accountability for setting, approving and overseeing"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#86",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "The management body of the financial entity shall define, approve, oversee and be responsible for the implementation of all arrangements related to the ICT risk management framework referred to in Article 6(1).",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#87",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "approve and periodically review the financial entity’s ICT internal audit plans, ICT audits and material modifications to them",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#88",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "approve and periodically review the financial entity’s policy on arrangements regarding the use of ICT services provided by ICT third-party service providers",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#89",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "arrangements concluded with ICT third-party service providers on the use of ICT services",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#90",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "bear the ultimate responsibility for managing the financial entity’s ICT risk",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#91",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "put in place policies that aim to ensure the maintenance of high standards of availability, authenticity, integrity and confidentiality, of data",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#92",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "put in place, at corporate level, reporting channels enabling it to be duly informed of the following",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#93",
+   "source": "DORA",
+   "section": "Article 28 General principles",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "The management body shall, on the basis of an assessment of the overall risk profile of the financial entity and the scale",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "DORA#94",
+   "source": "DORA",
+   "section": "Article 5 Governance and organisation",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "set clear roles and responsibilities for all ICT-related functions",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#38",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.1 Governance",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "The management body has overall accountability for setting, approving and overseeing the implementation of financial institutions’ ICT strategy",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#39",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.1 Governance",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "The management body should ensure that financial institutions have adequate internal governance and internal control framework in place for their ICT and security risks.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#40",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.1 Governance",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "The management body should set clear roles and responsibilities for ICT functions, information security risk management, and business continuity",
+   "verb": "should",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "DORA",
+  "EBA-ICT-GL"
+ ]
+}

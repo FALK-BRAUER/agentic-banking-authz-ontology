@@ -1,0 +1,280 @@
+{
+ "id": "NYDFS-500",
+ "title": "23 NYCRR 500",
+ "issuer": "NYDFS",
+ "version": "Second Amendment to 23 NYCRR 500 (DFS PDF, file dated Oct 2026)",
+ "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+   "label": "Audit trail",
+   "url": "../concept/AuditTrail.json",
+   "records": [
+    "NYDFS-500#16",
+    "NYDFS-500#27",
+    "NYDFS-500#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizedUser",
+   "label": "Authorised user",
+   "url": "../concept/AuthorizedUser.json",
+   "records": [
+    "NYDFS-500#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Certification",
+   "label": "certification",
+   "url": "../concept/Certification.json",
+   "records": [
+    "NYDFS-500#18",
+    "NYDFS-500-C08#744"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+   "label": "CISO",
+   "url": "../concept/ChiefInformationSecurityOfficer.json",
+   "records": [
+    "NYDFS-500#3",
+    "NYDFS-500-C08#331",
+    "NYDFS-500-C08R#301"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14ba670ee0",
+   "label": "Nonpublic information",
+   "url": "../concept/Cn14ba670ee0.json",
+   "records": [
+    "NYDFS-500#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1d73fed865",
+   "label": "Senior officer",
+   "url": "../concept/Cn1d73fed865.json",
+   "records": [
+    "NYDFS-500#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4a48a7115c",
+   "label": "Independent audit",
+   "url": "../concept/Cn4a48a7115c.json",
+   "records": [
+    "NYDFS-500#5",
+    "NYDFS-500-C08#104"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn640c4bfff8",
+   "label": "Affiliate",
+   "url": "../concept/Cn640c4bfff8.json",
+   "records": [
+    "NYDFS-500#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CoveredEntity",
+   "label": "Covered entity",
+   "url": "../concept/CoveredEntity.json",
+   "records": [
+    "NYDFS-500#100",
+    "NYDFS-500#101",
+    "NYDFS-500#102",
+    "NYDFS-500#103",
+    "NYDFS-500#104",
+    "NYDFS-500#105",
+    "NYDFS-500#106",
+    "NYDFS-500#107",
+    "NYDFS-500#108",
+    "NYDFS-500#109",
+    "NYDFS-500#110",
+    "NYDFS-500#111",
+    "NYDFS-500#112",
+    "NYDFS-500#113",
+    "NYDFS-500#114",
+    "NYDFS-500#115",
+    "NYDFS-500#116",
+    "NYDFS-500#117",
+    "NYDFS-500#118",
+    "NYDFS-500#119",
+    "NYDFS-500#120",
+    "NYDFS-500#121",
+    "NYDFS-500#122",
+    "NYDFS-500#123",
+    "NYDFS-500#124",
+    "NYDFS-500#125",
+    "NYDFS-500#126",
+    "NYDFS-500#127",
+    "NYDFS-500#128",
+    "NYDFS-500#129",
+    "NYDFS-500#130",
+    "NYDFS-500#131",
+    "NYDFS-500#132",
+    "NYDFS-500#133",
+    "NYDFS-500#134",
+    "NYDFS-500#135",
+    "NYDFS-500#136",
+    "NYDFS-500#137",
+    "NYDFS-500#138",
+    "NYDFS-500#139",
+    "NYDFS-500#140",
+    "NYDFS-500#141",
+    "NYDFS-500#142",
+    "NYDFS-500#143",
+    "NYDFS-500#144",
+    "NYDFS-500#145",
+    "NYDFS-500#146",
+    "NYDFS-500#147",
+    "NYDFS-500#148",
+    "NYDFS-500#149",
+    "NYDFS-500#150",
+    "NYDFS-500#151",
+    "NYDFS-500#152",
+    "NYDFS-500#153",
+    "NYDFS-500#154",
+    "NYDFS-500#155",
+    "NYDFS-500#156",
+    "NYDFS-500#157",
+    "NYDFS-500#158",
+    "NYDFS-500#159",
+    "NYDFS-500#160",
+    "NYDFS-500#161",
+    "NYDFS-500#162",
+    "NYDFS-500#163",
+    "NYDFS-500#164",
+    "NYDFS-500#165",
+    "NYDFS-500#166",
+    "NYDFS-500#167",
+    "NYDFS-500#4",
+    "NYDFS-500#50",
+    "NYDFS-500#51",
+    "NYDFS-500#52",
+    "NYDFS-500#53",
+    "NYDFS-500#54",
+    "NYDFS-500#55",
+    "NYDFS-500#56",
+    "NYDFS-500#57",
+    "NYDFS-500#58",
+    "NYDFS-500#59",
+    "NYDFS-500#60",
+    "NYDFS-500#61",
+    "NYDFS-500#62",
+    "NYDFS-500#63",
+    "NYDFS-500#64",
+    "NYDFS-500#65",
+    "NYDFS-500#66",
+    "NYDFS-500#67",
+    "NYDFS-500#68",
+    "NYDFS-500#69",
+    "NYDFS-500#70",
+    "NYDFS-500#71",
+    "NYDFS-500#72",
+    "NYDFS-500#73",
+    "NYDFS-500#74",
+    "NYDFS-500#75",
+    "NYDFS-500#76",
+    "NYDFS-500#77",
+    "NYDFS-500#78",
+    "NYDFS-500#79",
+    "NYDFS-500#80",
+    "NYDFS-500#81",
+    "NYDFS-500#82",
+    "NYDFS-500#83",
+    "NYDFS-500#84",
+    "NYDFS-500#85",
+    "NYDFS-500#86",
+    "NYDFS-500#87",
+    "NYDFS-500#88",
+    "NYDFS-500#89",
+    "NYDFS-500#90",
+    "NYDFS-500#91",
+    "NYDFS-500#92",
+    "NYDFS-500#93",
+    "NYDFS-500#94",
+    "NYDFS-500#95",
+    "NYDFS-500#96",
+    "NYDFS-500#97",
+    "NYDFS-500#98",
+    "NYDFS-500#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+   "label": "Information system",
+   "url": "../concept/InformationSystem.json",
+   "records": [
+    "NYDFS-500#6",
+    "NYDFS-500-C08#218"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MultiFactorAuthentication",
+   "label": "MFA",
+   "url": "../concept/MultiFactorAuthentication.json",
+   "records": [
+    "NYDFS-500#181",
+    "NYDFS-500#182",
+    "NYDFS-500#183",
+    "NYDFS-500#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+   "label": "Privileged account",
+   "url": "../concept/PrivilegedAccount.json",
+   "records": [
+    "NYDFS-500#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentOperationalResilience",
+   "label": "Risk assessment",
+   "url": "../concept/RiskAssessmentOperationalResilience.json",
+   "records": [
+    "NYDFS-500#10",
+    "NYDFS-500#184",
+    "NYDFS-500#185"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorGoverningBody",
+   "label": "Senior governing body",
+   "url": "../concept/SeniorGoverningBody.json",
+   "records": [
+    "NYDFS-500#11",
+    "NYDFS-500#186",
+    "NYDFS-500#187",
+    "NYDFS-500#188",
+    "NYDFS-500#189",
+    "NYDFS-500#190",
+    "NYDFS-500#191"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+   "label": "Third party",
+   "url": "../concept/ThirdParty.json",
+   "records": [
+    "NYDFS-500#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyServiceProvider",
+   "label": "third-party service provider",
+   "url": "../concept/ThirdPartyServiceProvider.json",
+   "records": [
+    "NYDFS-500#193",
+    "NYDFS-500#194",
+    "NYDFS-500#195",
+    "NYDFS-500#196",
+    "NYDFS-500#197"
+   ]
+  }
+ ]
+}

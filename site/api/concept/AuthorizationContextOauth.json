@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationContextOauth",
+ "localName": "AuthorizationContextOauth",
+ "label": "Authorization context",
+ "definition": "A record that carries information about the caller and the request used for authorization, accounting and auditing downstream",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS-C08#1204",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "A Txn-Token conveys user identity and authorization context across workloads in a Call Chain."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn1b1d98f063",
+    "fromLabel": "Txn-Token",
+    "fromUrl": "Cn1b1d98f063.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "TXN-TOKENS#3",
+   "source": "TXN-TOKENS",
+   "section": null,
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#48",
+   "source": "OWASP-AISVS",
+   "section": "term: Authorization context",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "The caller's authorization context must be enforced through AI-specific query pipelines (RAG retrieval, embedding lookups, inference chains) so the system does not return data the caller is not entitl"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#3",
+   "source": "TXN-TOKENS",
+   "section": "term: Authorization context",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Authorization context includes information used for authorization, accounting and auditing purposes and often contains information about the request being made."
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#44",
+   "source": "TXN-TOKENS",
+   "section": "4.1 Authorization Context",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A key aspect of the authorization context is the intent or purpose of the transaction, which should be as narrowly defined as possible for the given deployment.",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS",
+  "TXN-TOKENS"
+ ]
+}

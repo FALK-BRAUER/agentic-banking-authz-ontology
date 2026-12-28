@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn063653b7ac",
+ "localName": "Cn063653b7ac",
+ "label": "Instructing agent",
+ "definition": "A party role that is held by the agent that instructs the next party in the chain to carry out an instruction",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIso20022",
+   "label": "Agent (ISO 20022)",
+   "url": "AgentIso20022.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnaa76c1e204",
+    "targetLabel": "Instructed agent",
+    "targetUrl": "Cnaa76c1e204.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#7",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Agent that instructs the next party in the chain to carry out an instruction."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#7",
+   "source": "ISO20022-MANDATE",
+   "section": "term: InstructingAgent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Agent that instructs the next party in the chain to carry out an instruction."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

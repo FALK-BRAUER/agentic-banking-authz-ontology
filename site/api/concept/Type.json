@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Type",
+ "localName": "Type",
+ "label": "Type",
+ "definition": "A string that defines a class of objects with similar characteristics in an OpenFGA authorization model",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#10",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all users of a given type that have a specified relationship with an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf3eaa6a339",
+    "fromLabel": "List users request",
+    "fromUrl": "Cnf3eaa6a339.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "fromLabel": "object",
+    "fromUrl": "Object.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "fromLabel": "Relationship user",
+    "fromUrl": "UserPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPENFGA#17",
+   "source": "OPENFGA",
+   "section": null,
+   "url": "https://openfga.dev/docs/concepts"
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#17",
+   "source": "OPENFGA",
+   "section": "term: type",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **type** is a string. It defines a class of objects with similar characteristics."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

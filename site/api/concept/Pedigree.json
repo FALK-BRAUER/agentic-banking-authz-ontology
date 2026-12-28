@@ -1,0 +1,163 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+ "localName": "Pedigree",
+ "label": "Pedigree",
+ "definition": "A record that documents supply chain scenarios in which components are created, distributed, modified, redistributed or combined with other components",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "targetLabel": "Component",
+    "targetUrl": "Component.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#30",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "Component pedigree is a way to document complex supply chain scenarios where components are created, distributed, modified, redistributed, combined with other components, etc."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAncestor",
+    "label": "hasAncestor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "targetLabel": "Component",
+    "targetUrl": "Component.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCommit",
+    "label": "hasCommit",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Commit",
+    "targetLabel": "Commit",
+    "targetUrl": "Commit.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasDescendant",
+    "label": "hasDescendant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "targetLabel": "Component",
+    "targetUrl": "Component.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPatch",
+    "label": "hasPatch",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Patch",
+    "targetLabel": "Patch",
+    "targetUrl": "Patch.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasVariant",
+    "label": "hasVariant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "targetLabel": "Component",
+    "targetUrl": "Component.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPedigree",
+    "label": "hasPedigree",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "fromLabel": "Component",
+    "fromUrl": "Component.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ancestor",
+   "label": "ancestor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/commit",
+   "label": "commit",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/descendant",
+   "label": "descendant",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/note",
+   "label": "note",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/patche",
+   "label": "patche",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/variant",
+   "label": "variant",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#30",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#30",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: pedigree",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Component pedigree is a way to document complex supply chain scenarios where components are created, distributed, modified, redistributed, combined with other components, etc."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

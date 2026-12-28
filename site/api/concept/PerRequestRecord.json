@@ -1,0 +1,74 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PerRequestRecord",
+ "localName": "PerRequestRecord",
+ "label": "Per-request record",
+ "definition": "A record that a client keeps for one authorization request to hold the PKCE code verifier and state value",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08R#196",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "associate it with the same per-request record used to store the PKCE code verifier"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/pkce_code_verifier",
+   "label": "pkce_code_verifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/state",
+   "label": "state",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#13",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#13",
+   "source": "MCP-AUTHZ",
+   "section": "term: per-request record",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "associate it with the same per-request record used to store the PKCE code verifier (and the `state` value, if used)."
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

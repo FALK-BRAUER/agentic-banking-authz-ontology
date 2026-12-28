@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPARQL · Agentic banking authorisation ontology</title>
+<style>
+body{font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1B2A47}
+header{padding:10px 16px;border-bottom:1px solid #dde2ea;display:flex;gap:16px;align-items:center}
+header a{color:#1B2A47;text-decoration:none;font-weight:600}
+main{max-width:1200px;margin:0 auto;padding:16px}
+textarea{width:100%;height:190px;font:13px/1.4 ui-monospace,Menlo,monospace;box-sizing:border-box;padding:8px}
+button{font:inherit;padding:4px 10px;margin:6px 6px 6px 0;cursor:pointer}
+#status{color:#5b6475;margin:6px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border-bottom:1px solid #e6e9ef;padding:4px 6px;text-align:left;vertical-align:top}
+th{background:#f4f6f9}
+footer{max-width:1200px;margin:24px auto;padding:0 16px;font-size:12px;color:#5b6475}
+</style>
+</head>
+<body>
+<header><a href="ref/index.html">Explorer</a><a href="sparql.html">SPARQL</a><a href="api/index.json">API</a><a href="about.html">About</a></header>
+<main>
+<h1>SPARQL over the ontology</h1>
+<p>Runs in your browser: the Turtle files of <a href="download/">download/</a> are loaded into an in-memory
+<a href="https://github.com/oxigraph/oxigraph">Oxigraph</a> store (WebAssembly, vendored, no server).</p>
+<div id="examples"></div>
+<textarea id="q" spellcheck="false" aria-label="SPARQL query"></textarea>
+<div><button id="run" disabled>Run</button><span id="status">Loading the store…</span></div>
+<div id="out"></div>
+</main>
+<footer>Generated from public standards and regulations. Quoted excerpts remain © their owners; see <a href="about.html#notices">THIRD-PARTY-NOTICES</a>. Not affiliated with or endorsed by any issuer.</footer>
+<script type="module">
+import init, * as oxigraph from "./vendor/oxigraph/web.js";
+
+const PREFIXES = `PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX ref: <https://w3id.org/agentic-banking-authz/ref/>
+PREFIX rv: <https://w3id.org/agentic-banking-authz/vocab/>
+PREFIX ps: <https://w3id.org/agentic-banking-authz/process/>
+`;
+const EXAMPLES = {
+  "Classes in area A4 (delegation & mandate)": `SELECT ?class ?label WHERE {
+  ?class a owl:Class ; rdfs:label ?label ; ref:area ?area .
+  ?area skos:notation "A4" .
+} ORDER BY ?label LIMIT 100`,
+  "MUST obligations per concept, with source and section": `SELECT ?concept ?source ?section ?quote WHERE {
+  ?o a rv:Obligation ; rv:boundConcept ?concept ; rv:verb "MUST" ; dct:source ?source .
+  OPTIONAL { ?o rv:sectionKey ?section }
+  OPTIONAL { ?o rv:quote ?quote }
+} ORDER BY ?concept LIMIT 100`,
+  "Lifecycle transitions (owner, from, to, trigger)": `SELECT ?owner ?from ?to ?trigger WHERE {
+  ?owner ref:hasTransition ?t . ?t ref:toState ?to .
+  OPTIONAL { ?t ref:fromState ?from }
+  OPTIONAL { ?t ref:transitionTrigger ?trigger }
+} ORDER BY ?owner ?from LIMIT 200`,
+};
+const FILES = ["reference.owl.ttl", "reference.shacl.ttl", "obligations.ttl", "process.ttl"];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let store;
+
+const ex = $("examples");
+Object.entries(EXAMPLES).forEach(([name, q], i) => {
+  const b = document.createElement("button");
+  b.textContent = name; b.dataset.ex = String(i);
+  b.onclick = () => { $("q").value = PREFIXES + q; };
+  ex.appendChild(b);
+});
+$("q").value = PREFIXES + Object.values(EXAMPLES)[0];
+
+function term(t) {
+  if (!t) return "";
+  if (t.termType === "NamedNode") {
+    const v = t.value, local = v.startsWith("https://w3id.org/agentic-banking-authz/ref/") ? v.slice(43) : null;
+    return local ? '<a href="api/concept/' + esc(local.replace("#", ".")) + '.json" title="' + esc(v) + '">ref:' + esc(local) + "</a>" : esc(v);
+  }
+  return esc(t.value);
+}
+
+function run() {
+  const t0 = performance.now();
+  try {
+    const res = store.query($("q").value);
+    if (typeof res === "boolean") { $("out").textContent = String(res); return; }
+    if (!Array.isArray(res) || !res.length) { $("out").innerHTML = "<p>No rows.</p>"; $("status").textContent = "0 rows"; return; }
+    if (!(res[0] instanceof Map)) { $("out").innerHTML = "<pre>" + esc(res.map(String).join("\n")) + "</pre>"; return; }
+    const vars = [...new Set(res.flatMap((r) => [...r.keys()]))];
+    $("out").innerHTML = '<table id="rows"><tr>' + vars.map((v) => "<th>" + esc(v) + "</th>").join("") + "</tr>" +
+      res.map((r) => "<tr>" + vars.map((v) => "<td>" + term(r.get(v)) + "</td>").join("") + "</tr>").join("") + "</table>";
+    $("status").textContent = res.length + " rows · " + Math.round(performance.now() - t0) + " ms";
+    document.body.dataset.rows = String(res.length);
+  } catch (e) {
+    $("out").innerHTML = '<pre class="err">' + esc(e.message || e) + "</pre>";
+    $("status").textContent = "Query error";
+  }
+}
+
+(async () => {
+  await init();
+  store = new oxigraph.Store();
+  for (const f of FILES) {
+    const text = await (await fetch("download/" + f)).text();
+    store.load(text, { format: "text/turtle", base_iri: "https://w3id.org/agentic-banking-authz/ref/" });
+  }
+  $("status").textContent = store.size.toLocaleString("en") + " triples loaded";
+  $("run").disabled = false;
+  $("run").onclick = run;
+  document.body.dataset.ready = "1";
+  const m = /^#(?:run|ex=(\d+))$/.exec(location.hash);   // #run: the first example; #ex=N: example N (0-based)
+  if (m) { if (m[1]) $("q").value = PREFIXES + Object.values(EXAMPLES)[+m[1]]; run(); }
+})().catch((e) => { $("status").textContent = "Could not load the store: " + (e.message || e); });
+</script>
+</body>
+</html>

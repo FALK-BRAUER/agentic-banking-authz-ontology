@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc448b716ab",
+ "localName": "Cnc448b716ab",
+ "label": "Ultimate debtor",
+ "definition": "A party role that is the ultimate party owing an amount of money to the (ultimate) creditor",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/owesMoneyTo",
+    "label": "owes money to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7702554e37",
+    "targetLabel": "Ultimate creditor",
+    "targetUrl": "Cn7702554e37.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#31",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BIAN-SL#31",
+   "source": "BIAN-SL",
+   "section": "term: ultimatedebtor",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

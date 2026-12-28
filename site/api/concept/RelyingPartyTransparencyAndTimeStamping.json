@@ -1,0 +1,170 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyTransparencyAndTimeStamping",
+ "localName": "RelyingPartyTransparencyAndTimeStamping",
+ "label": "Relying party",
+ "definition": "A system role that consumes transparent statements, verifying their proofs and inspecting their payload before using or later auditing an artifact",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/consumes",
+    "label": "consumes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "targetLabel": "Transparent statement",
+    "targetUrl": "TransparentStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#10",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#10",
+   "source": "IETF-SCITT",
+   "section": "term: relying party",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Relying Party: Relying Parties consume Transparent Statements, verifying their proofs and inspecting the Statement payload, either before using corresponding Artifacts or later to audit an Artifact's"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#67",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Multiple Issuers can make different, even conflicting, Statements about the same Artifact. Relying Parties can choose which Issuers they trust.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#68",
+   "source": "IETF-SCITT",
+   "section": "9.7 Threat Model",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "It is the role of the relying party to decide which TSs and Issuers they choose to trust for their scenario.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#69",
+   "source": "IETF-SCITT",
+   "section": "5 Architecture Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "collect Receipts of Signed Statements for subsequent registration of Transparent Statements;",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#70",
+   "source": "IETF-SCITT",
+   "section": "9.1 Ordering of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Unless advertised in the TS Registration Policy, the Relying Party cannot assume that the ordering of Signed Statements in the VDS matches the ordering of their issuance.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#71",
+   "source": "IETF-SCITT",
+   "section": "7.1 Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Relying Parties MAY be configured to re-verify the Issuer's Signed Statement locally.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#72",
+   "source": "IETF-SCITT",
+   "section": "5 Architecture Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "or replay all the Transparent Statements to check for the consistency and correctness of the TS's VDS (e.g., auditing).",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#73",
+   "source": "IETF-SCITT",
+   "section": "9.3 Issuer Participation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "It is important for Relying Parties not to accept Signed Statements for which they cannot discover Receipts issued by a TS they trust.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#74",
+   "source": "IETF-SCITT",
+   "section": "5 Architecture Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "retrieve Transparent Statements for analysis of Statements about Artifacts themselves (e.g., verification);",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#75",
+   "source": "IETF-SCITT",
+   "section": "7.1 Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A Relying Party MAY decide to verify only a single Receipt that is acceptable to them and not check the signature on the Signed Statement or Receipts that rely on VDSs they do not understand.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#76",
+   "source": "IETF-SCITT",
+   "section": "7.1 Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A Relying Party MUST trust the verification key or certificate and the associated identity of at least one Issuer of a Receipt.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#77",
+   "source": "IETF-SCITT",
+   "section": "7.1 Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "In addition, Relying Parties MAY apply arbitrary validation policies after the Transparent Statement has been verified and validated.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#78",
+   "source": "IETF-SCITT",
+   "section": "7.1 Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Relying Parties MUST apply the verification process as described in Section 4.4 of RFC 9052 [STD96] when checking the signature of Signed Statements and Receipts.",
+   "verb": "MUST",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

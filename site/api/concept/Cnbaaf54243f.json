@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbaaf54243f",
+ "localName": "Cnbaaf54243f",
+ "label": "Data access policy",
+ "definition": "A constraint that combines the attributes, rules and policies about access to enterprise resources",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#4",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Data access policies: These are the attributes, rules, and policies about access to enterprise resources."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#4",
+   "source": "NIST-800-207",
+   "section": "term: Data access policy",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Data access policies: These are the attributes, rules, and policies about access to enterprise resources."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

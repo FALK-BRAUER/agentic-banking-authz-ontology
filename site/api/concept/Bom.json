@@ -1,0 +1,242 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Bom",
+ "localName": "Bom",
+ "label": "BOM",
+ "definition": "A record in a specified format that describes components (our wording; the quote says only that the format of the BOM is specified)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasDeclaration",
+    "label": "hasDeclaration",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "targetLabel": "Declaration",
+    "targetUrl": "Declaration.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormulation",
+    "label": "hasFormulation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Formula",
+    "targetLabel": "Formula",
+    "targetUrl": "Formula.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Manufacturer",
+    "targetLabel": "manufacturer",
+    "targetUrl": "Manufacturer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM-C08#658",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "BOM metadata includes the supplier, manufacturer, and target component"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Supplier",
+    "targetLabel": "supplier",
+    "targetUrl": "Supplier.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM-C08#658",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "BOM metadata includes the supplier, manufacturer, and target component"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#19",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "Conditions and constraints governing the sharing and distribution of the data or components described by this BOM."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DistributionConstraint",
+    "fromLabel": "Distribution constraint",
+    "fromUrl": "DistributionConstraint.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bomformat",
+   "label": "bomformat",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/declaration",
+   "label": "declaration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/externalreference",
+   "label": "externalreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/formulation",
+   "label": "formulation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/serialnumber",
+   "label": "serialnumber",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/service",
+   "label": "service",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/specversion",
+   "label": "specversion",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#59",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#59",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: BOM",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Specifies the format of the BOM."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#352",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.1 BOM Format",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "This value shall be \"CycloneDX\".",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#353",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.8 External References",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be an External Reference object.",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#354",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.3 BOM Serial Number",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Every BOM generated should have a unique serial number, even if the contents of the BOM have not changed over time.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#355",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.3 BOM Serial Number",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "If specified, the serial number shall conform to RFC 4122.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#356",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.4 BOM Version",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "When a system is presented with multiple BOMs with identical serial numbers, the system should use the most recent version of the BOM.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#357",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.4 BOM Version",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Whenever an existing BOM is modified, either manually or through automated processes, the version of the BOM should be incremented by 1.",
+   "verb": "should",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

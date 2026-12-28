@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeMcp",
+ "localName": "AuthorizationCodeMcp",
+ "label": "authorization code [MCP]",
+ "definition": "before transmitting the authorization code to any token endpoint:",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#2",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

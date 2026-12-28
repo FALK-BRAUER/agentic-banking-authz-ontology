@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cneed0bbdb4e",
+ "localName": "Cneed0bbdb4e",
+ "label": "Implicit grant",
+ "definition": "An authorization flow that is a simplified authorization code flow optimised for clients implemented in a browser using a scripting language",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC6749#13",
+   "source": "RFC6749",
+   "section": "term: implicit grant",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The implicit grant is a simplified authorization code flow optimized for clients implemented in a browser using a scripting language such as JavaScript."
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

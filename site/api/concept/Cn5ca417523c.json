@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5ca417523c",
+ "localName": "Cn5ca417523c",
+ "label": "Authenticator binding",
+ "definition": "An event that establishes an association between a specific authenticator and a subscriber account",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/binds",
+    "label": "binds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+    "targetLabel": "Authenticator",
+    "targetUrl": "Authenticator.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#2",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Authenticator binding refers to establishing an association between a specific authenticator and a subscriber account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/binds",
+    "label": "binds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberAccount",
+    "targetLabel": "Subscriber account",
+    "targetUrl": "SubscriberAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#2",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Authenticator binding refers to establishing an association between a specific authenticator and a subscriber account"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#2",
+   "source": "NIST-800-63B",
+   "section": "term: authenticator binding",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Authenticator binding refers to establishing an association between a specific authenticator and a subscriber account to enable the authenticator to authenticate for that subscriber account, possibly"
+  }
+ ],
+ "sources": [
+  "NIST-800-63B"
+ ]
+}

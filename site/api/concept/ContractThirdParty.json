@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractThirdParty",
+ "localName": "ContractThirdParty",
+ "label": "Contract third party",
+ "definition": "A party role that is indirectly involved in, but not a counterparty to, an agreement",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+   "label": "Party role",
+   "url": "Partyrole.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasThirdParty",
+    "label": "hasThirdParty",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#12",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#12",
+   "source": "FIBO",
+   "section": "term: contract third party",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "party that is indirectly involved in, but not a counterparty to, an agreement"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

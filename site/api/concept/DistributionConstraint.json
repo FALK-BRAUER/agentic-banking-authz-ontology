@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DistributionConstraint",
+ "localName": "DistributionConstraint",
+ "label": "Distribution constraint",
+ "definition": "A condition that governs the sharing and distribution of the data or components a BOM describes",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Bom",
+    "targetLabel": "BOM",
+    "targetUrl": "Bom.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#19",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "Conditions and constraints governing the sharing and distribution of the data or components described by this BOM."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/distributionConstrainedBy",
+    "label": "distributionConstrainedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Metadata",
+    "fromLabel": "metadata",
+    "fromUrl": "Metadata.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tlp",
+   "label": "tlp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#19",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#19",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: distribution constraint",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Conditions and constraints governing the sharing and distribution of the data or components described by this BOM."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

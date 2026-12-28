@@ -1,0 +1,223 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+ "localName": "RelyingPartyNist",
+ "label": "relying party [NIST]",
+ "definition": "RPs provide online transactions and services and rely upon a verifier’s assertion of a subscriber’s identity to grant access to those services.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/opensSession",
+    "label": "opensSession",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+    "targetLabel": "Protected session",
+    "targetUrl": "AuthenticatedSessionNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/opensSessionWith",
+    "label": "opensSessionWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+    "targetLabel": "Subscriber",
+    "targetUrl": "Subscriber.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reliesOnAssertionsFrom",
+    "label": "reliesOnAssertionsFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+    "targetLabel": "IdP",
+    "targetUrl": "IdentityProviderNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#444",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Federation Assurance Level (FAL) refers to federation functions when the relying party (RP) is connected to a credential service provider (CSP)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FederationAssuranceLevel",
+    "fromLabel": "federation assurance level",
+    "fromUrl": "FederationAssuranceLevel.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/passesResultTo",
+    "label": "passesResultTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierNist",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#22",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#60",
+   "source": "NIST-800-63-4",
+   "section": "3.3.1 Assurance Levels",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The RP SHALL identify the types of assurance levels that apply to their online service from the following:",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#61",
+   "source": "NIST-800-63-4",
+   "section": "2.3.2 Authentication Process",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The RP then opens an authenticated session with the verified subscriber.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#62",
+   "source": "NIST-800-63-4",
+   "section": "2.4 Federation and Assertions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Attributes are required temporarily during use (e.g., to make an access decision), and the organization does not need to retain the data.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#63",
+   "source": "NIST-800-63-4",
+   "section": "2.4 Federation and Assertions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Minimizing data exposed to RPs by using pseudonymous identifiers and derived attribute values instead of copying account values to each application",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#64",
+   "source": "NIST-800-63-4",
+   "section": "2.4 Federation and Assertions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Access to the service requires a defined list of attributes.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#22",
+   "source": "NIST-800-63B",
+   "section": "5.2 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "For both types of timeouts, the RP MAY alert the subscriber that the session is about to be terminated and allow the subscriber to make the session active or reauthenticate as appropriate before the session expires.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#23",
+   "source": "NIST-800-63B",
+   "section": "5.1 Session Bindings",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect against cross-site request forgery (CSRF).",
+   "verb": "SHALL",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#24",
+   "source": "NIST-800-63B",
+   "section": "5.3 Session Monitoring",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Session monitoring MAY be performed by the RP in coordination with the CSP or IdP and associated verifier as a risk reduction measure.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#25",
+   "source": "NIST-800-63B",
+   "section": "5.1 Session Bindings",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Session secrets used with such proof of possession techniques MAY persist. However, RPs and CSPs SHALL ensure that the session lifetime limits described in Sec. 2.2.3 are enforced even when a knowledge of the session secret is demonstrated.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#26",
+   "source": "NIST-800-63B",
+   "section": "5.2 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "The IdP can communicate the time and details of the authentication event to the RP, but the RP SHALL be authoritative as to whether the reauthentication requirements have",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#27",
+   "source": "NIST-800-63B",
+   "section": "5.2 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "The periodic reauthentication of sessions SHALL be performed to confirm the subscriber's continued presence at an authenticated session",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#28",
+   "source": "NIST-800-63B",
+   "section": "5.1.2 Access Tokens",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "The RP SHALL NOT interpret the presence of an access token as an indicator of the subscriber's presence in the absence of other signals.",
+   "verb": "SHALL NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#29",
+   "source": "NIST-800-63B",
+   "section": "5.3 Session Monitoring",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "When potential fraud is detected during a session, the RP SHOULD act in conjunction with the CSP, IdP, or verifier to reauthenticate, terminate the session, or notify appropriate support personnel.",
+   "verb": "SHOULD",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4",
+  "NIST-800-63B"
+ ]
+}

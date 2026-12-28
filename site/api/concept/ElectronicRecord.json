@@ -1,0 +1,85 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicRecord",
+ "localName": "ElectronicRecord",
+ "label": "Electronic record",
+ "definition": "A record that is generated, communicated, received or stored by electronic means in an information system or for transmission between information systems",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn74d91e6981",
+   "label": "Secure electronic record",
+   "url": "Cn74d91e6981.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/madeByMeansOf",
+    "label": "madeByMeansOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+    "fromLabel": "Electronic communication",
+    "fromUrl": "ElectronicCommunication.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#6",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "“electronic communication” means any communication that the parties make by means of electronic records"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+    "fromLabel": "Electronic communication",
+    "fromUrl": "ElectronicCommunication.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#8",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#8",
+   "source": "SG-ETA",
+   "section": "term: electronic record",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“electronic record” means a record generated, communicated, received or stored by electronic means in an information system or for transmission from one information system to another;"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#53",
+   "source": "SG-ETA",
+   "section": "19 Presumptions relating to secure electronic records and signatures",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "In the absence of a secure electronic record or a secure electronic signature, nothing in this Part creates any presumption relating to the authenticity and integrity of the electronic record or electronic signature",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

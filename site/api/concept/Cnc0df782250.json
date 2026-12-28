@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc0df782250",
+ "localName": "Cnc0df782250",
+ "label": "Action trace",
+ "definition": "A record that lists the observable steps an agent executed in arriving at a proposed action, such as tool calls, data retrieved, checks performed and evidence relied on",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+    "targetLabel": "tools/call request",
+    "targetUrl": "ToolCallRequest.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#1",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#1",
+   "source": "MAS-SAFR",
+   "section": "term: action trace",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

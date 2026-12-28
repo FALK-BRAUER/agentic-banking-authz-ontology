@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn171c9ad841",
+ "localName": "Cn171c9ad841",
+ "label": "Outsourcing register",
+ "definition": "A register that holds up-to-date information on all outsourcing arrangements of a bank or firm, distinguishing material from non-material ones, and is accessible for review by the board and senior management",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+    "targetLabel": "Outsourcing arrangement",
+    "targetUrl": "OutsourcingArrangement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#4",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#11",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: register of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#4",
+   "source": "PRA-SS2-21",
+   "section": "term: Outsourcing Register",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING",
+  "PRA-SS2-21"
+ ]
+}

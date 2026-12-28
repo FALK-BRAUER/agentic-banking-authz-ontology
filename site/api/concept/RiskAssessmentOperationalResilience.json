@@ -1,0 +1,75 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentOperationalResilience",
+ "localName": "RiskAssessmentOperationalResilience",
+ "label": "Risk assessment",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approves",
+    "label": "approves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-TRM-C08#315",
+      "source": "MAS-TRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "fromLabel": "Senior management",
+    "fromUrl": "SeniorManagement.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NYDFS-500#10",
+   "source": "NYDFS-500",
+   "section": null,
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#10",
+   "source": "NYDFS-500",
+   "section": "term: risk assessment",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#184",
+   "source": "NYDFS-500",
+   "section": "500.9 Risk assessment.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#185",
+   "source": "NYDFS-500",
+   "section": "500.9 Risk assessment.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

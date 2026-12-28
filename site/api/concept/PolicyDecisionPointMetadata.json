@@ -1,0 +1,166 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPointMetadata",
+ "localName": "PolicyDecisionPointMetadata",
+ "label": "PDP metadata",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "targetLabel": "PDP",
+    "targetUrl": "PolicyDecisionPoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#10",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__signedmetadata",
+    "label": "includes signedmetadata",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "targetLabel": "Signed metadata",
+    "targetUrl": "SignedMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_evaluation_endpoint",
+   "label": "access_evaluation_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_evaluations_endpoint",
+   "label": "access_evaluations_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/search_action_endpoint",
+   "label": "search_action_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/search_resource_endpoint",
+   "label": "search_resource_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/search_subject_endpoint",
+   "label": "search_subject_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signed_metadata",
+   "label": "signed_metadata",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AUTHZEN#10",
+   "source": "AUTHZEN",
+   "section": null,
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#10",
+   "source": "AUTHZEN",
+   "section": "term: policy decision point metadata",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#100",
+   "source": "AUTHZEN",
+   "section": "9.2.3 Policy Decision Point Metadata Validation",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#101",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#102",
+   "source": "AUTHZEN",
+   "section": "9.1.1 Endpoint Parameters",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#103",
+   "source": "AUTHZEN",
+   "section": "9.1.1 Endpoint Parameters",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#104",
+   "source": "AUTHZEN",
+   "section": "9.2.2 Policy Decision Point Metadata Response",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

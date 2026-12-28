@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8f7f1d85a3",
+ "localName": "Cn8f7f1d85a3",
+ "label": "A2A device code flow configuration",
+ "definition": "An A2A OAuth flows configuration that defines details for the OAuth 2.0 device code flow of RFC 8628",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#4185",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "message OAuthFlows { oneof flow { // Configuration for the OAuth Authorization Code flow. AuthorizationCodeOAuthFlow authorization_code = 1; // Configuration for the OAuth Client Credentials flow. ClientCredentialsOAuthFlow client_credentials = 2; // Deprecated: Use Authorization Code + PKCE instead. ImplicitOAuthFlow implicit = 3 [deprecated = true]; // Deprecated: Use Authorization Code + PKCE or Device Code. PasswordOAuthFlow password = 4 [deprecated = true]; // Configuration for the OAuth Device Code flow. DeviceCodeOAuthFlow device_code = 5;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0b120b580f",
+    "fromLabel": "A2A OAuth flows configuration",
+    "fromUrl": "Cn0b120b580f.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#16",
+   "source": "A2A-SPEC",
+   "section": "term: device code oauth flow",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines configuration details for the OAuth 2.0 Device Code flow (RFC 8628)."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

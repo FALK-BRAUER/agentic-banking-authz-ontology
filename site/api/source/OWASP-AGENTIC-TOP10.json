@@ -1,0 +1,385 @@
+{
+ "id": "OWASP-AGENTIC-TOP10",
+ "title": "OWASP Top 10 for Agentic Applications 2026",
+ "issuer": "OWASP Gen AI Security Project",
+ "version": "Version 2026 (December 2025)",
+ "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+ "licence": "CC BY-SA 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "OWASP Foundation; title as listed; CC BY-SA 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#1",
+    "OWASP-AGENTIC-TOP10#100",
+    "OWASP-AGENTIC-TOP10#101",
+    "OWASP-AGENTIC-TOP10#102",
+    "OWASP-AGENTIC-TOP10#103",
+    "OWASP-AGENTIC-TOP10#104",
+    "OWASP-AGENTIC-TOP10#105",
+    "OWASP-AGENTIC-TOP10#106",
+    "OWASP-AGENTIC-TOP10#107",
+    "OWASP-AGENTIC-TOP10#108",
+    "OWASP-AGENTIC-TOP10#109",
+    "OWASP-AGENTIC-TOP10#110",
+    "OWASP-AGENTIC-TOP10#111",
+    "OWASP-AGENTIC-TOP10#112",
+    "OWASP-AGENTIC-TOP10#113",
+    "OWASP-AGENTIC-TOP10#114",
+    "OWASP-AGENTIC-TOP10#115",
+    "OWASP-AGENTIC-TOP10#116",
+    "OWASP-AGENTIC-TOP10#117",
+    "OWASP-AGENTIC-TOP10#118",
+    "OWASP-AGENTIC-TOP10#119",
+    "OWASP-AGENTIC-TOP10#120",
+    "OWASP-AGENTIC-TOP10#121",
+    "OWASP-AGENTIC-TOP10#122",
+    "OWASP-AGENTIC-TOP10#123",
+    "OWASP-AGENTIC-TOP10#124",
+    "OWASP-AGENTIC-TOP10#125",
+    "OWASP-AGENTIC-TOP10#126",
+    "OWASP-AGENTIC-TOP10#76",
+    "OWASP-AGENTIC-TOP10#77",
+    "OWASP-AGENTIC-TOP10#78",
+    "OWASP-AGENTIC-TOP10#79",
+    "OWASP-AGENTIC-TOP10#80",
+    "OWASP-AGENTIC-TOP10#81",
+    "OWASP-AGENTIC-TOP10#82",
+    "OWASP-AGENTIC-TOP10#83",
+    "OWASP-AGENTIC-TOP10#84",
+    "OWASP-AGENTIC-TOP10#85",
+    "OWASP-AGENTIC-TOP10#86",
+    "OWASP-AGENTIC-TOP10#87",
+    "OWASP-AGENTIC-TOP10#88",
+    "OWASP-AGENTIC-TOP10#89",
+    "OWASP-AGENTIC-TOP10#90",
+    "OWASP-AGENTIC-TOP10#91",
+    "OWASP-AGENTIC-TOP10#92",
+    "OWASP-AGENTIC-TOP10#93",
+    "OWASP-AGENTIC-TOP10#94",
+    "OWASP-AGENTIC-TOP10#95",
+    "OWASP-AGENTIC-TOP10#96",
+    "OWASP-AGENTIC-TOP10#97",
+    "OWASP-AGENTIC-TOP10#98",
+    "OWASP-AGENTIC-TOP10#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+   "label": "Agent card",
+   "url": "../concept/AgentCardAgentProtocols.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardAiGovernance",
+   "label": "Agent as described by its card",
+   "url": "../concept/AgentCardAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#127",
+    "OWASP-AGENTIC-TOP10#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#128",
+    "OWASP-AGENTIC-TOP10#129",
+    "OWASP-AGENTIC-TOP10#3",
+    "OWASP-AGENTIC-TOP10#36"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicy",
+   "label": "Authorization policy",
+   "url": "../concept/AuthorizationPolicy.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#183"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BehaviouralBaseline",
+   "label": "behavioural baseline",
+   "url": "../concept/BehaviouralBaseline.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10 · https://genai.owasp.org/download/52117/?tmstv=1765059207"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e6b214e87",
+   "label": "Orchestrator agent",
+   "url": "../concept/Cn2e6b214e87.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3aec3ed3f2",
+   "label": "Sub-agent",
+   "url": "../concept/Cn3aec3ed3f2.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#177"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn48a4fabf38",
+   "label": "Behavioral manifest",
+   "url": "../concept/Cn48a4fabf38.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn906b00f875",
+   "label": "Trust zone",
+   "url": "../concept/Cn906b00f875.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+   "label": "Audit log",
+   "url": "../concept/Cna2d0d7ad0e.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaf449713d4",
+   "label": "API token",
+   "url": "../concept/Cnaf449713d4.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnffe8f24e82",
+   "label": "Orchestration service",
+   "url": "../concept/Cnffe8f24e82.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialAiGovernance",
+   "label": "credential [AI governance]",
+   "url": "../concept/CredentialAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#132",
+    "OWASP-AGENTIC-TOP10#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+   "label": "Credential",
+   "url": "../concept/CredentialOauth.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+   "label": "Key",
+   "url": "../concept/CryptographicKey.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+   "label": "Delegation",
+   "url": "../concept/DelegationAiGovernanceSemanticWeb.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#133"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationChainAiGovernance",
+   "label": "delegation chain [AI governance]",
+   "url": "../concept/DelegationChainAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationChainOauth",
+   "label": "Delegation chain",
+   "url": "../concept/DelegationChainOauth.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+   "label": "Entitlement",
+   "url": "../concept/Entitlement.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAndAccessManagementSystem",
+   "label": "IAM system",
+   "url": "../concept/IdentityAndAccessManagementSystem.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#171"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntentAiGovernance",
+   "label": "Signed intent",
+   "url": "../concept/IntentAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#18",
+    "OWASP-AGENTIC-TOP10#182"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KeyAiGovernance",
+   "label": "key [AI governance]",
+   "url": "../concept/KeyAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LeastPrivilegeProfile",
+   "label": "Least-privilege profile",
+   "url": "../concept/LeastPrivilegeProfile.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MessageAiGovernance",
+   "label": "Message",
+   "url": "../concept/MessageAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#11",
+    "OWASP-AGENTIC-TOP10#136",
+    "OWASP-AGENTIC-TOP10#137",
+    "OWASP-AGENTIC-TOP10#138",
+    "OWASP-AGENTIC-TOP10#139",
+    "OWASP-AGENTIC-TOP10#140",
+    "OWASP-AGENTIC-TOP10#141"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OauthTokenAiGovernance",
+   "label": "oauth token [AI governance]",
+   "url": "../concept/OauthTokenAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#142",
+    "OWASP-AGENTIC-TOP10-C08#554",
+    "OWASP-AGENTIC-TOP10-C08#641"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionAiGovernance",
+   "label": "permission [AI governance]",
+   "url": "../concept/PermissionAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#14",
+    "OWASP-AGENTIC-TOP10#143",
+    "OWASP-AGENTIC-TOP10#144",
+    "OWASP-AGENTIC-TOP10#145",
+    "OWASP-AGENTIC-TOP10#146"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "../concept/PolicyEnforcementPoint.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#147",
+    "OWASP-AGENTIC-TOP10#148",
+    "OWASP-AGENTIC-TOP10#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "../concept/PolicyEngine.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtocolAuthentication",
+   "label": "Protocol authentication",
+   "url": "../concept/ProtocolAuthentication.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#172"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Registry",
+   "label": "Registry",
+   "url": "../concept/Registry.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#149",
+    "OWASP-AGENTIC-TOP10#150",
+    "OWASP-AGENTIC-TOP10#151",
+    "OWASP-AGENTIC-TOP10#152",
+    "OWASP-AGENTIC-TOP10#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenAiGovernance",
+   "label": "token [AI governance]",
+   "url": "../concept/TokenAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#153",
+    "OWASP-AGENTIC-TOP10#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "../concept/TokenOauth.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#142",
+    "OWASP-AGENTIC-TOP10#182",
+    "OWASP-AGENTIC-TOP10#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+   "label": "Tool",
+   "url": "../concept/ToolAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#154",
+    "OWASP-AGENTIC-TOP10#155",
+    "OWASP-AGENTIC-TOP10#156",
+    "OWASP-AGENTIC-TOP10#157",
+    "OWASP-AGENTIC-TOP10#158",
+    "OWASP-AGENTIC-TOP10#159",
+    "OWASP-AGENTIC-TOP10#160",
+    "OWASP-AGENTIC-TOP10#161",
+    "OWASP-AGENTIC-TOP10#162",
+    "OWASP-AGENTIC-TOP10#163",
+    "OWASP-AGENTIC-TOP10#164",
+    "OWASP-AGENTIC-TOP10#165",
+    "OWASP-AGENTIC-TOP10#166",
+    "OWASP-AGENTIC-TOP10#167",
+    "OWASP-AGENTIC-TOP10#168",
+    "OWASP-AGENTIC-TOP10#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserSessionAiGovernance",
+   "label": "User session",
+   "url": "../concept/UserSessionAiGovernance.json",
+   "records": [
+    "OWASP-AGENTIC-TOP10#175"
+   ]
+  }
+ ]
+}

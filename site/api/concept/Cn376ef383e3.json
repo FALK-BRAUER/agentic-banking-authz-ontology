@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn376ef383e3",
+ "localName": "Cn376ef383e3",
+ "label": "Autonomous agent",
+ "definition": "An entity that is autonomous and can adapt to and interact with its environment",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IndependentParty",
+   "label": "independent party",
+   "url": "IndependentParty.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "PartySemanticWeb.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OMG-COMMONS#6",
+      "source": "OMG-COMMONS",
+      "section": null,
+      "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+      "quote": "AgentRole (agent role) Definition: role played by any agent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Agentrole",
+    "fromLabel": "Agent role",
+    "fromUrl": "Agentrole.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#2",
+   "source": "OMG-COMMONS",
+   "section": "term: agent",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "Agent (agent) Definition: something autonomous that can adapt to and interact with its environment"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ROLES#4",
+   "source": "FIBO-ROLES",
+   "section": "term: autonomous agent",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+   "quote": "add semantics to the definition of independent party, making it a direct subclass of autonomous agent (rather than inferred only) and making person and organization direct subclasses (rather than infe"
+  }
+ ],
+ "sources": [
+  "FIBO-ROLES",
+  "OMG-COMMONS"
+ ]
+}

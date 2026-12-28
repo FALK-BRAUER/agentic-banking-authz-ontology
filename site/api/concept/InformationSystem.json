@@ -1,0 +1,173 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+ "localName": "InformationSystem",
+ "label": "Information system",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn14ba670ee0",
+    "targetLabel": "Nonpublic information",
+    "targetUrl": "Cn14ba670ee0.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#218",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#14394",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "PS-6 ACCESS AGREEMENTS Control: a. Develop and document access agreements for organizational systems;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfb63c7b105",
+    "fromLabel": "Access agreement",
+    "fromUrl": "Cnfb63c7b105.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedToUse",
+    "label": "authorizedToUse",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizedUser",
+    "fromLabel": "Authorised user",
+    "fromUrl": "AuthorizedUser.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedToUse",
+    "label": "authorizedToUse",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+    "fromLabel": "Privileged account",
+    "fromUrl": "PrivilegedAccount.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasElevatedPowersWithin",
+    "label": "hasElevatedPowersWithin",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+    "fromLabel": "Privileged user",
+    "fromUrl": "PrivilegedUser.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R12#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "information systems and/ or those in the De-Militarized Zone (DMZ)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd26c55b119",
+    "fromLabel": "De-militarized zone",
+    "fromUrl": "Cnd26c55b119.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#14",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Any piece of data, device or other component of the environment that supports information-related activities. Information Assets include information system, data, hardware and software."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnddbf10962c",
+    "fromLabel": "Information asset",
+    "fromUrl": "Cnddbf10962c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__informationsystem",
+    "label": "includes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+    "fromLabel": "Information asset",
+    "fromUrl": "InformationAsset.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NYDFS-500#6",
+   "source": "NYDFS-500",
+   "section": null,
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#17",
+   "source": "RBI-ITGRCA",
+   "section": "term: information system",
+   "url": "https://www.rbi.org.in/",
+   "quote": "‘Information System’ - Set of applications, services, information technology assets or other information-handling components, which includes the operating environment and networks."
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#6",
+   "source": "NYDFS-500",
+   "section": "term: information system",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#9",
+   "source": "SG-ETA",
+   "section": "term: information system",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“information system” means a system for generating, sending, receiving, storing or otherwise processing electronic records"
+  }
+ ],
+ "sources": [
+  "NYDFS-500",
+  "RBI-ITGRCA",
+  "SG-ETA"
+ ]
+}

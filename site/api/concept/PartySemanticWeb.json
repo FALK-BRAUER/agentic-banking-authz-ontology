@@ -1,0 +1,325 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+ "localName": "PartySemanticWeb",
+ "label": "Party",
+ "definition": "A party that is a person or organisation, a legal or natural entity that can hold, own or control things and play roles",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn376ef383e3",
+   "label": "Autonomous agent",
+   "url": "Cn376ef383e3.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+   "label": "Addressee",
+   "url": "Addressee.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+   "label": "Legal person",
+   "url": "Legalperson.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "OrganizationSemanticWeb.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__rolesemanticweb",
+    "label": "disjoint with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+    "targetLabel": "Organisational role",
+    "targetUrl": "RoleSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/headOf",
+    "label": "headOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds__post",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "targetLabel": "Post",
+    "targetUrl": "Post.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/memberOf",
+    "label": "member of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/plays",
+    "label": "plays",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/qualifiedDelegation",
+    "label": "qualifiedDelegation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+    "targetLabel": "Delegation",
+    "targetUrl": "DelegationAiGovernanceSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsto__post",
+    "label": "reportsto",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "targetLabel": "Post",
+    "targetUrl": "Post.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonSingaporePayments",
+    "fromLabel": "natural person [Singapore payments]",
+    "fromUrl": "NaturalPersonSingaporePayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+    "fromLabel": "Automated message system",
+    "fromUrl": "AutomatedMessageSystem.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__partysemanticweb",
+    "label": "disjoint with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldBy",
+    "label": "held by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+    "fromLabel": "Formal organisation",
+    "fromUrl": "FormalOrganization.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "fromLabel": "Legal entity",
+    "fromUrl": "LegalEntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+    "fromLabel": "Legal person",
+    "fromUrl": "Legalperson.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "fromLabel": "Organisation",
+    "fromUrl": "OrganizationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+    "fromLabel": "Organisational unit",
+    "fromUrl": "OrganizationalUnit.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OMG-COMMONS#22",
+      "source": "OMG-COMMONS",
+      "section": null,
+      "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+      "quote": "role played by an organization or individual that may be time bound"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#47",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ROLES#4",
+   "source": "FIBO-ROLES",
+   "section": "term: independent party",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+   "quote": "add semantics to the definition of independent party, making it a direct subclass of autonomous agent (rather than inferred only) and making person and organization direct subclasses (rather than infe"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ROLES#1",
+   "source": "FIBO-ROLES",
+   "section": "term: party",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+   "quote": "independent party"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#47",
+   "source": "FIBO",
+   "section": "term: party",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "is the relationship between a party and something it possesses, or over which it exercises some ownership or control"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#59",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: party",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#21",
+   "source": "OMG-COMMONS",
+   "section": "term: party",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "Party (party) Definition: person or organization"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#59",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Contract - Allocation of risk and disclaimers",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ROLES",
+  "IMDA-AGENT-LIABILITY",
+  "OMG-COMMONS"
+ ]
+}

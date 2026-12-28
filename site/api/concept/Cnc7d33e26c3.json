@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc7d33e26c3",
+ "localName": "Cnc7d33e26c3",
+ "label": "Implementation",
+ "definition": "A schema object that describes the MCP implementation of a client or server (our wording from usage; the schema text reads 'Describes the MCP implementation')",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#4",
+   "source": "MCP-SCHEMA",
+   "section": "term: implementation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Describes the MCP implementation."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

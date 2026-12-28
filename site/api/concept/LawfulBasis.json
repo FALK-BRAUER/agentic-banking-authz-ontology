@@ -1,0 +1,82 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LawfulBasis",
+ "localName": "LawfulBasis",
+ "label": "Lawful basis",
+ "definition": "A condition at least one of which must apply for the processing of personal data to be lawful (our wording from usage; the quote stops before the list)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consent",
+   "label": "consent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/contract",
+   "label": "contract",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legal_obligation",
+   "label": "legal_obligation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legitimate_interest",
+   "label": "legitimate_interest",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/public_task",
+   "label": "public_task",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/vital_interest",
+   "label": "vital_interest",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#3",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#3",
+   "source": "EU-GDPR",
+   "section": "term: lawful basis",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies:"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

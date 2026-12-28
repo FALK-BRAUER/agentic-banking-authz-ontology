@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna5c80621be",
+ "localName": "Cna5c80621be",
+ "label": "Invalidation",
+ "definition": "An event that is the start of the destruction, cessation or expiry of an existing entity by an activity, after which the entity is no longer available for use",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O#6",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any gen"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PROV-O#6",
+   "source": "PROV-O",
+   "section": "term: invalidation",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any gen"
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

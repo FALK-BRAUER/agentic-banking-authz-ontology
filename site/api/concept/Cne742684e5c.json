@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne742684e5c",
+ "localName": "Cne742684e5c",
+ "label": "Authorisation policy",
+ "definition": "A policy that dictates which people or machines can run which actions on which resources",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "Policy.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#3",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Authorization works by evaluating each incoming request against the set of policies"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPA#1",
+   "source": "OPA",
+   "section": "term: authorization",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "Authorization is a special kind of policy that often dictates which people or machines can run which actions on which resources."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

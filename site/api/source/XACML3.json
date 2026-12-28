@@ -1,0 +1,386 @@
+{
+ "id": "XACML3",
+ "title": "OASIS XACML 3.0 Core",
+ "issuer": "OASIS",
+ "version": "3.0 OASIS Standard",
+ "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+ "licence": "OASIS IPR Policy (copyright notice)",
+ "policy": "quote",
+ "attribution": "Copyright © OASIS Open. All Rights Reserved. Excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "../concept/Action.json",
+   "records": [
+    "XACML3#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+   "label": "Attribute",
+   "url": "../concept/Attribute.json",
+   "records": [
+    "XACML3#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDecision",
+   "label": "authorization decision",
+   "url": "../concept/AuthorizationDecision.json",
+   "records": [
+    "XACML3#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn11c93183ef",
+   "label": "Applicable policy",
+   "url": "../concept/Cn11c93183ef.json",
+   "records": [
+    "XACML3#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn191abb8573",
+   "label": "Named attribute",
+   "url": "../concept/Cn191abb8573.json",
+   "records": [
+    "XACML3#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+   "label": "Decision request",
+   "url": "../concept/Cn2e746f7962.json",
+   "records": [
+    "XACML3#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2f858a2f1c",
+   "label": "Status code",
+   "url": "../concept/Cn2f858a2f1c.json",
+   "records": [
+    "XACML3#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn34162d51d7",
+   "label": "Advice",
+   "url": "../concept/Cn34162d51d7.json",
+   "records": [
+    "XACML3#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn37f355fb33",
+   "label": "PIP",
+   "url": "../concept/Cn37f355fb33.json",
+   "records": [
+    "XACML3#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f93cd376b",
+   "label": "Obligation",
+   "url": "../concept/Cn4f93cd376b.json",
+   "records": [
+    "XACML3#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6d623a4ed3",
+   "label": "Issuer",
+   "url": "../concept/Cn6d623a4ed3.json",
+   "records": [
+    "XACML3#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9c7c897ec5",
+   "label": "Evaluation result",
+   "url": "../concept/Cn9c7c897ec5.json",
+   "records": [
+    "XACML3#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbd37b0370f",
+   "label": "Base PEP",
+   "url": "../concept/Cnbd37b0370f.json",
+   "records": [
+    "XACML3#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbfacd5954e",
+   "label": "Deny-biased PEP",
+   "url": "../concept/Cnbfacd5954e.json",
+   "records": [
+    "XACML3#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc798557360",
+   "label": "Effect",
+   "url": "../concept/Cnc798557360.json",
+   "records": [
+    "XACML3#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc1048ece5",
+   "label": "Result",
+   "url": "../concept/Cncc1048ece5.json",
+   "records": [
+    "XACML3#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndab680a53e",
+   "label": "Context handler",
+   "url": "../concept/Cndab680a53e.json",
+   "records": [
+    "XACML3#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne8ffcafba0",
+   "label": "Rule-combining algorithm",
+   "url": "../concept/Cne8ffcafba0.json",
+   "records": [
+    "XACML3#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne959b71dcc",
+   "label": "Environment",
+   "url": "../concept/Cne959b71dcc.json",
+   "records": [
+    "XACML3#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnead9847bd3",
+   "label": "Permit-biased PEP",
+   "url": "../concept/Cnead9847bd3.json",
+   "records": [
+    "XACML3#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfbbe40bf8c",
+   "label": "Policy-combining algorithm",
+   "url": "../concept/Cnfbbe40bf8c.json",
+   "records": [
+    "XACML3#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+   "label": "Condition",
+   "url": "../concept/ConditionPolicyEngines.json",
+   "records": [
+    "XACML3#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContextHandler",
+   "label": "context handler",
+   "url": "../concept/ContextHandler.json",
+   "records": [
+    "Glossary",
+    "XACML3-C08#989"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+   "label": "Policy decision",
+   "url": "../concept/Decision.json",
+   "records": [
+    "XACML3#29",
+    "XACML3#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "XACML3#111"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "XACML3#116",
+    "XACML3#117",
+    "XACML3#118",
+    "XACML3#119",
+    "XACML3#120",
+    "XACML3#121",
+    "XACML3#122",
+    "XACML3#123",
+    "XACML3#124",
+    "XACML3#125",
+    "XACML3#126",
+    "XACML3#127",
+    "XACML3#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrationPoint",
+   "label": "PAP",
+   "url": "../concept/PolicyAdministrationPoint.json",
+   "records": [
+    "XACML3#128",
+    "XACML3#129",
+    "XACML3#130",
+    "XACML3#131",
+    "XACML3#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "XACML3#132",
+    "XACML3#133",
+    "XACML3#134",
+    "XACML3#135",
+    "XACML3#136",
+    "XACML3#137",
+    "XACML3#138",
+    "XACML3#139",
+    "XACML3#140",
+    "XACML3#141",
+    "XACML3#142",
+    "XACML3#143",
+    "XACML3#144",
+    "XACML3#145",
+    "XACML3#146",
+    "XACML3#147",
+    "XACML3#148",
+    "XACML3#149",
+    "XACML3#150",
+    "XACML3#151",
+    "XACML3#152",
+    "XACML3#153",
+    "XACML3#154",
+    "XACML3#155",
+    "XACML3#20",
+    "XACML3#5",
+    "XACML3-C08#4845",
+    "XACML3-C08#5069"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "../concept/PolicyEnforcementPoint.json",
+   "records": [
+    "XACML3#10",
+    "XACML3#156",
+    "XACML3#157",
+    "XACML3#158",
+    "XACML3#159",
+    "XACML3#16",
+    "XACML3#160",
+    "XACML3#161",
+    "XACML3#162",
+    "XACML3#163",
+    "XACML3#164",
+    "XACML3#165",
+    "XACML3#166",
+    "XACML3#167",
+    "XACML3#168",
+    "XACML3#169",
+    "XACML3#170",
+    "XACML3#171",
+    "XACML3#172",
+    "XACML3#173",
+    "XACML3#174",
+    "XACML3#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+   "label": "Policy set",
+   "url": "../concept/PolicySet.json",
+   "records": [
+    "XACML3#177",
+    "XACML3#178",
+    "XACML3#179",
+    "XACML3#180",
+    "XACML3#181",
+    "XACML3#182",
+    "XACML3#183",
+    "XACML3#184",
+    "XACML3#185",
+    "XACML3#186",
+    "XACML3#187",
+    "XACML3#188",
+    "XACML3#189",
+    "XACML3#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RequestPolicyEngines",
+   "label": "Request (XACML)",
+   "url": "../concept/RequestPolicyEngines.json",
+   "records": [
+    "XACML3#78",
+    "XACML3#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "XACML3#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+   "label": "Rule",
+   "url": "../concept/Rule.json",
+   "records": [
+    "XACML3#194",
+    "XACML3#195",
+    "XACML3#196",
+    "XACML3#197",
+    "XACML3#27"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StatusPolicyEngines",
+   "label": "Status",
+   "url": "../concept/StatusPolicyEngines.json",
+   "records": [
+    "XACML3#199",
+    "XACML3#29",
+    "XACML3-C08#4755"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "XACML3#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+   "label": "Target",
+   "url": "../concept/TargetPolicyEngines.json",
+   "records": [
+    "XACML3#32"
+   ]
+  }
+ ]
+}

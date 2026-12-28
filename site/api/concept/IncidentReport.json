@@ -1,0 +1,49 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IncidentReport",
+ "localName": "IncidentReport",
+ "label": "incident report",
+ "definition": "Date and time when the ICT-related incident was classified as",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/date_and_time_of_occurrence_of_recurring_incident",
+   "label": "date_and_time_of_occurrence_of_recurring_incident",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#19",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-ITS#132",
+   "source": "EU-DORA-INC-ITS",
+   "section": "Annex II Data glossary and instructions",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Financial entities shall indicate the date and the time of the",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS"
+ ]
+}

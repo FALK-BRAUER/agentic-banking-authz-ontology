@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Auditor",
+ "localName": "Auditor",
+ "label": "Auditor",
+ "definition": null,
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appointedBy",
+    "label": "appointedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+    "targetLabel": "MAS",
+    "targetUrl": "MasOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/consumes",
+    "label": "consumes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "targetLabel": "Transparent statement",
+    "targetUrl": "TransparentStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#2",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#2",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: auditor",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#44",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.5 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

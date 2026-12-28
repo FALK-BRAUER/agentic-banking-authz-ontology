@@ -1,0 +1,64 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPaymentConsent",
+ "localName": "DomesticPaymentConsent",
+ "label": "Domestic payment consent",
+ "definition": "A record that is the payment-order consent request a TPP submits for a domestic payment",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+   "label": "Payment-order consent",
+   "url": "PaymentOrderConsent.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdFrom",
+    "label": "created from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DomesticPayment",
+    "fromLabel": "Domestic payment",
+    "fromUrl": "DomesticPayment.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization",
+   "label": "authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#7",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#7",
+   "source": "UK-OB-PIS",
+   "section": "term: Domestic payment consent",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The authorisation type request from the TPP."
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ExemptionMonitoringRecord",
+ "localName": "ExemptionMonitoringRecord",
+ "label": "Exemption monitoring record",
+ "definition": "A record that holds transaction values with a breakdown of payment transactions initiated through strong customer authentication and under each exemption (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+    "targetLabel": "Competent authority",
+    "targetUrl": "CompetentAuthority.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#173",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment service providers that wish to benefit from the exemptions from strong customer authentication should regularly monitor and make available to competent authorities"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08R#796",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment service providers shall record and monitor the following data"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "fromLabel": "PSP",
+    "fromUrl": "PaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/average_transaction_value",
+   "label": "average_transaction_value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/breakdown_by_sca_and_each_exemption",
+   "label": "breakdown_by_sca_and_each_exemption",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/total_value_of_fraudulent_transactions_total_value_and_fraud_rate",
+   "label": "total_value_of_fraudulent_transactions_total_value_and_fraud_rate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#21",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#21",
+   "source": "EU-RTS-SCA",
+   "section": "term: exemption monitoring record",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the average transaction value, including a breakdown of payment transactions initiated through strong customer authentication and under each of the exemptions"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

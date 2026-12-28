@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna4238bd610",
+ "localName": "Cna4238bd610",
+ "label": "Software API deployment",
+ "definition": "A deployed instance of a software API that is protected by OAuth 2.0 as a protected resource in a particular deployment organization domain",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "ProtectedResource.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#14",
+   "source": "RFC7591",
+   "section": "term: software API deployment",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "A deployed instance of a software API that is protected by OAuth 2.0 (a protected resource) in a particular deployment organization domain."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbc53634698",
+ "localName": "Cnbc53634698",
+ "label": "Type definition",
+ "definition": "A constraint that defines all possible relations a user or another object can have to objects of one type",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Relation",
+    "targetLabel": "Relation",
+    "targetUrl": "Relation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#12",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "is a string defined in the type definition of an authorization model."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#1",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "An **authorization model** combines one or more type definitions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna7092545eb",
+    "fromLabel": "Authorization model",
+    "fromUrl": "Cna7092545eb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#19",
+   "source": "OPENFGA",
+   "section": "term: Type definition",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **type definition** defines all possible relations a user or another object can have in relation to this type."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

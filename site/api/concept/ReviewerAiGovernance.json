@@ -1,0 +1,47 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ReviewerAiGovernance",
+ "localName": "ReviewerAiGovernance",
+ "label": "Reviewer",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-SAFR#71",
+   "source": "MAS-SAFR",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#71",
+   "source": "MAS-SAFR",
+   "section": "term: reviewer",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#71",
+   "source": "MAS-SAFR",
+   "section": "How Institutions Implement SAFR / Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "must",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

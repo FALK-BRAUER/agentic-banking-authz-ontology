@@ -1,0 +1,931 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+ "localName": "IdpAuthorizationServer",
+ "label": "IdP authorization server",
+ "definition": "An identity provider role that issues identity assertions for single sign-on and cross-domain authorization grants, as an OpenID provider or SAML identity provider",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+   "label": "IdP",
+   "url": "IdentityProviderNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "targetLabel": "Administrator-defined policy",
+    "targetUrl": "AdministratorDefinedPolicy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+    "targetLabel": "Identity assertion",
+    "targetUrl": "IdentityAssertion.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRelyingPartyRelationshipWith",
+    "label": "hasRelyingPartyRelationshipWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSsoRelationshipWith",
+    "label": "hasSsoRelationshipWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#709",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb7c1f70cb9",
+    "fromLabel": "SAML NameID",
+    "fromUrl": "Cnb7c1f70cb9.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#7",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The ID-JAG is a JWT issued and signed by the IdP"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+    "fromLabel": "ID-JAG",
+    "fromUrl": "IdJag.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#11",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "A security token issued by the IdP Authorization Server"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+    "fromLabel": "Identity assertion",
+    "fromUrl": "IdentityAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+    "fromLabel": "SAML assertion",
+    "fromUrl": "SamlAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#19",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes a Token Exchange [RFC8693] request to the IdP Authorization Server's Token Endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+    "fromLabel": "Token exchange request",
+    "fromUrl": "TokenExchangeRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_enterprise_single_sign_on__idpauthorizationserver",
+    "label": "uses enterprise single sign on idpauthorizationserver",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_enterprise_single_sign_on__idpauthorizationserver",
+    "label": "uses enterprise single sign on idpauthorizationserver",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#9",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#9",
+   "source": "MCP-EXT-EMA",
+   "section": "term: idp authorization server",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The IdP Authorization Server (IdP) is the enterprise Identity Provider used for single sign-on."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#12",
+   "source": "ID-JAG",
+   "section": "term: idp authorization server",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Server (IdP) An OpenID Connect Provider (OP) [OpenID.Core] or SAML 2.0 Identity Provider that issues Identity Assertions for single sign-on and cross-domain authorization grants Sect"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#123",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "A token that the IdP issued for a different purpose, such as an access token, an ID-JAG, or a client assertion, MUST NOT be accepted as an Identity Assertion.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#124",
+   "source": "ID-JAG",
+   "section": "6.3 Subject Identifier Uniqueness with Tenants",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "For multi-tenant issuers: The subject identifier MUST be unique when scoped with issuer and tenant (iss + tenant + sub).",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#125",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Servers SHOULD record the audience, resource, scope, and authenticated client of each Token Exchange request",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#126",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server evaluates administrator-defined policy for the token exchange request and determines if the client should be granted access to act on behalf of the subject for the target audience, resources, scopes, and authorization details.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#127",
+   "source": "ID-JAG",
+   "section": "5.2 Subject Identifier Mapping",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server MUST include the same sub value for a given End-User in every ID-JAG it issues for the same Resource Authorization Server and, when present, the same aud_tenant, regardless of which Client requested it.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#128",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MUST authenticate the Client, and MUST reject a request without client authentication with invalid_client (Section 5.2 of [RFC6749]).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#129",
+   "source": "ID-JAG",
+   "section": "9.4 Cross-Domain Use",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "the IdP MUST NOT issue access tokens in response to an ID-JAG it issued itself unless explicitly configured to do so",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#130",
+   "source": "ID-JAG",
+   "section": "6.1 Issuer and Tenant Relationship",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When an IdP Authorization Server issues an ID-JAG, it MUST include the tenant claim if the issuer is multi-tenant.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#131",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Implementations of this specification MUST accept Identity Assertions.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#132",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "They MAY additionally accept Refresh Tokens to allow the client to obtain a new ID-JAG without performing a new single sign-on round trip when the Identity Assertion has expired.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#133",
+   "source": "ID-JAG",
+   "section": "7.1 IdP Authorization Server Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "the IdP Authorization Server SHOULD include the following value in identity_chaining_requested_token_types_supported: urn:ietf:params:oauth:token-type:id-jag",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#134",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the subject token is a Refresh Token, the IdP Authorization Server SHOULD retrieve or assemble the subject's claims needed for the ID-JAG in the same way it would when issuing a new Identity Assertion during a token request, so that the resulting ID-JAG reflects current subject attributes and policy.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#135",
+   "source": "ID-JAG",
+   "section": "9.11 Sender Constraining Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "An IdP SHOULD NOT bind the same ID-JAG to both a DPoP key and an X.509 certificate.",
+   "verb": "SHOULD NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#136",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server MUST NOT assume the nameid value identifies the same End-User across different Service Providers without the qualifying scope members.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#137",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "For a SAML 2.0 Assertion, the IdP MUST likewise confirm that the assertion is one it issued as an authentication assertion for the subject, and not a SAML assertion or protocol message it issued for a different purpose.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#138",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MUST determine that the subject_token is in fact a token of the type indicated by subject_token_type, and that the IdP issued it for that purpose.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#139",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server SHOULD convey the relevant attribute value as an additional claim in the ID-JAG so the Resource Authorization Server can perform subject resolution.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#140",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When constructing a SAML NameID Subject Identifier, the IdP Authorization Server MUST derive its members from the SAML Assertion Subject <NameID> value it would use for SSO to the target Resource Authorization Server",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#141",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MAY derive resource identifiers from authorization details or vice versa, or process them independently based on policy.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#142",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MAY derive scopes from authorization details or vice versa, or process them independently based on policy.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#143",
+   "source": "ID-JAG",
+   "section": "6.4 Tenant Context in Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "tenant: the issuer tenant, which is the End-User's tenant, from the subject token. The subject token was issued to the authenticated Client in that tenant.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#144",
+   "source": "ID-JAG",
+   "section": "6.4 Tenant Context in Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "aud_tenant: the Resource Authorization Server tenant, from the requested audience and resource and the issuer tenant's configuration for that Resource Authorization Server. The IdP Authorization Server selects client_id (Section 6.2), sub (Section 5.2), and aud_sub for that tenant.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#145",
+   "source": "ID-JAG",
+   "section": "6.3 Subject Identifier Uniqueness with Tenants",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server MUST ensure that the sub claim in the ID-JAG follows the appropriate uniqueness rules for the target Resource Authorization Server.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#146",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP SHOULD ensure consistency between the resource identifiers and authorization details, as they may represent overlapping authorization requests.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#147",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP SHOULD ensure consistency between the scopes and authorization details, as they may represent overlapping authorization requests.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#148",
+   "source": "ID-JAG",
+   "section": "6.2 Client ID and Tenant Relationship",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "For tenant-scoped client identifiers, the IdP MUST ensure that the client_id included in the ID-JAG is valid within the Resource Authorization Server tenant for which the ID-JAG is issued (identified by aud_tenant, when present).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#149",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "MAY grant a subset of the requested resources based on policy.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#150",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The granted scopes MAY be a subset of the requested scopes based on policy.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#151",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "the IdP MAY use deployment-specific means to positively identify the token as an ID Token",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#152",
+   "source": "ID-JAG",
+   "section": "9.11.1.1 DPoP Key Binding During Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the DPoP proof is valid, the IdP MUST include a cnf claim in the issued ID-JAG containing a jkt property with the JWK SHA-256 Thumbprint computed from the DPoP proof's jwk header parameter as defined in Section 6.1 of [RFC9449]",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#153",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MUST include the granted values, if any, in the resource, scope, and authorization_details claims of the issued ID-JAG, even when they differ from the requested values.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#154",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When the Resource Authorization Server resolves users by SAML Assertion Subject <NameID>, the IdP Authorization Server MAY include a sub_id claim using the SAML NameID Subject Identifier Format (Section 3.2.1).",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#155",
+   "source": "ID-JAG",
+   "section": "9.9 Subject Identifier Disclosure",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server SHOULD include sub_id only when needed by the target Resource Authorization Server for subject resolution.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#156",
+   "source": "ID-JAG",
+   "section": "9.4 Cross-Domain Use",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "For each subsequent hop, a new ID-JAG MAY be issued by the IdP Authorization Server trusted by that downstream Resource Authorization Server for SSO and subject resolution",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#157",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Servers SHOULD limit exposure from a compromised subject token by issuing Identity Assertions with short lifetimes",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#158",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server MUST maintain the mapping between the OAuth client_id of the Resource Authorization Server and the SAML Service Provider entity ID used for SSO with the corresponding application, so pairwise NameIDs resolve under the correct Service Provider scope.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#159",
+   "source": "ID-JAG",
+   "section": "5.1 Client ID Mapping",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "the IdP Authorization Server needs to know about the relationship between the Client and the Resource Authorization Server, in order to include a client_id claim in the ID-JAG that will be recognized by the Resource Authorization Server.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#160",
+   "source": "ID-JAG",
+   "section": "5.2 Subject Identifier Mapping",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When the Resource Authorization Server uses OpenID Connect for SSO with the IdP Authorization Server, that value MUST be the sub the IdP Authorization Server would include in an ID Token issued to the Resource Authorization Server as a Relying Party.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#161",
+   "source": "ID-JAG",
+   "section": "9.9 Subject Identifier Disclosure",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server SHOULD minimize the subject identifiers included in the ID-JAG to those required by the Resource Authorization Server.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#162",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MAY modify, filter, or omit authorization details based on policy.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#163",
+   "source": "ID-JAG",
+   "section": "9.11.1.1 DPoP Key Binding During Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If no DPoP proof is presented, the IdP issues an ID-JAG without a cnf claim.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#164",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If authorization_details is present, the IdP MUST parse it as a JSON array and process each authorization detail object according to [RFC9396].",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#165",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Each requested resource identifier that the IdP grants MUST appear in the resource claim exactly as the Client sent it.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#166",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If resource is present, the IdP MUST process it as defined in Section 2 of [RFC8707]",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#167",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If scope is present, the IdP MUST process it according to Section 3.3 of [RFC6749] and evaluate policy to determine the granted scopes.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#168",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If both resource and authorization_details are present, the IdP MUST process both.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#169",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If both scope and authorization_details are present, the IdP MUST process both.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#170",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Servers SHOULD also provide a mechanism to revoke Refresh Tokens and to invalidate outstanding sessions for a subject, so that a detected compromise can be contained before the affected subject tokens expire.",
+   "verb": "SHOULD",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#171",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If audience does not identify a Resource Authorization Server with which the IdP has a trust relationship, the IdP MUST respond with invalid_target (Section 2.2.2 of [RFC8693]).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#172",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "if the parameter is required and absent, the IdP MUST respond with invalid_target as defined in Section 2 of [RFC8707].",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#173",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the request contains more than one audience value, the IdP MUST respond with invalid_request.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#174",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP SHOULD respond with invalid_target (Section 2.2.2 of [RFC8693]) if any requested",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#175",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MUST reject the request if the subject_token carries a typ header that identifies a different type of token, such as the access token type defined in [RFC9068] or the ID-JAG type defined in Section 3.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#176",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "MUST respond with invalid_target if it grants none of them.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#177",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MAY require the client to include resource",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#178",
+   "source": "ID-JAG",
+   "section": "4.3.4 Response",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "This parameter MUST be included if the client requested authorization details and the IdP granted authorization details that differ from what was requested, or if the IdP modified the authorization details.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#179",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When the attribute is pairwise per Service Provider, the IdP Authorization Server MUST use the value scoped to the SAML Service Provider corresponding to the target Resource Authorization Server.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#180",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If resource is absent, the IdP MAY select one or more default resources governed by the Resource Authorization Server identified by audience, based on policy, client configuration, or other request context.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#181",
+   "source": "ID-JAG",
+   "section": "5.2 Subject Identifier Mapping",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server selects the subject identifiers in the ID-JAG for the Resource Authorization Server identified by the aud claim, not for the Client.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#182",
+   "source": "ID-JAG",
+   "section": "7.1 IdP Authorization Server Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server SHOULD sign ID-JAGs with a key published at the jwks_uri in its metadata, located from its issuer identifier as described in Section 3 of [RFC8414].",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#183",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Servers MAY also support implementation-specific audience values, such as URNs, that identify pre-established trust relationships with Resource Authorization Servers.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#184",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "IdP Authorization Servers MUST support the issuer identifier of the Resource Authorization Server as defined in Section 2 of [RFC8414].",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#185",
+   "source": "ID-JAG",
+   "section": "6.2 Client ID and Tenant Relationship",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP Authorization Server MUST understand the client identifier model used by the Resource Authorization Server when including the client_id claim in an ID-JAG.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#186",
+   "source": "ID-JAG",
+   "section": "3.2.2 Subject Identifier Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When the IdP Authorization Server issues pairwise NameIDs, the nameid value placed in the SAML NameID Subject Identifier MUST be the value the IdP would issue to the SAML Service Provider corresponding to the target Resource Authorization Server.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#187",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the subject token is an Identity Assertion, the IdP MUST validate the assertion and MUST validate that the audience of the assertion (e.g. the aud claim of the ID Token or SAML Audience) matches the client_id of the client authentication of the request.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#188",
+   "source": "ID-JAG",
+   "section": "9.11.1.1 DPoP Key Binding During Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If a DPoP proof is present, the IdP MUST validate it according to Section 4.3 of [RFC9449].",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#189",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the subject token is a Refresh Token, the IdP MUST validate it the same way it would for a standard refresh_token grant at the token endpoint:",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#190",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The IdP MUST validate the subject token:",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#27",
+   "source": "MCP-EXT-EMA",
+   "section": "7.2 Scope of Enterprise Visibility and Policy Enforcement",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "This enables the enterprise IdP to enforce policies such as which users in the organization can use certain MCP clients with certain MCP servers.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#28",
+   "source": "MCP-EXT-EMA",
+   "section": "4.1 Processing Rules",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The IdP evaluates administrator-defined policies for the token exchange request and determines if the MCP Client should be granted access to act on behalf of the user for the target MCP Server and scopes.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#29",
+   "source": "MCP-EXT-EMA",
+   "section": "7.1 Client Registration",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "In most enterprise deployments, the IdP policy will only allow users to sign in to pre-registered clients.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-EMA#30",
+   "source": "MCP-EXT-EMA",
+   "section": "7.2 Scope of Enterprise Visibility and Policy Enforcement",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The visibility the IdP has between the MCP Client and MCP Server is limited to the process of issuing the access token, but does not extend to the actual MCP traffic between the MCP Client and Server.",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "MCP-EXT-EMA"
+ ]
+}

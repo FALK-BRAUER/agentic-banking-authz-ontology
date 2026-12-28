@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessConditionPolicy",
+ "localName": "AccessConditionPolicy",
+ "label": "access condition policy",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessConditionPolicyState",
+    "targetLabel": "AccessConditionPolicyState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Conditional Access for agent identities",
+   "source": "MS-AID-GOVERNANCE",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
+  }
+ ],
+ "sources": [
+  "MS-AID-GOVERNANCE"
+ ]
+}

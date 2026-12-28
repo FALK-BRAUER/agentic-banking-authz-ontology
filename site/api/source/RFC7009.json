@@ -1,0 +1,157 @@
+{
+ "id": "RFC7009",
+ "title": "OAuth 2.0 Token Revocation",
+ "issuer": "IETF",
+ "version": "RFC 7009",
+ "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC7009#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC7009#19",
+    "RFC7009#20",
+    "RFC7009#21",
+    "RFC7009#22",
+    "RFC7009#23",
+    "RFC7009#24",
+    "RFC7009#25",
+    "RFC7009#26",
+    "RFC7009#27",
+    "RFC7009#28",
+    "RFC7009#29",
+    "RFC7009#3",
+    "RFC7009#30",
+    "RFC7009#31",
+    "RFC7009#32",
+    "RFC7009#33",
+    "RFC7009#34",
+    "RFC7009#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC7009#36",
+    "RFC7009#37",
+    "RFC7009#38",
+    "RFC7009#39",
+    "RFC7009#4",
+    "RFC7009#40",
+    "RFC7009#41",
+    "RFC7009#42",
+    "RFC7009#43",
+    "RFC7009#44",
+    "RFC7009#45",
+    "RFC7009#46"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+   "label": "Authorization grant",
+   "url": "../concept/Cn0c313ffdad.json",
+   "records": [
+    "RFC7009#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4e35e4067c",
+   "label": "Revocation endpoint",
+   "url": "../concept/Cn4e35e4067c.json",
+   "records": [
+    "RFC7009#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+   "label": "Confidential client",
+   "url": "../concept/ConfidentialClient.json",
+   "records": [
+    "RFC7009#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "RFC7009#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "../concept/ProtectedResource.json",
+   "records": [
+    "RFC7009#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicClient",
+   "label": "Public client",
+   "url": "../concept/PublicClient.json",
+   "records": [
+    "RFC7009#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "RFC7009#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "../concept/ResourceOwner.json",
+   "records": [
+    "RFC7009#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC7009#10",
+    "RFC7009#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOauth",
+   "label": "Revocation request",
+   "url": "../concept/RevocationRequestOauth.json",
+   "records": [
+    "RFC7009#11",
+    "RFC7009#13",
+    "RFC7009#50",
+    "RFC7009-C08#259"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "../concept/TokenOauth.json",
+   "records": [
+    "RFC7009#12",
+    "RFC7009#51"
+   ]
+  }
+ ]
+}

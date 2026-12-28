@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+ "localName": "AuthenticationEventOauth",
+ "label": "authentication event [OAuth]",
+ "definition": "acr: String specifying an authentication context class reference value that identifies the authentication context class that was satisfied by the user-authentication event performed.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfies",
+    "label": "satisfies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+    "targetLabel": "Authentication context class",
+    "targetUrl": "AuthenticationContextClass.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#1",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "The authentication event associated with the access token presented with the request"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/containsOrReferences",
+    "label": "containsOrReferences",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/containsOrReferences",
+    "label": "containsOrReferences",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#12",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9470#50",
+   "source": "RFC9470",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+  }
+ ],
+ "sources": [
+  "RFC9470"
+ ]
+}

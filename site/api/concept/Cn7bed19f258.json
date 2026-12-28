@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bed19f258",
+ "localName": "Cn7bed19f258",
+ "label": "Issuer",
+ "definition": "An entity role that asserts claims about one or more subjects and creates a verifiable credential from them",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "Issuer.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#8",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "A role an [entity](#dfn-entities) can perform by asserting [claims](#dfn-claims) about one or more [subjects](#dfn-subjects), creating a [verifiable credential](#dfn-verifiable-credential) from these"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#8",
+   "source": "W3C-VC2",
+   "section": "term: Issuer",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "A role an [entity](#dfn-entities) can perform by asserting [claims](#dfn-claims) about one or more [subjects](#dfn-subjects), creating a [verifiable credential](#dfn-verifiable-credential) from these"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

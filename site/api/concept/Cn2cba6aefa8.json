@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2cba6aefa8",
+ "localName": "Cn2cba6aefa8",
+ "label": "Contractual commitment",
+ "definition": "A promise or pledge that one of the parties makes to perform some action or fulfil some duty",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+   "label": "Contractual element",
+   "url": "ContractualElement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#13",
+   "source": "FIBO",
+   "section": "term: contractual commitment",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "a promise or pledge made by one of the parties to perform some action or fulfill some duty"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

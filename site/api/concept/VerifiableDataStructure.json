@@ -1,0 +1,138 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+ "localName": "VerifiableDataStructure",
+ "label": "Verifiable data structure",
+ "definition": "A data structure in which signed statements can be inserted as they are registered by a transparency service",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+    "targetLabel": "Statement sequence",
+    "targetUrl": "StatementSequence.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#13",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement Sequence: a sequence of Signed Statements captured by a VDS."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/capturedBy",
+    "label": "capturedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AppendOnlyLog",
+    "fromLabel": "Append-only log",
+    "fromUrl": "AppendOnlyLog.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/capturedBy",
+    "label": "capturedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+    "fromLabel": "Statement sequence",
+    "fromUrl": "StatementSequence.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/demonstratesInclusionIn",
+    "label": "demonstratesInclusionIn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "fromLabel": "Receipt",
+    "fromUrl": "Receipt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#14",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Transparency Service: an entity that maintains and extends the VDS and endorses its state."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "fromLabel": "Transparency service",
+    "fromUrl": "TransparencyService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/modifies",
+    "label": "modifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "fromLabel": "Registration",
+    "fromUrl": "RegistrationTransparencyAndTimeStamping.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#17",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#17",
+   "source": "IETF-SCITT",
+   "section": "term: verifiable data structure",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Verifiable Data Structure: a data structure defined in [RFC9942] in which Signed Statements can be inserted as they are Registered by a TS."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#119",
+   "source": "IETF-SCITT",
+   "section": "5.1.3 Verifiable Data Structure",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "This VDS MUST support the following security requirements: […] Replayability: the VDS includes sufficient information to enable authorized actors with access to its content to check that each data structure representing each Signed Statement has been correctly registered.",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

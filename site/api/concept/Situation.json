@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Situation",
+ "localName": "Situation",
+ "label": "Situation",
+ "definition": "A setting, state of being or relationship that is relatively stable for some period of time",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+   "label": "Authorisation",
+   "url": "AuthorizationSemanticWeb.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f6061f0bf",
+   "label": "Membership",
+   "url": "Cn4f6061f0bf.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#25",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#25",
+   "source": "OMG-COMMONS",
+   "section": "term: situation",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "setting, state of being, or relationship that is relatively stable for some period of time"
+  }
+ ],
+ "sources": [
+  "OMG-COMMONS"
+ ]
+}

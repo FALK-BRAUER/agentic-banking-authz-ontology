@@ -1,0 +1,39 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CyberAttack",
+ "localName": "CyberAttack",
+ "label": "Cyber-attack",
+ "definition": "A malicious ICT-related incident that is caused by an attempt of a threat actor to destroy, expose, alter, disable, steal or gain unauthorised access to, or make unauthorised use of, an asset",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "DORA#3",
+   "source": "DORA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  },
+  {
+   "kind": "term",
+   "record": "DORA#3",
+   "source": "DORA",
+   "section": "term: cyber-attack",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "a malicious ICT-related incident caused by means of an attempt perpetrated by any threat actor to destroy, expose, alter, disable, steal or gain unauthorised access to, or make unauthorised use of, an"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

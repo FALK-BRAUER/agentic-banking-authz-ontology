@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/BehaviouralBaseline",
+ "localName": "BehaviouralBaseline",
+ "label": "behavioural baseline",
+ "definition": "behavioral baseline that includes goal state, tool-use patterns, and invariant properties",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10 · https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

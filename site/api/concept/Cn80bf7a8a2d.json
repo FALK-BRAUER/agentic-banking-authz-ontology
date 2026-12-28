@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn80bf7a8a2d",
+ "localName": "Cn80bf7a8a2d",
+ "label": "Reasonably foreseeable misuse",
+ "definition": "A use of an AI system that is not in accordance with its intended purpose (the source continues with foreseeable human behaviour; the quote is cut)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/deviatesFrom",
+    "label": "deviates from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn30b31a5332",
+    "targetLabel": "Intended purpose",
+    "targetUrl": "Cn30b31a5332.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#11",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘reasonably foreseeable misuse’ means the use of an AI system in a way that is not in accordance with its intended purpose"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-AIA#11",
+   "source": "EU-AIA",
+   "section": "term: reasonably foreseeable misuse",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘reasonably foreseeable misuse’ means the use of an AI system in a way that is not in accordance with its intended purpose"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

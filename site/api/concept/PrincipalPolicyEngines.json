@@ -1,0 +1,157 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+ "localName": "PrincipalPolicyEngines",
+ "label": "Requester",
+ "definition": "A system role in which an authenticated user or device makes a request whose action a policy engine evaluates",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/makesRequest",
+    "label": "makesRequest",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "targetLabel": "Authorization request (policy engine)",
+    "targetUrl": "AuthorizationRequestPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#1",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "which principals are allowed to perform which *actions*"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "fromLabel": "Authorization request (policy engine)",
+    "fromUrl": "AuthorizationRequestPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tag",
+   "label": "tag",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#14",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#14",
+   "source": "CEDAR",
+   "section": "term: principal",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Once authenticated, a user or device becomes a *principal* that can make a request."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

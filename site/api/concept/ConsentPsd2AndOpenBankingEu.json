@@ -1,0 +1,537 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+ "localName": "ConsentPsd2AndOpenBankingEu",
+ "label": "Consent (XS2A)",
+ "definition": "An authority relationship in which a payment service user agrees to transactions that a third party provider carries out at the account servicer's interface",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessibleAccount",
+    "targetLabel": "Accessible account",
+    "targetUrl": "AccessibleAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#232",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "is the list of accounts, where the consent of the PSU has been granted"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+    "targetLabel": "PSU (open banking)",
+    "targetUrl": "Cn8c7f4cb421.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#5",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Each transaction at the XS2A interface is subject to the consent of the PSU."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#5",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Each transaction at the XS2A interface is subject to the consent of the PSU."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ReadAccountDataRequest",
+    "targetLabel": "Read account data request",
+    "targetUrl": "ReadAccountDataRequest.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationSubResource",
+    "label": "has authorization sub resource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__authorizationsubresource",
+    "label": "has authorizationsubresource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEuState",
+    "targetLabel": "ConsentPsd2AndOpenBankingEuState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/replaces",
+    "label": "replaces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#192",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This consent is then authorised by the PSU towards the ASPSP"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+    "fromLabel": "PSU (open banking)",
+    "fromUrl": "Cn8c7f4cb421.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#7",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "where a payment transaction is initiated by the payee on the basis of the consent given by the payer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+    "fromLabel": "Direct debit",
+    "fromUrl": "DirectDebit.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__consentpsd2andopenbankingeu",
+    "label": "contains",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/deletes",
+    "label": "deletes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/groups",
+    "label": "groups",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#6",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "fromLabel": "Account access consent",
+    "fromUrl": "AccountAccessConsent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/replaces",
+    "label": "replaces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access",
+   "label": "access",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorisationid",
+   "label": "authorisationid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentid",
+   "label": "consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentstatus",
+   "label": "consentstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/frequencyperday",
+   "label": "frequencyperday",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/link",
+   "label": "link",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/permitted_frequency_per_day",
+   "label": "permitted_frequency_per_day",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/recurringindicator",
+   "label": "recurringindicator",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startauthorisation",
+   "label": "startauthorisation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startauthorisationwithencryptedpsuauthentication",
+   "label": "startauthorisationwithencryptedpsuauthentication",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startauthorisationwithpsuauthentication",
+   "label": "startauthorisationwithpsuauthentication",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startauthorisationwithpsuidentification",
+   "label": "startauthorisationwithpsuidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validity_period_in_day",
+   "label": "validity_period_in_day",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validuntil",
+   "label": "validuntil",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-MCM#21",
+   "source": "BERLIN-MCM",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#5",
+   "source": "BERLIN-OPRULES",
+   "section": "term: Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Each transaction at the XS2A interface is subject to the consent of the PSU."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#21",
+   "source": "BERLIN-MCM",
+   "section": "5.1.1 Extension for the Detailed Consent Model",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The remark on side effects above does not apply within the Multiple Consent Service.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#22",
+   "source": "BERLIN-MCM",
+   "section": "5.1.1 Extension for the Detailed Consent Model",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "then the former consent automatically expires as soon as the new consent request is authorised by the PSU.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#23",
+   "source": "BERLIN-MCM",
+   "section": "1.2 XS2A Interface Specification",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "allow the TPP to submit several recurring consent requests with potential difference in consent AIS scope for the same PSU",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#24",
+   "source": "BERLIN-MCM",
+   "section": "5.1.1 Extension for the Detailed Consent Model",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "There are no expiration side effects foreseen for Consent Requests where the \"recurringIndicator\" equals false.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#25",
+   "source": "BERLIN-MCM",
+   "section": "5.1.2 Extensions for the Bank Offered and Global Consent Model",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The same changes as above apply to the definitions of the Account Information Consent Request for bank offered and global consent models",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#166",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.2 Consent Request on Account List or without Indication of Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In this case the call creates an account information consent resource at the ASPSP to return a list of all available accounts, resp. all available accounts with its balances.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#167",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.4 Delete an Account Information Consent Object",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Deletes a given consent.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#168",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.2 Consent Request on Account List or without Indication of Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For this function the Embedded SCA Approach is not supported.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#169",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the side effect may only apply, if a PSU with a given PSU-ID is submitting a new recurring consent and a second recurring consent exists already",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#170",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "then the former consent automatically expires as soon as the new consent request is authorised by the PSU.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#171",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.4 Get Authorisation Sub-Resources Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Will deliver an array of resource identifications of all generated authorisation sub-resources.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#172",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.2 Data Overview Account Information Service",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Asking for the consent to retrieve account information data of a multicurrency accounts implies getting it for all sub-accounts.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#173",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.1.1.6 Multilevel SCA Approach: Example Decoupled SCA Approach",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The multilevel SCA Approach flows for the Establish Consent Requests will follow exactly the same pattern as for the Payment Initiation, cp. Section 5.1.12.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#174",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "There are no expiration side effects foreseen for Consent Requests where the \"recurringIndicator\" equals false.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#175",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Starts an authorisation process for establishing account information consent data on the server.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#176",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.2.2 Update PSU Data (Authentication) in the Decoupled or Embedded Approach",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Updates the account information consent authorisation sub-resource data on the server by PSU credential data, if requested by the ASPSP",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#177",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.2.1 Update PSU Data (Identification)",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Updates the account information consent authorisation data on the server by PSU data, if requested by the ASPSP.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#68",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Consent to execute a payment transaction or a series of payment transactions shall be given in the form agreed between the payer and the payment service provider.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#69",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The procedure for giving consent shall be agreed between the payer and the relevant payment service provider(s).",
+   "verb": "shall",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "PSD2"
+ ]
+}

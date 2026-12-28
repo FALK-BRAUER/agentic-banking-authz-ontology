@@ -1,0 +1,194 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationAiGovernance",
+ "localName": "OrganizationAiGovernance",
+ "label": "organization [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accountableFor",
+    "label": "accountable for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC-C08#1115",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#55",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#55",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions / Agent identity",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#56",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2 Make humans meaningfully accountable / Outside the organisation",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#57",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#58",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#59",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#60",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#61",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#62",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3 Implement technical controls and processes",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#63",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#64",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3 Implement technical controls and processes",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#65",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions / Evaluating the residual risks",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#66",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#67",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2 Make humans meaningfully accountable / Outside the organisation",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#68",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2 Make humans meaningfully accountable",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#69",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3 Implement technical controls and processes",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#70",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2 Make humans meaningfully accountable",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

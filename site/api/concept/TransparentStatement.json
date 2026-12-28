@@ -1,0 +1,154 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+ "localName": "TransparentStatement",
+ "label": "Transparent statement",
+ "definition": "A signed statement that is augmented with a receipt created via registration in a transparency service",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+   "label": "Signed statement",
+   "url": "SignedStatement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/aggregates__receipt",
+    "label": "aggregates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "targetLabel": "Receipt",
+    "targetUrl": "Receipt.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/augments",
+    "label": "augments",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "targetLabel": "Signed statement",
+    "targetUrl": "SignedStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "targetLabel": "Receipt",
+    "targetUrl": "Receipt.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparentStatementState",
+    "targetLabel": "TransparentStatementState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/stores_in_unprotected_header__receipt",
+    "label": "stores in unprotected header",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "targetLabel": "Receipt",
+    "targetUrl": "Receipt.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/consumes",
+    "label": "consumes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Auditor",
+    "fromLabel": "Auditor",
+    "fromUrl": "Auditor.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/consumes",
+    "label": "consumes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyTransparencyAndTimeStamping",
+    "fromLabel": "Relying party",
+    "fromUrl": "RelyingPartyTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientTransparencyAndTimeStamping",
+    "fromLabel": "SCITT client",
+    "fromUrl": "ClientTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#3",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Auditor: an entity that checks the correctness and consistency of all Transparent Statements, or the transparent Statement Sequence, issued by a TS."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn735e5493a1",
+    "fromLabel": "Auditor",
+    "fromUrl": "Cn735e5493a1.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/receipt",
+   "label": "receipt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#15",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#15",
+   "source": "IETF-SCITT",
+   "section": "term: transparent statement",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Transparent Statement: a Signed Statement that is augmented with a Receipt created via Registration in a TS."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

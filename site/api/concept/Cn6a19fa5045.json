@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a19fa5045",
+ "localName": "Cn6a19fa5045",
+ "label": "Information Security Committee",
+ "definition": "A committee role whose holder manages cyber and information security under the oversight of the IT Strategy Committee",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/oversees",
+    "label": "oversees",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#15",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "An Information Security Committee (ISC), under the oversight of the ITSC, shall be formed for managing cyber/ information security."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+    "fromLabel": "IT Strategy Committee",
+    "fromUrl": "ItStrategyCommittee.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#15",
+   "source": "RBI-ITGRCA",
+   "section": "term: Information Security Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "An Information Security Committee (ISC), under the oversight of the ITSC, shall be formed for managing cyber/ information security."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

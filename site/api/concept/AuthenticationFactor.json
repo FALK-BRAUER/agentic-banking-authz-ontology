@@ -1,0 +1,106 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationFactor",
+ "localName": "AuthenticationFactor",
+ "label": "Authentication factor",
+ "definition": "A category of evidence in authentication that is something you know, something you have or something you are",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFactor",
+    "label": "has factor",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#10",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Every authenticator has one or more authentication factors."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+    "fromLabel": "Authenticator",
+    "fromUrl": "Authenticator.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#19",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Multi-factor authentication (MFA) refers to the use of more than one distinct factor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MultiFactorAuthentication",
+    "fromLabel": "MFA",
+    "fromUrl": "MultiFactorAuthentication.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#25",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘strong customer authentication’ means an authentication based on the use of two or more elements categorised as knowledge (something only the user knows), possession"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+    "fromLabel": "SCA",
+    "fromUrl": "StrongCustomerAuthentication.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#10",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#10",
+   "source": "NIST-800-63-4",
+   "section": "term: authentication factor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The three types of authentication factors are something you know, something you have, and something you are. Every authenticator has one or more authentication factors."
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#3",
+   "source": "EU-RTS-SCA",
+   "section": "term: authentication element",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "two or more elements which are categorised as knowledge, possession and inherence"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA",
+  "NIST-800-63-4"
+ ]
+}

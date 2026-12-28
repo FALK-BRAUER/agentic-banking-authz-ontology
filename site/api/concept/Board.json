@@ -1,0 +1,169 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Board",
+ "localName": "Board",
+ "label": "board",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PRA-SS1-23#19",
+   "source": "PRA-SS1-23",
+   "section": null,
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#53",
+   "source": "MAS-AIRM",
+   "section": "3.2 AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#54",
+   "source": "MAS-AIRM",
+   "section": "3.4 AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#105",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.2 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#106",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.1 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#107",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.2 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#108",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.4 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#109",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.2 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#110",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.4 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#111",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.2 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#112",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.2 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#19",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.6 Use of externally developed models",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#20",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.1 Board of directors’ responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#21",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2 Governance",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS2-21#35",
+   "source": "PRA-SS2-21",
+   "section": "4.3 Governance",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+   "verb": "cannot",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS2-21#36",
+   "source": "PRA-SS2-21",
+   "section": "4.10 Governance",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+   "verb": "should",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM",
+  "MAS-OUTSOURCING",
+  "PRA-SS1-23",
+  "PRA-SS2-21"
+ ]
+}

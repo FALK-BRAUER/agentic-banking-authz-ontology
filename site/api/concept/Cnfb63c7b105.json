@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfb63c7b105",
+ "localName": "Cnfb63c7b105",
+ "label": "Access agreement",
+ "definition": "An agreement for access to organisational systems that an organisation develops and documents (our wording from usage)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn400f8efde0",
+    "targetLabel": "Organisational user",
+    "targetUrl": "Cn400f8efde0.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#12759",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Rules of behavior represent a type of access agreement for organizational users."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#14394",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "PS-6 ACCESS AGREEMENTS Control: a. Develop and document access agreements for organizational systems;"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#1",
+   "source": "NIST-800-53",
+   "section": "term: access agreement",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Develop and document access agreements for organizational systems;"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

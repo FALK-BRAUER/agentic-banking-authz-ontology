@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Equivalentamount",
+ "localName": "Equivalentamount",
+ "label": "Equivalent amount",
+ "definition": "A message element that gives the amount of money to be moved between debtor and creditor, before deduction of charges, in the currency of the debtor's account, when it is moved in a different currency",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#90",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"AmountType4Choice\"> <xs:choice> <xs:element name=\"InstdAmt\" type=\"ActiveOrHistoricCurrencyAndAmount\"/> <xs:element name=\"EqvtAmt\" type=\"EquivalentAmount2\"/>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Amounttype4choice",
+    "fromLabel": "Amount type choice",
+    "fromUrl": "Amounttype4choice.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount",
+   "label": "amount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#39",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#39",
+   "source": "ISO20022-PAY",
+   "section": "term: EquivalentAmount",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Amount of money to be moved between debtor and creditor, before deduction of charges,         expressed in the currency of the debtor's account, and to be moved in a different currency."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

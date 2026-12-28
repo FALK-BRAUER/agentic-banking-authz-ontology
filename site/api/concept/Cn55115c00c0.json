@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn55115c00c0",
+ "localName": "Cn55115c00c0",
+ "label": "Delegated user sub-identity",
+ "definition": "An identity that is created for an agent from, and intrinsically linked to, a user's session",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserSessionAiGovernance",
+    "targetLabel": "User session",
+    "targetUrl": "UserSessionAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#9",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "this model creates an identity that is intrinsically linked to and derived from that user's session."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#9",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: Delegated User Sub-Identity",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "this model creates an identity that is intrinsically linked to and derived from that user's session."
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

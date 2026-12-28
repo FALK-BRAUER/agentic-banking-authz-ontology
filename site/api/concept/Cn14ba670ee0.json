@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14ba670ee0",
+ "localName": "Cn14ba670ee0",
+ "label": "Nonpublic information",
+ "definition": "An item of electronic information that is not publicly available and meets further criteria of the NYDFS definition",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#218",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "fromLabel": "Information system",
+    "fromUrl": "InformationSystem.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NYDFS-500#8",
+   "source": "NYDFS-500",
+   "section": "term: nonpublic information",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

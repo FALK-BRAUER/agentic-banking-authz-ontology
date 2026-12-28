@@ -1,0 +1,92 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+ "localName": "AccountHolderSemanticWeb",
+ "label": "Account holder",
+ "definition": "A party role that is held by the party that owns an account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+   "label": "Customer account holder",
+   "url": "CustomerAccountHolder.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#2",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "party that owns an account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/transactsOn",
+    "label": "transactsOn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_evidence",
+   "label": "authorization_evidence",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#2",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#2",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: account holder",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "party that owns an account"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#2",
+   "source": "FIBO",
+   "section": "term: account holder",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "party that owns an account"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS"
+ ]
+}

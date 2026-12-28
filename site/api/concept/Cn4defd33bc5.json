@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4defd33bc5",
+ "localName": "Cn4defd33bc5",
+ "label": "Mandate initiation request",
+ "definition": "A record that is a message setting up the instruction which allows the debtor agent to accept the creditor's debit instructions on the debtor's account",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#13",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The MandateInitiationRequest message is used to setup the instruction that allows the debtor agent to accept instructions from the creditor, through the creditor agent, to debit the account of the deb"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Groupheader",
+    "targetLabel": "Group header",
+    "targetUrl": "Groupheader.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE-C08#485",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"MandateInitiationRequestV08\"> <xs:sequence> <xs:element name=\"GrpHdr\" type=\"GroupHeader110\""
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#9",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateAcceptanceReport message is used to confirm the acceptance or rejection of a MandateRequest message."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0f30201a63",
+    "fromLabel": "Mandate acceptance report",
+    "fromUrl": "Cn0f30201a63.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#13",
+   "source": "ISO20022-MANDATE",
+   "section": "term: mandate initiation request",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The MandateInitiationRequest message is used to setup the instruction that allows the debtor agent to accept instructions from the creditor, through the creditor agent, to debit the account of the deb"
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

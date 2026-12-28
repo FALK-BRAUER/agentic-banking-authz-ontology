@@ -1,0 +1,219 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+ "localName": "VerifierSemanticWeb",
+ "label": "Verifier",
+ "definition": "A party role in which an entity receives one or more verifiable credentials, optionally inside a verifiable presentation, for processing",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna1566ad9ee",
+    "targetLabel": "Verifiable data registry",
+    "targetUrl": "Cna1566ad9ee.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2-C08#5307",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Other identifiers use verifiable data registries where such metadata is automatically published for use by [verifiers](#dfn-verifier)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/directly_trusts_or_does_not_trust__issuer",
+    "label": "directly trusts or does not trust",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_role_performed_by__entitysemanticweb",
+    "label": "is role performed by entitysemanticweb",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/receives",
+    "label": "receives",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#9",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Data derived from one or more [verifiable credentials](#dfn-verifiable-credential) issued by one or more [issuers](#dfn-issuers) that is shared with a specific [verifier](#dfn-verifier)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8877b919f6",
+    "fromLabel": "Presentation",
+    "fromUrl": "Cn8877b919f6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "W3C-VC2#17",
+   "source": "W3C-VC2",
+   "section": null,
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-VC2#17",
+   "source": "W3C-VC2",
+   "section": "term: verifier",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "A role an [entity](#dfn-entities) performs by receiving one or more [verifiable credentials](#dfn-verifiable-credential), optionally inside a [verifiable presentation](#dfn-verifiable-presentation) fo"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#100",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "This section contains an algorithm that [conforming verifier implementations](#dfn-conforming-verifier-implementation) *MUST* run when verifying a [verifiable credential](#dfn-verifiable-credential) or a [verifiable presentation](#dfn-verifiable-presentation).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#101",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Ensure that the securing mechanism has properly protected the [conforming document](#dfn-conforming-document)",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#102",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "If `result`.`status` is set to `true`, ensure that `result`.`document` is a [conforming document](#dfn-conforming-document).",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#103",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The steps for verifying the state of the securing mechanism and verifying that the input document is a [conforming document](#dfn-conforming-document) *MAY* be performed in a different order than that provided above as long as the implementation returns errors for the same invalid inputs.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#104",
+   "source": "W3C-VC2",
+   "section": "4.10 Status",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Reconciling such conflicts is a part of the [validation](#dfn-claim-validation) process, hence part of the verifier's business logic, and therefore out of scope for this specification.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#105",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "If it is not, set `result`.`status` to `false`, remove the `document` property from `result`, and add at least one [MALFORMED_VALUE_ERROR](#MALFORMED_VALUE_ERROR) to `result`.`errors`.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#106",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "If `result`.`status` is set to `false`, add a [CRYPTOGRAPHIC_SECURITY_ERROR](#CRYPTOGRAPHIC_SECURITY_ERROR) to `result`.`errors`.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#107",
+   "source": "W3C-VC2",
+   "section": "7.1 Verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Return `result`.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#108",
+   "source": "W3C-VC2",
+   "section": "2 Terminology",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "It also specifies that [verifiers](#dfn-verifier) validate claims in [verifiable credentials](#dfn-verifiable-credential) before relying on them.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#99",
+   "source": "W3C-VC2",
+   "section": "5.1 Trust Model",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The [verifier](#dfn-verifier) expects the [issuer](#dfn-issuers) to verifiably issue the [credential](#dfn-credential) that it receives.",
+   "verb": "expects",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

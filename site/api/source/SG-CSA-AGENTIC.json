@@ -1,0 +1,224 @@
+{
+ "id": "SG-CSA-AGENTIC",
+ "title": "CSA Securing Agentic AI addendum",
+ "issuer": "CSA Singapore",
+ "version": "Addendum 1.0",
+ "url": "https://www.csa.gov.sg/",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "SG-CSA-AGENTIC#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "SG-CSA-AGENTIC#19",
+    "SG-CSA-AGENTIC#20",
+    "SG-CSA-AGENTIC#21",
+    "SG-CSA-AGENTIC#22",
+    "SG-CSA-AGENTIC#23",
+    "SG-CSA-AGENTIC#24",
+    "SG-CSA-AGENTIC#25",
+    "SG-CSA-AGENTIC#26",
+    "SG-CSA-AGENTIC#27",
+    "SG-CSA-AGENTIC#28",
+    "SG-CSA-AGENTIC#29",
+    "SG-CSA-AGENTIC#30",
+    "SG-CSA-AGENTIC#31",
+    "SG-CSA-AGENTIC#32",
+    "SG-CSA-AGENTIC#33",
+    "SG-CSA-AGENTIC#34",
+    "SG-CSA-AGENTIC#35",
+    "SG-CSA-AGENTIC#36",
+    "SG-CSA-AGENTIC#37",
+    "SG-CSA-AGENTIC#38",
+    "SG-CSA-AGENTIC#39",
+    "SG-CSA-AGENTIC#40",
+    "SG-CSA-AGENTIC#41",
+    "SG-CSA-AGENTIC#42",
+    "SG-CSA-AGENTIC#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "SG-CSA-AGENTIC#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditLog",
+   "label": "Decision audit log",
+   "url": "../concept/AuditLog.json",
+   "records": [
+    "SG-CSA-AGENTIC#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn11f33a6042",
+   "label": "Centralised middleware",
+   "url": "../concept/Cn11f33a6042.json",
+   "records": [
+    "SG-CSA-AGENTIC#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14ab5053e4",
+   "label": "Non-human identity",
+   "url": "../concept/Cn14ab5053e4.json",
+   "records": [
+    "SG-CSA-AGENTIC#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20cb2e21d8",
+   "label": "Agent documentation card",
+   "url": "../concept/Cn20cb2e21d8.json",
+   "records": [
+    "SG-CSA-AGENTIC#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e6b214e87",
+   "label": "Orchestrator agent",
+   "url": "../concept/Cn2e6b214e87.json",
+   "records": [
+    "SG-CSA-AGENTIC#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn372f720c94",
+   "label": "Orchestration and enforcement plane",
+   "url": "../concept/Cn372f720c94.json",
+   "records": [
+    "SG-CSA-AGENTIC#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5bed43fbae",
+   "label": "Interface agent",
+   "url": "../concept/Cn5bed43fbae.json",
+   "records": [
+    "SG-CSA-AGENTIC#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn88d8ca862d",
+   "label": "SIEM",
+   "url": "../concept/Cn88d8ca862d.json",
+   "records": [
+    "SG-CSA-AGENTIC#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9b9142534b",
+   "label": "Decentralised identifier",
+   "url": "../concept/Cn9b9142534b.json",
+   "records": [
+    "SG-CSA-AGENTIC#8",
+    "SG-CSA-AGENTIC-C08#900"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+   "label": "Audit log",
+   "url": "../concept/Cna2d0d7ad0e.json",
+   "records": [
+    "SG-CSA-AGENTIC#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna36b6291df",
+   "label": "Specialist agent",
+   "url": "../concept/Cna36b6291df.json",
+   "records": [
+    "SG-CSA-AGENTIC#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb709d7212",
+   "label": "Agent identity registry",
+   "url": "../concept/Cndb709d7212.json",
+   "records": [
+    "SG-CSA-AGENTIC#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3d7a8d729",
+   "label": "Circuit breaker",
+   "url": "../concept/Cne3d7a8d729.json",
+   "records": [
+    "SG-CSA-AGENTIC#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "SG-CSA-AGENTIC#52",
+    "SG-CSA-AGENTIC#53"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "SG-CSA-AGENTIC#10",
+    "SG-CSA-AGENTIC#54",
+    "SG-CSA-AGENTIC#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "../concept/PolicyEngine.json",
+   "records": [
+    "SG-CSA-AGENTIC#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentAiGovernance",
+   "label": "risk assessment [AI governance]",
+   "url": "../concept/RiskAssessmentAiGovernance.json",
+   "records": [
+    "SG-CSA-AGENTIC-C08#597"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+   "label": "Role (access control)",
+   "url": "../concept/RoleAiGovernanceNistPolicyEngines.json",
+   "records": [
+    "SG-CSA-AGENTIC#14",
+    "SG-CSA-AGENTIC#57",
+    "SG-CSA-AGENTIC#58",
+    "SG-CSA-AGENTIC#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+   "label": "Tool",
+   "url": "../concept/ToolAiGovernance.json",
+   "records": [
+    "SG-CSA-AGENTIC#18",
+    "SG-CSA-AGENTIC#78",
+    "SG-CSA-AGENTIC#79",
+    "SG-CSA-AGENTIC#80",
+    "SG-CSA-AGENTIC#81",
+    "SG-CSA-AGENTIC#82"
+   ]
+  }
+ ]
+}

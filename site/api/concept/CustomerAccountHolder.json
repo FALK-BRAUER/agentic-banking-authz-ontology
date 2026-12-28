@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccountHolder",
+ "localName": "CustomerAccountHolder",
+ "label": "Customer account holder",
+ "definition": "An account holder role whose holder owns a customer account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+   "label": "Account holder",
+   "url": "AccountHolderSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "targetLabel": "Customer account",
+    "targetUrl": "CustomerAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPrimaryAccountHolder",
+    "label": "hasPrimaryAccountHolder",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "fromLabel": "Customer account",
+    "fromUrl": "CustomerAccount.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSecondaryAccountHolder",
+    "label": "hasSecondaryAccountHolder",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "fromLabel": "Customer account",
+    "fromUrl": "CustomerAccount.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO-ACCOUNTS#8",
+   "source": "FIBO-ACCOUNTS",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#8",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: customer account holder",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "party that owns a customer account"
+  }
+ ],
+ "sources": [
+  "FIBO-ACCOUNTS"
+ ]
+}

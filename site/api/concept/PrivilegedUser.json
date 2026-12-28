@@ -1,0 +1,110 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+ "localName": "PrivilegedUser",
+ "label": "Privileged user",
+ "definition": "A party role that is held by a user who by function or role has been allocated powers in an information system significantly greater than those of other users",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+   "label": "System user",
+   "url": "UserNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasElevatedPowersWithin",
+    "label": "hasElevatedPowersWithin",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+    "targetLabel": "Privileged account",
+    "targetUrl": "PrivilegedAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53#15",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Establish and administer privileged user accounts"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/allocated_power",
+   "label": "allocated_power",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#24",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#24",
+   "source": "RBI-ITGRCA",
+   "section": "term: Privileged user",
+   "url": "https://www.rbi.org.in/",
+   "quote": "refers to user who, by virtue of function, and/or role, has been allocated powers within an information system, which are significantly greater than those available to the"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#42",
+   "source": "EBA-ICT-GL",
+   "section": "term: privileged user",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "at a minimum, all activities by privileged users should be logged and monitored."
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#7",
+   "source": "MAS-TRM",
+   "section": "term: privileged account",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#42",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "at a minimum, all activities by privileged users should be logged and monitored.",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "MAS-TRM",
+  "RBI-ITGRCA"
+ ]
+}

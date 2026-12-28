@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessibleAccount",
+ "localName": "AccessibleAccount",
+ "label": "Accessible account",
+ "definition": "An account of an account servicer for which the payment service user's consent grants at least one account information service",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "AccountSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#232",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "is the list of accounts, where the consent of the PSU has been granted"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#232",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#232",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: accessible account",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The list of accessible accounts of an ASPSP related to a PSU's consent is the list of accounts, where the consent of the PSU has been granted to at least one of the defined account informa"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "id": "ID-JAG",
+ "title": "Identity Assertion JWT Authorization Grant (IETF draft)",
+ "issuer": "IETF OAuth WG",
+ "version": "draft-06",
+ "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "ID-JAG#76",
+    "ID-JAG#77",
+    "ID-JAG#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "ID-JAG#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+   "label": "Actor",
+   "url": "../concept/ActorOauth.json",
+   "records": [
+    "ID-JAG#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "ID-JAG#3",
+    "ID-JAG#79"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "ID-JAG#106",
+    "ID-JAG#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "ID-JAG#100",
+    "ID-JAG#101",
+    "ID-JAG#102",
+    "ID-JAG#103",
+    "ID-JAG#104",
+    "ID-JAG#105",
+    "ID-JAG#4",
+    "ID-JAG#80",
+    "ID-JAG#81",
+    "ID-JAG#82",
+    "ID-JAG#83",
+    "ID-JAG#84",
+    "ID-JAG#85",
+    "ID-JAG#86",
+    "ID-JAG#87",
+    "ID-JAG#88",
+    "ID-JAG#89",
+    "ID-JAG#90",
+    "ID-JAG#91",
+    "ID-JAG#92",
+    "ID-JAG#93",
+    "ID-JAG#94",
+    "ID-JAG#95",
+    "ID-JAG#96",
+    "ID-JAG#97",
+    "ID-JAG#98",
+    "ID-JAG#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientRegistration",
+   "label": "Client registration",
+   "url": "../concept/ClientRegistration.json",
+   "records": [
+    "ID-JAG#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn33c37d45cc",
+   "label": "JIT provisioning",
+   "url": "../concept/Cn33c37d45cc.json",
+   "records": [
+    "ID-JAG#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9e5cf4b580",
+   "label": "Tenant",
+   "url": "../concept/Cn9e5cf4b580.json",
+   "records": [
+    "ID-JAG#18",
+    "ID-JAG-C08#377"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb1c17e52ba",
+   "label": "Subject resolution",
+   "url": "../concept/Cnb1c17e52ba.json",
+   "records": [
+    "ID-JAG#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb7c1f70cb9",
+   "label": "SAML NameID",
+   "url": "../concept/Cnb7c1f70cb9.json",
+   "records": [
+    "ID-JAG#16",
+    "ID-JAG-C08#709",
+    "ID-JAG-C08#720"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+   "label": "DPoP proof",
+   "url": "../concept/DpopProof.json",
+   "records": [
+    "ID-JAG#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+   "label": "End user",
+   "url": "../concept/EndUserOauth.json",
+   "records": [
+    "ID-JAG#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+   "label": "ID-JAG",
+   "url": "../concept/IdJag.json",
+   "records": [
+    "ID-JAG#10",
+    "ID-JAG#108",
+    "ID-JAG#109",
+    "ID-JAG-C08#600"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "../concept/IdentityAssertion.json",
+   "records": [
+    "ID-JAG#11",
+    "ID-JAG#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+   "label": "IdP authorization server",
+   "url": "../concept/IdpAuthorizationServer.json",
+   "records": [
+    "ID-JAG#12",
+    "ID-JAG#123",
+    "ID-JAG#124",
+    "ID-JAG#125",
+    "ID-JAG#126",
+    "ID-JAG#127",
+    "ID-JAG#128",
+    "ID-JAG#129",
+    "ID-JAG#130",
+    "ID-JAG#131",
+    "ID-JAG#132",
+    "ID-JAG#133",
+    "ID-JAG#134",
+    "ID-JAG#135",
+    "ID-JAG#136",
+    "ID-JAG#137",
+    "ID-JAG#138",
+    "ID-JAG#139",
+    "ID-JAG#140",
+    "ID-JAG#141",
+    "ID-JAG#142",
+    "ID-JAG#143",
+    "ID-JAG#144",
+    "ID-JAG#145",
+    "ID-JAG#146",
+    "ID-JAG#147",
+    "ID-JAG#148",
+    "ID-JAG#149",
+    "ID-JAG#150",
+    "ID-JAG#151",
+    "ID-JAG#152",
+    "ID-JAG#153",
+    "ID-JAG#154",
+    "ID-JAG#155",
+    "ID-JAG#156",
+    "ID-JAG#157",
+    "ID-JAG#158",
+    "ID-JAG#159",
+    "ID-JAG#160",
+    "ID-JAG#161",
+    "ID-JAG#162",
+    "ID-JAG#163",
+    "ID-JAG#164",
+    "ID-JAG#165",
+    "ID-JAG#166",
+    "ID-JAG#167",
+    "ID-JAG#168",
+    "ID-JAG#169",
+    "ID-JAG#170",
+    "ID-JAG#171",
+    "ID-JAG#172",
+    "ID-JAG#173",
+    "ID-JAG#174",
+    "ID-JAG#175",
+    "ID-JAG#176",
+    "ID-JAG#177",
+    "ID-JAG#178",
+    "ID-JAG#179",
+    "ID-JAG#180",
+    "ID-JAG#181",
+    "ID-JAG#182",
+    "ID-JAG#183",
+    "ID-JAG#184",
+    "ID-JAG#185",
+    "ID-JAG#186",
+    "ID-JAG#187",
+    "ID-JAG#188",
+    "ID-JAG#189",
+    "ID-JAG#190"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "ID-JAG#278"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+   "label": "Resource AS",
+   "url": "../concept/ResourceAuthorizationServer.json",
+   "records": [
+    "ID-JAG#13",
+    "ID-JAG#14",
+    "ID-JAG#17",
+    "ID-JAG#191",
+    "ID-JAG#192",
+    "ID-JAG#193",
+    "ID-JAG#194",
+    "ID-JAG#195",
+    "ID-JAG#196",
+    "ID-JAG#197",
+    "ID-JAG#198",
+    "ID-JAG#199",
+    "ID-JAG#200",
+    "ID-JAG#201",
+    "ID-JAG#202",
+    "ID-JAG#203",
+    "ID-JAG#204",
+    "ID-JAG#205",
+    "ID-JAG#206",
+    "ID-JAG#207",
+    "ID-JAG#208",
+    "ID-JAG#209",
+    "ID-JAG#210",
+    "ID-JAG#211",
+    "ID-JAG#212",
+    "ID-JAG#213",
+    "ID-JAG#214",
+    "ID-JAG#215",
+    "ID-JAG#216",
+    "ID-JAG#217",
+    "ID-JAG#218",
+    "ID-JAG#219",
+    "ID-JAG#220",
+    "ID-JAG#221",
+    "ID-JAG#222",
+    "ID-JAG#223",
+    "ID-JAG#224",
+    "ID-JAG#225",
+    "ID-JAG#226",
+    "ID-JAG#227",
+    "ID-JAG#228",
+    "ID-JAG#229",
+    "ID-JAG#230",
+    "ID-JAG#231",
+    "ID-JAG#232",
+    "ID-JAG#233",
+    "ID-JAG#234",
+    "ID-JAG#235",
+    "ID-JAG#236",
+    "ID-JAG#237",
+    "ID-JAG#238",
+    "ID-JAG#239",
+    "ID-JAG#240",
+    "ID-JAG#241",
+    "ID-JAG#242",
+    "ID-JAG#243",
+    "ID-JAG#244",
+    "ID-JAG#245",
+    "ID-JAG#246",
+    "ID-JAG#247",
+    "ID-JAG#248",
+    "ID-JAG#249",
+    "ID-JAG#250",
+    "ID-JAG#251",
+    "ID-JAG#252",
+    "ID-JAG#253",
+    "ID-JAG#254",
+    "ID-JAG#255",
+    "ID-JAG#256",
+    "ID-JAG#257",
+    "ID-JAG#258"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "ID-JAG#15",
+    "ID-JAG#259"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenErrorResponse",
+   "label": "Token error response",
+   "url": "../concept/TokenErrorResponse.json",
+   "records": [
+    "ID-JAG#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+   "label": "Token exchange request",
+   "url": "../concept/TokenExchangeRequest.json",
+   "records": [
+    "ID-JAG#19",
+    "ID-JAG#266",
+    "ID-JAG#267"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeResponse",
+   "label": "Token exchange response",
+   "url": "../concept/TokenExchangeResponse.json",
+   "records": [
+    "ID-JAG#20",
+    "ID-JAG#268"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+   "label": "Trust domain",
+   "url": "../concept/TrustDomain.json",
+   "records": [
+    "ID-JAG#21"
+   ]
+  }
+ ]
+}

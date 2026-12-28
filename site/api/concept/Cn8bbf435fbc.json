@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8bbf435fbc",
+ "localName": "Cn8bbf435fbc",
+ "label": "Request identifier",
+ "definition": "An identifier that a request to the Authorization API may carry to uniquely identify it",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+    "targetLabel": "Decision request",
+    "targetUrl": "Cn2e746f7962.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1607",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "targetLabel": "PEP",
+    "targetUrl": "PolicyEnforcementPoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08R#1607",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AUTHZEN#12",
+   "source": "AUTHZEN",
+   "section": "term: request identifier",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

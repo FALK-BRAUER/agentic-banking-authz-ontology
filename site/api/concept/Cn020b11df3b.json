@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn020b11df3b",
+ "localName": "Cn020b11df3b",
+ "label": "Affected individuals and communities",
+ "definition": "A party role that covers all individuals, groups, communities or organizations directly or indirectly affected by AI systems or by decisions based on their output",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#1",
+   "source": "NIST-AIRMF",
+   "section": "term: affected individuals/communities",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "encompass all individuals, groups, communities, or organizations directly or indirectly affected by AI systems or decisions based on the output of AI systems."
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

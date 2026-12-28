@@ -1,0 +1,334 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+ "localName": "AgentIdentityAiGovernance",
+ "label": "Agent identity",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14ab5053e4",
+   "label": "Non-human identity",
+   "url": "Cn14ab5053e4.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn93af347268",
+   "label": "Cryptographic agent identity",
+   "url": "Cn93af347268.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentUserAccount",
+    "targetLabel": "agent user account",
+    "targetUrl": "AgentUserAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-AGENT-USERS-C08#63",
+      "source": "MS-AID-AGENT-USERS",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-users"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtocolAuthentication",
+    "targetLabel": "Protocol authentication",
+    "targetUrl": "ProtocolAuthentication.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessPackage",
+    "targetLabel": "Access package",
+    "targetUrl": "AccessPackage.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-GOVERNANCE-C08#85",
+      "source": "MS-AID-GOVERNANCE",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#2",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernanceState",
+    "targetLabel": "AgentIdentityAiGovernanceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/tiedToAccountableParty",
+    "label": "tiedToAccountableParty",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HumanUser",
+    "targetLabel": "Human principal",
+    "targetUrl": "HumanUser.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityTemplate",
+    "targetLabel": "agent identity template",
+    "targetUrl": "AgentIdentityTemplate.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-ENTRA-AGENT-IDENTITIES-C08#69",
+      "source": "MS-ENTRA-AGENT-IDENTITIES",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-identities"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasIdentity",
+    "label": "hasIdentity",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#4",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "metadata including the agent's identity"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#3",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndb709d7212",
+    "fromLabel": "Agent identity registry",
+    "fromUrl": "Cndb709d7212.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/needs_distinct_governed_identity__agentidentityaigovernance",
+    "label": "needs distinct governed identity",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/accountable_owner",
+   "label": "accountable_owner",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/capacity",
+   "label": "capacity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#3",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#30",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: agent identity",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Agent identity must be enriched with metadata about its underlying model, version, and capa- bilities to enable risk-based access control."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#9",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: identity",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#36",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: identity",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Identity in this context includes both the agent’s assigned persona and any authentication material (API keys, OAuth tokens, delegated user sessions) that represent it."
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#2",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: agent digital id",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#3",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: agent identity",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Identity in this context includes both the agent’s assigned persona and any authentication material (API keys, OAuth tokens, delegated user sessions) that represent it."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#3",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: agent identity",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#28",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#32",
+   "source": "MAS-SAFR",
+   "section": "The SAFR Framework / The Agent Identity",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#33",
+   "source": "MAS-SAFR",
+   "section": "The SAFR Framework / The Agent Identity",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#34",
+   "source": "MAS-SAFR",
+   "section": "The SAFR Framework / The Agent Identity",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#35",
+   "source": "MAS-SAFR",
+   "section": "p. 8 The SAFR Framework",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#128",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI10 Rogue Agents / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Implement per-agent cryptographic identity attestation and enforce behavioral integrity baselines throughout the agent lifecycle.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#129",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Major platforms integrate agents into their identity and access management systems, treating them as managed non-human identities with scoped credentials, audit trails, and lifecycle controls.",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT",
+  "IMDA-MGF-AGENTIC",
+  "MAS-SAFR",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AGENTIC-TOP10",
+  "SG-CSA-AGENTIC"
+ ]
+}

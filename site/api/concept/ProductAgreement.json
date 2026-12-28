@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ProductAgreement",
+ "localName": "ProductAgreement",
+ "label": "Product agreement",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#136",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+    "fromLabel": "Payment order initiation transaction",
+    "fromUrl": "PaymentOrderInitiationTransaction.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+    "fromLabel": "Payment order initiation transaction",
+    "fromUrl": "PaymentOrderInitiationTransaction.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payer_account",
+   "label": "payer_account",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subordinate_t_cs",
+   "label": "subordinate_t_cs",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#136",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#136",
+   "source": "BIAN-SL",
+   "section": "term: product agreement",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "FIBO-AGENTS",
+ "title": "FIBO module",
+ "issuer": "EDM Council",
+ "version": "master latest",
+ "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/AgentsAndPeople/Agents.rdf",
+ "licence": "MIT",
+ "policy": "quote",
+ "attribution": "Copyright (c) 2020 Enterprise Data Management Council; MIT licence.",
+ "concepts": []
+}

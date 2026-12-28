@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Recipient",
+ "localName": "Recipient",
+ "label": "Recipient",
+ "definition": "A party role whose holder, a natural or legal person, public authority, agency or other body, receives disclosed personal data, whether a third party or not",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disclosedTo",
+    "label": "disclosedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+    "fromLabel": "Personal data",
+    "fromUrl": "PersonalData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listsCategoriesOf",
+    "label": "listsCategoriesOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RecordOfProcessingActivity",
+    "fromLabel": "Record of processing activities",
+    "fromUrl": "RecordOfProcessingActivity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#7",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#7",
+   "source": "EU-GDPR",
+   "section": "term: recipient",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "‘recipient’ means a natural or legal person, public authority, agency or another body, to which the personal data are disclosed, whether a third party or not"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#54",
+   "source": "EU-GDPR",
+   "section": "Article 4 Definitions",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the processing of those data by those public authorities shall be in compliance with the applicable data protection rules according to the purposes of the processing",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#55",
+   "source": "EU-GDPR",
+   "section": "Article 4 Definitions",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "However, public authorities which may receive personal data in the framework of a particular inquiry in accordance with Union or Member State law shall not be regarded as recipients",
+   "verb": "shall not",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

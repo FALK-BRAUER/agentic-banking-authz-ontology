@@ -1,0 +1,156 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ModelCard",
+ "localName": "ModelCard",
+ "label": "Model card",
+ "definition": "A record that describes the intended uses of a machine learning model and its potential limitations, including biases and ethical considerations",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+    "targetLabel": "Model",
+    "targetUrl": "ModelAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#27",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "A model card describes the intended uses of a machine learning model and potential limitations, including biases and ethical considerations."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasConsideration",
+    "label": "hasConsideration",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Consideration",
+    "targetLabel": "Considerations",
+    "targetUrl": "Consideration.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasParameter",
+    "label": "hasParameter",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelParameter",
+    "targetLabel": "Model parameters",
+    "targetUrl": "ModelParameter.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasQuantitativeAnalysis",
+    "label": "hasQuantitativeAnalysis",
+    "target": "https://w3id.org/agentic-banking-authz/ref/QuantitativeAnalysis",
+    "targetLabel": "Quantitative analysis",
+    "targetUrl": "QuantitativeAnalysis.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_dataset__datacomponent",
+    "label": "uses dataset",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DataComponent",
+    "targetLabel": "Data component",
+    "targetUrl": "DataComponent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describedBy",
+    "label": "described by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "fromLabel": "Component",
+    "fromUrl": "Component.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bom_ref",
+   "label": "bom_ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consideration",
+   "label": "consideration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/modelparameter",
+   "label": "modelparameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/property",
+   "label": "property",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/quantitativeanalysis",
+   "label": "quantitativeanalysis",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#27",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#27",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: model card",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "A model card describes the intended uses of a machine learning model and potential limitations, including biases and ethical considerations."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#396",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.31 AI/ML Model Card",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Every bom-ref shall be unique within the BOM.",
+   "verb": "shall",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

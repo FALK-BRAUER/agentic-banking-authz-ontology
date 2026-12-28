@@ -1,0 +1,83 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadataDocument",
+ "localName": "AuthorizationServerMetadataDocument",
+ "label": "authorization server metadata document",
+ "definition": "the `issuer` value from the selected authorization server's validated metadata document",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08#196",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "the `issuer` value from the selected authorization server's validated metadata document"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_response_iss_parameter_supported",
+   "label": "authorization_response_iss_parameter_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id_metadata_document_supported",
+   "label": "client_id_metadata_document_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/code_challenge_methods_supported",
+   "label": "code_challenge_methods_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#6",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#78",
+   "source": "MCP-AUTHZ",
+   "section": "authorization-server-discovery > Authorization Server Metadata Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "the `issuer` value in the document **MUST** be identical to the issuer identifier used to construct the well-known URL.",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

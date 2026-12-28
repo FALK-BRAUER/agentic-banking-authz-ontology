@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPayee",
+ "localName": "PayerPayee",
+ "label": "payer payee",
+ "definition": "making use of a payment service in the capacity of payer, payee, or both",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatedBy",
+    "label": "initiated by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment transaction",
+    "fromUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#161",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  }
+ ],
+ "sources": [
+  "PSD2"
+ ]
+}

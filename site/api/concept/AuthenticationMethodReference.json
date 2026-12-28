@@ -1,0 +1,225 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationMethodReference",
+ "localName": "AuthenticationMethodReference",
+ "label": "amr",
+ "definition": "An identifier that names a family of closely related authentication methods",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfiedBy",
+    "label": "satisfiedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+    "fromLabel": "Authentication context class",
+    "fromUrl": "AuthenticationContextClass.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amr_value_semantic",
+   "label": "amr_value_semantic",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/face",
+   "label": "face",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fpt",
+   "label": "fpt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/geo",
+   "label": "geo",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hwk",
+   "label": "hwk",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iris",
+   "label": "iris",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/kba",
+   "label": "kba",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mca",
+   "label": "mca",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mfa",
+   "label": "mfa",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name_case_sensitivity",
+   "label": "name_case_sensitivity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/otp",
+   "label": "otp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/pin",
+   "label": "pin",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/pwd",
+   "label": "pwd",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/rba",
+   "label": "rba",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/retina",
+   "label": "retina",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sc",
+   "label": "sc",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sms",
+   "label": "sms",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/swk",
+   "label": "swk",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tel",
+   "label": "tel",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/user",
+   "label": "user",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/vbm",
+   "label": "vbm",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/wia",
+   "label": "wia",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8176#2",
+   "source": "RFC8176",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8176#2",
+   "source": "RFC8176",
+   "section": "term: authentication method reference",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "Typically, each \"amr\" value provides an identifier for a family of closely related authentication methods."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8176#32",
+   "source": "RFC8176",
+   "section": "6.1.1 Registration Template",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "it is RECOMMENDED that the name be short -- that is, not to exceed 8 characters without a compelling reason to do so.",
+   "verb": "RECOMMENDED",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8176#33",
+   "source": "RFC8176",
+   "section": "2 Authentication Method Reference Values",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "This mechanism should have a way to deter an attacker from obtaining the PIN by trying repeated guesses.",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "RFC8176"
+ ]
+}

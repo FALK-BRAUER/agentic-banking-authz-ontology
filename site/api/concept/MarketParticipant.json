@@ -1,0 +1,2831 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MarketParticipant",
+ "localName": "MarketParticipant",
+ "label": "market participant",
+ "definition": "fall within approved limits.",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#84",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#100",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "due diligence should be exercised and relevant compliance and risk approvals should",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#101",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "methods should comply with information security standards",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#102",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "a stray payment or duplicate payment) should arrange for proper value to be applied",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#103",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "When determining settlement methods for FX transactions Market Participants should",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#104",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "an appropriately robust risk control self-assessment process that includes processes to",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#105",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "robust risk assessment for all (and approval processes for new) products, services, and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#106",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "with the principles above",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#107",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have processes in place to assign clear ownership of every",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#108",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "trade data should be automated and flow straight-through from the front-end system to",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#109",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should be capable of receiving automated feeds of nostro activity statements and implement automated nostro reconciliation systems.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#110",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should not, whether by collusion or otherwise, inappropriately share information or",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#111",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Last look should not be used for purposes of information gathering with no intention",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#112",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should not intentionally influence the benchmark fixing rate to benefit from the fixing,",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#113",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should not request transactions, create orders, or provide prices with the intent of disrupting market functioning or hindering the price discovery process.",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#114",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should not engage in trading strategies or quote prices with the intent",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#115",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should not conduct trading activity that utilises the informa-",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#116",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] not enter into transactions with the intention of disrupting the market",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#117",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Transactions should be promptly and accurately captured so that risk positions",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#118",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "and/or price. The validity check should be intended to confirm that the transaction de-",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#119",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "trade request. The price check should be intended to confirm whether the price at which",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#120",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "establish clarity regarding the point at which market risk may transfer;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#121",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should be clear about the capacities in which they act.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#122",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "by their correspondents. Market Participants should communicate expected receipts",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#123",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the clear communication of risk management policies and controls within the insti-",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#124",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should understand and clearly communicate their roles and capacities",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#125",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "All initial trades should",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#126",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "netting, processes for netting settlement values used by Market Participants should also",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#127",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Trades arranged via an IDB should be confirmed directly between both parties to the",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#128",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should be performed as it would be for any other FX transaction.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#129",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should confirm FX trades as soon as practicable after execution, amendment, or cancellation.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#130",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should confirm trades as soon as",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#131",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "and algorithms. Market Participants should also be aware of broader risks that may",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#132",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 32",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should take into consideration operational risks arising from a",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#133",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "of PVP settlement. Market Participants should consider creating internal mechanisms to",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#134",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "exposure with the most recent projected cash flow movements. Market Participants may",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#135",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "above",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#136",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should give appropriate consideration to market conditions and the",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#137",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "consideration of the need to periodically restrict relevant personnel’s access through mea-",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#138",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "While undertaking Pre-Hedging, a Market Participant may continue to conduct ongoing",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#139",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 44",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "adequate controls should be in place so that trade data are captured completely and",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#140",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 32",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "sabotage. Access to the dealing function should be controlled, with procedures in place",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#141",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants involved in electronic trading should put in place appropriate and",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#142",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the limitations of the platform should be controlled",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#143",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "tions with the same counterparty for a given product and currency should have ap-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#144",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should properly measure, monitor and control their Settlement Risk equivalently to other counterparty credit exposures.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#145",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Where PVP settlement is not practicable, Settlement Risk should be properly measured,",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#146",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 45",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should conduct any novations,",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#147",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should communicate with their nostro banks to process the can-",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#148",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 28",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "All material risk related to FX Market activities should be covered",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#149",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Participants should have a risk management and compliance framework that takes this activ-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#150",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Exceptions to this, such as historical rate rollovers, should be covered by internal com-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#151",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have processes in place to support appropriate related data",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#152",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants filling a Client order, which may involve a partial fill, should: […] make a decision on whether, and how, to fill a Client order, including partial fills, and",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#153",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Without limitation, Market Participants handling Client orders may decline a transaction",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#154",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Where multiple settlement instructions are used, there should be a default SSI that applies until otherwise advised.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#155",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have clear procedures outlining how each of their ac-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#156",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "well-defined escalation procedures for issues identified;",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#157",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "lar trade), the alternate settlement instructions to be used should be delivered as",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#158",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "in advance of their effective date. Changes, notifications, and new SSIs should be",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#159",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "terms as a matter of urgency, and processes should be in place to detect and report",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#160",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 38",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should implement monitoring practices designed to detect the con-",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#161",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should establish procedures for detecting non-receipt of pay-",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#162",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants filling a Client order, which may involve a partial fill, should: […] be fair and reasonable based upon prevailing market circumstances, and any other",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#163",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "prompt written reporting process should be developed and appropriate records should be kept.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#164",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should disclose the following: […] a clear description of the algorithmic execution strategy or the aggregation strategy",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#165",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 9",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] provide all relevant disclosures and information to a Client before negotiating a Cli-",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#166",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "makes it clear to Clients that different Clients may receive different prices for transac-",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#167",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "where discretion may exist or may be expected",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#168",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should make Clients aware of such factors as: […] the potential for orders to be executed either electronically or manually",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#169",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants operating FX E-Trading Platforms should: […] make clear any restrictions or other requirements that may apply to the use of the",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#170",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should make Clients aware of such factors as: […] the various factors that may affect the execution policy",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#171",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "makes it clear to Clients that their final transaction price may be inclusive of Mark Up;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#172",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "discloses to Clients how Mark Up may impact the pricing and/or execution of any",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#173",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should make Clients aware of such factors as: […] how orders are handled and transacted, including whether orders are aggregated or",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#174",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "explicitly state their policies on sharing Client interaction data",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#175",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "in which last look is applied to their trading. The Market Participant should disclose,",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#176",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the basis on which trade requests and/or orders might be rejected; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#177",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling a Client’s Stop Loss Order should: […] disclose to Clients whether risk management transactions may be executed close to",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#178",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "be determined; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#179",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the fees applicable to the provision of the services;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#180",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "have appropriate disclosure about subscription services being offered and any asso-",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#181",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "identifiers (“tags”) should, where applicable: […] have appropriate disclosure to all users of what specific counterparty information is",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#182",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "whenever possible, what the time-stamping policy is and whether it is applied both",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#183",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "identifiers (“tags”) should, where applicable: […] have appropriate disclosure to all users indicating at what point in a transaction a user",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#184",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "whether the algorithm provider or the aggregation service provider could execute",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#185",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should promote transparency by documenting and publishing a set",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#186",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 43",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "documented capacity and performance management processes should be in place and",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#187",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "critical automated processes as determined by the Market Participant should have a",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#188",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "rather than exchanging traditional confirmation messages should be documented in the",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#189",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "an appropriate and well-documented approval process for the setting of risk limits;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#190",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "obligations should be supported by appropriate documentation",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#191",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "a comprehensive and well-documented strategy for the identification, measurement,",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#192",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "identifiers (“tags”) should, where applicable: […] have disclosure documents (including rulebooks, guidelines, etc) that contain clear",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#193",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Where practicable, Market Participants should eliminate Settlement Risk, for",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#194",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "A Market Participant should be transparent regarding its last look practices in order for",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#195",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should behave consistently with the Financial Stability Board’s Foreign Exchange […] establishing and enforcing internal guidelines and procedures for collecting and",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#196",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "cedures should be in place for liaising with counterparties that fail to make payments",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#197",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "that may risk its continued operation should be escalated appropriately.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#198",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should escalate as appropriate.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#199",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Escalation procedures should be established to resolve any unconfirmed or disputed",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#200",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Escalation procedures should be in place and initiated to deal with any unreconciled",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#201",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 49",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should establish clear policies and procedures for the confirmation,",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#202",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "SSIs should be in place, where practicable, for all relevant products and currencies",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#203",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "any transaction. Where standard terms do not exist, Market Participants should take",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#204",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "pact should do so with particular care and attention.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#205",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "helps Clients understand the determination of Mark Up, such as by indicating the",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#206",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should recognise that the exposure includes the full value of all payments that cannot be recalled or cancelled",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#207",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 49",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "unique features. Where applicable, Market Participants should familiarise personnel re-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#208",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants filling a Client order, which may involve a partial fill, should: […] fully fill Client orders they are capable of filling within the parameters specified by",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#209",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "more care in the negotiation of these terms. Market Participants should strive to finalise",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#210",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 9",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] make clear whether the prices they are providing are firm or merely indicative;",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#211",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should behave consistently with the Financial Stability Board’s Foreign Exchange",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#212",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Full reconciliation should occur across nostro accounts as early as possible.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#213",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have adequate systems in place to allow them to project, monitor, and manage their intraday and end-of-day funding requirements",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#214",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "look window should have in place governance and controls around its design and use",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#215",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should handle orders fairly, with transparency, and in a manner consistent with the specific considerations relevant to different order types.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#216",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 9",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should handle orders fairly and with transparency in line with the capacities in which they act.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#217",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should be consistent with Principles 19 and 20 on Information Sharing.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#218",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Disaster recovery plans that identify requisite systems and procedural backups.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#219",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "When trading, Market Participants should make clear if standard terms are used, and",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#220",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The identification of external dependencies, including an understanding of the BCPs",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#221",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Regular reconciliations of front, middle, and back office systems, with differences identified and their resolution tracked by personnel independent of the business unit.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#222",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Independent reporting on a regular and timely basis of risk positions and trader",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#223",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 28",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have processes in place",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#224",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "leged trades and their own trade records should investigate internally and inform their",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#225",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Appropriate controls around proper order and quote submission, such as kill switches or throttles in the case of electronic trading submissions. These controls should be designed to prevent the entry or transmission of erroneous orders or quotes",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#226",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "trade. Prices provided for reference purposes only should clearly be labelled as such.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#227",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants employing last look should be transparent regarding its use and provide appropriate disclosures to Clients.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#228",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have practices in place to limit, monitor, and control the risks related to their FX Market trading activity.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#229",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Non-primary location backup sites that can accommodate essential personnel, sys-",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#230",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have in place legal agreements with their counterparties,",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#231",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 43",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "At a minimum, Market Participants should have sufficient technical and operational",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#232",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "An effective compliance framework should provide independent oversight and control and",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#233",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Emergency contact information for both internal and external dependencies.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#234",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "nostro reconciliation systems. Market Participants should also have measures in place",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#235",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 39",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the reason for the request. Market Participants should have processes in place to respond",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#236",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have business continuity",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#237",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should maintain an appropriate",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#238",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] have clear standards in place that strive for a fair and transparent outcome for the",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#239",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants may have a standing",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#240",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants operating FX E-Trading Platforms should: […] have rules that are transparent to users;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#241",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "information should",
+   "verb": "should",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#242",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] be truthful in their statements;",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#243",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "robust incident management, including appropriate escalation, mitigating actions, and",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#244",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should appropriately manage their funding needs and ensure that",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#245",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 32",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have appropriate processes in place to identify and manage operational risks that may arise from human error, inadequate or failed systems or processes, or external events.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#246",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Risks should be managed prudently and responsibly in accordance with estab-",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#247",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "To avoid underestimating the duration of exposures",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#248",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 15",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have effective policies and procedures designed to minimise",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#249",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Where practicable, gross bilateral settlement should be minimised.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#250",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The regular monitoring of trading activities",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#251",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 43",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should institute a robust",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#252",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Automated or manual monitoring systems to detect actual or attempted market mis-",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#253",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "establishment of processes to monitor daily activities and operations); and",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#254",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants operating FX E-Trading Platforms should monitor the intraday",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#255",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have processes to monitor whether their Mark Up practices",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#256",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "ticipants should monitor usage to ensure that exposures do not exceed limits.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#257",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "over manual processes. Market Participants should also monitor industry developments",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#258",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "understand when they can unilaterally cancel or amend payment instructions and should",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#259",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "individuals. Counterparties should be notified of changes to SSIs with sufficient time",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#260",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Escalation procedures should also include notification to trading and other relevant",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#261",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "decision is made to allow a counterparty to exceed a limit, appropriate approval should",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#262",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling a Client’s Stop Loss Order should: […] obtain from the Client the information required to fully define the terms of a Stop Loss",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#263",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 38",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should periodically review trading access in order to confirm that such access, either direct or indirect, is limited to authorised access only.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#264",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should set guidelines that specify personnel authorised to deal in",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#265",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Contingency plans that support business continuity across the FX business",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#266",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should be aware of the risks associated with reliance on a single",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#267",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "A Market Participant should only Pre-Hedge Client orders when acting as a Principal, and should do so fairly and with transparency.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#268",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants may Pre-Hedge for such purposes and in a manner that is not meant",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#269",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "These controls should be designed to prevent the entry or transmission of erroneous orders or quotes that exceed pre-set size and price parameters as well as financial exposure thresholds.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#270",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Compensation structures should be designed not to compromise",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#271",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should behave consistently with the Financial Stability Board’s Foreign Exchange […] pricing transactions in a manner that is transparent and is consistent with the risk",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#272",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "those Market Participants with nostro accounts should be projecting the balance of",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#273",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should be appropriate processes whereby suspicious practices can be promptly re-",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#274",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Information should be made available to Clients upon request",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#275",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 39",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "At the request of a Client, Market Participants should be able to provide information regarding the actions taken in handling a specific transaction with such Client.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#276",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 28",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "review team should be given the necessary mandate and support, including",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#277",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "information systems to facilitate the effective monitoring and timely reporting of risks;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#278",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The provision of concise, timely, accurate, and understandable risk- and compliance-",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#279",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants providing quotations should always do so with a clear intent to",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#280",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the full reconciliation of their nostro accounts, Market Participants should be capable",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#281",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "transaction. Market Participants should receive an affirmation from the IDB to assist in",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#282",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Participants should also carefully reconcile all alleged trades and inform senders of",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#283",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should conduct a regular reconciliation process to reconcile ex- pected cash flows against actual cash flows on a timely basis.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#284",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Reconciliations should be carried out by personnel who are not involved in processing transactions that would affect the balances of accounts held with correspondent banks.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#285",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "on or after the start date for the new SSIs) should be reconfirmed prior to settlement",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#286",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should keep an accurate and timely record of orders and transac- tions that have been accepted and triggered/executed, as well as the reasons behind elec- tronic trade request and order rejections",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#287",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should keep a timely, consistent, and accurate record of their market activity to facilitate appropriate levels of transparency and auditability and have processes in place designed to prevent unauthorised transactions.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#288",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 28",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Independent review should be performed regularly, with any review findings recorded",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#289",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should reduce their Settlement Risk as much as practicable, by settling FX transac- tions through settlement methods that eliminate Settle- ment Risk",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#290",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Where Settlement Risk cannot be eliminated, Market Participants should reduce",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#291",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 9",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] have adequate processes in place to support the rejection of Client orders for products",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#292",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 45",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "and sales and trading personnel. Reporting on amendments and cancellations should be",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#293",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "All instances of non-receipt of payment should be reported immediately to the counter-",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#294",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 28",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Findings should be reported to an appropriately senior level for review and follow-up.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#295",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Timely reporting to a senior body or individual(s) when risk limits have been breached, including follow-up action to bring exposures within limits",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#296",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should request Direct Payments.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#297",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should request Direct Payments when conducting FX transactions and recognise that Third-Party Payments may significantly increase operational risk",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#298",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "At a minimum, these policies should require the payer to be furnished with a clear",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#299",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should identify and resolve confirma- tion and settlement discrepancies as soon as practicable.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#300",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 15",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should identify and resolve trade discrepancies as soon as practicable to contribute to a well-functioning FX Market.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#301",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should not knowingly generate or attempt to act upon quotations",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#302",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 43",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have defined mechanisms in place to respond to extreme",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#303",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should maintain a record of the agreements they have in place with their counterparties.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#304",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "disputes. Records should allow Market Participants to effectively monitor their own",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#305",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "capturing and retaining adequate records to enable effective monitoring of compliance",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#306",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "identifiers (“tags”) should, where applicable: […] maintain audit trails for all tag assignments and re-tags.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#307",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 47",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should review, affirm, and",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#308",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "counterparty considered only on an exception basis. Market Participants should also",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#309",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 47",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Block transaction details should be reviewed and affirmed as soon as practicable follow-",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#310",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 26",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "documented policies, procedures, and controls, which are periodically reviewed and",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#311",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 25",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the periodic review and assessment of compliance functions and controls",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#312",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "contingent situation. This should include the regular review of potential scenarios that",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#313",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The regular review, updating, and testing of contingency plans, including drills to",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#314",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have frameworks for risk management and compliance.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#315",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "due diligence should be exercised and relevant compliance and risk approvals should",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#316",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 44",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Such transfer of trade data should be facilitated by means of secure interfaces where the transmitted trade data cannot be changed or deleted during transmission.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#317",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 32",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should put in place strict security measures to address the vulnera-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#318",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Confirmations should be transmitted in a secure manner whenever possible, and elec- tronic and automated confirmations are encouraged.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#319",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should also implement operating practices that segregate responsibility for trade confirmation from trade execution.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#320",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "when available",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#321",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The appropriate segregation of duties and independent reporting lines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#322",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The responsibility for entering, authenticating, and maintaining SSIs should reside with personnel clearly segregated from a Market Participant’s trading and sales personnel",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#323",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 45",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Processes for novating, amending, or cancelling transactions should be clearly defined",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#324",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should send payment instructions as soon as practicable, taking into",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#325",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 29",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "fall within approved limits. Credit limits should be set independently of the front office, and",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#326",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 50",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should set ex-ante limits not greater than the maximum exposure",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#327",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "All transactions should be settled in accordance with the SSIs in force on the value",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#328",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should identify settlement",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#329",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 24",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Adequate resources and employees with clearly specified roles, responsibilities, and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#330",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "SSIs should be set up with a defined start date and captured and amended (including",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#331",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "SSIs should be securely stored and provided to all relevant settlement systems to facilitate straight-through processing.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#332",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "agreement or other terms of business as to their roles that govern all trades, or they may manage their relationship by determining their roles on a trade-by-trade basis.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#333",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Strict controls should be in place so that the flow of data between the two systems is not changed and that data are not deleted or manually amended.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#334",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Mark Up should be subject to oversight and escalation within the Market Participant.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#335",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 13",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "This understanding should be supported by appropriate communications between the",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#336",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have processes in place to assign clear ownership of every system on which they rely, and changes should be approved according to internal policies.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#337",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have in place processes to address potential adverse outcomes arising from the use of or reliance on technological systems (hardware and software).",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#338",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "policies. Any system should be thoroughly tested before release into production use",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#339",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "health of the platform (for example",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#340",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants engaging in Third-Party Payments should have clearly formulated policies regarding their use and any such payments should comply with such policies.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#341",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 36",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should apply sufficiently granular and consistent time-stamping so that they record both when an order is accepted and when it is triggered/executed.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#342",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 54",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should perform timely account reconciliation processes.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#343",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 38",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should maintain trader or desk mandates, which detail what prod-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#344",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 38",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should have in place reasonable policies and procedures (or governance and controls) such that trading access, either direct or indirect, is limited to authorised personnel only.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#345",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 12",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Transactions should be conducted at",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#346",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 39",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should generate a timely and accurate record of transactions undertaken to enable effective monitoring and auditability.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#347",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should understand the associated risks and be aware of the appropriate procedures;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#348",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should be aware that different order types may have specific consid-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#349",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 49",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "operational risk. Market Participants should also be fully versed in the appropriate termi-",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#350",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 49",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should be aware of the particular",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#351",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 13",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "is an input in establishing this reference price, both parties should understand how that",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#352",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 13",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should understand how reference",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#353",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 53",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "understand when they can unilaterally cancel or amend payment instructions and should",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#354",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "party’s operations and/or trading units. Market Participants should update their settlement",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#355",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "settlement method should be used consistently, and ad-hoc arrangements with the same",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#356",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 17",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "If utilised, last look should be a risk control mechanism used in order to verify validity",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#357",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "pants may use certain statistics or metrics to flag behaviour warranting further review",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#358",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "counterparty for a given product and currency is discouraged and should only be used",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#359",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 33",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "nication tools should be secure.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#360",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should use Standard Settlement Instructions (SSIs).",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#361",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 46",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "message types and industry-agreed templates should be used to confirm FX products.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#362",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Irrespective of their role, Market Participants handling orders should: […] use clear and unambiguous language;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#363",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 27",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Verification of the valuations used for risk management and accounting purposes,",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#84",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 29",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "fall within approved limits.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#85",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "A Market Participant receiving a Client order may: […] act as an Agent",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#86",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "A Market Participant receiving a Client order may: […] act as a Principal taking on one or more risks in connection with an order",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#87",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 47",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Each post-allocation transaction should be advised to the counterparty and confirmed as",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#88",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 52",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "er Applicable Law. Arrangements for Third-Party Payments should also be agreed",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#89",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "tive arrangement should be agreed by both parties.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#90",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 35",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should agree which settlement method will be used for a given",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#91",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 40",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "if changes are proposed. Where changes are substantial, these should be agreed before",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#92",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 42",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Operating practices (including processes for confirming and settling trades) should be",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#93",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 29",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should reflect the established risk appetite of the Market Participant.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#94",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 42",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "risk should be consistent with this documentation and with the Market Participant’s",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#95",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 55",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "and more broadly for the resolution of any disputes. Escalation should also be aligned",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#96",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 42",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should establish consistency",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#97",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 51",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "soon as practicable. These instructions should be exchanged via an authenticated",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#98",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "the function of distributing and acting upon electronic quotations should abide by all",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#99",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 34",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "with an audit trail of all actions taken saved and available for review. This should apply",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

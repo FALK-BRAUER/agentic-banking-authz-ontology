@@ -1,0 +1,165 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Originalgroupinformationandstatus",
+ "localName": "Originalgroupinformationandstatus",
+ "label": "Original group information and status",
+ "definition": "A message block that gives original information about the group of transactions to which the status report message refers",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Numberoftransactionsperstatus5",
+    "targetLabel": "Number of transactions per status",
+    "targetUrl": "Numberoftransactionsperstatus5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#11614",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "OriginalGroupInformationAndStatus/NumberOfTransactionsPerStatus should only be present if GroupStatus equals 'PART'."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+    "targetLabel": "Payment status report",
+    "targetUrl": "MessageIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#20",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "to which the status report message refers to"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#20",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Definition: Original group information concerning the group of transactions, to which the status report message refers to."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+    "fromLabel": "Payment status report",
+    "fromUrl": "MessageIso20022.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/groupstatus",
+   "label": "groupstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/numberoftransactionsperstatus",
+   "label": "numberoftransactionsperstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originalcontrolsum",
+   "label": "originalcontrolsum",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originalcreationdatetime",
+   "label": "originalcreationdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originalmessageidentification",
+   "label": "originalmessageidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originalmessagenameidentification",
+   "label": "originalmessagenameidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originalnumberoftransaction",
+   "label": "originalnumberoftransaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusreasoninformation",
+   "label": "statusreasoninformation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#20",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#20",
+   "source": "ISO20022-PAY",
+   "section": "term: OriginalGroupInformationAndStatus",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Original group information concerning the group of transactions, to which the status report message refers to."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#145",
+   "source": "ISO20022-PAY",
+   "section": "3.3 Constraints",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "OriginalGroupInformationAndStatus/NumberOfTransactionsPerStatus should only be present if GroupStatus equals 'PART'.",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeAiGovernance",
+ "localName": "ChangeAiGovernance",
+ "label": "Change",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeToDeployedAi",
+   "label": "Change to deployed AI",
+   "url": "ChangeToDeployedAi.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubstantialModification",
+   "label": "Substantial modification",
+   "url": "SubstantialModification.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assessedAgainst",
+    "label": "assessedAgainst",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "targetLabel": "AI use case",
+    "targetUrl": "AiUseCase.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ChangeAiGovernanceState",
+    "targetLabel": "ChangeAiGovernanceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#32",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChangeControl",
+    "fromLabel": "Change control",
+    "fromUrl": "ChangeControl.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_code_configurations_training_data",
+   "label": "scope_code_configurations_training_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#31",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#31",
+   "source": "MAS-AIRM",
+   "section": "term: change",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM"
+ ]
+}

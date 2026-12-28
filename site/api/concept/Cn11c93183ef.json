@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn11c93183ef",
+ "localName": "Cn11c93183ef",
+ "label": "Applicable policy",
+ "definition": "A constraint that is the set of policies and policy sets governing access for one decision request",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#3",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of policies and policy sets that governs access for a specific decision request"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "targetLabel": "Policy set",
+    "targetUrl": "PolicySet.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#3",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of policies and policy sets that governs access for a specific decision request"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#3",
+   "source": "XACML3",
+   "section": "term: Applicable policy",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The set of policies and policy sets that governs access for a specific decision request"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

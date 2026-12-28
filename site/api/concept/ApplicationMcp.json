@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationMcp",
+ "localName": "ApplicationMcp",
+ "label": "application [MCP]",
+ "definition": "Applications **SHOULD**:",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#1",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

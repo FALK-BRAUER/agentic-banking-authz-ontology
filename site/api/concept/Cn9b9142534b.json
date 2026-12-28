@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9b9142534b",
+ "localName": "Cn9b9142534b",
+ "label": "Decentralised identifier",
+ "definition": "An identifier that is a Decentralised Identifier (DID) used to give agents unique identifiers",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC-C08#900",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#8",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: decentralised identifier",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

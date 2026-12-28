@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Partycollection",
+ "localName": "Partycollection",
+ "label": "Party collection",
+ "definition": "A party that is a group of individual entities",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+   "label": "Rule party",
+   "url": "PartyPolicyEngines.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__constraint",
+    "label": "has refinement constraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__logicalconstraint",
+    "label": "has refinement logicalconstraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+    "targetLabel": "Logical constraint",
+    "targetUrl": "LogicalConstraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_part_of__partycollection",
+    "label": "is part of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "fromLabel": "Rule party",
+    "fromUrl": "PartyPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#14",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#14",
+   "source": "ODRL22",
+   "section": "term: partycollection",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "A Party that is a group of individual entities"
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

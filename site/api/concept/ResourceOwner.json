@@ -1,0 +1,359 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+ "localName": "ResourceOwner",
+ "label": "Resource owner",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+   "label": "End user",
+   "url": "EndUserOauth.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grants",
+    "label": "grants",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#9",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "If the resource owner grants the client the requested access,"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#14",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An entity capable of granting access to a protected resource."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grants_access_to__protectedresource",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#7",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An application making protected resource requests on behalf of the resource owner and with its authorization."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientTransparencyAndTimeStamping",
+    "fromLabel": "SCITT client",
+    "fromUrl": "ClientTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associated_with__resourceowner",
+    "label": "associated with resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associated_with__resourceowner",
+    "label": "associated with resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associated_with__resourceowner",
+    "label": "associated with resourceowner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#6",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The server issuing access tokens to the client after successfully authenticating the resource owner and obtaining authorization."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009#2",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+      "quote": "A token is a string representing an authorization grant issued by the resource owner to the client."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "Cn0c313ffdad.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#11",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     },
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#7",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representsAuthorizationOf",
+    "label": "represents authorization of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representsAuthorizationOf",
+    "label": "represents authorization of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FAPI2-SEC#20",
+   "source": "FAPI2-SEC",
+   "section": null,
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#9",
+   "source": "RFC9396",
+   "section": "term: resource owner",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "If the resource owner grants the client the requested access,"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#9",
+   "source": "RFC7009",
+   "section": "term: resource owner",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "A token is a string representing an authorization grant issued by the resource owner to the client."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#20",
+   "source": "FAPI2-SEC",
+   "section": "term: resource owner",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#12",
+   "source": "RFC8707",
+   "section": "term: resource owner",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "In the case of a \"refresh_token\" or \"authorization_code\" grant type request, such policy may limit the acceptable resources to those that were originally granted by the resource owner or a subset ther"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#19",
+   "source": "RFC6749",
+   "section": "term: resource owner",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "An entity capable of granting access to a protected resource."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#17",
+   "source": "MCP-AUTHZ",
+   "section": "term: resource owner",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "making protected resource requests on behalf of a resource owner."
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#11",
+   "source": "OAUTH-GM",
+   "section": "term: resource owner",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#110",
+   "source": "RFC6749",
+   "section": "10.2 Client Impersonation",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "It is up to the resource owner to review the information in the context of the current client and to authorize or deny the request.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "MCP-AUTHZ",
+  "OAUTH-GM",
+  "RFC6749",
+  "RFC7009",
+  "RFC8707",
+  "RFC9396"
+ ]
+}

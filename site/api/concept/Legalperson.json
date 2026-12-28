@@ -1,0 +1,153 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+ "localName": "Legalperson",
+ "label": "Legal person",
+ "definition": "A party that is recognised as having rights and obligations under the law, such as to sue, contract and own property",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "PartySemanticWeb.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+   "label": "Legal entity",
+   "url": "LegalEntitySemanticWeb.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedBy",
+    "label": "authorized by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "targetLabel": "Authorizing party",
+    "targetUrl": "Authorizingparty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizeeIn",
+    "label": "authorizee in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+    "targetLabel": "Authorisation",
+    "targetUrl": "AuthorizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizerIn",
+    "label": "authorizer in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+    "targetLabel": "Authorisation",
+    "targetUrl": "AuthorizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes_directly__legalperson",
+    "label": "authorizes directly",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizingParty",
+    "label": "hasAuthorizingParty",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+    "fromLabel": "Authorisation",
+    "fromUrl": "AuthorizationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_authorizee__legalperson",
+    "label": "has authorizee",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+    "fromLabel": "Authorisation",
+    "fromUrl": "AuthorizationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "fromLabel": "Authorized party",
+    "fromUrl": "Authorizedparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+    "fromLabel": "Legally delegated authority",
+    "fromUrl": "Legallydelegatedauthority.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#17",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#17",
+   "source": "OMG-COMMONS",
+   "section": "term: legalperson",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "party that is recognized as having rights and obligations under the law, including but not limited to the right to sue and be sued, enter into contracts, own property, and incur financial and other ob"
+  }
+ ],
+ "sources": [
+  "OMG-COMMONS"
+ ]
+}

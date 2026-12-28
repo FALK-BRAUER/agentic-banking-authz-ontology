@@ -1,0 +1,154 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentConfirmation",
+ "localName": "PaymentConfirmation",
+ "label": "Payment confirmation",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna3c861eb35",
+    "targetLabel": "Limit",
+    "targetUrl": "Cna3c861eb35.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08#4268",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08R#4340",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrchestration",
+    "fromLabel": "Payment orchestration",
+    "fromUrl": "PaymentOrchestration.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/funds_authorization",
+   "label": "funds_authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_check",
+   "label": "risk_check",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#16",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#16",
+   "source": "BIAN-SL",
+   "section": "term: payment confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#191",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#192",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#193",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#194",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal Role Definition",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#195",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#196",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#197",
+   "source": "BIAN-SL",
+   "section": "03-PaymentConfirmation-v14-portal / Payment Confirmation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

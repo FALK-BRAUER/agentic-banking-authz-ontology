@@ -1,0 +1,251 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IntermediateReport",
+ "localName": "IntermediateReport",
+ "label": "Intermediate report",
+ "definition": "A major ICT-related incident report that is the intermediate report among the submission types initial notification, intermediate report and final report",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MajorIncidentReport",
+   "label": "Major incident report",
+   "url": "MajorIncidentReport.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about__ictrelatedincident",
+    "label": "contains information about ictrelatedincident",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncident",
+    "targetLabel": "ICT-related incident",
+    "targetUrl": "IctRelatedIncident.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/affected_functional_area",
+   "label": "affected_functional_area",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/affected_functional_area_payment_initiation",
+   "label": "affected_functional_area_payment_initiation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/affected_functional_areas",
+   "label": "affected_functional_areas",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/affected_infrastructure_component",
+   "label": "affected_infrastructure_component",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/affected_services_requiring_authorization",
+   "label": "affected_services_requiring_authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/classification_criteria_fulfilment",
+   "label": "classification_criteria_fulfilment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/competent_authority_incident_reference_code",
+   "label": "competent_authority_incident_reference_code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/critical_services_affected",
+   "label": "critical_services_affected",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/date_and_time_of_implementation_of_temporary_action",
+   "label": "date_and_time_of_implementation_of_temporary_action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/duration",
+   "label": "duration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/impact_on_financial_interest_of_client",
+   "label": "impact_on_financial_interest_of_client",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/incident_reference_code",
+   "label": "incident_reference_code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/incident_type",
+   "label": "incident_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/indicators_of_compromise",
+   "label": "indicators_of_compromise",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/infrastructure_version_information",
+   "label": "infrastructure_version_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/number_of_affected_transaction",
+   "label": "number_of_affected_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/number_of_clients_affected",
+   "label": "number_of_clients_affected",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/occurred_at",
+   "label": "occurred_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/percentage_of_affected_transaction",
+   "label": "percentage_of_affected_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/recovered_at",
+   "label": "recovered_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reporting_to_other_authority",
+   "label": "reporting_to_other_authority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/service_downtime",
+   "label": "service_downtime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/temporary_actions_or_measure",
+   "label": "temporary_actions_or_measure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/threats_and_technique",
+   "label": "threats_and_technique",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/value_of_affected_transaction",
+   "label": "value_of_affected_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#5",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#8",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: intermediate report",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the type of submission (initial notification, intermediate report, or final report);"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#5",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: intermediate report",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Content of the intermediate report"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#125",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 3 Specific information to be provided in intermediate reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Intermediate reports as referred to in Article 19(4), point (b), of Regulation (EU) 2022/2554 shall contain at least all of the following specific information:",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS",
+  "EU-DORA-INC-RTS"
+ ]
+}

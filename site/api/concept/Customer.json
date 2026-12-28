@@ -1,0 +1,199 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Customer",
+ "localName": "Customer",
+ "label": "Customer",
+ "definition": "A party role that receives services from a financial institution or data holder and authorises actions on its own accounts or data",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses__sessionid",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SessionId",
+    "targetLabel": "Session ID",
+    "targetUrl": "SessionId.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "",
+      "source": null,
+      "section": null,
+      "url": null,
+      "provenance": "defined, not from a source: the agent acts for the corporate customer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approvedBy",
+    "label": "approved by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderBankingServiceStandards",
+    "fromLabel": "Payment order (BIAN)",
+    "fromUrl": "PaymentOrderBankingServiceStandards.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#3",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The Data Holder (DH) is a system entity that authenticates a Customer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "fromLabel": "Data holder",
+    "fromUrl": "Cn914dd8962e.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountOpenBankingApac",
+    "fromLabel": "account [Open banking APAC]",
+    "fromUrl": "AccountOpenBankingApac.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "",
+      "source": null,
+      "section": null,
+      "url": null,
+      "provenance": "defined, not from a source: the corporate customer gives the agent its mandate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "fromLabel": "Mandate (agent)",
+    "fromUrl": "MandateAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/impacts",
+    "label": "impacts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "fromLabel": "AI use case",
+    "fromUrl": "AiUseCase.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedFor",
+    "label": "linkedFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountOpenBankingApac",
+    "fromLabel": "account [Open banking APAC]",
+    "fromUrl": "AccountOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDR#2",
+   "source": "AU-CDR",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/"
+  },
+  {
+   "kind": "term",
+   "record": "IN-AA#7",
+   "source": "IN-AA",
+   "section": "term: customer",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-OAPI#48",
+   "source": "HKMA-OAPI",
+   "section": "term: customer",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#2",
+   "source": "AU-CDR",
+   "section": "term: customer",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The authorising customer that is authenticated by a Data Holder."
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#48",
+   "source": "HKMA-OAPI",
+   "section": "50 Liability",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#49",
+   "source": "HKMA-OAPI",
+   "section": "12 Protection per API category",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IN-AA#23",
+   "source": "IN-AA",
+   "section": "High-level Architecture",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf",
+   "verb": "must",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "HKMA-OAPI",
+  "IN-AA"
+ ]
+}

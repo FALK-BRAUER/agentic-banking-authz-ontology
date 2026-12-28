@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cneaaa7d0419",
+ "localName": "Cneaaa7d0419",
+ "label": "Assessor",
+ "definition": "A party role whose holder evaluates claims and determines conformance to requirements and confidence in that assessment",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#3",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The list of attestations asserted by an assessor that maps requirements to claims."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Attestation",
+    "fromLabel": "Attestation",
+    "fromUrl": "Attestation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#2",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: assessor",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The list of assessors evaluating claims and determining conformance to requirements and confidence in that assessment."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

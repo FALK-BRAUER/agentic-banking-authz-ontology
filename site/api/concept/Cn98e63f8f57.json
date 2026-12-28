@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98e63f8f57",
+ "localName": "Cn98e63f8f57",
+ "label": "Model validation function",
+ "definition": "A function role whose holder provides an objective and unbiased opinion on the adequacy and soundness of a model for a particular use case",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf14ad701ff",
+    "targetLabel": "Model approval authority",
+    "targetUrl": "Cnf14ad701ff.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS1-23-C08#1093",
+      "source": "PRA-SS1-23",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+    "targetLabel": "Model",
+    "targetUrl": "ModelAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS1-23#4",
+      "source": "PRA-SS1-23",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#4",
+   "source": "PRA-SS1-23",
+   "section": "term: model validation function",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23"
+ ]
+}

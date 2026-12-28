@@ -1,0 +1,382 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+ "localName": "Issuer",
+ "label": "Issuer",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bed19f258",
+   "label": "Issuer",
+   "url": "Cn7bed19f258.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/asserts",
+    "label": "asserts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClaimSemanticWeb",
+    "targetLabel": "claim [Semantic web]",
+    "targetUrl": "ClaimSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attestsTo",
+    "label": "attestsTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "targetLabel": "Signed metadata",
+    "targetUrl": "SignedMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn3d39e5231b",
+    "targetLabel": "Envelope",
+    "targetUrl": "Cn3d39e5231b.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#5",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Envelope: metadata, created by the Issuer to produce a Signed Statement."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includesEvidenceIn",
+    "label": "includesEvidenceIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_role_performed_by__entitysemanticweb",
+    "label": "is role performed by entitysemanticweb",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "targetLabel": "Signed metadata",
+    "targetUrl": "SignedMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesOnAuthorityOf",
+    "label": "issuesOnAuthorityOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/placesTermsOfUseIn",
+    "label": "placesTermsOfUseIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "targetLabel": "Signed statement",
+    "targetUrl": "SignedStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/KeyOauth",
+    "fromLabel": "key [OAuth]",
+    "fromUrl": "KeyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/directly_trusts_or_does_not_trust__issuer",
+    "label": "directly trusts or does not trust",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#2",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "A set of one or more [claims](#dfn-claims) made by an [issuer](#dfn-issuers)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CredentialSemanticWeb",
+    "fromLabel": "Credential",
+    "fromUrl": "CredentialSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "fromLabel": "Verifiable credential",
+    "fromUrl": "VerifiableCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registersOnBehalfOf",
+    "label": "registersOnBehalfOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientTransparencyAndTimeStamping",
+    "fromLabel": "SCITT client",
+    "fromUrl": "ClientTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "fromLabel": "Receipt",
+    "fromUrl": "Receipt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "fromLabel": "Signed statement",
+    "fromUrl": "SignedStatement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/issuer_identifier",
+   "label": "issuer_identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDC-CORE#13",
+   "source": "OIDC-CORE",
+   "section": null,
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#13",
+   "source": "OIDC-CORE",
+   "section": "term: issuer",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#6",
+   "source": "RFC9728",
+   "section": "term: issuer",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "MUST contain an iss (issuer) claim denoting the party attesting to the claims in the signed metadata."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#8",
+   "source": "AUTHZEN",
+   "section": "term: issuer",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#50",
+   "source": "IETF-SCITT",
+   "section": "4 Definition of Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Transparency does not prevent dishonest or compromised Issuers, but it holds them accountable.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#51",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "An Issuer can make multiple Statements about the same Artifact.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#52",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "An Issuer that knows of a changed state of quality for an Artifact SHOULD Register a new Signed Statement using the same 15 CWT iss and sub Claims.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#53",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "An Issuer must first decide on a suitable format (3: payload type) to serialize the Statement payload.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#54",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Signed Statements produced by Issuers must be COSE_Sign1 messages, as defined by [STD96].",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#55",
+   "source": "IETF-SCITT",
+   "section": "5 Architecture Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Issuers that use their credentials to create Signed Statements about Artifacts.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#56",
+   "source": "IETF-SCITT",
+   "section": "9 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The first guarantee is achieved by requiring Issuers to sign their Statements.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#57",
+   "source": "IETF-SCITT",
+   "section": "5 Architecture Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "this document only specifies the format of Signed Statements (which must be used by all Issuers) and a very thin wrapper format for Receipts,",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#61",
+   "source": "W3C-VC2",
+   "section": "5.1 Trust Model",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The [holder](#dfn-holders) and [verifier](#dfn-verifier) expect the [issuer](#dfn-issuers) to stand by [claims](#dfn-claims) […] and to revoke [credentials](#dfn-credential) quickly if and when they no longer stand by those [claims](#dfn-claims).",
+   "verb": "expect",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-VC2#62",
+   "source": "W3C-VC2",
+   "section": "4.7 Issuer",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "It is *RECOMMENDED* that the [URL](#dfn-url) be one which, if dereferenced, results in a controlled identifier document, as defined in the [Controlled Identifiers v1.0](https://www.w3.org/TR/cid-1.0/)",
+   "verb": "RECOMMENDED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#111",
+   "source": "XACML3",
+   "section": "9.2.5 Policy identifiers",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If this issue is a concern it is RECOMMENDED that distinct policy issuers or sources are assigned distinct namespaces for policy identifiers.",
+   "verb": "RECOMMENDED",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "IETF-SCITT",
+  "OIDC-CORE",
+  "RFC9728",
+  "W3C-VC2",
+  "XACML3"
+ ]
+}

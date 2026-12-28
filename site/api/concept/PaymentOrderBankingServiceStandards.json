@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderBankingServiceStandards",
+ "localName": "PaymentOrderBankingServiceStandards",
+ "label": "Payment order (BIAN)",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approvedBy",
+    "label": "approved by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "targetLabel": "Customer",
+    "targetUrl": "Customer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentExecutionProcedure",
+    "fromLabel": "Payment execution procedure",
+    "fromUrl": "PaymentExecutionProcedure.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+    "fromLabel": "Payment order initiation transaction",
+    "fromUrl": "PaymentOrderInitiationTransaction.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#20",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#20",
+   "source": "BIAN-SL",
+   "section": "term: payment order",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#212",
+   "source": "BIAN-SL",
+   "section": "02-PaymentOrder-v13 / Payment Order",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

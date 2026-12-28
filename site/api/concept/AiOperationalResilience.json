@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiOperationalResilience",
+ "localName": "AiOperationalResilience",
+ "label": "ai [Operational resilience]",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-TMG1#10",
+   "source": "HKMA-TMG1",
+   "section": null,
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#10",
+   "source": "HKMA-TMG1",
+   "section": "3.4 System security",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#11",
+   "source": "HKMA-TMG1",
+   "section": "3.1 Information classification and protection",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#12",
+   "source": "HKMA-TMG1",
+   "section": "3.3 Security administration and monitoring",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#13",
+   "source": "HKMA-TMG1",
+   "section": "3.2 Authentication and access control",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "HKMA-TMG1"
+ ]
+}

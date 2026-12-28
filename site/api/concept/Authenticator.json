@@ -1,0 +1,240 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+ "localName": "Authenticator",
+ "label": "Authenticator",
+ "definition": "A credential that demonstrates the control or possession of one or more factors in an authentication protocol and is bound to a subscriber account",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberAccount",
+    "targetLabel": "Subscriber account",
+    "targetUrl": "SubscriberAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__subscribersidentity",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberSIdentity",
+    "targetLabel": "Subscriber identity",
+    "targetUrl": "SubscriberSIdentity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFactor",
+    "label": "has factor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationFactor",
+    "targetLabel": "Authentication factor",
+    "targetUrl": "AuthenticationFactor.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#10",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Every authenticator has one or more authentication factors."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticatorState",
+    "targetLabel": "AuthenticatorState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredTo",
+    "label": "registeredTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberAccount",
+    "targetLabel": "Subscriber account",
+    "targetUrl": "SubscriberAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationIntent",
+    "targetLabel": "Authentication intent",
+    "targetUrl": "AuthenticationIntent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2025",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "The authenticator itself SHALL establish authentication intent."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/binds",
+    "label": "binds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#2",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Authenticator binding refers to establishing an association between a specific authenticator and a subscriber account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn5ca417523c",
+    "fromLabel": "Authenticator binding",
+    "fromUrl": "Cn5ca417523c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/binds",
+    "label": "binds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#14",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "binding authenticators to those accounts"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn742b1f3f38",
+    "fromLabel": "CSP",
+    "fromUrl": "Cn742b1f3f38.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#14306",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Terminate or revoke any authenticators and credentials associated with the individual;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonnelTermination",
+    "fromLabel": "personnel termination",
+    "fromUrl": "PersonnelTermination.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#17",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "When using federation, the IdP manages the subscriber’s primary authenticators and issues assertions derived from the subscriber account."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+    "fromLabel": "IdP",
+    "fromUrl": "IdentityProviderNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#7",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The process by which a claimant proves possession and control of one or more authenticators bound to a subscriber account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+    "fromLabel": "Authentication",
+    "fromUrl": "AuthenticationNist.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/secret",
+   "label": "secret",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#12",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#12",
+   "source": "NIST-800-63-4",
+   "section": "term: authenticator",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "An authenticator is a means of demonstrating the control or possession of one or more factors in an authentication protocol."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#56",
+   "source": "NIST-800-63B",
+   "section": "term: authenticator",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Authenticators SHALL be bound to subscriber accounts by either:"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#8",
+   "source": "NIST-800-53",
+   "section": "term: authenticator",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Terminate or revoke any authenticators and credentials associated with the individual;"
+  }
+ ],
+ "sources": [
+  "NIST-800-53",
+  "NIST-800-63-4",
+  "NIST-800-63B"
+ ]
+}

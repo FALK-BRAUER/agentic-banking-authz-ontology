@@ -1,0 +1,321 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+ "localName": "TokenExchangeRequest",
+ "label": "Token exchange request",
+ "definition": "A record that a client sends to an authorization server's token endpoint to exchange a token, using the token exchange grant type",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "targetLabel": "Subject token",
+    "targetUrl": "SubjectToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#127",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "Typically, in the request, the \"subject_token\" represents the identity of the party on behalf of whom the token is being requested"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#19",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes a Token Exchange [RFC8693] request to the IdP Authorization Server's Token Endpoint"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#19",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes a Token Exchange [RFC8693] request to the IdP Authorization Server's Token Endpoint"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#20",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "A token exchange response is a normal OAuth 2.0 response from the token endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeResponse",
+    "fromLabel": "Token exchange response",
+    "fromUrl": "TokenExchangeResponse.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/actor_token",
+   "label": "actor_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/actor_token_type",
+   "label": "actor_token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience",
+   "label": "audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop",
+   "label": "dpop",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requested_token_type",
+   "label": "requested_token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subject_token",
+   "label": "subject_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subject_token_type",
+   "label": "subject_token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#19",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#18",
+   "source": "MCP-EXT-EMA",
+   "section": "term: Token Exchange request",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The MCP Client sends a Token Exchange request to the Identity Provider with the SAML assertion, and obtains a Refresh Token."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#19",
+   "source": "RFC8693",
+   "section": "term: token exchange request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A new grant type for a token exchange request and the associated specific parameters for such a request to the token endpoint are defined by this specification."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#19",
+   "source": "ID-JAG",
+   "section": "term: Token Exchange request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The Client makes a Token Exchange [RFC8693] request to the IdP Authorization Server's Token Endpoint"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#266",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#267",
+   "source": "ID-JAG",
+   "section": "4.3.3 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#83",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "The value of the \"resource\" parameter MUST be an absolute URI, as specified by Section 4.3 of [RFC3986], that MAY include a query component and MUST NOT include a fragment component.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#84",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "An identifier, as described in Section 3, that indicates the type of the security token in the \"actor_token\" parameter.  This is REQUIRED when the \"actor_token\" parameter is present in the request but MUST NOT be included otherwise.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#85",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "The value of the \"resource\" parameter MUST be an absolute URI, as specified by Section 4.3 of [RFC3986], that MAY include a query component and MUST NOT include a fragment component.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#86",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "An identifier, as described in Section 3, that indicates the type of the security token in the \"actor_token\" parameter.  This is REQUIRED when the \"actor_token\" parameter is present in the request but MUST NOT be included otherwise.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#87",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "grant_type REQUIRED.  The value \"urn:ietf:params:oauth:grant-type:token- exchange\" indicates that a token exchange is being performed.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#88",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "subject_token REQUIRED.  A security token that represents the identity of the party on behalf of whom the request is being made.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#89",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "subject_token_type REQUIRED.  An identifier, as described in Section 3, that indicates the type of the security token in the \"subject_token\" parameter.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#90",
+   "source": "RFC8693",
+   "section": "2.1 Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "The value of the \"resource\" parameter MUST be an absolute URI, as specified by Section 4.3 of [RFC3986], that MAY include a query component and MUST NOT include a fragment component.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#91",
+   "source": "RFC8693",
+   "section": "3 Token Type Identifiers",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "Other URIs MAY be used to indicate other token types.",
+   "verb": "MAY",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "MCP-EXT-EMA",
+  "RFC8693"
+ ]
+}

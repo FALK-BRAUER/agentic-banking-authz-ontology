@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FilePayment",
+ "localName": "FilePayment",
+ "label": "File payment",
+ "definition": "A payment order resource whose payments are submitted to the bank as a file",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returned_on_file_payment_resource__filepayment",
+    "label": "returned on file payment resource",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+    "fromLabel": "Multi-authorisation",
+    "fromUrl": "Multiauthorisation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#40",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#40",
+   "source": "UK-OB-PIS",
+   "section": "term: file payment",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#40",
+   "source": "UK-OB-PIS",
+   "section": "File Payments > State Model > Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

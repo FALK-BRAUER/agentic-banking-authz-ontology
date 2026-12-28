@@ -1,0 +1,20 @@
+{
+ "id": "AU-CDS-COMMON",
+ "title": "Consumer Data Standards: common API (cds_common OpenAPI)",
+ "issuer": "Data Standards Body (AU Treasury)",
+ "version": null,
+ "url": "https://consumerdatastandardsaustralia.github.io/standards/includes/swagger/cds_common.json",
+ "licence": "CC BY 4.0 (website) / MIT (OpenAPI)",
+ "policy": "quote",
+ "attribution": "© Commonwealth of Australia (Data Standards Body).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganisationAuthorisingAgent",
+   "label": "organisation authorising agent",
+   "url": "../concept/OrganisationAuthorisingAgent.json",
+   "records": [
+    "AU-CDS-COMMON · https://consumerdatastandardsaustralia.github.io/standards/includes/swagger/cds_common.json"
+   ]
+  }
+ ]
+}

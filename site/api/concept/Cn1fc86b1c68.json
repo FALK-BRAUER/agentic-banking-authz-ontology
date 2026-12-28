@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc86b1c68",
+ "localName": "Cn1fc86b1c68",
+ "label": "Policy template",
+ "definition": "A constraint that is a policy with a placeholder for the principal, the resource or both",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19957dbd2f",
+   "label": "Cedar policy",
+   "url": "Cn19957dbd2f.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/realizes",
+    "label": "realizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#19",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "This policy type consists of a template that has placeholders for the principal, resource, or both."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb280d91579",
+    "fromLabel": "Template-linked policy",
+    "fromUrl": "Cnb280d91579.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#13",
+   "source": "CEDAR",
+   "section": "term: Policy template",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "A policy template is a policy that has a placeholder for either the principal, the resource, or both."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

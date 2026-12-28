@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaf449713d4",
+ "localName": "Cnaf449713d4",
+ "label": "API token",
+ "definition": "An access credential in token form that an agent presents to an API and that should expire immediately after use",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#4",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: api token",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Grant temporary credentials or API tokens that expire immediately after use."
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

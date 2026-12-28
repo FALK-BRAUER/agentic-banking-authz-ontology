@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OverallTimeout",
+ "localName": "OverallTimeout",
+ "label": "Overall timeout",
+ "definition": "A limit that caps the duration of an authenticated session at a specified period after authentication or reauthentication",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Session",
+    "targetLabel": "Session",
+    "targetUrl": "Session.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#4",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "An overall timeout limits the duration of an authenticated session"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2874",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgencyNist",
+    "fromLabel": "Agency (government)",
+    "fromUrl": "AgencyNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63B#4",
+   "source": "NIST-800-63B",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#4",
+   "source": "NIST-800-63B",
+   "section": "term: overall timeout",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "An overall timeout limits the duration of an authenticated session to a specified period following authentication or a previous reauthentication."
+  }
+ ],
+ "sources": [
+  "NIST-800-63B"
+ ]
+}

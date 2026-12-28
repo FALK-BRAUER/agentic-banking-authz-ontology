@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionBankingServiceStandards",
+ "localName": "TransactionBankingServiceStandards",
+ "label": "Transaction",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionBankingServiceStandardsState",
+    "targetLabel": "TransactionBankingServiceStandardsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#21",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "record of transactions associated with an account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn82acdadc08",
+    "fromLabel": "Transaction record",
+    "fromUrl": "Cn82acdadc08.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#308",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#308",
+   "source": "BIAN-SL",
+   "section": "term: transaction",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#16",
+   "source": "FIBO",
+   "section": "term: individual transaction",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "event that has a monetary impact and is documented in the records associated with an account"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "FIBO"
+ ]
+}

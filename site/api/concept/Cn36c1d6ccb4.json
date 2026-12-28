@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn36c1d6ccb4",
+ "localName": "Cn36c1d6ccb4",
+ "label": "Submitting entity",
+ "definition": "A party role whose holder submits the initial notification, or intermediate or final report, for the financial entity",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "targetLabel": "Financial entity",
+    "targetUrl": "FinancialEntity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-RTS#2",
+      "source": "EU-DORA-INC-RTS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "the name and identification code of the entity that submits the initial notification, or intermediate or final report, for                the financial entity;"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#2",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: entity that submits the initial notification, or intermediate or final report",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the name and identification code of the entity that submits the initial notification, or intermediate or final report, for                the financial entity;"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-RTS"
+ ]
+}

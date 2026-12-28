@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SoftwareService",
+ "localName": "SoftwareService",
+ "label": "Software service",
+ "definition": "A software service whose behaviour is governed by a policy (our wording from usage)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/externalizesDecisionsTo",
+    "label": "externalizes decisions to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+    "targetLabel": "Policy engine",
+    "targetUrl": "PolicyEngine.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA#11",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "is a set of rules that governs the behavior of a software service."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPA#11",
+   "source": "OPA",
+   "section": null,
+   "url": "https://www.openpolicyagent.org/docs/philosophy"
+  },
+  {
+   "kind": "term",
+   "record": "OPA#11",
+   "source": "OPA",
+   "section": "term: software service",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "is a set of rules that governs the behavior of a software service."
+  },
+  {
+   "kind": "obligation",
+   "record": "OPA#17",
+   "source": "OPA",
+   "section": "What is Policy Decoupling?",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "Software services should allow policies to be specified declaratively, updated at any time without recompiling or redeploying, and enforced automatically",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

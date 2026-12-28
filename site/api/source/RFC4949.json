@@ -1,0 +1,20 @@
+{
+ "id": "RFC4949",
+ "title": "RFC 4949 Internet Security Glossary, Version 2",
+ "issuer": "IETF",
+ "version": null,
+ "url": "https://www.rfc-editor.org/rfc/rfc4949.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlList",
+   "label": "access control list",
+   "url": "../concept/AccessControlList.json",
+   "records": [
+    "$ access control list"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Amounttype4choice",
+ "localName": "Amounttype4choice",
+ "label": "Amount type choice",
+ "definition": "A message element that specifies the amount of money to be moved between debtor and creditor, before deduction of charges, in the currency ordered by the initiating party",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Equivalentamount",
+    "targetLabel": "Equivalent amount",
+    "targetUrl": "Equivalentamount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#90",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"AmountType4Choice\"> <xs:choice> <xs:element name=\"InstdAmt\" type=\"ActiveOrHistoricCurrencyAndAmount\"/> <xs:element name=\"EqvtAmt\" type=\"EquivalentAmount2\"/>"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#272",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"CreditTransferTransaction76\"> <xs:sequence> <xs:element name=\"PmtId\" type=\"PaymentIdentification6\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"PmtTpInf\" type=\"PaymentTypeInformation26\"/> <xs:element name=\"Amt\" type=\"AmountType4Choice\"/>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+    "fromLabel": "Credit transfer transaction information",
+    "fromUrl": "Credittransfertransactioninformation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2112",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"OriginalTransactionReference47\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"IntrBkSttlmAmt\" type=\"ActiveOrHistoricCurrencyAndAmount\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"Amt\" type=\"AmountType4Choice\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Originaltransactionreference",
+    "fromLabel": "Original transaction reference",
+    "fromUrl": "Originaltransactionreference.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/equivalentamount",
+   "label": "equivalentamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/instructedamount",
+   "label": "instructedamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#3",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#3",
+   "source": "ISO20022-PAY",
+   "section": "term: AmountType4Choice",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Specifies the amount of money to be moved between the debtor and creditor, before         deduction of charges, expressed in the currency as ordered by the initiating party."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

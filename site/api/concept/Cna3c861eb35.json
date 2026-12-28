@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna3c861eb35",
+ "localName": "Cna3c861eb35",
+ "label": "Limit",
+ "definition": "A bound that caps an amount, count or exposure a party or product may reach and whose status is tracked; our wording, the BIAN source gives only the LimitStatus schema",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08#4268",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentConfirmation",
+    "fromLabel": "Payment confirmation",
+    "fromUrl": "PaymentConfirmation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BIAN-SL#9",
+   "source": "BIAN-SL",
+   "section": "term: limit",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn73c1245d8a",
+ "localName": "Cn73c1245d8a",
+ "label": "Consent authorisation",
+ "definition": "An event in which the PSU accepts or rejects in its entirety the consent a PISP registered, which the ASPSP plays back to it, and so defines the fine-grained scope granted to the PISP",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+    "targetLabel": "Payment-order consent",
+    "targetUrl": "PaymentOrderConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-SPEC#149",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The Status Code field for the payment-order consent reflects the status of the PSU consent authorisation."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS-SPEC#493",
+   "source": "UK-OB-PIS",
+   "section": "term: consent authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP plays back the consent (registered by the PISP) back to the PSU to get consent authorisation. The PSU may accept or reject the consent in its entirety (but not selectively)."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#1",
+   "source": "UK-OB-PIS",
+   "section": "term: Consent authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A *consent authorisation* is used to define the fine-grained scope that is granted by the PSU to the PISP."
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

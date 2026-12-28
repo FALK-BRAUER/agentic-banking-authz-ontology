@@ -1,0 +1,20 @@
+{
+ "id": "ISO20022-MANDATE-SPEC",
+ "title": "ISO 20022 Payments Mandates: message definition report text",
+ "issuer": "ISO 20022 RA (Payments SEG)",
+ "version": null,
+ "url": "https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f30201a63",
+   "label": "Mandate acceptance report",
+   "url": "../concept/Cn0f30201a63.json",
+   "records": [
+    "ISO20022-MANDATE-SPEC#1643"
+   ]
+  }
+ ]
+}

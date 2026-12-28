@@ -1,0 +1,192 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+ "localName": "QualifiedCertificate",
+ "label": "Qualified certificate",
+ "definition": "A public key certificate under ETSI TS 119 495 that a TPP uses for identification, listing its PSD2 roles and the competent authority where it is registered",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DigitalCertificate",
+   "label": "Digital certificate",
+   "url": "DigitalCertificate.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#11",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "the qualified certificate that the TPP uses for identification at the XS2A interface."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listsRolesOf",
+    "label": "listsRolesOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "fromLabel": "PSP",
+    "fromUrl": "PaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/competent_authority_name",
+   "label": "competent_authority_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registration_number",
+   "label": "registration_number",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role",
+   "label": "role",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role_account_information",
+   "label": "role_account_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role_account_servicing",
+   "label": "role_account_servicing",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role_issuing_of_card_based_payment_instrument",
+   "label": "role_issuing_of_card_based_payment_instrument",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role_of_the_payment_service_provider",
+   "label": "role_of_the_payment_service_provider",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/role_payment_initiation",
+   "label": "role_payment_initiation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-OPRULES#11",
+   "source": "BERLIN-OPRULES",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#11",
+   "source": "BERLIN-OPRULES",
+   "section": "term: qualified certificate",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "All roles of the TPP must be listed in the qualified certificate that the TPP uses for identification at the XS2A interface."
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#30",
+   "source": "EU-RTS-SCA",
+   "section": "term: qualified certificate",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the name of the competent authorities where the payment service provider is registered"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#155",
+   "source": "EU-RTS-SCA",
+   "section": "Article 34 Certificates",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "shall include, in a language customary in the sphere of international finance, additional specific attributes",
+   "verb": "shall",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES",
+  "EU-RTS-SCA"
+ ]
+}

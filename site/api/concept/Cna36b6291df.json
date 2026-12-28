@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna36b6291df",
+ "localName": "Cna36b6291df",
+ "label": "Specialist agent",
+ "definition": "A system role in which an agent performs pre-defined functions",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#17",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#17",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: specialist agent",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

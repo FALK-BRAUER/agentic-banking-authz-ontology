@@ -1,0 +1,174 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DueDiligence",
+ "localName": "DueDiligence",
+ "label": "Due diligence",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+    "targetLabel": "Outsourcing arrangement",
+    "targetUrl": "OutsourcingArrangement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "targetLabel": "Service provider",
+    "targetUrl": "ServiceProviderOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DueDiligenceState",
+    "targetLabel": "DueDiligenceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ability_to_comply_with_law",
+   "label": "ability_to_comply_with_law",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/disaster_recovery",
+   "label": "disaster_recovery",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/experience_and_capability",
+   "label": "experience_and_capability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/external_environment_of_jurisdiction",
+   "label": "external_environment_of_jurisdiction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/financial_strength_and_resource",
+   "label": "financial_strength_and_resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/governance_reputation_compliance_litigation",
+   "label": "governance_reputation_compliance_litigation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/insurance_coverage",
+   "label": "insurance_coverage",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/re_performance_frequency",
+   "label": "re_performance_frequency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reliance_on_sub_contractor",
+   "label": "reliance_on_sub_contractor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_management_framework",
+   "label": "risk_management_framework",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security_and_internal_control",
+   "label": "security_and_internal_control",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#5",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#5",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: due diligence",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#113",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#114",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#115",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7dc8b5b013",
+ "localName": "Cn7dc8b5b013",
+ "label": "Machine learning model",
+ "definition": "A model based on training data that can make predictions or decisions without being explicitly programmed to do so",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Component",
+   "label": "Component",
+   "url": "Component.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#26",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: machine-learning-model",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "machine-learning-model A model based on training data that can make predictions or decisions without being explicitly programmed to do so."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

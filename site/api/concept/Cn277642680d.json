@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn277642680d",
+ "localName": "Cn277642680d",
+ "label": "General public",
+ "definition": "A party role whose holders are most likely to directly experience positive and negative impacts of AI technologies (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#8",
+   "source": "NIST-AIRMF",
+   "section": "term: general public",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "is most likely to directly experience positive and negative impacts of AI technologies."
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

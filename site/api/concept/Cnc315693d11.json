@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc315693d11",
+ "localName": "Cnc315693d11",
+ "label": "Subject search request",
+ "definition": "A request object of the AuthZEN search API that asks for subjects (our wording from the term; the quote only introduces its entities)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AUTHZEN#18",
+   "source": "AUTHZEN",
+   "section": "term: Subject Search request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

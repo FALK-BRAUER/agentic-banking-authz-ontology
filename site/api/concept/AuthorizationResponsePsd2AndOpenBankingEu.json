@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePsd2AndOpenBankingEu",
+ "localName": "AuthorizationResponsePsd2AndOpenBankingEu",
+ "label": "Start authorisation response",
+ "definition": "A record in which the bank returns the identification of the authorisation sub-resource it created for a transaction",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#17",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Unique resource identification of the created authorisation sub-resource."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorisationid",
+   "label": "authorisationid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/confirmationcode",
+   "label": "confirmationcode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scastatus",
+   "label": "scastatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/state",
+   "label": "state",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#17",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#17",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: authorization response",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Unique resource identification of the created authorisation sub-resource."
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

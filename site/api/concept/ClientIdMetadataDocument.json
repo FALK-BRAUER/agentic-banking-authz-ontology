@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+ "localName": "ClientIdMetadataDocument",
+ "label": "Client ID metadata document",
+ "definition": "A record that is a JSON document of client metadata hosted at the HTTPS URL used as the client identifier",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+    "targetLabel": "Client metadata",
+    "targetUrl": "ClientMetadata.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#9",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "the URL points to a JSON document containing client metadata."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hosts",
+    "label": "hosts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_name",
+   "label": "client_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/redirect_uris",
+   "label": "redirect_uris",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#9",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#5",
+   "source": "MCP-EXT-EMA",
+   "section": "term: client id metadata document",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "[Client ID Metadata Document](/specification/2025-11-25/basic/authorization#client-id-metadata-documents)"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#7",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: client id metadata document",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "letting clients host metadata at HTTPS URLs. Servers fetch and validate it to establish trust without pre-registration or dynamic registration."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#9",
+   "source": "MCP-AUTHZ",
+   "section": "term: client id metadata document",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "This approach enables clients to use HTTPS URLs as client identifiers, where the URL points to a JSON document containing client metadata."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#79",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The metadata document **MUST** include at least the following properties: `client_id`, `client_name`, `redirect_uris`",
+   "verb": "MUST",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ",
+  "MCP-EXT-EMA",
+  "OIDF-AGENTIC-IAM"
+ ]
+}

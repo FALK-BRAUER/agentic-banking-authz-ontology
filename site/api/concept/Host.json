@@ -1,0 +1,196 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Host",
+ "localName": "Host",
+ "label": "Host",
+ "definition": "A host process that the user interacts with and that acts as container and coordinator of MCP clients connecting to MCP servers",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/connectsTo",
+    "label": "connects to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "targetLabel": "MCP client",
+    "targetUrl": "McpClient.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#13",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the host (e.g., Claude Desktop or coding IDEs like Cursor) that the user interacts with connects to an MCP Client to manage communication with a specific MCP server"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates_and_manages__clientmcp",
+    "label": "creates and manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "targetLabel": "client [MCP]",
+    "targetUrl": "ClientMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "targetLabel": "MCP client",
+    "targetUrl": "McpClient.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#4",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#13",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: host",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the host (e.g., Claude Desktop or coding IDEs like Cursor) that the user interacts with connects to an MCP Client to manage communication with a specific MCP server"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#4",
+   "source": "MCP-ARCH",
+   "section": "term: host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "The host process acts as the container and coordinator:"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#23",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Controls client connection permissions and lifecycle",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#24",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Cross-server interactions are controlled by the host",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#25",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Coordinates AI/LLM integration",
+   "verb": "Coordinates",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#26",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Creates and manages multiple client instances",
+   "verb": "Creates",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#27",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Host process enforces security boundaries",
+   "verb": "enforces",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#28",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Enforces security policies and consent requirements",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#29",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Host applications handle complex orchestration responsibilities",
+   "verb": "handle",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#30",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Handles user authorization decisions",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#31",
+   "source": "MCP-ARCH",
+   "section": "Host",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Manages context aggregation across clients",
+   "verb": "Manages",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#32",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Full conversation history stays with the host",
+   "verb": "stays",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "OIDF-AGENTIC-IAM"
+ ]
+}

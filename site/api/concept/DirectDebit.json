@@ -1,0 +1,144 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+ "localName": "DirectDebit",
+ "label": "Direct debit",
+ "definition": "An event type that is a payment service debiting a payer's payment account, where the payee initiates the transaction on the basis of the payer's consent or mandate",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#7",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "where a payment transaction is initiated by the payee on the basis of the consent given by the payer"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#7",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘direct debit’ means a payment service for debiting a payer’s payment account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatedBy",
+    "label": "initiated by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayeePayer",
+    "targetLabel": "payee payer",
+    "targetUrl": "PayeePayer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DirectDebitState",
+    "targetLabel": "DirectDebitState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#270",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "fromLabel": "Mandate (direct debit)",
+    "fromUrl": "MandateIso20022.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#4250",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "for direct debits as referred to in Article 1 of Regulation (EU) No 260/2012, the payer has an unconditional right to a refund"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Refund",
+    "fromLabel": "Refund",
+    "fromUrl": "Refund.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#7",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#7",
+   "source": "PSD2",
+   "section": "term: direct debit",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘direct debit’ means a payment service for debiting a payer’s payment account, where a payment transaction is initiated by the payee on the basis of the consent given by the payer"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#270",
+   "source": "BIAN-SL",
+   "section": "term: direct debit",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "PSD2"
+ ]
+}

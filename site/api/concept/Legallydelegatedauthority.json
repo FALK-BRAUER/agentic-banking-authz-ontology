@@ -1,0 +1,155 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+ "localName": "Legallydelegatedauthority",
+ "label": "Legally delegated authority",
+ "definition": "A party role that is held by an authorised party empowered with some level of legal control and corresponding responsibility",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+   "label": "Authorized party",
+   "url": "Authorizedparty.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedBy",
+    "label": "authorized by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "targetLabel": "Authorizing party",
+    "targetUrl": "Authorizingparty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizeeIn",
+    "label": "authorizee in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+    "targetLabel": "Authorisation",
+    "targetUrl": "AuthorizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designatedBy",
+    "label": "designatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/designates",
+    "label": "designates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a__authorizedparty",
+    "label": "is a authorizedparty",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+    "targetLabel": "Authorized party",
+    "targetUrl": "Authorizedparty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__functionalrole",
+    "label": "is a subclass of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Functionalrole",
+    "targetLabel": "Functional role",
+    "targetUrl": "Functionalrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+    "targetLabel": "Legal person",
+    "targetUrl": "Legalperson.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/relatesToRole",
+    "label": "relatesToRole",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorityTo",
+    "label": "delegates authority to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+    "fromLabel": "Authorizing party",
+    "fromUrl": "Authorizingparty.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hasapplicableperiod",
+   "label": "hasapplicableperiod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#16",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#16",
+   "source": "OMG-COMMONS",
+   "section": "term: LegallyDelegatedAuthority",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "authorized party empowered with some level of legal control and corresponding responsibility"
+  }
+ ],
+ "sources": [
+  "OMG-COMMONS"
+ ]
+}

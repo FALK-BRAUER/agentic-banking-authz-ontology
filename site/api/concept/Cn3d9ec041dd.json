@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d9ec041dd",
+ "localName": "Cn3d9ec041dd",
+ "label": "Application system",
+ "definition": "An application system that has an individual assigned as its business owner (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accountableFor",
+    "label": "accountable for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-TMG1#3",
+      "source": "HKMA-TMG1",
+      "section": null,
+      "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfa9c01b453",
+    "fromLabel": "Information owner",
+    "fromUrl": "Cnfa9c01b453.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#33",
+   "source": "HKMA-TMG1",
+   "section": "term: application system",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  }
+ ],
+ "sources": [
+  "HKMA-TMG1"
+ ]
+}

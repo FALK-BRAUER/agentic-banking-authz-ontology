@@ -1,0 +1,492 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "localName": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "label": "Payer",
+ "definition": "A party role that holds a payment account and allows or initiates a payment order from it, or gives a payment order where there is no account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/allowsOrdersFrom",
+    "label": "allowsOrdersFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+    "targetLabel": "Trusted beneficiaries",
+    "targetUrl": "ListOfTrustedBeneficiary.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#5",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "a list of trusted beneficiaries previously created by the payer"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createsOrAmends",
+    "label": "createsOrAmends",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+    "targetLabel": "Trusted beneficiaries",
+    "targetUrl": "ListOfTrustedBeneficiary.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+    "targetLabel": "Remote payment transaction",
+    "targetUrl": "Cnee3410d5f2.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017-C08#4422",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "Where a payer initiates an electronic remote payment transaction directly or through a payment initiation service provider"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment order",
+    "targetUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdOrAmendedBy",
+    "label": "createdOrAmendedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+    "fromLabel": "Trusted beneficiaries",
+    "fromUrl": "ListOfTrustedBeneficiary.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#7",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "authorised by the payer for the purposes of this Part only if the payer has given its consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+    "fromLabel": "Payment consent",
+    "fromUrl": "ConsentUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/paidTo",
+    "label": "paidTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Refund",
+    "fromLabel": "Refund",
+    "fromUrl": "Refund.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_payment_service_as__payerpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "uses payment service as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/liability_cap",
+   "label": "liability_cap",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#12",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#9",
+   "source": "SG-PSA",
+   "section": "term: payer",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payer” means a person that initiates, or consents to the initiation of, a payment order for the transfer of money;"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#13",
+   "source": "BIAN-SL",
+   "section": "term: payer",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#12",
+   "source": "UK-PSRS2017",
+   "section": "term: payer",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payer” means— (a) a person who holds a payment account and initiates, or consents to the initiation of, a payment order from that payment account; or"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#152",
+   "source": "PSD2",
+   "section": "term: payee payer",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "initiated by the payee on the basis of the consent given by the payer"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#91",
+   "source": "EU-RTS-SCA",
+   "section": "term: payer",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "The payer shall be alerted before the block is made permanent."
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#15",
+   "source": "BIAN-SL",
+   "section": "term: payerordebtor",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#12",
+   "source": "PSD2",
+   "section": "term: payer",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payer’ means a natural or legal person who holds a payment account and allows a payment order from that payment account, or, where there is no payment account, a natural or legal person who gives a p"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#91",
+   "source": "EU-RTS-SCA",
+   "section": "Article 4 Authentication code",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "The payer shall be alerted before the block is made permanent.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#78",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Consent may be withdrawn by the payer at any time, but no later than at the moment of irrevocability in accordance with Article 80.",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#79",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Consent to execute a payment transaction may also be given via the payee or the payment initiation service provider.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#80",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer and the payer’s payment service provider may agree on spending limits for payment transactions executed through that payment instrument.",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#81",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "A payment transaction may be authorised by the payer prior to or, if agreed between the payer and the payment service provider, after the execution of the payment transaction.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#82",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payer shall bear all of the losses relating to any unauthorised payment transactions if they were incurred by the payer acting fraudulently or failing to fulfil one or more of the obligations set out in Article 69 with intent or gross negligence.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#83",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer may be obliged to bear the losses relating to any unauthorised payment transactions, up to a maximum of EUR 50",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#84",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the consent referred to in point (b) has been given before the first request for confirmation is made.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#85",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer has given explicit consent to the account servicing payment service provider to respond to requests from a specific payment service provider",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#86",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer has given explicit consent to the payment service provider to request the confirmation referred to in paragraph 1;",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#87",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Further financial compensation may be determined in accordance with the law applicable to the contract concluded between the payer and the payment service provider",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#88",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payer may request the account servicing payment service provider to communicate to the payer the identifi­ cation of the payment service provider and the answer provided.",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#89",
+   "source": "PSD2",
+   "section": "Article 80 Irrevocability of a payment order",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "in the case of a direct debit and without prejudice to refund rights the payer may revoke the payment order at the latest by the end of the business day preceding the day agreed for debiting the funds.",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#90",
+   "source": "PSD2",
+   "section": "Article 64 Consent and withdrawal of consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Consent to execute a series of payment transactions may also be withdrawn",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#91",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payer shall not bear any financial consequences resulting from use of the lost, stolen or misappropriated payment instrument after notification",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#92",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where the payer’s payment service provider does not require strong customer authentication, the payer shall not bear any financial losses unless the payer has acted fraudulently.",
+   "verb": "shall not",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#93",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "shall not apply where the payment account is not accessible online.",
+   "verb": "shall not",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#94",
+   "source": "PSD2",
+   "section": "Article 80 Irrevocability of a payment order",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer shall not revoke the payment order after giving consent to the payment initiation service provider to initiate the payment transaction or after giving consent to execute the payment transaction to the payee.",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#95",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Member States shall ensure that a payer has the right to make use of a payment initiation service provider",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#79",
+   "source": "UK-PSRS2017",
+   "section": "Reg 83 Revocation of a payment order",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer may not revoke the payment order after the end of the business day preceding the day agreed for debiting the funds.",
+   "verb": "may not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#80",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Where a payer gives explicit consent in accordance with regulation 67 (consent and withdrawal of consent) for a payment to be executed through a payment initiation service provider,",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#81",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer has given the account servicing payment service provider explicit consent to provide confirmation in response to such requests by that payment service provider.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#82",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(a) the payer has given explicit consent to the payment service provider to request the confirmation;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#83",
+   "source": "UK-PSRS2017",
+   "section": "reg 77 Payer or payee's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payer is liable for all losses incurred in respect of an unauthorised payment transaction where the payer— (a) has acted fraudulently; or",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#84",
+   "source": "UK-PSRS2017",
+   "section": "reg 77 Payer or payee's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer is not liable for any losses incurred in respect of an unauthorised payment transaction— (a) arising after notification under regulation 72(1)(b);",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#85",
+   "source": "UK-PSRS2017",
+   "section": "reg 77 Payer or payee's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "where regulation 100 (authentication) requires the application of strong customer authentication, but the payer's payment service provider does not require strong customer authentication;",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "EU-RTS-SCA",
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

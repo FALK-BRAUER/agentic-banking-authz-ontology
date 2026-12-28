@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserOperationalResilience",
+ "localName": "PaymentServiceUserOperationalResilience",
+ "label": "payment service user [Operational resilience]",
+ "definition": "PSPs should provide PSUs with the option to receive alerts",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL-C08#1277",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "PSPs should provide PSUs with the option to receive alerts"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "fromLabel": "PSP",
+    "fromUrl": "PaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#3",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL"
+ ]
+}

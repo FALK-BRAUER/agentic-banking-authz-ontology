@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4eec92619f",
+ "localName": "Cn4eec92619f",
+ "label": "Settlement risk",
+ "definition": "A risk that the full value of a transaction is lost outright as a result of the counterparty's failure to settle",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+    "targetLabel": "Counterparty",
+    "targetUrl": "Counterparty.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#14",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Settlement Risk: The risk of outright loss of the full value of a transaction resulting from the counterparty’s failure to settle."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#14",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Settlement Risk",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Settlement Risk: The risk of outright loss of the full value of a transaction resulting from the counterparty’s failure to settle."
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

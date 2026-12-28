@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InactivityTimeout",
+ "localName": "InactivityTimeout",
+ "label": "Inactivity timeout",
+ "definition": "A limit that terminates a session which has had no activity from the subscriber for a specified period",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Session",
+    "targetLabel": "Session",
+    "targetUrl": "Session.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#3",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "An inactivity timeout terminates a session"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2874",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgencyNist",
+    "fromLabel": "Agency (government)",
+    "fromUrl": "AgencyNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63B#3",
+   "source": "NIST-800-63B",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#3",
+   "source": "NIST-800-63B",
+   "section": "term: inactivity timeout",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "An inactivity timeout terminates a session that has not had activity from the subscriber for a specified period."
+  }
+ ],
+ "sources": [
+  "NIST-800-63B"
+ ]
+}

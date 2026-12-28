@@ -1,0 +1,218 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+ "localName": "AiAgentAiGovernance",
+ "label": "ai agent [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+    "targetLabel": "Deployer",
+    "targetUrl": "Deployer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HumanOrLegalEntity",
+    "targetLabel": "Human or legal entity",
+    "targetUrl": "HumanOrLegalEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#65",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__humanorlegalentity",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HumanOrLegalEntity",
+    "targetLabel": "Human or legal entity",
+    "targetUrl": "HumanOrLegalEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "targetLabel": "Tool",
+    "targetUrl": "ToolAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#14",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#6",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+    "fromLabel": "Guardrail",
+    "fromUrl": "Guardrail.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+    "fromLabel": "Deployer",
+    "fromUrl": "Deployer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityAiGovernance",
+    "fromLabel": "legal entity [AI governance]",
+    "fromUrl": "LegalEntityAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/actions_taken",
+   "label": "actions_taken",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agent_specific_identifier",
+   "label": "agent_specific_identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/extent_of_access_to_tools_and_systems_granted",
+   "label": "extent_of_access_to_tools_and_systems_granted",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/guardrail",
+   "label": "guardrail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/instructions_received",
+   "label": "instructions_received",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tools_and_systems_the_agent_can_access",
+   "label": "tools_and_systems_the_agent_can_access",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tools_used",
+   "label": "tools_used",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#2",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#41",
+   "source": "MAS-AIRM",
+   "section": "1.11 Risks",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#19",
+   "source": "MAS-AIRM-RTF",
+   "section": "7.7 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#36",
+   "source": "MAS-SAFR",
+   "section": "p. 10 The Agent Identity",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#35",
+   "source": "OWASP-AISVS",
+   "section": "C5.1 Authentication",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "AI agents and human users accessing resources must be properly authenticated and authorized for their level of access.",
+   "verb": "must",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "MAS-AIRM",
+  "MAS-AIRM-RTF",
+  "MAS-SAFR",
+  "OWASP-AISVS"
+ ]
+}

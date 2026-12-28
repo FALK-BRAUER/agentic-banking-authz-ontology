@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OnlineServiceNist",
+ "localName": "OnlineServiceNist",
+ "label": "Online service",
+ "definition": "A service offered online that gives access to personal information, protected information or subscriber accounts and for which authentication is needed (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberAccount",
+    "targetLabel": "Subscriber account",
+    "targetUrl": "SubscriberAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#51",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "online services that offer access to personal information, protected information, or subscriber accounts"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#708",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Service provider: Service providers can perform any combination of functions involved in granting access to and delivering online services, such as a credential service provider, relying party, verifier, and identity provider."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderNist",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#51",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#51",
+   "source": "NIST-800-63-4",
+   "section": "term: online service",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Authentication is needed for online services that offer access to personal information, protected information, or subscriber accounts."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#51",
+   "source": "NIST-800-63-4",
+   "section": "3.3.3.2 Selecting Initial AAL",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Authentication is needed for online services that offer access to personal information, protected information, or subscriber accounts.",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

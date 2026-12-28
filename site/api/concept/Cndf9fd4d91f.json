@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndf9fd4d91f",
+ "localName": "Cndf9fd4d91f",
+ "label": "Refresh request",
+ "definition": "A record that a client sends to the token endpoint presenting a refresh token to obtain a new access token",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "AccessTokenRequest.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2318a505ba",
+    "targetLabel": "Token endpoint",
+    "targetUrl": "Cn2318a505ba.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#16",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "the client makes a refresh request to the token endpoint"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC6749#16",
+   "source": "RFC6749",
+   "section": "term: refresh request",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "the client makes a refresh request to the token endpoint"
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

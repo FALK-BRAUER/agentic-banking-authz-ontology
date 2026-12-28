@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19456f26a5",
+ "localName": "Cn19456f26a5",
+ "label": "Token type identifier",
+ "definition": "A record that is a URI identifying the type of a security token in a token exchange",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+    "targetLabel": "Security token",
+    "targetUrl": "SecurityToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#9",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "The value \"urn:ietf:params:oauth:token-type:jwt\", which is defined in Section 9 of [JWT], indicates that the token is a JWT."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8693#21",
+   "source": "RFC8693",
+   "section": "term: token type identifier",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "Token type identifiers are URIs."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

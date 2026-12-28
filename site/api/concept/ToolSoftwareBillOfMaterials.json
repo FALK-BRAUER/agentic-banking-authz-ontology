@@ -1,0 +1,75 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolSoftwareBillOfMaterials",
+ "localName": "ToolSoftwareBillOfMaterials",
+ "label": "Tool (BOM)",
+ "definition": "A software tool that is used in the creation, enrichment and validation of a bill of materials",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/analysedWith",
+    "label": "analysedWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentitySoftwareBillOfMaterials",
+    "fromLabel": "Component identity",
+    "fromUrl": "IdentitySoftwareBillOfMaterials.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdWith",
+    "label": "createdWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Metadata",
+    "fromLabel": "metadata",
+    "fromUrl": "Metadata.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/component",
+   "label": "component",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/service",
+   "label": "service",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#37",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#37",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: tool",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The tool(s) used in the creation, enrichment, and validation of the BOM."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

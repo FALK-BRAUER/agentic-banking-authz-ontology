@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf303fa83b9",
+ "localName": "Cnf303fa83b9",
+ "label": "Txn-Token header",
+ "definition": "A record that is the HTTP request header in which a workload presents a transaction token to the workload it invokes",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1b1d98f063",
+    "targetLabel": "Txn-Token",
+    "targetUrl": "Cn1b1d98f063.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#1",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "MUST use the HTTP Header \"Txn-Token\" to communicate the Txn-Token in the HTTP Request."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#1",
+   "source": "TXN-TOKENS",
+   "section": "term: txn-token http header",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "needs to present a Txn-Token to the invoked workload MUST use the HTTP Header \"Txn-Token\" to communicate the Txn-Token in the HTTP Request."
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

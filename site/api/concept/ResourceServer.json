@@ -1,0 +1,712 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+ "localName": "ResourceServer",
+ "label": "Resource server",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/callsServicesOnBehalfOf",
+    "label": "callsServicesOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "targetLabel": "user [OAuth]",
+    "targetUrl": "UserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluatesAuthenticationBehind",
+    "label": "evaluatesAuthenticationBehind",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/externalizesDecisionsTo",
+    "label": "externalizes decisions to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/externalizes_authentication_and_authorization_decisions_to__identityprovideroauth",
+    "label": "externalizes authentication and authorization decisions to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderOauth",
+    "targetLabel": "identity provider [OAuth]",
+    "targetUrl": "IdentityProviderOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Challenge",
+    "targetLabel": "challenge",
+    "targetUrl": "Challenge.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470-C08R#169",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hosts",
+    "label": "hosts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#21",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The server hosting the protected resources, capable of accepting and responding to protected resource requests using access tokens."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#15",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "Resource Server (RS) Hosts protected resources and validates access tokens issued by the Resource Authorization Server."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptedBy",
+    "label": "acceptedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptedBy",
+    "label": "acceptedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#12",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+     },
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#211",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/audience_restricted_to__resourceserver",
+    "label": "audience restricted to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/audience_restricted_to__resourceserver",
+    "label": "audience restricted to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/coEnforcesConsentWith",
+    "label": "coEnforcesConsentWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hostedAt",
+    "label": "hostedAt",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "fromLabel": "Protected resource",
+    "fromUrl": "ProtectedResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesTokensFor",
+    "label": "issues tokens for",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#12",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sharesApprovedDetailsWith",
+    "label": "sharesApprovedDetailsWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OAUTH-GM#12",
+   "source": "OAUTH-GM",
+   "section": null,
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#12",
+   "source": "OAUTH-GM",
+   "section": "term: resource server",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#10",
+   "source": "RFC7009",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "This consequently requires a resource server to issue a request to the respective authorization server to retrieve the content of the access token every time a client presents an access token."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#15",
+   "source": "ID-JAG",
+   "section": "term: resource server",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Resource Server (RS) Hosts protected resources and validates access tokens issued by the Resource Authorization Server."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#12",
+   "source": "RFC9728",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "This specification uses the terms \"access token\", \"authorization code\", \"authorization server\", \"client\", \"client authentication\", \"client identifier\", \"protected resource\", and \"resource server\""
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#15",
+   "source": "RFC9449",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Resource servers supporting DPoP MUST ensure that the public key from the DPoP proof matches the one bound to the access token."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#21",
+   "source": "FAPI2-SEC",
+   "section": "term: resource server",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#211",
+   "source": "MCP-AUTHZ",
+   "section": "term: oauth 2 1 resource server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "A protected _MCP server_ acts as an [OAuth 2.1 resource server]"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#10",
+   "source": "RFC9396",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "locations: An array of strings representing the location of the resource or RS."
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#21",
+   "source": "RFC6749",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The server hosting the protected resources, capable of accepting and responding to protected resource requests using access tokens."
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#22",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: resource server",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "resource servers, such as those implementing MCP, should externalize authentication and authorization decisions"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#12",
+   "source": "RFC9470",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "If the resource server determines that the request is also lacking the scopes required by the requested resource, it MAY include the scope attribute"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#120",
+   "source": "RFC8693",
+   "section": "term: resource server",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "One common use case for an STS (as alluded to in the previous section) is to allow a resource server A to make calls to a backend service C on behalf of the requesting user B."
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#136",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#137",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#138",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#139",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#140",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#141",
+   "source": "FAPI2-SEC",
+   "section": "6.2 DPoP proof replay",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#142",
+   "source": "FAPI2-SEC",
+   "section": "1 Scope",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#143",
+   "source": "FAPI2-SEC",
+   "section": "6.2 DPoP proof replay",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#144",
+   "source": "FAPI2-SEC",
+   "section": "6.3 Injection of stolen access tokens",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#145",
+   "source": "FAPI2-SEC",
+   "section": "5.3.4 Requirements for resource servers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#259",
+   "source": "ID-JAG",
+   "section": "2.1 Roles",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#102",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.4 Authentication",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "A key architectural recommendation is that resource servers, such as those implementing MCP, should externalize authentication and authorization decisions to a dedicated autho- rization server or Identity Provider (IdP) rather than implementing proprietary logic.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#103",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "a resource server at the end of the chain must be able to cryptographically verify the entire delegation path back to the original user, not just the final sub-agent making the request.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#104",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.3 Registries and Dynamic Connections to External Tools",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the resource server has no pre-existing trust relationship with the agent, and conversely, the agent's user has no basis to trust the server.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#111",
+   "source": "RFC6749",
+   "section": "7 Accessing Protected Resources",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The resource server MUST validate the access token and ensure that it has not expired and that its scope covers the requested resource.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#49",
+   "source": "RFC7009",
+   "section": "3 Implementation Note",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "This consequently requires a resource server to issue a request to the respective authorization server to retrieve the content of the access token every time a client presents an access token.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#101",
+   "source": "RFC9449",
+   "section": "6 Public Key Confirmation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Resource servers MUST be able to reliably identify whether an access token is DPoP-bound and ascertain sufficient information to verify the binding to the public key of the DPoP proof (see Section 7.1).",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#102",
+   "source": "RFC9449",
+   "section": "6 Public Key Confirmation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Resource servers supporting DPoP MUST ensure that the public key from the DPoP proof matches the one bound to the access token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#103",
+   "source": "RFC9449",
+   "section": "7 Protected Resource Access",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The resource server is required to calculate the hash of the token value presented and verify that it is the same as the hash value in the ath field as described in Section 4.3.",
+   "verb": "is required to",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#104",
+   "source": "RFC9449",
+   "section": "7 Protected Resource Access",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The resource server is required to calculate the hash of the token value presented and verify that it is the same as the hash value in the ath field as described in Section 4.3.",
+   "verb": "required",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#105",
+   "source": "RFC9449",
+   "section": "7.1 The DPoP Authentication Scheme",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "a resource server MUST check that a DPoP proof was also received in the DPoP header field of the HTTP request, check the DPoP proof according to the rules in Section 4.3, and check that the public key of the DPoP proof matches the public key to which the access token is bound per Section 6.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#106",
+   "source": "RFC9449",
+   "section": "6 Public Key Confirmation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Resource servers MUST be able to reliably identify whether an access token is DPoP-bound and ascertain sufficient information to verify the binding to the public key of the DPoP proof (see Section 7.1).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#107",
+   "source": "RFC9449",
+   "section": "6 Public Key Confirmation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Resource servers supporting DPoP MUST ensure that the public key from the DPoP proof matches the one bound to the access token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#108",
+   "source": "RFC9449",
+   "section": "7.1 The DPoP Authentication Scheme",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The resource server MUST NOT grant access to the resource unless all checks are successful.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#109",
+   "source": "RFC9449",
+   "section": "6.2 JWK Thumbprint Confirmation Method in Token Introspection",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Rather, the resource server uses the data of the introspection response to validate the access token binding itself locally.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#39",
+   "source": "RFC9470",
+   "section": "1 Introduction",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#40",
+   "source": "RFC9470",
+   "section": "2 Protocol Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#41",
+   "source": "RFC9470",
+   "section": "2 Protocol Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#42",
+   "source": "RFC9470",
+   "section": "9 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The resource server MAY return a challenge without verifying the client presented a valid token.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#43",
+   "source": "RFC9470",
+   "section": "9 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#44",
+   "source": "RFC9470",
+   "section": "3 Authentication Requirements Challenge",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#45",
+   "source": "RFC9470",
+   "section": "2 Protocol Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "OAUTH-GM",
+  "OIDF-AGENTIC-IAM",
+  "RFC6749",
+  "RFC7009",
+  "RFC8693",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470",
+  "RFC9728"
+ ]
+}

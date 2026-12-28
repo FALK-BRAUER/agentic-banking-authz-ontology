@@ -1,0 +1,124 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPsd2AndOpenBankingEuUkPayments",
+ "localName": "AuthenticationPsd2AndOpenBankingEuUkPayments",
+ "label": "Authentication (PSD2)",
+ "definition": "An event in which a payment service provider verifies the identity of a payment service user or the validity of the use of a specific payment instrument",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+   "label": "SCA",
+   "url": "StrongCustomerAuthentication.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "targetLabel": "Personalised security credentials",
+    "targetUrl": "PersonalizedSecurityCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+    "targetLabel": "Payment instrument",
+    "targetUrl": "PaymentInstrument.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#4",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "verify the identity of a payment service user or the validity of the use of a specific payment instrument"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/verifies",
+    "label": "verifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providedFor",
+    "label": "providedFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "fromLabel": "Personalised security credentials",
+    "fromUrl": "PersonalizedSecurityCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#21",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘personalised security credentials’ means personalised features provided by the payment service provider to a payment service user for the purposes of authentication;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "fromLabel": "Personalised security credentials",
+    "fromUrl": "PersonalizedSecurityCredential.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#4",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#4",
+   "source": "PSD2",
+   "section": "term: authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘authentication’ means a procedure which allows the payment service provider to verify the identity of a payment service user or the validity of the use of a specific payment instrument"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#5",
+   "source": "UK-PSRS2017",
+   "section": "term: authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“authentication” means a procedure which allows a payment service provider to verify the identity of a payment service user or the validity of the use of a specific payment instrument, including the u"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

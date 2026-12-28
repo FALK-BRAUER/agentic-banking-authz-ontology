@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06771238fd",
+ "localName": "Cn06771238fd",
+ "label": "List objects request",
+ "definition": "A record that is a call returning all objects of a type with which a user has a specified relationship",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "targetLabel": "object",
+    "targetUrl": "Object.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **list objects request** is a call to the OpenFGA list objects endpoint that returns all objects of a given type that a user has a specified relationship with."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "targetLabel": "Relationship",
+    "targetUrl": "RelationshipPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all objects of a given type that a user has a specified relationship with."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "targetLabel": "Relationship user",
+    "targetUrl": "UserPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all objects of a given type that a user has a specified relationship with."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#9",
+   "source": "OPENFGA",
+   "section": "term: List objects request",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **list objects request** is a call to the OpenFGA list objects endpoint that returns all objects of a given type that a user has a specified relationship with."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

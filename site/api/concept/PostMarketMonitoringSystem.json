@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PostMarketMonitoringSystem",
+ "localName": "PostMarketMonitoringSystem",
+ "label": "post market monitoring system",
+ "definition": "‘post-market monitoring system’ means all activities carried out by providers",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08R#3309",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "Providers shall establish and document a post-market monitoring system in a manner that is proportionate to the nature of the AI technologies and the risks of the high-risk AI system."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+    "fromLabel": "Provider",
+    "fromUrl": "ProviderAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA · https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

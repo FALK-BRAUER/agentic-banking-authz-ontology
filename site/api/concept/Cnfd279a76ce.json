@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfd279a76ce",
+ "localName": "Cnfd279a76ce",
+ "label": "Primary account ownership",
+ "definition": "An authority relationship that relates an account to the client or customer considered its primary owner",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#44",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "relates an account to a client or customer that is considered the primary owner of the account"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#44",
+   "source": "FIBO",
+   "section": "term: customer account",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "relates an account to a client or customer that is considered the primary owner of the account"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

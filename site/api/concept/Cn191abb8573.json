@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn191abb8573",
+ "localName": "Cn191abb8573",
+ "label": "Named attribute",
+ "definition": "A record that is a specific instance of an attribute, determined by its name and type",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+   "label": "Attribute",
+   "url": "Attribute.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#15",
+   "source": "XACML3",
+   "section": "term: Named attribute",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A specific instance of an attribute, determined by the attribute name and type"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

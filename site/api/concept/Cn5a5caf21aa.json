@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5a5caf21aa",
+ "localName": "Cn5a5caf21aa",
+ "label": "FIP",
+ "definition": "A party role whose holder holds a customer's financial information and provides it to an account aggregator",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/connectsTo",
+    "label": "connects to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA#3",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndc2b2e274c",
+    "fromLabel": "Account aggregator",
+    "fromUrl": "Cndc2b2e274c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA-C08#311",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenOpenBankingApac",
+    "fromLabel": "Token",
+    "fromUrl": "TokenOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IN-AA#9",
+   "source": "IN-AA",
+   "section": "term: financial information provider",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

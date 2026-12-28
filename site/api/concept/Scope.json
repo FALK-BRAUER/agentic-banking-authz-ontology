@@ -1,0 +1,117 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Scope",
+ "localName": "Scope",
+ "label": "Scope",
+ "definition": "A constraint that names the access a token or request covers, used to indicate what is required to access a resource",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#4",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "validate the presented access token's issuer, audience, expiration, and scope claims"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApac",
+    "targetLabel": "Consent (CDR)",
+    "targetUrl": "ConsentOpenBankingApac.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#25",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The primary mechanism for capturing consent will be scopes and claims"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#22",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The scopes included in the `WWW-Authenticate` challenge"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+    "fromLabel": "WWW-Authenticate challenge",
+    "fromUrl": "WwwAuthenticateChallenge.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#18",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "to indicate the scopes required for accessing the resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "fromLabel": "MCP resource",
+    "fromUrl": "ResourceMcp.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#18",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#18",
+   "source": "MCP-AUTHZ",
+   "section": "term: Scope",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "to indicate the scopes required for accessing the resource."
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

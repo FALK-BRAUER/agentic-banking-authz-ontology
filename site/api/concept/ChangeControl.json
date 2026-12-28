@@ -1,0 +1,101 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeControl",
+ "localName": "ChangeControl",
+ "label": "Change control",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-C08#1282",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ChangeAiGovernance",
+    "targetLabel": "Change",
+    "targetUrl": "ChangeAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#32",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/human_oversight",
+   "label": "human_oversight",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#32",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#32",
+   "source": "MAS-AIRM",
+   "section": "term: change control",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#58",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#59",
+   "source": "MAS-AIRM",
+   "section": "5.25(b) Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM"
+ ]
+}

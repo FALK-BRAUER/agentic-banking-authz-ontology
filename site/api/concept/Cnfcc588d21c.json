@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfcc588d21c",
+ "localName": "Cnfcc588d21c",
+ "label": "Human overseer",
+ "definition": "A role held by a person who exercises human oversight over an agent and is trained to identify its common failure modes and limitations",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+    "targetLabel": "Human oversight",
+    "targetUrl": "HumanOversight.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#8",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#8",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: human overseer",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

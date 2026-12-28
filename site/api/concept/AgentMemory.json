@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentMemory",
+ "localName": "AgentMemory",
+ "label": "agent memory",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC · https://www.imda.gov.sg/",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

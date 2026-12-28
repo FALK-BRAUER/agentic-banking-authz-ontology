@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn37f355fb33",
+ "localName": "Cn37f355fb33",
+ "label": "PIP",
+ "definition": "A system role that acts as a source of attribute values for policy evaluation",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+    "targetLabel": "Attribute",
+    "targetUrl": "Attribute.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#22",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that acts as a source of attribute values"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#989",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The context handler requests the attributes from a PIP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContextHandler",
+    "fromLabel": "context handler",
+    "fromUrl": "ContextHandler.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#22",
+   "source": "XACML3",
+   "section": "term: policy information point",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The system entity that acts as a source of attribute values"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

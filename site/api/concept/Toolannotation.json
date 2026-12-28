@@ -1,0 +1,116 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Toolannotation",
+ "localName": "Toolannotation",
+ "label": "Tool annotations",
+ "definition": "A record of additional properties that describe a tool to clients",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#13",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Additional properties describing a {@link Tool} to clients."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/annotatedBy",
+    "label": "annotatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "fromLabel": "MCP tool",
+    "fromUrl": "ToolMcp.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/destructivehint",
+   "label": "destructivehint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/idempotenthint",
+   "label": "idempotenthint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/openworldhint",
+   "label": "openworldhint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/readonlyhint",
+   "label": "readonlyhint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/title",
+   "label": "title",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#13",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#13",
+   "source": "MCP-SCHEMA",
+   "section": "term: ToolAnnotations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Additional properties describing a {@link Tool} to clients."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#78",
+   "source": "MCP-SCHEMA",
+   "section": "ToolAnnotations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "NOTE: all properties in `ToolAnnotations` are **hints**.",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

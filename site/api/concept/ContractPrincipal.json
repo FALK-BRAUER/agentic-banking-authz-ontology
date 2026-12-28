@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPrincipal",
+ "localName": "ContractPrincipal",
+ "label": "Contract principal",
+ "definition": "A party role that originates a contract and is identified as the first party to it",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+   "label": "Contract party",
+   "url": "ContractPartySemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPrincipalParty",
+    "label": "hasPrincipalParty",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#11",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#11",
+   "source": "FIBO",
+   "section": "term: contract principal",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "party that originates a contract and is identified as the first party to that contract"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

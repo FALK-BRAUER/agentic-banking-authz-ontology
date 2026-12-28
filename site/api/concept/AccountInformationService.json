@@ -1,0 +1,133 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+ "localName": "AccountInformationService",
+ "label": "AIS",
+ "definition": "An online service that provides consolidated information on one or more payment accounts that the payment service user holds with another payment service provider",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#1",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "an online service to provide consolidated information on one or more payment accounts held by the payment service user"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesInformationOn",
+    "label": "providesInformationOn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/readsAccountsHeldAt",
+    "label": "readsAccountsHeldAt",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#2",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "“account information service provider” means a payment service provider which provides account information services;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/delivery_of_information",
+   "label": "delivery_of_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/designated_payment_account",
+   "label": "designated_payment_account",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#1",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#1",
+   "source": "PSD2",
+   "section": "term: account information service",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘account information service’ means an online service to provide consolidated information on one or more payment accounts held by the payment service user"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#1",
+   "source": "UK-PSRS2017",
+   "section": "term: account information service",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“account information service” means an online service to provide consolidated information on one or more payment accounts held by the payment service user with another payment service provider or with"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#43",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The provision of account information services shall not be dependent on the existence of a contractual relationship between the account information service providers and the account servicing payment service providers for that purpose.",
+   "verb": "shall not",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

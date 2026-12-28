@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+ "localName": "Cn1fc8a5bb6b",
+ "label": "AI actor",
+ "definition": "A party role whose holders play an active role in the AI system lifecycle, including organizations and individuals that deploy or operate AI",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2b85b90c04",
+   "label": "AI design actor",
+   "url": "Cn2b85b90c04.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9d7f66d313",
+   "label": "Other AI actors",
+   "url": "Cn9d7f66d313.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna192e8dda3",
+   "label": "Governance and oversight actor",
+   "url": "Cna192e8dda3.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb1a2a7be4e",
+   "label": "Operation and monitoring actor",
+   "url": "Cnb1a2a7be4e.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnefdfc84115",
+   "label": "AI development actor",
+   "url": "Cnefdfc84115.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf08e885a8c",
+   "label": "AI deployment actor",
+   "url": "Cnf08e885a8c.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#2",
+   "source": "NIST-AIRMF",
+   "section": "term: AI actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "“those who play an active role in the AI system lifecycle, including organizations and individuals that deploy or operate AI”"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#45",
+   "source": "NIST-AIRMF",
+   "section": "term: AI actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "those who play an active role in the AI system lifecycle, including organizations and individuals that deploy or operate AI"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

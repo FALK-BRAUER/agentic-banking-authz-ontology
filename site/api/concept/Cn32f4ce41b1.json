@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn32f4ce41b1",
+ "localName": "Cn32f4ce41b1",
+ "label": "Signed authentication request",
+ "definition": "A backchannel authentication request whose parameters are encoded as claims of a signed JWT",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8e77384b0a",
+   "label": "CIBA authentication request",
+   "url": "Cn8e77384b0a.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#19",
+   "source": "CIBA",
+   "section": "term: signed authentication request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

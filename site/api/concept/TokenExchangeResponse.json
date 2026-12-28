@@ -1,0 +1,217 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeResponse",
+ "localName": "TokenExchangeResponse",
+ "label": "Token exchange response",
+ "definition": "A record that is an OAuth token endpoint response with additional parameters returning the exchanged token",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenResponse",
+   "label": "token response",
+   "url": "TokenResponse.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9a0a9cb86e",
+   "label": "Txn-Token response",
+   "url": "Cn9a0a9cb86e.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+    "targetLabel": "Identity assertion",
+    "targetUrl": "IdentityAssertion.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#20",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "the IdP creates a signed Identity Assertion JWT Authorization Grant (Section 3) and returns it in the token exchange response"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+    "targetLabel": "Token exchange request",
+    "targetUrl": "TokenExchangeRequest.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#20",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "A token exchange response is a normal OAuth 2.0 response from the token endpoint"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_token",
+   "label": "access_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/expires_in",
+   "label": "expires_in",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/issued_token_type",
+   "label": "issued_token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/refresh_token",
+   "label": "refresh_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_type",
+   "label": "token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ID-JAG#20",
+   "source": "ID-JAG",
+   "section": null,
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#20",
+   "source": "RFC8693",
+   "section": "term: token exchange response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A token exchange response is a normal OAuth 2.0 response from the token endpoint with a few additional parameters defined herein to provide information to the client."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#20",
+   "source": "ID-JAG",
+   "section": "term: token exchange response",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "returns it in the token exchange response defined in Section 2.2 of [RFC8693]"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#19",
+   "source": "MCP-EXT-EMA",
+   "section": "term: token exchange response",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "If access is granted, the IdP returns the ID-JAG in a token exchange response"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#268",
+   "source": "ID-JAG",
+   "section": "4.3.4 Response",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "verb": "SHOULD NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#92",
+   "source": "RFC8693",
+   "section": "2.2.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "access_token REQUIRED.  The security token issued by the authorization server in response to the token exchange request.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#93",
+   "source": "RFC8693",
+   "section": "2.2.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "expires_in RECOMMENDED.  The validity lifetime, in seconds, of the token issued by the authorization server.",
+   "verb": "RECOMMENDED",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#94",
+   "source": "RFC8693",
+   "section": "2.2.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "issued_token_type REQUIRED.  An identifier, as described in Section 3, for the representation of the issued security token.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#95",
+   "source": "RFC8693",
+   "section": "2.2.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "OPTIONAL if the scope of the issued security token is identical to the scope requested by the client; otherwise, it is REQUIRED.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#96",
+   "source": "RFC8693",
+   "section": "2.2.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "token_type REQUIRED.  A case-insensitive value specifying the method of using the access token issued, as specified in Section 7.1 of [RFC6749].",
+   "verb": "REQUIRED",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "MCP-EXT-EMA",
+  "RFC8693"
+ ]
+}

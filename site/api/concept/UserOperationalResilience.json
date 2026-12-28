@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserOperationalResilience",
+ "localName": "UserOperationalResilience",
+ "label": "user [Operational resilience]",
+ "definition": "where the term ‘user’ also includes technical users:",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__useroperationalresilience",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governs",
+    "label": "governs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+    "fromLabel": "Access control rule",
+    "fromUrl": "AccessControlRule.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/user_id",
+   "label": "user_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#5",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#49",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Users should be granted minimum access rights that are strictly required to execute their duties (principle of ‘least privilege’),",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#29",
+   "source": "HKMA-TMG1",
+   "section": "3.2 Authentication and access control",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-TMG1#30",
+   "source": "HKMA-TMG1",
+   "section": "3.4 System security",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "HKMA-TMG1"
+ ]
+}

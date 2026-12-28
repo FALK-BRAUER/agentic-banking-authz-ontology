@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnffe8f24e82",
+ "localName": "Cnffe8f24e82",
+ "label": "Orchestration service",
+ "definition": "A service that validates an agent's signed behavioral manifest before each action (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn48a4fabf38",
+    "targetLabel": "Behavioral manifest",
+    "targetUrl": "Cn48a4fabf38.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#12",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Attach signed behavioral manifests declaring expected capabilities, tools, and goals that are validated by orchestration services before each action."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#12",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: orchestration service",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Attach signed behavioral manifests declaring expected capabilities, tools, and goals that are validated by orchestration services before each action."
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DistributorImporterDeployerOrOtherThirdParty",
+ "localName": "DistributorImporterDeployerOrOtherThirdParty",
+ "label": "Deemed provider",
+ "definition": "A party role in which a distributor, importer, deployer or other third party is considered a provider of a high-risk AI system because it makes a substantial modification to it",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+   "label": "Provider",
+   "url": "ProviderAiGovernance.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubstantialModification",
+    "targetLabel": "Substantial modification",
+    "targetUrl": "SubstantialModification.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#64",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "they make a substantial modification to a high-risk AI system"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#64",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#64",
+   "source": "EU-AIA",
+   "section": "term: distributor, importer, deployer or other third-party",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "Any distributor, importer, deployer or other third-party shall be considered to be a provider of a high-risk AI system […] they make a substantial modification to a high-risk AI system that has alread"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+ "localName": "EndUserOauth",
+ "label": "End user",
+ "definition": "A person role in which a resource owner who is a human authenticates and authorises a client",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "ResourceOwner.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnb2179847ef",
+    "targetLabel": "User code",
+    "targetUrl": "Cnb2179847ef.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08R#430",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Person",
+    "targetLabel": "Natural person",
+    "targetUrl": "Person.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749-C08#298",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "When the resource owner is a person, it is referred to as an end-user."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7e1a68d13a",
+    "targetLabel": "Consumption device",
+    "targetUrl": "Cn7e1a68d13a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#19",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "fromLabel": "Actor",
+    "fromUrl": "ActorOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#6",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+    "fromLabel": "Authentication request",
+    "fromUrl": "AuthenticationRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#274",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd8ff041e83",
+    "fromLabel": "Out-of-band authentication",
+    "fromUrl": "Cnd8ff041e83.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+    "fromLabel": "Identity assertion",
+    "fromUrl": "IdentityAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+    "fromLabel": "SAML assertion",
+    "fromUrl": "SamlAssertion.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#720",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The SAML NameID Subject Identifier is intended to function as a stable, cross-trust-domain identifier for the End-User."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb7c1f70cb9",
+    "fromLabel": "SAML NameID",
+    "fromUrl": "Cnb7c1f70cb9.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#12",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#11",
+   "source": "CIBA",
+   "section": "term: end user",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#8",
+   "source": "ID-JAG",
+   "section": "term: end user",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Identity Assertion A security token issued by the IdP Authorization Server that conveys claims about the End-User and can be used as the subject_token input to Token Exchange."
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#12",
+   "source": "RFC6749",
+   "section": "term: end user",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "When the resource owner is a person, it is referred to as an end-user."
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#10",
+   "source": "OIDC-CORE",
+   "section": "term: end user",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#107",
+   "source": "RFC9396",
+   "section": "term: user",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "ID-JAG",
+  "OIDC-CORE",
+  "RFC6749",
+  "RFC9396"
+ ]
+}

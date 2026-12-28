@@ -1,0 +1,159 @@
+{
+ "id": "NIST-AIRMF",
+ "title": "NIST AI RMF 1.0",
+ "issuer": "NIST",
+ "version": "AI 100-1, 1.0",
+ "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+   "label": "AI inventory",
+   "url": "../concept/AiInventory.json",
+   "records": [
+    "NIST-AIRMF#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+   "label": "AI system",
+   "url": "../concept/AiSystemAiGovernance.json",
+   "records": [
+    "NIST-AIRMF#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemNist",
+   "label": "ai system [NIST]",
+   "url": "../concept/AiSystemNist.json",
+   "records": [
+    "NIST-AIRMF#13",
+    "NIST-AIRMF#23",
+    "NIST-AIRMF#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn020b11df3b",
+   "label": "Affected individuals and communities",
+   "url": "../concept/Cn020b11df3b.json",
+   "records": [
+    "NIST-AIRMF#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn05c882645f",
+   "label": "Third-party entity",
+   "url": "../concept/Cn05c882645f.json",
+   "records": [
+    "NIST-AIRMF#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "../concept/Cn1fc8a5bb6b.json",
+   "records": [
+    "NIST-AIRMF#2",
+    "NIST-AIRMF#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn277642680d",
+   "label": "General public",
+   "url": "../concept/Cn277642680d.json",
+   "records": [
+    "NIST-AIRMF#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2b85b90c04",
+   "label": "AI design actor",
+   "url": "../concept/Cn2b85b90c04.json",
+   "records": [
+    "NIST-AIRMF#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9d7f66d313",
+   "label": "Other AI actors",
+   "url": "../concept/Cn9d7f66d313.json",
+   "records": [
+    "NIST-AIRMF#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna192e8dda3",
+   "label": "Governance and oversight actor",
+   "url": "../concept/Cna192e8dda3.json",
+   "records": [
+    "NIST-AIRMF#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb1a2a7be4e",
+   "label": "Operation and monitoring actor",
+   "url": "../concept/Cnb1a2a7be4e.json",
+   "records": [
+    "NIST-AIRMF#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnefdfc84115",
+   "label": "AI development actor",
+   "url": "../concept/Cnefdfc84115.json",
+   "records": [
+    "NIST-AIRMF#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf08e885a8c",
+   "label": "AI deployment actor",
+   "url": "../concept/Cnf08e885a8c.json",
+   "records": [
+    "NIST-AIRMF#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserNist",
+   "label": "AI system end user",
+   "url": "../concept/EndUserNist.json",
+   "records": [
+    "NIST-AIRMF#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationNist",
+   "label": "organization [NIST]",
+   "url": "../concept/OrganizationNist.json",
+   "records": [
+    "NIST-AIRMF#29",
+    "NIST-AIRMF#30",
+    "NIST-AIRMF#31",
+    "NIST-AIRMF#32",
+    "NIST-AIRMF#33",
+    "NIST-AIRMF#34",
+    "NIST-AIRMF#35",
+    "NIST-AIRMF#36",
+    "NIST-AIRMF#37"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "NIST-AIRMF#29"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partner",
+   "label": "partner",
+   "url": "../concept/Partner.json",
+   "records": [
+    "NIST-AIRMF#47"
+   ]
+  }
+ ]
+}

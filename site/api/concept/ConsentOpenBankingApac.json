@@ -1,0 +1,118 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApac",
+ "localName": "ConsentOpenBankingApac",
+ "label": "Consent (CDR)",
+ "definition": "An authority relationship in which a consumer agrees to share consumer data, captured mainly through OIDC scopes and claims",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApacState",
+    "targetLabel": "ConsentOpenBankingApacState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The CDR Arrangement ID is a unique string representing a consent arrangement"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+    "fromLabel": "CDR Arrangement ID",
+    "fromUrl": "Cnf39ed5950f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#25",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The primary mechanism for capturing consent will be scopes and claims"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Scope",
+    "fromLabel": "Scope",
+    "fromUrl": "Scope.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3895",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Data Recipient Software Products **MUST** revoke consent by calling the CDR Arrangement Revocation endpoint with a valid CDR Arrangement ID."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+    "fromLabel": "Arrangement revocation request",
+    "fromUrl": "RevocationRequestOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDR#25",
+   "source": "AU-CDR",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/"
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#25",
+   "source": "AU-CDR",
+   "section": "term: Consent",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The primary mechanism for capturing consent will be scopes and claims under"
+  },
+  {
+   "kind": "obligation",
+   "record": "AU-CDR#25",
+   "source": "AU-CDR",
+   "section": "Consent",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The primary mechanism for capturing consent will be scopes and claims under **[\\[OIDC\\]](#nref-OIDC)**.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

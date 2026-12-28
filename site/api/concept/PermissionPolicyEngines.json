@@ -1,0 +1,145 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionPolicyEngines",
+ "localName": "PermissionPolicyEngines",
+ "label": "Permission",
+ "definition": "A constraint that is a policy rule stating the ability to perform an action over an asset",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+   "label": "Rule",
+   "url": "Rule.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasDuty",
+    "label": "hasDuty",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "targetLabel": "Duty",
+    "targetUrl": "Duty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#14",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind permissions to subject, resource, purpose, and duration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "fromLabel": "Entitlement",
+    "fromUrl": "Entitlement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPermission",
+    "label": "hasPermission",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPermission",
+    "label": "hasPermission",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPermission",
+    "label": "hasPermission",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPermission",
+    "label": "hasPermission",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPermission",
+    "label": "hasPermission",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#16",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A non-empty group of Permissions and/or Prohibitions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#15",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#15",
+   "source": "ODRL22",
+   "section": "term: Permission",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "The ability to perform an Action over an Asset."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

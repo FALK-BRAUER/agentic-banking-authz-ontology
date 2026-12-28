@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ee81632c9",
+ "localName": "Cn8ee81632c9",
+ "label": "Condition precedent",
+ "definition": "A stipulation that specifies conditions that must be met before some aspect of a contract takes effect",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+   "label": "Contractual element",
+   "url": "ContractualElement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#8",
+   "source": "FIBO",
+   "section": "term: condition precedent",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "stipulation that specifies conditions that must be met before some aspect of a contract takes effect"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

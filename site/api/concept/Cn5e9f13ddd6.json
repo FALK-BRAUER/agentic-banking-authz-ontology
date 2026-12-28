@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5e9f13ddd6",
+ "localName": "Cn5e9f13ddd6",
+ "label": "PIISP",
+ "definition": "A third party provider role whose holder accesses an ASPSP's interface to run a funds confirmation service",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#6",
+   "source": "BERLIN-OPRULES",
+   "section": "term: piisp",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "PIISP: Payment Instrument Issuing Service Provider – TPP accessing the XS2A interface of an ASPSP while executing a fund confirmation service (FCS) according to article 65 of [PSD2]."
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

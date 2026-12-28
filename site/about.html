@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About · Agentic banking authorisation ontology</title>
+<style>
+body{font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1B2A47}
+header{padding:10px 16px;border-bottom:1px solid #dde2ea;display:flex;gap:16px}
+header a{color:#1B2A47;text-decoration:none;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:16px}
+footer{max-width:860px;margin:24px auto;padding:0 16px;font-size:12px;color:#5b6475}
+</style>
+</head>
+<body>
+<header><a href="ref/index.html">Explorer</a><a href="sparql.html">SPARQL</a><a href="api/index.json">API</a><a href="about.html">About</a></header>
+<main>
+<h1>About</h1>
+<p>A reference ontology for the authorisation of software agents in banking (release 0.4), generated from public
+standards and regulations. Every class, relation, state and obligation points to the source record it was read from.</p>
+<h2>Data</h2>
+<ul>
+<li>Downloads: <a href="download/reference.owl.ttl">OWL (Turtle)</a>, <a href="download/reference.owl.jsonld">OWL (JSON-LD)</a>, <a href="download/reference.shacl.ttl">SHACL</a>, <a href="download/obligations.ttl">obligations</a>, <a href="download/process.ttl">process stages</a>, <a href="download/iri-map.csv">IRI list</a>.</li>
+<li><a href="api/index.json">API index</a>: one JSON record per concept under <code>api/concept/</code> and per source under <code>api/source/</code>.</li>
+<li><a href="sparql.html">SPARQL</a> in the browser.</li>
+</ul>
+<h2>Licence</h2>
+<p>Code: Apache-2.0. Ontology data and the data of this site: CC BY 4.0. Quoted excerpts are excluded from both.</p>
+<h2 id="notices">Third-party notices</h2>
+<p>Quoted excerpts remain © their respective owners and are reproduced for reference under each owner's terms.
+Sources whose terms do not allow reproduction are cited by record id, section and link only; the explorer shows
+"Quote not reproduced (source terms)" for them. Each source page in the explorer shows its licence, quote policy
+and the attribution it requires. The full list of notices is THIRD-PARTY-NOTICES.md in the repository; the per-source
+terms are in <a href="api/index.json">the API</a> under <code>api/source/&lt;ID&gt;.json</code>.</p>
+<p>Bundled software: MiniSearch 7.1.0 (MIT, <a href="vendor/minisearch/LICENSE.txt">licence</a>), Oxigraph 0.5.14
+(MIT OR Apache-2.0, <a href="vendor/oxigraph/LICENSE-MIT">MIT</a>, <a href="vendor/oxigraph/LICENSE-APACHE">Apache-2.0</a>).</p>
+<p>Not affiliated with or endorsed by any issuer of the standards, specifications or regulations cited.</p>
+</main>
+<footer>Generated from public standards and regulations. Quoted excerpts remain © their owners; see <a href="#notices">THIRD-PARTY-NOTICES</a>.</footer>
+</body>
+</html>

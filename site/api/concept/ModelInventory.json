@@ -1,0 +1,144 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ModelInventory",
+ "localName": "ModelInventory",
+ "label": "Model inventory",
+ "definition": "An inventory that records essential details of an institution's models, such as objectives, design, usage context and performance, so that sources of model risk can be identified and reported",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+    "targetLabel": "Model",
+    "targetUrl": "ModelAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#4",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "maintain a model inventory and documentation that records essential details"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/findings_from_validation",
+   "label": "findings_from_validation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/governance_detail",
+   "label": "governance_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/intended_use_compared_with_actual_use",
+   "label": "intended_use_compared_with_actual_use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/model_assumptions_and_limitation",
+   "label": "model_assumptions_and_limitation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/model_operating_boundary",
+   "label": "model_operating_boundary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purpose_and_use_of_a_model",
+   "label": "purpose_and_use_of_a_model",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relevant_product_or_portfolio",
+   "label": "relevant_product_or_portfolio",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-FREE-AI#4",
+   "source": "RBI-FREE-AI",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#3",
+   "source": "PRA-SS1-23",
+   "section": "term: model inventory",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#4",
+   "source": "RBI-FREE-AI",
+   "section": "term: model inventory",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should maintain a model inventory and documentation that records essential details, including objectives, design features, usage context, performance benchmarks, intended outcomes, etc."
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#43",
+   "source": "PRA-SS1-23",
+   "section": "Principle 1.2 Model inventory",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#44",
+   "source": "PRA-SS1-23",
+   "section": "Principle 1.2 Model inventory",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#45",
+   "source": "PRA-SS1-23",
+   "section": "Principle 5.2 Restrictions on model use",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23",
+  "RBI-FREE-AI"
+ ]
+}

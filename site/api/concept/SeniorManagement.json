@@ -1,0 +1,339 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+ "localName": "SeniorManagement",
+ "label": "Senior management",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsUnderOversightOf",
+    "label": "actsUnderOversightOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+    "targetLabel": "Board",
+    "targetUrl": "BoardOfDirector.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approves",
+    "label": "approves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentOperationalResilience",
+    "targetLabel": "Risk assessment",
+    "targetUrl": "RiskAssessmentOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-TRM-C08#315",
+      "source": "MAS-TRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+    "targetLabel": "Board",
+    "targetUrl": "BoardOfDirector.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRepresentationFrom",
+    "label": "hasRepresentationFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+    "fromLabel": "IT Steering Committee",
+    "fromUrl": "ItSteeringCommittee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+    "fromLabel": "IT Steering Committee",
+    "fromUrl": "ItSteeringCommittee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/oversees",
+    "label": "oversees",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES#14",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+      "quote": "Under the oversight of the board of directors, senior management should implement"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+    "fromLabel": "Board",
+    "fromUrl": "BoardOfDirector.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-TRM#9",
+   "source": "MAS-TRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#14",
+   "source": "BCBS-OPRES",
+   "section": "term: senior management",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Under the oversight of the board of directors, senior management should implement"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#12",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: senior management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#11",
+   "source": "MAS-AIRM",
+   "section": "term: senior management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#393",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: senior management",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Senior management should"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#28",
+   "source": "RBI-ITGRCA",
+   "section": "term: Senior Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "specifies the roles (including authority) and responsibilities of the Board of Directors (Board) / Board level Committee and Senior Management;"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#42",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1 Governance",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#43",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1 Governance",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#44",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1: Governance, paras 16-19 para 17",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#393",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 48",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Senior management should",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#119",
+   "source": "MAS-AIRM",
+   "section": "3.5(c) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#120",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#121",
+   "source": "MAS-AIRM",
+   "section": "3.5(e) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#122",
+   "source": "MAS-AIRM",
+   "section": "3.5(d) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#136",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#137",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#138",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#139",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#140",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#141",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.3 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#161",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Senior Management of the RE shall, inter alia, ensure: […] Cyber security posture of the RE is robust;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#162",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Senior Management of the RE shall, inter alia, ensure: […] IT/ IS and their support infrastructure are functioning effectively and efficiently;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#163",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Senior Management of the RE shall, inter alia, ensure: […] Execution of the IT Strategy approved by the Board;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#164",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Senior Management of the RE shall, inter alia, ensure: […] Overall, IT contributes to productivity, effectiveness and efficiency in business operations.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#165",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Senior Management of the RE shall, inter alia, ensure: […] Necessary IT risk management processes are in place and create a culture of IT risk awareness and cyber hygiene practices in the RE;",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES",
+  "FX-GLOBAL-CODE",
+  "MAS-AIRM",
+  "MAS-OUTSOURCING",
+  "MAS-TRM",
+  "RBI-ITGRCA"
+ ]
+}

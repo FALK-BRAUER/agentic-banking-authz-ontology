@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+ "localName": "Cne3d6541222",
+ "label": "Audit record",
+ "definition": "A record that is a single audit entry whose content establishes what event occurred, when, where, its source, outcome and the identities involved",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162-C08#1854",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "access decisions can be captured in required audit records"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#5996",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "(2) AUDIT RECORD GENERATION | STANDARDIZED FORMATS Produce a system-wide (logical or physical) audit trail composed of audit records in a standardized format."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+    "fromLabel": "Audit trail",
+    "fromUrl": "AuditTrail.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#5743",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Audit information includes all information needed to successfully audit system activity, such as audit records"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn489fd3b4c5",
+    "fromLabel": "Audit information",
+    "fromUrl": "Cn489fd3b4c5.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#7",
+   "source": "NIST-800-53",
+   "section": "term: audit record",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Ensure that audit records contain information that establishes the following:"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

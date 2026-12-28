@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb7c1f70cb9",
+ "localName": "Cnb7c1f70cb9",
+ "label": "SAML NameID",
+ "definition": "An identifier that functions as a stable, cross-trust-domain identifier for the end-user",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "targetLabel": "End user",
+    "targetUrl": "EndUserOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#720",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The SAML NameID Subject Identifier is intended to function as a stable, cross-trust-domain identifier for the End-User."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#709",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ID-JAG#16",
+   "source": "ID-JAG",
+   "section": "term: saml nameid subject identifier",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The SAML NameID Subject Identifier is intended to function as a stable, cross-trust-domain identifier for the End-User."
+  }
+ ],
+ "sources": [
+  "ID-JAG"
+ ]
+}

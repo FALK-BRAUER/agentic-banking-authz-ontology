@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn57b891a35c",
+ "localName": "Cn57b891a35c",
+ "label": "Digital policy management",
+ "definition": "An activity that manages, stores, validates, updates, deconflicts, retires and enforces digital policies and metapolicies",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "targetLabel": "Digital policy",
+    "targetUrl": "AccessControlPolicyOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#8",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "Once DPs and MPs are developed they need to be managed, stored, validated, updated, prioritized, deconflicted, shared, retired, and enforced."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#8",
+   "source": "NIST-800-162",
+   "section": "term: Digital Policy Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Once DPs and MPs are developed they need to be managed, stored, validated, updated, prioritized, deconflicted, shared, retired, and enforced."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

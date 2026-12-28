@@ -1,0 +1,60 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIso20022",
+ "localName": "AgentIso20022",
+ "label": "Agent (ISO 20022)",
+ "definition": "A financial institution role that processes a payment in the chain of agents",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn063653b7ac",
+   "label": "Instructing agent",
+   "url": "Cn063653b7ac.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa76c1e204",
+   "label": "Instructed agent",
+   "url": "Cnaa76c1e204.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#122",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#122",
+   "source": "ISO20022-PAY",
+   "section": "term: agent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The first agent will convert the equivalent amount into the amount to be moved."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#122",
+   "source": "ISO20022-PAY",
+   "section": "6.1.3.1.2.1",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The first agent will convert the equivalent amount into the amount to be moved.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

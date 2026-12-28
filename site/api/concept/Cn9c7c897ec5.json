@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9c7c897ec5",
+ "localName": "Cn9c7c897ec5",
+ "label": "Evaluation result",
+ "definition": "An outcome that results from evaluating a rule, a policy or a policy set, including intermediate results inside a combining algorithm",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+   "label": "Policy decision",
+   "url": "Decision.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#9",
+   "source": "XACML3",
+   "section": "term: Decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The result of evaluating a rule, policy or policy set"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

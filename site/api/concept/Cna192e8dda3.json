@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna192e8dda3",
+ "localName": "Cna192e8dda3",
+ "label": "Governance and oversight actor",
+ "definition": "An AI actor role whose holders have management, fiduciary and legal authority and responsibility for the organization in which an AI system is used (the quote is cut after 'is de-')",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "Cn1fc8a5bb6b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#9",
+   "source": "NIST-AIRMF",
+   "section": "term: Governance and Oversight actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "assumed by AI actors with management, fiduciary, and legal authority and responsibility for the organization in which an AI system is de-"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

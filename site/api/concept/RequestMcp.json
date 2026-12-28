@@ -1,0 +1,124 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RequestMcp",
+ "localName": "RequestMcp",
+ "label": "MCP request",
+ "definition": "A record that is a JSON-RPC request in the Model Context Protocol and carries the client's capabilities in its metadata",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/carries_capabilities__clientcapability",
+    "label": "carries capabilities",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Clientcapability",
+    "targetLabel": "Client capabilities",
+    "targetUrl": "Clientcapability.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasClientInfo",
+    "label": "hasClientInfo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ImplementationMcp",
+    "targetLabel": "implementation [MCP]",
+    "targetUrl": "ImplementationMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Requestmetaobject",
+    "targetLabel": "Request meta object",
+    "targetUrl": "Requestmetaobject.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH-C08#145",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Client->>Server: Request (with _meta: version, clientCapabilities)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/io_modelcontextprotocol_clientcapability",
+   "label": "io_modelcontextprotocol_clientcapability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/io_modelcontextprotocol_clientinfo",
+   "label": "io_modelcontextprotocol_clientinfo",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/io_modelcontextprotocol_protocolversion",
+   "label": "io_modelcontextprotocol_protocolversion",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/meta_io_modelcontextprotocol_clientcapability",
+   "label": "meta_io_modelcontextprotocol_clientcapability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protocol_version",
+   "label": "protocol_version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#6",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#38",
+   "source": "MCP-SCHEMA",
+   "section": "term: request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "The client's capabilities for this specific request. Required."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#6",
+   "source": "MCP-ARCH",
+   "section": "term: request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Clients include their capabilities in `_meta.io.modelcontextprotocol/clientCapabilities` on every request."
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "MCP-SCHEMA"
+ ]
+}

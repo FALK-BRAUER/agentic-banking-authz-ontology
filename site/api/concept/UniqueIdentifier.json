@@ -1,0 +1,125 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+ "localName": "UniqueIdentifier",
+ "label": "Unique identifier",
+ "definition": "An identifier that is a combination of letters, numbers or symbols a payment service user gives to identify the other user or the payment account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#1689",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "to be provided by the payment service user to identify unambiguously another payment service user and/or the payment account of that other payment service user for a payment transaction"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "targetLabel": "PSP",
+    "targetUrl": "PaymentServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#26",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "specified to the payment service user by the payment service provider"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifies_counterparty_or_account",
+   "label": "identifies_counterparty_or_account",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifies_other_user_or_payment_account",
+   "label": "identifies_other_user_or_payment_account",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifies_payment_account",
+   "label": "identifies_payment_account",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifies_payment_service_user_party_to_the_payment_transaction",
+   "label": "identifies_payment_service_user_party_to_the_payment_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#26",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#26",
+   "source": "PSD2",
+   "section": "term: unique identifier",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘unique identifier’ means a combination of letters, numbers or symbols specified to the payment service user by the payment service provider"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#16",
+   "source": "SG-PSA",
+   "section": "term: unique identifier",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“unique identifier” means a combination of letters, numbers or symbols used by a payment service user to identify unambiguously either or both of the following for the purposes of a payment transactio"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#24",
+   "source": "UK-PSRS2017",
+   "section": "term: unique identifier",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“unique identifier” means a combination of letters, numbers or symbols specified to the payment service user by the payment service provider"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

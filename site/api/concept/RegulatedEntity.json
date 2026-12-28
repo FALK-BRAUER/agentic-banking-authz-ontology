@@ -1,0 +1,976 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+ "localName": "RegulatedEntity",
+ "label": "Regulated entity",
+ "definition": "An organisation that the RBI directions collectively refer to as a regulated entity (our wording; the quote gives only the collective name)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn203b67e1b0",
+    "targetLabel": "IT governance framework",
+    "targetUrl": "Cn203b67e1b0.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R13#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall put in place a robust IT Governance Framework"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn9591518f8c",
+    "targetLabel": "IS audit policy",
+    "targetUrl": "Cn9591518f8c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R14#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall put in place an IS Audit Policy."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnbd4293ffa5",
+    "targetLabel": "Board-approved AI policy",
+    "targetUrl": "Cnbd4293ffa5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI-C08#2192",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs should establish a board-approved AI policy which covers key areas such as governance structure"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes__itsteeringcommittee",
+    "label": "establishes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+    "targetLabel": "IT Steering Committee",
+    "targetUrl": "ItSteeringCommittee.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0c5345f5db",
+    "targetLabel": "IS audit function",
+    "targetUrl": "Cn0c5345f5db.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R4#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall have a separate IS Audit function"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/liableFor",
+    "label": "liable for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn9cad66c21c",
+    "targetLabel": "Autonomous AI system",
+    "targetUrl": "Cn9cad66c21c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI-C08#2265",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs must remain liable for the actions and outcomes of the autonomous AI systems they deploy"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-FREE-AI#65",
+   "source": "RBI-FREE-AI",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#25",
+   "source": "RBI-ITGRCA",
+   "section": "term: regulated entity",
+   "url": "https://www.rbi.org.in/",
+   "quote": "(collectively referred to as ‘regulated entities’ or ’REs’ in these directions)"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#65",
+   "source": "RBI-FREE-AI",
+   "section": "4.3 Sutra 5: Accountability",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Accountability cannot be delegated to the model and underlying algorithm.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#66",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.48 AI System Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Any errant model behaviour or incidents must be formally recorded and reported through appropriate channels.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#67",
+   "source": "RBI-FREE-AI",
+   "section": "4.3 Sutra 5: Accountability",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Entities that deploy AI should be responsible and remain fully accountable for the decisions and outcomes that arise from the use of these systems, regardless of their level of automation or autonomous functioning.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#68",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.49 Autonomous AI systems",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs must clearly define the tasks AI can perform autonomously and instances when human oversight is required.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#69",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.49 Autonomous AI systems",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs must remain liable for the actions and outcomes of the autonomous AI systems they deploy",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#70",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.49 Autonomous AI systems",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs must use autonomous AI only after establishing clear safeguards and accountability frameworks, supported by well-defined testing protocols and standard operating procedures (SoPs).",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#71",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 16 – AI System Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should also put in place strong governance before deploying autonomous AI systems that are capable of acting independently in financial decision-making.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#72",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 14 – Board-Approved AI Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should establish a board-approved AI policy which covers key areas such as governance structure, accountability, risk appetite, operational safeguards, auditability, consumer protection measures, AI disclosures, model life cycle framework, and liability framework.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#73",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 23 – AI Inventory within REs and Sector-Wide Repository",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should maintain a comprehensive, internal AI inventory that includes all models, use cases, target groups, dependencies, risks and grievances, updated at least half yearly, and it must be made available for supervisory inspections and audits.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#74",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.48 AI System Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should maintain a model inventory and documentation that records essential details, including objectives, design features, usage context",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#75",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 8 – AI Liability Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "While REs must continue to remain liable for any loss suffered by customers",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#76",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 25 – Disclosures by REs",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should include AI-related disclosures in their annual reports and websites.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#77",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.64",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Where a customer has been adversely impacted, compensation must be provided by the RE",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#78",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 19 – Cybersecurity Measures",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs must identify potential security risks on account of their use of AI",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#100",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish a Board-level IT Strategy Committee (ITSC)",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#101",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall also put in place a Cyber Security Policy and Cyber Crisis Management Plan (CCMP).",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#102",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#103",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "An Information Security Committee (ISC), under the oversight of the ITSC, shall be formed for managing cyber/ information security.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#104",
+   "source": "RBI-ITGRCA",
+   "section": "23 IT and Information Security Risk Management Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Implementation of comprehensive Information Security management function, internal controls and processes (including applicable insurance covers) to mitigate/ manage identified risks.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#105",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish processes to improve incident response and recovery activities and capabilities through lessons learnt from past incidents as well as from the conduct of tests and drills.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#106",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "While constituting the ITSC, REs shall ensure: […] Minimum of three directors as members;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#107",
+   "source": "RBI-ITGRCA",
+   "section": "22.Periodic review of IT related risks",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The risk management policy of the RE shall include IT related risks, including the Cyber Security related risks",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#108",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure that all product updates and programme fixes are included in the source code escrow arrangement.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#109",
+   "source": "RBI-ITGRCA",
+   "section": "4 IT Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Enterprise-wide risk management policy or operational risk management policy shall also incorporate periodic assessment of IT-related risks (both inherent and potential risk).",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#110",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Where obtaining of the source code is not possible, REs shall put in place a source code escrow arrangement or other arrangements to adequately mitigate the risk of default by the vendor.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#111",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall obtain the source codes for all critical applications from their vendors.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#112",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Such a certificate or a written confirmation shall also be obtained whenever material changes to the code, including upgrades, occur.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#113",
+   "source": "RBI-ITGRCA",
+   "section": "23 IT and Information Security Risk Management Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The implemented controls and processes must be reviewed periodically on their efficacy in a risk environment characterised by change;",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#114",
+   "source": "RBI-ITGRCA",
+   "section": "20.Controls on Teleworking",
+   "url": "https://www.rbi.org.in/",
+   "quote": "In the teleworking environment, REs, inter alia, shall: […] Ensure that data/ information shared/ presented in teleworking is secured appropriately.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#115",
+   "source": "RBI-ITGRCA",
+   "section": "20.Controls on Teleworking",
+   "url": "https://www.rbi.org.in/",
+   "quote": "In the teleworking environment, REs, inter alia, shall: […] Ensure that the systems used and the remote access from alternate work location to the environment hosting RE’s information assets are secure;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#116",
+   "source": "RBI-ITGRCA",
+   "section": "4 IT Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall put in place a robust IT Governance Framework based on the aforementioned focus areas that inter alia: […] specifies the governance structure and processes necessary to meet the RE’s business/ strategic objectives;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#117",
+   "source": "RBI-ITGRCA",
+   "section": "14 Data Migration Controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The policy shall, inter alia, contain provisions pertaining to signoffs from business users and application owners at each stage of migration, maintenance of audit trails, etc.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#118",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure the following: […] The CISO’s Office is adequately staffed with people having necessary technical expertise, commensurate with the business volume, extent of technology adoption and complexity;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#119",
+   "source": "RBI-ITGRCA",
+   "section": "25 Risk Assessment",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall take steps to adequately tackle cyber-attacks including phishing, spoofing attacks and mitigate their adverse effects.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#120",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall take measures, corrective and preventive, to mitigate the adverse impact of incidents on business operations.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#121",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs, inter alia, shall ensure effectiveness of crisis communication plan/ process by conduct of periodic drills/ testing with stakeholders (including service providers).",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#122",
+   "source": "RBI-ITGRCA",
+   "section": "16 Cryptographic controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The key length, algorithms, cipher suites and applicable protocols used in transmission channels, processing of data and authentication purpose shall be strong.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#123",
+   "source": "RBI-ITGRCA",
+   "section": "19 Access Controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall have documented standards and procedures, which are approved by the ITSC and kept up to date for administering need-based access to an information system.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#124",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure that maintenance and necessary support of software applications is provided by the software vendors and the same is enforced through formal agreement.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#125",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall obtain a certificate or a written confirmation from the application developer or vendor stating that the application is free of known vulnerabilities, malware, and any covert channels in the code.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#126",
+   "source": "RBI-ITGRCA",
+   "section": "15 Audit Trails",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall put in place a system for regularly monitoring the audit trails and system logs to detect any unauthorised activity.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#127",
+   "source": "RBI-ITGRCA",
+   "section": "16 Cryptographic controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall adopt internationally accepted and published standards that are not deprecated/ demonstrated to be insecure/ vulnerable and the configurations involved in implementing such controls shall be compliant with extant laws and regulatory instructions.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#128",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall have clear communication plans for escalation and reporting the incidents to the Board and Senior Management as well as to customers, as required.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#129",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall pro-actively notify CERT-In and RBI^([17](#F17)) regarding incidents, as per regulatory requirements.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#130",
+   "source": "RBI-ITGRCA",
+   "section": "13 Change and Patch Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall put in place documented policy(ies) and procedures for change and patch management to ensure the following: […] (b)the patches/ changes are applied/ implemented and reviewed in a secure and timely manner with necessary approvals;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#131",
+   "source": "RBI-ITGRCA",
+   "section": "17 Straight Through Processing",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#132",
+   "source": "RBI-ITGRCA",
+   "section": "23 IT and Information Security Risk Management Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish a robust IT and Information Security Risk Management Framework […] Identification of critical information systems of the organisation and fortification of the security environment of such systems;",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#133",
+   "source": "RBI-ITGRCA",
+   "section": "26 VA/PT",
+   "url": "https://www.rbi.org.in/",
+   "quote": "VA shall be conducted at least once in every six months and PT at least once in 12 months.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#134",
+   "source": "RBI-ITGRCA",
+   "section": "20 Controls on Teleworking",
+   "url": "https://www.rbi.org.in/",
+   "quote": "In the teleworking environment, REs, inter alia, shall: […] Implement multi-factor authentication for enterprise access (logical) to critical systems;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#135",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall analyse cyber incidents (including through forensic analysis, if necessary) for their severity, impact and root cause.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#136",
+   "source": "RBI-ITGRCA",
+   "section": "19 Access Controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Personnel with elevated system access entitlements shall be closely supervised with all their systems activities logged and periodically reviewed.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#137",
+   "source": "RBI-ITGRCA",
+   "section": "27 Cyber Incident Response and Recovery Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall have written incident response and recovery procedures including identification of key roles of staff/ outsourced staff handling such incidents.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#138",
+   "source": "RBI-ITGRCA",
+   "section": "19 Access Controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Access to information assets shall be allowed only where a valid business need exists.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#139",
+   "source": "RBI-ITGRCA",
+   "section": "9 IT Services Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure identification and mapping of the security classification (in terms of Confidentiality, Integrity, and Availability) of information assets based on their criticality to the REs’ operations.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#140",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The head of the ISC shall be from risk management vertical.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#141",
+   "source": "RBI-ITGRCA",
+   "section": "30 Information Systems (IS) Audit",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs may consider, wherever possible, a continuous auditing approach for critical systems, performing control and risk assessments on a more frequent basis.",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#142",
+   "source": "RBI-ITGRCA",
+   "section": "30 Information Systems (IS) Audit",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall carry out IS Audit planning by adopting a risk-based audit approach.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#143",
+   "source": "RBI-ITGRCA",
+   "section": "30 Information Systems (IS) Audit",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall have a separate IS Audit function or resources who possess required professional skills and competence within the Internal Audit function.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#144",
+   "source": "RBI-ITGRCA",
+   "section": "30 Information Systems (IS) Audit",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The policy shall be approved by the ACB and reviewed at least annually.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#145",
+   "source": "RBI-ITGRCA",
+   "section": "12 Project Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Any new IT application proposed to be introduced as a business product^([13](#F13)) shall be subjected to product approval and quality assurance process.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#146",
+   "source": "RBI-ITGRCA",
+   "section": "4 IT Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall put in place a robust IT Governance Framework based on the aforementioned focus areas that inter alia: […] includes adequate oversight mechanisms to ensure accountability and mitigation of IT and cyber/ information security risks.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#147",
+   "source": "RBI-ITGRCA",
+   "section": "4 IT Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall put in place a robust IT Governance Framework based on the aforementioned focus areas that inter alia: […] specifies the roles (including authority) and responsibilities of the Board of Directors (Board) / Board level Committee and Senior Management;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#148",
+   "source": "RBI-ITGRCA",
+   "section": "23 IT and Information Security Risk Management Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Definition of roles and responsibilities of stakeholders (including third-party personnel) involved in IT risk management. Areas of possible role conflicts and accountability gaps must be specifically identified and eliminated or managed;",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#149",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Chairperson of the ITSC shall be an independent director and have substantial IT expertise",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#150",
+   "source": "RBI-ITGRCA",
+   "section": "19 Access Controls",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall adopt multi-factor authentication for privileged users of i) critical information systems and ii) for critical activities, basis the RE’s risk assessment.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#151",
+   "source": "RBI-ITGRCA",
+   "section": "20 Controls on Teleworking",
+   "url": "https://www.rbi.org.in/",
+   "quote": "In the teleworking environment, REs, inter alia, shall: […] Put in place a mechanism to identify all remote-access devices attached/ connected to the RE’s systems;",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#152",
+   "source": "RBI-ITGRCA",
+   "section": "25 Risk Assessment",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall review their security infrastructure and security policies at least annually, factoring in their own experiences and emerging threats and risks.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#153",
+   "source": "RBI-ITGRCA",
+   "section": "9 IT Services Management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "A Service Level Management (SLM) process shall be put in place to manage the IT operations while ensuring effective segregation of duties.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#154",
+   "source": "RBI-ITGRCA",
+   "section": "25 Risk Assessment",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure that all staff members and service providers comply with the extant information security and acceptable-use policies as applicable to them.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#155",
+   "source": "RBI-ITGRCA",
+   "section": "10 Third-Party Arrangements",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall, put in place appropriate vendor risk assessment process and controls proportionate to the assessed risk and materiality to, inter alia: […] comply with applicable legal, regulatory requirements and standards to protect customer data;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#156",
+   "source": "RBI-ITGRCA",
+   "section": "10 Third-Party Arrangements",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall, put in place appropriate vendor risk assessment process and controls proportionate to the assessed risk and materiality to, inter alia: […] eliminate or address any conflict of interests;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#157",
+   "source": "RBI-ITGRCA",
+   "section": "10 Third-Party Arrangements",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall, put in place appropriate vendor risk assessment process and controls proportionate to the assessed risk and materiality to, inter alia: […] manage supply chain risks effectively.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#158",
+   "source": "RBI-ITGRCA",
+   "section": "10 Third-Party Arrangements",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall, put in place appropriate vendor risk assessment process and controls proportionate to the assessed risk and materiality to, inter alia: […] mitigate concentration risk;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#159",
+   "source": "RBI-ITGRCA",
+   "section": "26 VA/PT",
+   "url": "https://www.rbi.org.in/",
+   "quote": "VA/ PT shall be conducted by appropriately trained and independent information security experts/ auditors.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#91",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure the following: […] She/He is appointed for a reasonable minimum term;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#92",
+   "source": "RBI-ITGRCA",
+   "section": "8 Head of IT Function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall appoint a sufficiently senior level, technically competent and experienced official in IT related aspects as Head of IT Function",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#93",
+   "source": "RBI-ITGRCA",
+   "section": "25 Risk Assessment",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The risk assessment for each information asset within the RE’s scope shall be guided by appropriate security standards/ IT control frameworks.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#94",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure that the roles and responsibilities of the CISO are clearly defined and documented covering, at a minimum, the following points:",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#95",
+   "source": "RBI-ITGRCA",
+   "section": "23 IT and Information Security Risk Management Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Definition and implementation of necessary systems, procedures and controls to ensure secure storage/ transmission/ processing of data/ information.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#96",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "A senior level executive (preferably in the rank of a General Manager or an equivalent position) shall be designated as the Chief Information Security Officer (CISO).",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#97",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure the following: […] The budget for the information/ cyber security is determined keeping in view the current/ emerging threat landscape.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#98",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall ensure the following: […] The CISO has the requisite technical background and expertise;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#99",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "While constituting the ITSC, REs shall ensure: […] Members are technically competent",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "RBI-FREE-AI",
+  "RBI-ITGRCA"
+ ]
+}

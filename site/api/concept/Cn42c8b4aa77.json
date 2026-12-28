@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn42c8b4aa77",
+ "localName": "Cn42c8b4aa77",
+ "label": "Verifiable presentation",
+ "definition": "A record that is a tamper-evident presentation of information whose authorship can be trusted after cryptographic verification",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#9",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Data derived from one or more [verifiable credentials](#dfn-verifiable-credential)"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#7",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "A role an [entity](#dfn-entities) might perform by possessing one or more [verifiable credentials](#dfn-verifiable-credential) and generating [verifiable presentations](#dfn-verifiable-presentation)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn443b882f70",
+    "fromLabel": "Holder",
+    "fromUrl": "Cn443b882f70.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#15",
+   "source": "W3C-VC2",
+   "section": "term: verifiable presentation",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "A tamper-evident presentation of information encoded in such a way that authorship of the data can be trusted after a process of cryptographic verification."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

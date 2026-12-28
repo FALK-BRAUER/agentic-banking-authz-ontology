@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Charity",
+ "localName": "Charity",
+ "label": "Charity",
+ "definition": "An organisation that is a body below the annual income threshold set in the UK Payment Services Regulations for their information requirements and rights and obligations parts (our wording; the quote gives the threshold)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/annual_income",
+   "label": "annual_income",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/england_and_wales_definition",
+   "label": "england_and_wales_definition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/northern_ireland_definition",
+   "label": "northern_ireland_definition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scotland_definition",
+   "label": "scotland_definition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-PSRS2017#6",
+   "source": "UK-PSRS2017",
+   "section": null,
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#6",
+   "source": "UK-PSRS2017",
+   "section": "term: charity",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“charity”, in Parts 6 (information requirements for payment services) and 7 (rights and obligations in relation to the provision of payment services), means a body whose annual income is less than £1"
+  }
+ ],
+ "sources": [
+  "UK-PSRS2017"
+ ]
+}

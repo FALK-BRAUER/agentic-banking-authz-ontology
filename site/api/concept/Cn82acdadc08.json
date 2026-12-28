@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn82acdadc08",
+ "localName": "Cn82acdadc08",
+ "label": "Transaction record",
+ "definition": "A record that lists the transactions associated with an account",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#21",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "record of transactions associated with an account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionBankingServiceStandards",
+    "targetLabel": "Transaction",
+    "targetUrl": "TransactionBankingServiceStandards.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#21",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "record of transactions associated with an account"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#21",
+   "source": "FIBO",
+   "section": "term: transaction record",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "record of transactions associated with an account"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

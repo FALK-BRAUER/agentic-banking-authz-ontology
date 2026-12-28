@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3423c3a1ba",
+ "localName": "Cn3423c3a1ba",
+ "label": "Data recipient",
+ "definition": "A system role whose holder is accredited to collect CDR data from data holders or other recipients through authorised software products",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "targetLabel": "Data holder",
+    "targetUrl": "Cn914dd8962e.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#4",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient (DR) is a system entity that is accredited to collect CDR data from Data Holders"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn462feb9848",
+    "targetLabel": "Software product",
+    "targetUrl": "Cn462feb9848.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#2220",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient (DR) is a system entity that is accredited to collect CDR data from Data Holders or other DRs through authorised Software Products."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "representing a consent arrangement between a Data Recipient Software Product and Data Holder for a given consumer."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+    "fromLabel": "CDR Arrangement ID",
+    "fromUrl": "Cnf39ed5950f.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#4",
+   "source": "AU-CDR",
+   "section": "term: data recipient",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "A Data Recipient (DR) is a system entity that is accredited to collect CDR data from Data Holders or other DRs through authorised Software Products."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

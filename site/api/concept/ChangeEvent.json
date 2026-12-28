@@ -1,0 +1,177 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeEvent",
+ "localName": "ChangeEvent",
+ "label": "Change event",
+ "definition": "An event that resulted in a major change to an organisation, such as a merger or complete restructuring",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Activity",
+   "label": "Activity",
+   "url": "Activity.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/originalOrganization",
+    "label": "originalOrganization",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultingOrganization",
+    "label": "resultingOrganization",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/changedBy",
+    "label": "changedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+    "fromLabel": "Formal organisation",
+    "fromUrl": "FormalOrganization.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/changedBy",
+    "label": "changedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "fromLabel": "Legal entity",
+    "fromUrl": "LegalEntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/changedBy",
+    "label": "changedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "fromLabel": "Organisation",
+    "fromUrl": "OrganizationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/changedBy",
+    "label": "changedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+    "fromLabel": "Organisational unit",
+    "fromUrl": "OrganizationalUnit.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultedFrom",
+    "label": "resultedFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+    "fromLabel": "Formal organisation",
+    "fromUrl": "FormalOrganization.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultedFrom",
+    "label": "resultedFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "fromLabel": "Legal entity",
+    "fromUrl": "LegalEntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultedFrom",
+    "label": "resultedFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "fromLabel": "Organisation",
+    "fromUrl": "OrganizationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultedFrom",
+    "label": "resultedFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+    "fromLabel": "Organisational unit",
+    "fromUrl": "OrganizationalUnit.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "W3C-ORG#1",
+   "source": "W3C-ORG",
+   "section": null,
+   "url": "https://www.w3.org/ns/org.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-ORG#1",
+   "source": "W3C-ORG",
+   "section": "term: change event",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Represents an event which resulted in a major change to an organization such as a merger or complete restructuring."
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#14",
+   "source": "W3C-ORG",
+   "section": "org:ChangeEvent",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Extension vocabularies should define sub-classes of this to denote particular categories of event.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#15",
+   "source": "W3C-ORG",
+   "section": "org:ChangeEvent",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "a description should be given by `dct:description`.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#16",
+   "source": "W3C-ORG",
+   "section": "org:ChangeEvent",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "The instant or interval at which the event occurred should be given by `prov:startAtTime` and `prov:endedAtTime`",
+   "verb": "should",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "W3C-ORG"
+ ]
+}

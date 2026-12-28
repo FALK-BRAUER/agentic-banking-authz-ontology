@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc657072f24",
+ "localName": "Cnc657072f24",
+ "label": "JWK set",
+ "definition": "A document record, referenced by URL, that publishes the JSON Web Keys of a protected resource",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#7",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "URL of the protected resource's JSON Web Key (JWK) Set [JWK] document."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC9728#7",
+   "source": "RFC9728",
+   "section": "term: jwk set",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "URL of the protected resource's JSON Web Key (JWK) Set [JWK] document."
+  }
+ ],
+ "sources": [
+  "RFC9728"
+ ]
+}

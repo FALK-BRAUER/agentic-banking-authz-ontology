@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyWhoSentItOnBehalfOfTheOriginator",
+ "localName": "PartyWhoSentItOnBehalfOfTheOriginator",
+ "label": "Party who sent it on behalf of the originator",
+ "definition": "A party role that is held by the party who sends an electronic communication on behalf of the originator",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originator",
+    "targetLabel": "Originator",
+    "targetUrl": "Originator.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#82",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "the party who sent it on behalf of the originator"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sendsOnBehalfOf",
+    "label": "sendsOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originator",
+    "targetLabel": "Originator",
+    "targetUrl": "Originator.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#82",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#82",
+   "source": "SG-ETA",
+   "section": "term: Party who sent it on behalf of the originator",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "the time when it leaves an information system under the control of the originator or of the party who sent it on behalf of the originator"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

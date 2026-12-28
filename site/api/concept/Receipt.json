@@ -1,0 +1,315 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+ "localName": "Receipt",
+ "label": "Receipt",
+ "definition": "A record that is a COSE single signer data object issued by a transparency service",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+   "label": "Signed statement",
+   "url": "SignedStatement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdBy",
+    "label": "created by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "targetLabel": "Transparency service",
+    "targetUrl": "TransparencyService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/demonstratesInclusionIn",
+    "label": "demonstratesInclusionIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+    "targetLabel": "Verifiable data structure",
+    "targetUrl": "VerifiableDataStructure.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Statement",
+    "targetLabel": "Statement",
+    "targetUrl": "Statement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "targetLabel": "Transparency service",
+    "targetUrl": "TransparencyService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "targetLabel": "Registration",
+    "targetUrl": "RegistrationTransparencyAndTimeStamping.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/aggregates__receipt",
+    "label": "aggregates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "fromLabel": "Transparent statement",
+    "fromUrl": "TransparentStatement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "fromLabel": "Registration",
+    "fromUrl": "RegistrationTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "fromLabel": "Transparent statement",
+    "fromUrl": "TransparentStatement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/stores_in_unprotected_header__receipt",
+    "label": "stores in unprotected header",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "fromLabel": "Transparent statement",
+    "fromUrl": "TransparentStatement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim",
+   "label": "claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cwt_claim",
+   "label": "cwt_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inclusion_proof",
+   "label": "inclusion_proof",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss_and_sub",
+   "label": "iss_and_sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss_format",
+   "label": "iss_format",
+   "datatype": null,
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/kid",
+   "label": "kid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payload",
+   "label": "payload",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payload_type",
+   "label": "payload_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protected_header_claim",
+   "label": "protected_header_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registration_time",
+   "label": "registration_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signing_algorithm",
+   "label": "signing_algorithm",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validity_period",
+   "label": "validity_period",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/verification_key",
+   "label": "verification_key",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/x5t_x5chain",
+   "label": "x5t_x5chain",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#7",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#7",
+   "source": "IETF-SCITT",
+   "section": "term: receipt",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Receipt: a COSE Single Signer Data Object as defined in [RFC9942]."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#63",
+   "source": "IETF-SCITT",
+   "section": "4 Definition of Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "It is universally verifiable without online access to the TS.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#64",
+   "source": "IETF-SCITT",
+   "section": "4 Definition of Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A Receipt's verification key, signing algorithm, validity period, header parameters or other claims MAY change each time a Receipt is produced.",
+   "verb": "MAY",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

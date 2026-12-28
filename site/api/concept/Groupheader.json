@@ -1,0 +1,144 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Groupheader",
+ "localName": "Groupheader",
+ "label": "Group header",
+ "definition": "A message block that holds the set of characteristics shared by all individual transactions included in the message",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE-C08#485",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"MandateInitiationRequestV08\"> <xs:sequence> <xs:element name=\"GrpHdr\" type=\"GroupHeader110\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4defd33bc5",
+    "fromLabel": "Mandate initiation request",
+    "fromUrl": "Cn4defd33bc5.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization",
+   "label": "authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/controlsum",
+   "label": "controlsum",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creationdatetime",
+   "label": "creationdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtoragent",
+   "label": "debtoragent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/forwardingagent",
+   "label": "forwardingagent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/initiatingparty",
+   "label": "initiatingparty",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/initiationsource",
+   "label": "initiationsource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/messageidentification",
+   "label": "messageidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/numberoftransaction",
+   "label": "numberoftransaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#33",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#16",
+   "source": "ISO20022-PAY",
+   "section": "term: GroupHeader",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Set of characteristics shared by all individual transactions included in the message."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#137",
+   "source": "ISO20022-PAY",
+   "section": "2.4.1 GroupHeader / Authorisation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The content is not of a technical nature, but reflects the organisational structure at the initiating side.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#138",
+   "source": "ISO20022-PAY",
+   "section": "2.4.1 GroupHeader / InitiatingParty",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "This can either be the debtor or the party that initiates the credit transfer on behalf of the debtor.",
+   "verb": "can",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE",
+  "ISO20022-PAY"
+ ]
+}

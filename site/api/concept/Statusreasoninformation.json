@@ -1,0 +1,120 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Statusreasoninformation",
+ "localName": "Statusreasoninformation",
+ "label": "Status reason information",
+ "definition": "A message block that gives further details on the status reason",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Externalstatusreason1code",
+    "targetLabel": "Status reason",
+    "targetUrl": "Externalstatusreason1code.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#106",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Further details on the status reason."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Statusreason6choice",
+    "targetLabel": "Status reason choice",
+    "targetUrl": "Statusreason6choice.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2347",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"StatusReasonInformation14\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"Orgtr\" type=\"PartyIdentification272\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"Rsn\" type=\"StatusReason6Choice\""
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/additionalinformation",
+   "label": "additionalinformation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/originator",
+   "label": "originator",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reason",
+   "label": "reason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#106",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#106",
+   "source": "ISO20022-PAY",
+   "section": "term: StatusReasonInformation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Further details on the status reason."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#155",
+   "source": "ISO20022-PAY",
+   "section": "3.3 Constraints",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "If GroupStatus is present and is different from RJCT or PDNG then StatusReasonInformation/ AdditionalInformation must be absent.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#156",
+   "source": "ISO20022-PAY",
+   "section": "3.3 Constraints",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "If Reason/Code is equal to NARR, then AddititionalInformation must be present.",
+   "verb": "must",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

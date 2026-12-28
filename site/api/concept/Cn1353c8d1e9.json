@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1353c8d1e9",
+ "localName": "Cn1353c8d1e9",
+ "label": "Secure electronic signature",
+ "definition": "An electronic signature that the law treats as secure by virtue of meeting the statutory security conditions",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureSingaporePayments",
+   "label": "Signature",
+   "url": "SignatureSingaporePayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-ETA#14",
+   "source": "SG-ETA",
+   "section": "term: secure electronic signature",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“secure electronic signature” means an electronic signature that is treated as a secure electronic signature by virtue of section 18"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

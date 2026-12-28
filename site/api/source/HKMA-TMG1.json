@@ -1,0 +1,90 @@
+{
+ "id": "HKMA-TMG1",
+ "title": "HKMA SPM TM-G-1 General principles for technology risk management",
+ "issuer": "HKMA",
+ "version": "SPM TM-G-1 V.1",
+ "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+   "label": "Access control rule",
+   "url": "../concept/AccessControlRule.json",
+   "records": [
+    "HKMA-TMG1#1",
+    "HKMA-TMG1#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiOperationalResilience",
+   "label": "ai [Operational resilience]",
+   "url": "../concept/AiOperationalResilience.json",
+   "records": [
+    "HKMA-TMG1#10",
+    "HKMA-TMG1#11",
+    "HKMA-TMG1#12",
+    "HKMA-TMG1#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2465891689",
+   "label": "Security administration function",
+   "url": "../concept/Cn2465891689.json",
+   "records": [
+    "HKMA-TMG1#5",
+    "HKMA-TMG1-C08#622"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d9ec041dd",
+   "label": "Application system",
+   "url": "../concept/Cn3d9ec041dd.json",
+   "records": [
+    "HKMA-TMG1#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfa9c01b453",
+   "label": "Information owner",
+   "url": "../concept/Cnfa9c01b453.json",
+   "records": [
+    "HKMA-TMG1#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+   "label": "Entitlement",
+   "url": "../concept/Entitlement.json",
+   "records": [
+    "HKMA-TMG1#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+   "label": "Privileged account",
+   "url": "../concept/PrivilegedAccount.json",
+   "records": [
+    "HKMA-TMG1#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+   "label": "System user",
+   "url": "../concept/UserNist.json",
+   "records": [
+    "HKMA-TMG1#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserOperationalResilience",
+   "label": "user [Operational resilience]",
+   "url": "../concept/UserOperationalResilience.json",
+   "records": [
+    "HKMA-TMG1#29",
+    "HKMA-TMG1#30"
+   ]
+  }
+ ]
+}

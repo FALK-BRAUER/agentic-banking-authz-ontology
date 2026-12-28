@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb81ff878e",
+ "localName": "Cndb81ff878e",
+ "label": "Human subject",
+ "definition": "An access request subject role that is held by a human, on whose behalf a non-person entity subject may act",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "SubjectNistPolicyEnginesSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#82",
+   "source": "NIST-800-162",
+   "section": "term: human subject",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "In some cases, an NPE subject may be acting on behalf of one or more human subjects."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

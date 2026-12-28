@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne15f12a51e",
+ "localName": "Cne15f12a51e",
+ "label": "Action search request",
+ "definition": "A request object of the AuthZEN search API that asks for actions (our wording from the term; the quote only introduces its entities)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AUTHZEN#5",
+   "source": "AUTHZEN",
+   "section": "term: Action Search request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

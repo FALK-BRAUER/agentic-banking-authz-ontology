@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyAiGovernance",
+ "localName": "PartyAiGovernance",
+ "label": "party [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#59",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Externalstatusreason1code",
+ "localName": "Externalstatusreason1code",
+ "label": "Status reason",
+ "definition": "A code that gives the reason for a payment status, as published in an external status reason code list",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#106",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Further details on the status reason."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Statusreasoninformation",
+    "fromLabel": "Status reason information",
+    "fromUrl": "Statusreasoninformation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#14",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#14",
+   "source": "ISO20022-PAY",
+   "section": "term: ExternalStatusReason1Code",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Specifies the status reason, as published in an external status reason code list."
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#104",
+   "source": "ISO20022-PAY",
+   "section": "term: StatusReason6Choice",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Reason for the status, as published in an external reason code list."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

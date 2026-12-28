@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Partner",
+ "localName": "Partner",
+ "label": "partner",
+ "definition": "The organization’s personnel and partners receive",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPartner",
+    "label": "hasPartner",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationNist",
+    "fromLabel": "organization [NIST]",
+    "fromUrl": "OrganizationNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-AIRMF#47",
+   "source": "NIST-AIRMF",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

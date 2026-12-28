@@ -1,0 +1,82 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Patch",
+ "localName": "Patch",
+ "label": "Patch",
+ "definition": "A record of patches that describes how a component deviates from an ancestor, descendant or variant",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPatch",
+    "label": "hasPatch",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+    "fromLabel": "Pedigree",
+    "fromUrl": "Pedigree.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/diff",
+   "label": "diff",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resolve",
+   "label": "resolve",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#29",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#29",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: patch",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "A list of zero or more patches describing how the component deviates from an ancestor, descendant, or variant."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#401",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.26.29 Resolves",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be an Issue object.",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

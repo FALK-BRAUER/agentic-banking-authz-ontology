@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn757cab762a",
+ "localName": "Cn757cab762a",
+ "label": "ICT concentration risk",
+ "definition": "An exposure that arises from individual or multiple related critical ICT third-party service providers and creates a degree of dependency on them",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn522127e180",
+    "targetLabel": "Critical ICT third-party service provider",
+    "targetUrl": "Cn522127e180.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#5",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "an exposure to individual or multiple related critical ICT third-party service providers creating a degree of dependency on such providers"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#5",
+   "source": "DORA",
+   "section": "term: ICT concentration risk",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "an exposure to individual or multiple related critical ICT third-party service providers creating a degree of dependency on such providers"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

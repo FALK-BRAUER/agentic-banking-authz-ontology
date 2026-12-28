@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationOpenBankingApac",
+ "localName": "RegistrationOpenBankingApac",
+ "label": "registration [Open banking APAC]",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI-C08#489",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+    "fromLabel": "bank [Open banking APAC]",
+    "fromUrl": "BankOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/application_type",
+   "label": "application_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-OAPI#54",
+   "source": "HKMA-OAPI",
+   "section": null,
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#54",
+   "source": "HKMA-OAPI",
+   "section": "34.1 Capacity planning",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "HKMA-OAPI"
+ ]
+}

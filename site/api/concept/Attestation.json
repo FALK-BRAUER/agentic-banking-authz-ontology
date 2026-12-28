@@ -1,0 +1,138 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Attestation",
+ "localName": "Attestation",
+ "label": "Attestation",
+ "definition": "A statement that an assessor asserts and that maps requirements to claims",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assertedBy",
+    "label": "assertedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Assessor",
+    "targetLabel": "Assessor",
+    "targetUrl": "Assessor.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClaimSoftwareBillOfMaterials",
+    "targetLabel": "Claim",
+    "targetUrl": "ClaimSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#3",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The list of attestations asserted by an assessor that maps requirements to claims."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cneaaa7d0419",
+    "targetLabel": "Assessor",
+    "targetUrl": "Cneaaa7d0419.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#3",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The list of attestations asserted by an assessor that maps requirements to claims."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mapsTo",
+    "label": "maps to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClaimSoftwareBillOfMaterials",
+    "targetLabel": "Claim",
+    "targetUrl": "ClaimSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAttestation",
+    "label": "hasAttestation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "fromLabel": "Declaration",
+    "fromUrl": "Declaration.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assessor",
+   "label": "assessor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/map",
+   "label": "map",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/summary",
+   "label": "summary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#3",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#3",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: attestation",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The list of attestations asserted by an assessor that maps requirements to claims."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

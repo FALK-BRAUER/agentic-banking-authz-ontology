@@ -1,0 +1,93 @@
+{
+ "id": "W3C-ORG",
+ "title": "W3C Organization Ontology",
+ "issuer": "W3C",
+ "version": "owl:versionInfo 0.8",
+ "url": "https://www.w3.org/ns/org.ttl",
+ "licence": "W3C Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Excerpts unmodified; link to the original specification.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+   "label": "Agent (provenance)",
+   "url": "../concept/AgentSemanticWeb.json",
+   "records": [
+    "W3C-ORG#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeEvent",
+   "label": "Change event",
+   "url": "../concept/ChangeEvent.json",
+   "records": [
+    "W3C-ORG#1",
+    "W3C-ORG#14",
+    "W3C-ORG#15",
+    "W3C-ORG#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f6061f0bf",
+   "label": "Membership",
+   "url": "../concept/Cn4f6061f0bf.json",
+   "records": [
+    "W3C-ORG#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8f741f7618",
+   "label": "Head",
+   "url": "../concept/Cn8f741f7618.json",
+   "records": [
+    "W3C-ORG#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+   "label": "Formal organisation",
+   "url": "../concept/FormalOrganization.json",
+   "records": [
+    "W3C-ORG#3",
+    "W3C-ORG#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "W3C-ORG#17",
+    "W3C-ORG#18",
+    "W3C-ORG#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+   "label": "Organisational unit",
+   "url": "../concept/OrganizationalUnit.json",
+   "records": [
+    "W3C-ORG#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Post",
+   "label": "Post",
+   "url": "../concept/Post.json",
+   "records": [
+    "W3C-ORG#10",
+    "W3C-ORG#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+   "label": "Organisational role",
+   "url": "../concept/RoleSemanticWeb.json",
+   "records": [
+    "W3C-ORG#11",
+    "W3C-ORG#20",
+    "W3C-ORG#21"
+   ]
+  }
+ ]
+}

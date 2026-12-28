@@ -1,0 +1,120 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Formula",
+ "localName": "Formula",
+ "label": "Formula",
+ "definition": "A record that describes the formulation of a referencable object within the BOM, such as a component, service, metadata, declaration or the BOM itself",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describesFormationOf",
+    "label": "describesFormationOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ComponentOrService",
+    "targetLabel": "component or service",
+    "targetUrl": "ComponentOrService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Workflow",
+    "targetLabel": "Workflow",
+    "targetUrl": "Workflow.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormulation",
+    "label": "hasFormulation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Bom",
+    "fromLabel": "BOM",
+    "fromUrl": "Bom.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bom_ref",
+   "label": "bom_ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/component",
+   "label": "component",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/service",
+   "label": "service",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/workflow",
+   "label": "workflow",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#23",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#23",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: formula",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Describes the formulation of any referencable object within the BOM, including components, services, metadata, declarations, or the BOM itself."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#391",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.13.1.4 Workflows",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Each item of this array shall be a Workflow object.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#392",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.13.1.1 BOM Reference",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Every bom-ref shall be unique within the BOM.",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IndividualDataProtection",
+ "localName": "IndividualDataProtection",
+ "label": "individual [Data protection]",
+ "definition": "On giving reasonable notice to the organisation, an individual may at any time withdraw any consent given, or deemed to have been given under this Act",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/consentsTo",
+    "label": "consentsTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationDataProtection",
+    "targetLabel": "Organisation (PDPA)",
+    "targetUrl": "OrganizationDataProtection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/withdrawsConsentFrom",
+    "label": "withdrawsConsentFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationDataProtection",
+    "targetLabel": "Organisation (PDPA)",
+    "targetUrl": "OrganizationDataProtection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentDataProtection",
+    "fromLabel": "Consent (personal data)",
+    "fromUrl": "ConsentDataProtection.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isAbout",
+    "label": "is about",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+    "fromLabel": "Personal data",
+    "fromUrl": "PersonalData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA-C08#560",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "an organisation must inform the individual of"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/NotificationDataProtection",
+    "fromLabel": "notification [Data protection]",
+    "fromUrl": "NotificationDataProtection.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#31",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PDPA#31",
+   "source": "SG-PDPA",
+   "section": "s16 Withdrawal of consent",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "On giving reasonable notice to the organisation, an individual may at any time withdraw any consent given, or deemed to have been given under this Act",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

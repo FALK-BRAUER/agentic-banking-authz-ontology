@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2fe244ca1a",
+ "localName": "Cn2fe244ca1a",
+ "label": "Change approver",
+ "definition": "A person role that authorises or approves a change to technology systems before it is made",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-TRM#3",
+   "source": "MAS-TRM",
+   "section": "term: authorizer approver",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-TRM"
+ ]
+}

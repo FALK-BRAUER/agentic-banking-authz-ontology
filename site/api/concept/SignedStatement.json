@@ -1,0 +1,337 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+ "localName": "SignedStatement",
+ "label": "Signed statement",
+ "definition": "An identifiable and non-repudiable statement about an artifact that is signed by an issuer",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Statement",
+   "label": "Statement",
+   "url": "Statement.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+   "label": "Receipt",
+   "url": "Receipt.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+   "label": "Transparent statement",
+   "url": "TransparentStatement.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Statement",
+    "targetLabel": "Statement",
+    "targetUrl": "Statement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatementState",
+    "targetLabel": "SignedStatementState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "targetLabel": "Transparency service",
+    "targetUrl": "TransparencyService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/augments",
+    "label": "augments",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "fromLabel": "Transparent statement",
+    "fromUrl": "TransparentStatement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AppendOnlyLog",
+    "fromLabel": "Append-only log",
+    "fromUrl": "AppendOnlyLog.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+    "fromLabel": "Statement sequence",
+    "fromUrl": "StatementSequence.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#13",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement Sequence: a sequence of Signed Statements captured by a VDS."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+    "fromLabel": "Statement sequence",
+    "fromUrl": "StatementSequence.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "fromLabel": "Registration",
+    "fromUrl": "RegistrationTransparencyAndTimeStamping.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cwt_claim",
+   "label": "cwt_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss_and_sub",
+   "label": "iss_and_sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss_format",
+   "label": "iss_format",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/kid",
+   "label": "kid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payload",
+   "label": "payload",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payload_type",
+   "label": "payload_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registration_time",
+   "label": "registration_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/x5t_x5chain",
+   "label": "x5t_x5chain",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#11",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#11",
+   "source": "IETF-SCITT",
+   "section": "term: signed statement",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Signed Statement: an identifiable and non-repudiable Statement about an Artifact signed by an Issuer."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#81",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Profiles and implementation-specific choices should be used to determine admissibility of conforming messages.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#82",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "However, the unprotected header of a Signed Statement MUST be set to an empty map before the Signed Statement can be included in a Statement Sequence.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#83",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "If x5t is included in the protected header, an x5chain with a leaf certificate corresponding to the x5t value MAY be included in the unprotected header.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#84",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Additionally, an x5chain that corresponds to either x5t or kid identifying the leaf certificate in the included certification path MAY be included in the unprotected header of the COSE Envelope.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#85",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The iss Claim value's length MUST be between 1 and 8192 characters in length.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#86",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The CWT Claims value MUST include the Issuer Claim (Claim label 1) and the Subject Claim (Claim label 2) [IANA.cwt].",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#87",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The Issuer identity MUST be bound to the Signed Statement by including an identifier in the protected header.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#88",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The kid header parameter MUST be present when neither x5t nor x5chain is present in the protected header.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#89",
+   "source": "IETF-SCITT",
+   "section": "9.2 Accuracy of Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "registering a Statement only proves it was produced by an Issuer.",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

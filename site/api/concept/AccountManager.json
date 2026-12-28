@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountManager",
+ "localName": "AccountManager",
+ "label": "Account manager",
+ "definition": "A party role that is assigned to manage system accounts",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountNist",
+    "targetLabel": "System account",
+    "targetUrl": "AccountNist.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53#5",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Assign account managers;"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountNist",
+    "fromLabel": "System account",
+    "fromUrl": "AccountNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#5",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#5",
+   "source": "NIST-800-53",
+   "section": "term: account manager",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Assign account managers;"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#39",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Assign account managers;",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

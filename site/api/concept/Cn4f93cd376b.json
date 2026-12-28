@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f93cd376b",
+ "localName": "Cn4f93cd376b",
+ "label": "Obligation",
+ "definition": "A constraint that specifies an operation the enforcement point should perform together with enforcing an authorization decision",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accompanies",
+    "label": "accompanies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#16",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "that should be performed by the PEP in conjunction with the enforcement of an authorization decision"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#16",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "An operation specified in a rule, policy or policy set that should be performed by the PEP"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#16",
+   "source": "XACML3",
+   "section": "term: Obligation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "An operation specified in a rule, policy or policy set that should be performed by the PEP in conjunction with the enforcement of an authorization decision"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

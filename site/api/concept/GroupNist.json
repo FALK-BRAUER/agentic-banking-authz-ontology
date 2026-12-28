@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/GroupNist",
+ "localName": "GroupNist",
+ "label": "Group",
+ "definition": "A collection that groups system accounts whose membership requires organisation-defined prerequisites and criteria",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inGroup",
+    "label": "in group",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountNist",
+    "fromLabel": "System account",
+    "fromUrl": "AccountNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#11",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#11",
+   "source": "NIST-800-53",
+   "section": "term: Group",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

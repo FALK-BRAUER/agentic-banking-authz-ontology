@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3e31e2c4c4",
+ "localName": "Cn3e31e2c4c4",
+ "label": "Identity subject",
+ "definition": "A party that is a person represented, depending on the stage of the digital identity process, as applicant, subscriber or claimant",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "Person.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#26",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Subscriber — A subject who has successfully completed the identity proofing and enrollment process"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+    "fromLabel": "Subscriber",
+    "fromUrl": "Subscriber.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#25",
+   "source": "NIST-800-63-4",
+   "section": "term: subject",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Subject: In these guidelines, a subject is a person and is represented by one of three roles, depending on where they are in the digital identity process."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

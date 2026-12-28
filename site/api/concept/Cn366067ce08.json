@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn366067ce08",
+ "localName": "Cn366067ce08",
+ "label": "Risk Management Committee of the Board",
+ "definition": "A board committee role whose holder, in consultation with the IT Strategy Committee, periodically reviews and updates the relevant IT policy at least yearly (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+    "targetLabel": "IT Strategy Committee",
+    "targetUrl": "ItStrategyCommittee.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R10#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "the Risk Management Committee of the Board (RMCB) in consultation with the ITSC shall periodically review and update"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#26",
+   "source": "RBI-ITGRCA",
+   "section": "term: Risk Management Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "the Risk Management Committee of the Board (RMCB) in consultation with the ITSC shall periodically review and update the same at least on a yearly basis."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

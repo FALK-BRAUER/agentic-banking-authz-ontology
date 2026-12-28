@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonAiGovernance",
+ "localName": "NaturalPersonAiGovernance",
+ "label": "natural person [AI governance]",
+ "definition": "to decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output of the high-risk AI system;",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/informedOf",
+    "label": "informedOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/interactsWith",
+    "label": "interactsWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "fromLabel": "AI system",
+    "fromUrl": "AiSystemAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#46",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#46",
+   "source": "EU-AIA",
+   "section": "Art. 14 Human oversight",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "to decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output of the high-risk AI system;",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#47",
+   "source": "EU-AIA",
+   "section": "Art. 14 Human oversight",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "to intervene in the operation of the high-risk AI system or interrupt the system through a ‘stop’ button or a similar procedure that allows the system to come to a halt in a safe state.",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

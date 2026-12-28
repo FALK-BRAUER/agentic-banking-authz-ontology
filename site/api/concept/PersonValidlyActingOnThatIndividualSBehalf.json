@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PersonValidlyActingOnThatIndividualSBehalf",
+ "localName": "PersonValidlyActingOnThatIndividualSBehalf",
+ "label": "Person acting for an individual",
+ "definition": "A person role in which someone validly acts on an individual's behalf, including giving consent to the use of that individual's personal data",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Person",
+    "targetLabel": "Natural person",
+    "targetUrl": "Person.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA#64",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "by any person validly acting on that individual’s behalf"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenOnBehalfBy",
+    "label": "givenOnBehalfBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentDataProtection",
+    "fromLabel": "Consent (personal data)",
+    "fromUrl": "ConsentDataProtection.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#64",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PDPA#64",
+   "source": "SG-PDPA",
+   "section": "term: person validly acting on that individual s behalf",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "include consent given, or deemed to have been given, by any person validly acting on that individual’s behalf for the collection, use or disclosure of such personal data."
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Trigger",
+ "localName": "Trigger",
+ "label": "Trigger",
+ "definition": "An event that initiated the task",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TaskSoftwareBillOfMaterials",
+    "targetLabel": "Task",
+    "targetUrl": "TaskSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CYCLONEDX-MLBOM#469",
+      "source": "CYCLONEDX-MLBOM",
+      "section": null,
+      "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+      "quote": "The trigger that initiated the task."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/triggeredBy",
+    "label": "triggeredBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TaskSoftwareBillOfMaterials",
+    "fromLabel": "Task",
+    "fromUrl": "TaskSoftwareBillOfMaterials.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#469",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#469",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: trigger",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The trigger that initiated the task."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

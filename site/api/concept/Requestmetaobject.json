@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Requestmetaobject",
+ "localName": "Requestmetaobject",
+ "label": "Request meta object",
+ "definition": "A meta object that extends the MCP meta object with additional request-specific fields",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Clientcapability",
+    "targetLabel": "Client capabilities",
+    "targetUrl": "Clientcapability.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TASKS-C08#265",
+      "source": "MCP-TASKS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/utilities/tasks.md",
+      "quote": "clients declare support in the `extensions` field of the `io.modelcontextprotocol/clientCapabilities` they send in each request's `_meta`"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH-C08#145",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Client->>Server: Request (with _meta: version, clientCapabilities)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RequestMcp",
+    "fromLabel": "MCP request",
+    "fromUrl": "RequestMcp.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#8",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#8",
+   "source": "MCP-SCHEMA",
+   "section": "term: RequestMetaObject",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Extends {@link MetaObject} with additional request-specific fields."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

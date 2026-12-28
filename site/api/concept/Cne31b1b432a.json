@@ -1,0 +1,129 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+ "localName": "Cne31b1b432a",
+ "label": "Creditor",
+ "definition": "A party role that is held by the party to whom an amount of money is due and who signs the mandate",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#1",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate and to whom an amount of money is due."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#27284",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The message can also be used by an initiating party that has authority to send the message on behalf of the creditor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+    "fromLabel": "Credit transfer mandate",
+    "fromUrl": "Cn4963677d9e.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/owesMoneyTo",
+    "label": "owes money to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#3",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate and owes an amount of money to the (ultimate) creditor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn6e4054986c",
+    "fromLabel": "Debtor",
+    "fromUrl": "Cn6e4054986c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#2",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the creditor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndd2864e627",
+    "fromLabel": "Creditor agent",
+    "fromUrl": "Cndd2864e627.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#1",
+   "source": "ISO20022-MANDATE",
+   "section": "term: Creditor",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Party that signs the mandate and to whom an amount of money is due."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

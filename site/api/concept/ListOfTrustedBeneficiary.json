@@ -1,0 +1,109 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+ "localName": "ListOfTrustedBeneficiary",
+ "label": "Trusted beneficiaries",
+ "definition": "A list of beneficiaries that the payer previously created and trusts",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdOrAmendedBy",
+    "label": "createdOrAmendedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payer",
+    "targetUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Payee",
+    "targetLabel": "Payee",
+    "targetUrl": "Payee.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#164",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "the payee is included in a list of trusted beneficiaries previously created by the payer"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#5",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "a list of trusted beneficiaries previously created by the payer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payer",
+    "fromUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createsOrAmends",
+    "label": "createsOrAmends",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payer",
+    "fromUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listedIn",
+    "label": "listedIn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Payee",
+    "fromLabel": "Payee",
+    "fromUrl": "Payee.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#5",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#5",
+   "source": "EU-RTS-SCA",
+   "section": "term: list of trusted beneficiaries",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "a list of trusted beneficiaries previously created by the payer"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

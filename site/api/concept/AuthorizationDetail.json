@@ -1,0 +1,192 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+ "localName": "AuthorizationDetail",
+ "label": "Authorization details",
+ "definition": "A record that is the request parameter carrying, in JSON, an array of authorization details objects",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationAuthorizationDetail",
+   "label": "Payment initiation authorization details",
+   "url": "PaymentInitiationAuthorizationDetail.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__authorizationdetailsobject",
+    "label": "contains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#2",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The request parameter authorization_details contains, in JSON notation, an array of objects."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationDetails",
+    "label": "hasAuthorizationDetails",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationDetails",
+    "label": "hasAuthorizationDetails",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#1",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "specify the authorization details that a client wants the AS to assign to an access token."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#32",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The authorization_details token request parameter can be used to specify the authorization details that a client wants the AS to assign to an access token."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "fromLabel": "Token request",
+    "fromUrl": "AccessTokenRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#33",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "In addition to the token response parameters as defined in [RFC6749], the AS MUST also return the authorization_details as granted by the resource owner and assigned to the respective access token."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+    "fromLabel": "Token response",
+    "fromUrl": "AccessTokenResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#27",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The authorization_details member MUST contain the same structure defined in Section 2"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+    "fromLabel": "Introspection response",
+    "fromUrl": "IntrospectionResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_grant_subset_of__authorizationdetail",
+    "label": "may grant subset of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "fromLabel": "user [OAuth]",
+    "fromUrl": "UserOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#2",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#2",
+   "source": "RFC9396",
+   "section": "term: Authorization details",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The request parameter authorization_details contains, in JSON notation, an array of objects."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#47",
+   "source": "RFC9396",
+   "section": "2 Request Parameter \"authorization_details\"",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "An authorization_details array MAY contain multiple entries of the same type.",
+   "verb": "MAY",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "RFC9396"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Stakeholder",
+ "localName": "Stakeholder",
+ "label": "Stakeholder",
+ "definition": "A party role whose holder contributes access control rules in an ABAC system (our wording from usage)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasStakeholder",
+    "label": "hasStakeholder",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+    "fromLabel": "Access control rule",
+    "fromUrl": "AccessControlRule.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-162#71",
+   "source": "NIST-800-162",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#71",
+   "source": "NIST-800-162",
+   "section": "term: stakeholder",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "ABAC allows multiple rules from multiple stakeholders."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

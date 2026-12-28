@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn18238f0573",
+ "localName": "Cn18238f0573",
+ "label": "Entity UID",
+ "definition": "An identifier that references a Cedar entity by its type and identifier together",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#8",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Entities are referenced by their type and identifier, together called the entity’s *unique identifier* (UID)."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#8",
+   "source": "CEDAR",
+   "section": "term: entity uid",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Entities are referenced by their type and identifier, together called the entity’s *unique identifier* (UID)."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

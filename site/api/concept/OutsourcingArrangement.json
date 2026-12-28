@@ -1,0 +1,203 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+ "localName": "OutsourcingArrangement",
+ "label": "Outsourcing arrangement",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna0ca3b8f0f",
+    "targetLabel": "PRA",
+    "targetUrl": "Cna0ca3b8f0f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21-C08#1116",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#1",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8da170149f",
+    "fromLabel": "Access, audit and information rights",
+    "fromUrl": "Cn8da170149f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#7",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8df3394779",
+    "fromLabel": "Outsourcing agreement",
+    "fromUrl": "Cn8df3394779.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#35",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ReviewFrequency",
+    "fromLabel": "Review frequency",
+    "fromUrl": "ReviewFrequency.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DueDiligence",
+    "fromLabel": "Due diligence",
+    "fromUrl": "DueDiligence.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08#816",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0ac6d23f56",
+    "fromLabel": "Outsourcing management control group",
+    "fromUrl": "Cn0ac6d23f56.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#4",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn171c9ad841",
+    "fromLabel": "Outsourcing register",
+    "fromUrl": "Cn171c9ad841.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#3",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8b7d7d3657",
+    "fromLabel": "Cloud register",
+    "fromUrl": "Cn8b7d7d3657.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#8",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#8",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: outsourcing arrangement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#131",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.2 Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#132",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.1 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#133",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.1",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should not",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

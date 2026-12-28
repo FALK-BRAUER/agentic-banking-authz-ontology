@@ -1,0 +1,175 @@
+{
+ "id": "ISO20022-MANDATE",
+ "title": "ISO 20022 Payments Mandates message definitions (pain.009-012, pain.017-018)",
+ "issuer": "ISO 20022 RA (Payments SEG)",
+ "version": "Payments Mandates Maintenance 2023-2024, MDR Part 2 v1; pain.009.001.08, pain.010.001.08",
+ "url": "https://www.iso20022.org/iso-20022-message-definitions",
+ "licence": "ISO 20022 RA terms of use",
+ "policy": "quote",
+ "attribution": "Source: ISO 20022 Registration Authority (iso20022.org). This repository is not the official ISO 20022 site.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationIso20022",
+   "label": "Authorisation (ISO 20022)",
+   "url": "../concept/AuthorizationIso20022.json",
+   "records": [
+    "ISO20022-MANDATE#85"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChannelIso20022",
+   "label": "Channel",
+   "url": "../concept/ChannelIso20022.json",
+   "records": [
+    "ISO20022-MANDATE#29"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn063653b7ac",
+   "label": "Instructing agent",
+   "url": "../concept/Cn063653b7ac.json",
+   "records": [
+    "ISO20022-MANDATE#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn082b982d73",
+   "label": "Mandate copy request",
+   "url": "../concept/Cn082b982d73.json",
+   "records": [
+    "ISO20022-MANDATE#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f30201a63",
+   "label": "Mandate acceptance report",
+   "url": "../concept/Cn0f30201a63.json",
+   "records": [
+    "ISO20022-MANDATE#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn18fde901dd",
+   "label": "Mandate cancellation request",
+   "url": "../concept/Cn18fde901dd.json",
+   "records": [
+    "ISO20022-MANDATE#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4defd33bc5",
+   "label": "Mandate initiation request",
+   "url": "../concept/Cn4defd33bc5.json",
+   "records": [
+    "ISO20022-MANDATE#13",
+    "ISO20022-MANDATE-C08#485"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6e4054986c",
+   "label": "Debtor",
+   "url": "../concept/Cn6e4054986c.json",
+   "records": [
+    "ISO20022-MANDATE#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7702554e37",
+   "label": "Ultimate creditor",
+   "url": "../concept/Cn7702554e37.json",
+   "records": [
+    "ISO20022-MANDATE#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa76c1e204",
+   "label": "Instructed agent",
+   "url": "../concept/Cnaa76c1e204.json",
+   "records": [
+    "ISO20022-MANDATE#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbf25a1aa4c",
+   "label": "Mandate amendment request",
+   "url": "../concept/Cnbf25a1aa4c.json",
+   "records": [
+    "ISO20022-MANDATE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc838282c2",
+   "label": "Mandate suspension request",
+   "url": "../concept/Cncc838282c2.json",
+   "records": [
+    "ISO20022-MANDATE#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndd2864e627",
+   "label": "Creditor agent",
+   "url": "../concept/Cndd2864e627.json",
+   "records": [
+    "ISO20022-MANDATE#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+   "label": "Creditor",
+   "url": "../concept/Cne31b1b432a.json",
+   "records": [
+    "ISO20022-MANDATE#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+   "label": "Debtor agent",
+   "url": "../concept/DebtorAgent.json",
+   "records": [
+    "ISO20022-MANDATE#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DurationIso20022",
+   "label": "duration [ISO 20022]",
+   "url": "../concept/DurationIso20022.json",
+   "records": [
+    "ISO20022-MANDATE#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+   "label": "Duration",
+   "url": "../concept/DurationSemanticWeb.json",
+   "records": [
+    "ISO20022-MANDATE#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Groupheader",
+   "label": "Group header",
+   "url": "../concept/Groupheader.json",
+   "records": [
+    "ISO20022-MANDATE#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+   "label": "Initiating party",
+   "url": "../concept/InitiatingParty.json",
+   "records": [
+    "ISO20022-MANDATE#5",
+    "ISO20022-MANDATE#86",
+    "ISO20022-MANDATE#87"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+   "label": "Mandate (direct debit)",
+   "url": "../concept/MandateIso20022.json",
+   "records": [
+    "ISO20022-MANDATE#8"
+   ]
+  }
+ ]
+}

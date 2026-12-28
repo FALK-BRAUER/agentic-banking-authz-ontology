@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentOauth",
+ "localName": "AiAgentOauth",
+ "label": "AI agent as a client that must be authenticated",
+ "definition": "The agent software itself must be authenticated as a trusted client.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesTaskTo",
+    "label": "delegates task to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiAgentOauth",
+    "targetLabel": "AI agent as a client that must be authenticated",
+    "targetUrl": "AiAgentOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "targetLabel": "Entitlement",
+    "targetUrl": "Entitlement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorityTo",
+    "label": "delegates authority to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "fromLabel": "user [OAuth]",
+    "fromUrl": "UserOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesTaskTo",
+    "label": "delegates task to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiAgentOauth",
+    "fromLabel": "AI agent as a client that must be authenticated",
+    "fromUrl": "AiAgentOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#4",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

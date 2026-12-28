@@ -1,0 +1,46 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractOperationalResilience",
+ "localName": "ContractOperationalResilience",
+ "label": "contract [Operational resilience]",
+ "definition": "operational and security incident handling procedures including escalation and reporting",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/incident_handling_procedure",
+   "label": "incident_handling_procedure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/information_security_related_objectives_and_measure",
+   "label": "information_security_related_objectives_and_measure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#7",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL"
+ ]
+}

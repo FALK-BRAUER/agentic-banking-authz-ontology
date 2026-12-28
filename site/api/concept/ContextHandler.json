@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContextHandler",
+ "localName": "ContextHandler",
+ "label": "context handler",
+ "definition": "The system entity that converts decision requests in the native request format to the XACML canonical form, coordinates with Policy Information Points to add attribute values to the request context",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn37f355fb33",
+    "targetLabel": "PIP",
+    "targetUrl": "Cn37f355fb33.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#989",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The context handler requests the attributes from a PIP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#5069",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The PDP SHALL request the values of attributes in the request context from the context handler."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Glossary",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

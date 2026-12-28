@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14526cefbc",
+ "localName": "Cn14526cefbc",
+ "label": "Open date",
+ "definition": "A date that relates something to when it was created",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08#1881",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#31",
+   "source": "FIBO",
+   "section": "term: opendate",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "relates something to the date that it was created"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

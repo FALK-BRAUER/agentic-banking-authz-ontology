@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbdbeae84f0",
+ "localName": "Cnbdbeae84f0",
+ "label": "Cedar authorization engine",
+ "definition": "A policy engine to which an application provides all relevant information when making an authorization request",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-AUTHZ-C08#5",
+      "source": "CEDAR-AUTHZ",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/auth/authorization.html",
+      "quote": "the application needs to invoke the Cedar authorization engine"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ApplicationPolicyEngines",
+    "fromLabel": "Protected application",
+    "fromUrl": "ApplicationPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#4",
+   "source": "CEDAR",
+   "section": "term: authorization engine",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Your application must gather all of the relevant information and provide it to Cedar’s authorization engine when making the request."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

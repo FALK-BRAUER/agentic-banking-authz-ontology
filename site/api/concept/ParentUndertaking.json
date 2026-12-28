@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ParentUndertaking",
+ "localName": "ParentUndertaking",
+ "label": "Parent undertaking",
+ "definition": "A party role whose holder is the parent of the group to which a financial entity belongs (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasParent",
+    "label": "hasParent",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "fromLabel": "Financial entity",
+    "fromUrl": "FinancialEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-RTS#128",
+   "source": "EU-DORA-INC-RTS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#128",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: parent undertaking",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the identification of the parent undertaking of the group to which the financial entity belongs;"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-RTS"
+ ]
+}

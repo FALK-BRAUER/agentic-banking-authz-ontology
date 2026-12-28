@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientInstructionToTheBank",
+ "localName": "ClientInstructionToTheBank",
+ "label": "Instruction",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenVia",
+    "label": "given via",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/input_method",
+   "label": "input_method",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/input_method_bulk_upload",
+   "label": "input_method_bulk_upload",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BIAN-SL#273",
+   "source": "BIAN-SL",
+   "section": "term: instruction",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessPackage",
+ "localName": "AccessPackage",
+ "label": "Access package",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssignmentPolicy",
+    "targetLabel": "Assignment policy",
+    "targetUrl": "AssignmentPolicy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-EM-OVERVIEW-C08#125",
+      "source": "MS-EM-OVERVIEW",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-GOVERNANCE-C08#85",
+      "source": "MS-AID-GOVERNANCE",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "fromLabel": "Agent identity",
+    "fromUrl": "AgentIdentityAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-EM-OVERVIEW-C08#173",
+      "source": "MS-EM-OVERVIEW",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessCatalog",
+    "fromLabel": "Access catalog",
+    "fromUrl": "AccessCatalog.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "What are access packages and what resources can I manage with them?",
+   "source": "MS-EM-OVERVIEW",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  },
+  {
+   "kind": "term",
+   "record": "MS-EM-OVERVIEW#95",
+   "source": "MS-EM-OVERVIEW",
+   "section": "term: access package",
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  }
+ ],
+ "sources": [
+  "MS-EM-OVERVIEW"
+ ]
+}

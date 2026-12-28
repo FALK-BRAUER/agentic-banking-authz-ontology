@@ -1,0 +1,84 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/NotificationOfSubContractorEngagement",
+ "localName": "NotificationOfSubContractorEngagement",
+ "label": "Sub-contractor engagement notification",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+    "targetLabel": "Sub-contractor",
+    "targetUrl": "SubContractor.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08#713",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08R#714",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/time_limit_30_day",
+   "label": "time_limit_30_day",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#28",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#28",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: notification of sub-contractor engagement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

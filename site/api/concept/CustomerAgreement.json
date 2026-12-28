@@ -1,0 +1,283 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+ "localName": "CustomerAgreement",
+ "label": "Customer agreement",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SalesProductAgreement",
+    "targetLabel": "Sales product agreement",
+    "targetUrl": "SalesProductAgreement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#234",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concludedBy",
+    "label": "concludedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InvolvedParty",
+    "targetLabel": "involved party",
+    "targetUrl": "InvolvedParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasLegalTerm",
+    "label": "hasLegalTerm",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalTerm",
+    "targetLabel": "Legal term",
+    "targetUrl": "LegalTerm.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPolicyTerm",
+    "label": "hasPolicyTerm",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyTerm",
+    "targetLabel": "Policy term",
+    "targetUrl": "PolicyTerm.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRegulatoryTerm",
+    "label": "hasRegulatoryTerm",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegulatoryTerm",
+    "targetLabel": "Regulatory term",
+    "targetUrl": "RegulatoryTerm.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreementState",
+    "targetLabel": "CustomerAgreementState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedTo",
+    "label": "linked to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SalesProductAgreement",
+    "targetLabel": "Sales product agreement",
+    "targetUrl": "SalesProductAgreement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InvolvedParty",
+    "targetLabel": "involved party",
+    "targetUrl": "InvolvedParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreementjurisdiction",
+   "label": "agreementjurisdiction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreementsignatoriesresponsibleparty",
+   "label": "agreementsignatoriesresponsibleparty",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreementtype",
+   "label": "agreementtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreementvalidfromtodate",
+   "label": "agreementvalidfromtodate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/customerreference",
+   "label": "customerreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/documentdirectoryentryinstancereference",
+   "label": "documentdirectoryentryinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legalentityreference",
+   "label": "legalentityreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/salesproductagreementreference",
+   "label": "salesproductagreementreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#4",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#4",
+   "source": "BIAN-SL",
+   "section": "term: customer agreement",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#164",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 / Customer Agreement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#165",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 / Customer Agreement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#166",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 / Customer Agreement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#171",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Exchange",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#172",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Request",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#173",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Control",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#174",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./CorporatePolicy/Evaluate",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#175",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./CustomerAgreement/Evaluate",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#176",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Grant",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#177",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Regulatory/Evaluate",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#178",
+   "source": "BIAN-SL",
+   "section": "07-CustomerAgreement-v14 paths ./Update",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

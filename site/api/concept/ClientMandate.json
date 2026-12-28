@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMandate",
+ "localName": "ClientMandate",
+ "label": "Client mandate",
+ "definition": "An authority relationship under which an agent executes orders on behalf of its client",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsPursuantTo",
+    "label": "acts pursuant to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#1",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "executes orders on behalf of its Clients pursuant to the Client mandate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+    "fromLabel": "Agent (FX)",
+    "fromUrl": "AgentMarketsConduct.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#3",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#3",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: client mandate",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "executing orders on behalf of the Client pursuant to the Client man-"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

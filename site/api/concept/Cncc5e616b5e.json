@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc5e616b5e",
+ "localName": "Cncc5e616b5e",
+ "label": "Subject database",
+ "definition": "A record set that holds the subjects (humans and processes) of the enterprise or collaborators and the attributes and privileges assigned to them",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#12",
+   "source": "NIST-800-207",
+   "section": "term: subject database",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "This is the set of subjects (human and processes) of the enterprise or collaborators and a collection of subject attributes/privileges assigned."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

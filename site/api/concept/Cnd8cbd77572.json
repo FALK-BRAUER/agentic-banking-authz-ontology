@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd8cbd77572",
+ "localName": "Cnd8cbd77572",
+ "label": "Deployment organisation",
+ "definition": "An administrative security domain under which a software API is deployed and protected by an OAuth 2.0 framework",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#12",
+   "source": "RFC7591",
+   "section": "term: deployment organization",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "An administrative security domain under which a software API (service) is deployed and protected by an OAuth 2.0 framework."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn96fa3d7235",
+ "localName": "Cn96fa3d7235",
+ "label": "Enhanced service account",
+ "definition": "An identity that treats an agent as a service and enriches its identity token with agent-specific metadata",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#11",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: Enhanced Service Account",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "An agent is treated like a service, but its identity token is enriched with agent-specific meta- data (e.g., agent_model, agent_provider, agent_version)"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

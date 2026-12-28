@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne409619806",
+ "localName": "Cne409619806",
+ "label": "PKI status info",
+ "definition": "A status structure of the time-stamp protocol whose statusString field may carry reason text (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161-C08#261",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Tsa",
+    "fromLabel": "TSA",
+    "fromUrl": "Tsa.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC3161#3",
+   "source": "RFC3161",
+   "section": "term: PKIStatusInfo",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The statusString field of PKIStatusInfo MAY be used to include reason text"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

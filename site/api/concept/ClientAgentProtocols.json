@@ -1,0 +1,305 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientAgentProtocols",
+ "localName": "ClientAgentProtocols",
+ "label": "A2A client",
+ "definition": "A system role in which an application or agent initiates requests to an A2A server on behalf of a user or another system",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2676728235",
+    "targetLabel": "Agent registry",
+    "targetUrl": "Cn2676728235.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1979",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Clients can find Agent Cards through: - **Well-Known URI:** Accessing `https://{server_domain}/.well-known/agent-card.json` (see [Section 8.6](#86-caching) for caching guidance) - **Registries/Catalogs:** Querying curated catalogs of agents"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#1",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "A2A Client: An application or agent that initiates requests to an A2A Server"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorizationTo",
+    "label": "delegatesAuthorizationTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAgentProtocols",
+    "fromLabel": "A2A remote agent",
+    "fromUrl": "AgentAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/a2a_version",
+   "label": "a2a_version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#76",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#76",
+   "source": "A2A-SPEC",
+   "section": "term: client",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients MAY provide the `A2A-Version` as a request parameter instead of a header."
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#1",
+   "source": "A2A-SPEC",
+   "section": "term: a2a client",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "A2A Client: An application or agent that initiates requests to an A2A Server on behalf of a user or another system."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#206",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.6.2. Client Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "When the server does not include caching headers, clients **MAY** apply an implementation-specific default cache duration",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#207",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients verifying Agent Card signatures **MUST**: […] Canonicalize the resulting JSON using RFC 8785",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#208",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · AgentExtension · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "If true, the client must understand and comply with the extension's requirements.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#209",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.6.2. Client Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "When a cached Agent Card has expired, clients **SHOULD** use conditional requests (`If-None-Match` with the stored `ETag`, or `If-Modified-Since`) to avoid re-downloading unchanged cards",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#210",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Contact another human, agent, or service to fulfill the authorization request",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#211",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients verifying Agent Card signatures **MUST**: […] Exclude the `signatures` field",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#212",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients verifying Agent Card signatures **MUST**: […] Extract the signature from the `signatures` array",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#213",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Directly fulfill the authorization request via an out-of-band or extension negotiated means",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#214",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.6.2. Client Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients **SHOULD** honor HTTP caching semantics as defined in [RFC 9111](https://www.rfc-editor.org/rfc/rfc9111) when fetching Agent Cards",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#215",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Send a response message to the Task to negotiate, correct, or reject the authorization request.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#216",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "To avoid this, a client SHOULD perform one of the following: […] Begin polling the Task using the [Get Task](#313-get-task) operation",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#217",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.3.2. Client Protocol Selection · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients **MUST** follow these rules: […] Prefer earlier entries in the ordered list when multiple options are supported",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#218",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 3.6.1 Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients MAY provide the `A2A-Version` as a request parameter instead of a header.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#219",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "To avoid this, a client SHOULD perform one of the following: […] Register a webhook to receive events, if supported by the agent, using the [Create Push Notification Config](#317-create-push-notification-config) operation",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#220",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients verifying Agent Card signatures **MUST**: […] Remove properties with default values from the received Agent Card",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#221",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Public keys **SHOULD** be retrieved over secure channels (HTTPS)",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#222",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.3.2. Client Protocol Selection · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients **MUST** follow these rules: […] Parse `supportedInterfaces` if present, and select the first supported transport",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#223",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.6.2 In-Task Authorization Client Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "To avoid this, a client SHOULD perform one of the following: […] Subscribe to a stream of events for the Task using the [Subscribe to Task](#316-subscribe-to-task) operation",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#224",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.3.2. Client Protocol Selection · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients **MUST** follow these rules: […] Use the correct URL for the selected transport",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#225",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Clients verifying Agent Card signatures **MUST**: […] Verify the signature against the canonicalized payload",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

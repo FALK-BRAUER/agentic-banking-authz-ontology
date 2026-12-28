@@ -1,0 +1,95 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Validationauthority",
+ "localName": "Validationauthority",
+ "label": "Validation authority",
+ "definition": "A legacy / historical reference code of a registration authority which is not yet entered in the Registration Authorities Code List (RA list) maintained by GLEIF, or the designation of an interim regi",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "targetLabel": "Legal entity",
+    "targetUrl": "LegalEntitySemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#1202",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Information about the (primary) official authority in the legal entity's jurisdiction of legal registration, for example a business registry, and the corresponding identification of the legal entity by that official source"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Registrationauthority",
+    "targetLabel": "Registration authority",
+    "targetUrl": "Registrationauthority.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#1419",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "<xs:complexType name=\"ValidationAuthorityType\"> <xs:sequence> <xs:element name=\"ValidationAuthorityID\" type=\"lei:RegistrationAuthorityEnum\""
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/othervalidationauthorityid",
+   "label": "othervalidationauthorityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validationauthorityid",
+   "label": "validationauthorityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#87",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#108",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / RegistrationAuthorityEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "A current code from the GLEIF-maintained list SHALL be used used.",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

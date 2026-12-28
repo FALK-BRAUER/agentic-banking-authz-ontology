@@ -1,0 +1,479 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionTokenService",
+ "localName": "TransactionTokenService",
+ "label": "Transaction token service",
+ "definition": "A system role within a trust domain that issues transaction tokens to requesting workloads",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#9",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "A special service within the Trust Domain that issues Txn-Tokens to requesting workloads."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn1b1d98f063",
+    "fromLabel": "Txn-Token",
+    "fromUrl": "Cn1b1d98f063.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/servedBy",
+    "label": "servedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "fromLabel": "Trust domain",
+    "fromUrl": "TrustDomain.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "TXN-TOKENS#9",
+   "source": "TXN-TOKENS",
+   "section": null,
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#9",
+   "source": "TXN-TOKENS",
+   "section": "term: transaction token service",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Transaction Token Service (TTS): A special service within the Trust Domain that issues Txn-Tokens to requesting workloads."
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#56",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A TTS and requesting workload MUST authenticate each other (mutual authentication).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#57",
+   "source": "TXN-TOKENS",
+   "section": "13.10 TTS Issuance Policies",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A TTS should be selective in which workloads can successfully request a Txn-Token.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#58",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MUST maintain the Call Chain of workloads that requested the Txn- Token being replaced in the subsequently issued Txn-Token.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#59",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MUST NOT enable modification to asserted values that expand the scope of permitted actions.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#60",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MUST validate the requesting workload client authentication and determine if that workload is authorized to obtain the Txn-Tokens with the requested value(s) (see Section 13.10).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#61",
+   "source": "TXN-TOKENS",
+   "section": "9.2.3 Transaction Context",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "the tctx field contains the actual authorizaton details that are determined by the TTS.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#62",
+   "source": "TXN-TOKENS",
+   "section": "13.6 Scope Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST ensure that the requested scope of the Txn-Token is equal or less than the scope(s) associated with the original subject_token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#63",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST evaluate the value specified in the scope parameter of the request to determine the scope claim of the issued Txn- Token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#64",
+   "source": "TXN-TOKENS",
+   "section": "13.14 Unknown subject_token scope",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST reject the Txn-Token Request and MUST NOT treat an unknown scope as unconstrained.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#65",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST validate the subject_token, including verifying the signature, if it is signed.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#66",
+   "source": "TXN-TOKENS",
+   "section": "11.4 Txn-Token Response",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The Txn-Token Response MUST NOT include the refresh_token value.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#67",
+   "source": "TXN-TOKENS",
+   "section": "6 Txn-Token Lifetime",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "If the token or other credential (e.g. self-signed JWT) presented to the TTS when requesting a Txn- Token has an expiration time, then the TTS MUST NOT issue a Txn-Token if the expiration time has passed.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#68",
+   "source": "TXN-TOKENS",
+   "section": "13.4 Access Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "When creating Txn-Tokens, the Txn-Token MUST NOT contain the access token presented to the external endpoint.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#69",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MAY enable additional asserted values.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#70",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MAY enable modifications to asserted values that reduce the scope of permitted actions.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#71",
+   "source": "TXN-TOKENS",
+   "section": "6 Txn-Token Lifetime",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS SHOULD assess whether the Txn- Token’s assigned lifetime and transaction binding adequately mitigate the risks of a Txn-Token lifetime that exceeds the presented subject token’s expiration time.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#72",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A TTS MUST authenticate a workload to ensure the workload is authorized to request a transaction token.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#73",
+   "source": "TXN-TOKENS",
+   "section": "11.2.2 Unsigned JSON Object Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The unsigned JSON object MAY contain other fields, and the TTS MAY consider them when generating the Txn-Token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#74",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MAY consider any exp value present in the subject_token parameter of the Txn-Token Request in determining the exp value of the resulting Txn-Token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#75",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "If the TTS supports multiple Trust Domains, then it MUST determine the correct aud value for this request.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#76",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS determines the value to specify as the sub of the Txn- Token and MUST ensure the sub value is unique within the Trust Domain defined by the aud claim.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#77",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "If a request_context parameter is present in the Txn-Token Request, the TTS SHOULD evaluate the content of the request_context parameter and may include claims in the rctx claim of the issued Txn-Token based on the request_context parameter.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#78",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "If a request_details parameter is present in the Txn-Token Request, the TTS SHOULD evaluate the content of the request_details parameter and may include claims in the tctx claim of the issued Txn-token based on the request_details parameter.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#79",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MUST NOT issue a new Txn-Token when the Txn-Token being replaced has expired.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#80",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A TTS MUST exercise caution when receiving a Txn-token as a subject_token.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#81",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS is authoritative for the set of claims made available in the tctx claim and MAY include additional claims unrelated to the request_details.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#82",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MAY issue a replacement Txn-Token with a lifetime exceeding the lifetime of the input Txn-Token, subject to the policy of the TTS.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#83",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "SHOULD limit the number of times a Txn-Token is replaced if it allows extending the lifetime beyond that of the input Txn-Token to reduce replay risks.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#84",
+   "source": "TXN-TOKENS",
+   "section": "13.15 Txn-Token as a subject_token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "MUST NOT modify txn, sub, and aud values of the Txn-Token in the request.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#85",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MAY provide additional processing and verification that is outside the scope of this specification.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#86",
+   "source": "TXN-TOKENS",
+   "section": "13.14 Unknown subject_token scope",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST reject the Txn-Token Request and MUST NOT treat an unknown scope as unconstrained.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#87",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST set the aud claim to an identifier representing the Trust Domain of the TTS.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#88",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST set the exp claim to the expiry time of the Txn- Token.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#89",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST set the iat claim to the time of issuance of the Txn- Token.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#90",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MAY set the iss claim of the Txn-Token to a value defining the entity that signed the Txn-Token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#91",
+   "source": "TXN-TOKENS",
+   "section": "11.3 Txn-Token Request Processing",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MUST set the txn claim to a unique ID specific to this transaction.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#92",
+   "source": "TXN-TOKENS",
+   "section": "11.2 Subject Token Types",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS MAY support other token formats, which MAY be specified in the subject_token_type parameter.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#93",
+   "source": "TXN-TOKENS",
+   "section": "11.2.1 Self-Signed Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS SHALL use this value in determining the sub value in the Txn- Token issued in the response to this request.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#94",
+   "source": "TXN-TOKENS",
+   "section": "11.2.2 Unsigned JSON Object Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The TTS SHALL use this value in determining the sub value in the Txn- Token issued in the response to this request.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#95",
+   "source": "TXN-TOKENS",
+   "section": "11.2.1 Self-Signed Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "aud: The unique identifier of the TTS. The TTS SHALL verify that this value matches its own unique identifier.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#96",
+   "source": "TXN-TOKENS",
+   "section": "13.4 Access Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "In addition to standard access token validation, a TTS MAY, based on the risk profile of the deployment or transaction, verify whether the presented access token was invalidated.",
+   "verb": "MAY",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

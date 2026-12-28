@@ -1,0 +1,1163 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+ "localName": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+ "label": "Access token",
+ "definition": "An OAuth token that represents a delegated authorization issued to the client and that the client presents to resource servers to access protected resources within its scope, audience and lifetime",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "TokenOauth.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn49df8f5afa",
+   "label": "Bearer token",
+   "url": "Cn49df8f5afa.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+   "label": "Initial access token",
+   "url": "InitialAccessToken.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAccessToken",
+   "label": "JWT access token",
+   "url": "JwtAccessToken.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamAccessToken",
+   "label": "Upstream access token",
+   "url": "UpstreamAccessToken.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptedBy",
+    "label": "acceptedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/access_rights_are_union_of_approved_objects__authorizationdetailsobject",
+    "label": "access rights are union of approved objects",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+    "targetLabel": "authentication event [OAuth]",
+    "targetUrl": "AuthenticationEventOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#1",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "The authentication event associated with the access token presented with the request"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associated_with__resourceowner",
+    "label": "associated with resourceowner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/audience_restricted_to__resourceserver",
+    "label": "audience restricted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+    "targetLabel": "tools/call request",
+    "targetUrl": "ToolCallRequest.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#793",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "| **10.2.5** | **Verify that** MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied. | 2 |"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#1",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to_resource__mcpserver",
+    "label": "bound to resource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "targetLabel": "MCP server",
+    "targetUrl": "McpServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/containsOrReferences",
+    "label": "containsOrReferences",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+    "targetLabel": "authentication event [OAuth]",
+    "targetUrl": "AuthenticationEventOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/correspondsTo",
+    "label": "correspondsTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "targetLabel": "Refresh token",
+    "targetUrl": "RefreshToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/GrantManagementApi",
+    "targetLabel": "Grant Management API",
+    "targetUrl": "GrantManagementApi.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationDetails",
+    "label": "hasAuthorizationDetails",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assigned__authorizationdetailsobject",
+    "label": "has assigned",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_attached__authorizationdetailsobject",
+    "label": "has attached",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiesDelegator",
+    "label": "identifiesDelegator",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "targetLabel": "user [OAuth]",
+    "targetUrl": "UserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#1",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "specify the authorization details that a client wants the AS to assign to an access token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__publickey",
+    "label": "is bound to publickey",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#1",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     },
+     {
+      "kind": "relation",
+      "record": "RFC6749#6",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The server issuing access tokens to the client after successfully authenticating the resource owner and obtaining authorization."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_based_on__grant",
+    "label": "issued based on grant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPaymentsState",
+    "targetLabel": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPaymentsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "targetLabel": "Authorisation evaluation",
+    "targetUrl": "AuthorizationPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "Cn0c313ffdad.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#1",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An access token is a string representing an authorization issued to the client."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+    "targetLabel": "Subscriber",
+    "targetUrl": "Subscriber.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#1",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "used to allow an application to access a set of services on a subscriber's behalf"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restricted_to_audience__protectedresource",
+    "label": "restricted to audience",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#12",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptsToken",
+    "label": "acceptsToken",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "fromLabel": "Protected resource",
+    "fromUrl": "ProtectedResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#4",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "validate the presented access token's issuer, audience, expiration, and scope claims"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Scope",
+    "fromLabel": "Scope",
+    "fromUrl": "Scope.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignsDetailsTo",
+    "label": "assignsDetailsTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__accesstokenaigovernancemcpoauthopenbankingapacoperationalresilienceukpayments",
+    "label": "bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#9",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+    "fromLabel": "Introspection response",
+    "fromUrl": "IntrospectionResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluatesAuthenticationBehind",
+    "label": "evaluatesAuthenticationBehind",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#5",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An authorization grant is a credential representing the resource owner's authorization (to access its protected resources) used by the client to obtain an access token."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+    "fromLabel": "ID-JAG",
+    "fromUrl": "IdJag.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#6",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "OAuth refresh tokens are used to obtain access tokens"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#3",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization server issues an access token and optional refresh token, and constructs the response"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+    "fromLabel": "Token response",
+    "fromUrl": "AccessTokenResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#6",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn5fd52c7f24",
+    "fromLabel": "Authentication result",
+    "fromUrl": "Cn5fd52c7f24.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__accesstokenaigovernancemcpoauthopenbankingapacoperationalresilienceukpayments",
+    "label": "is bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/limitedByLifetimeOf",
+    "label": "limitedByLifetimeOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3897",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Consent revocation **MUST** also revoke associated refresh and/or access tokens."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+    "fromLabel": "Arrangement revocation request",
+    "fromUrl": "RevocationRequestOpenBankingApac.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#57",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#15",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "Resource Server (RS) Hosts protected resources and validates access tokens issued by the Resource Authorization Server."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr",
+   "label": "acr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/act",
+   "label": "act",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience_claim",
+   "label": "audience_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/azp",
+   "label": "azp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_audience",
+   "label": "claim_audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_expiration",
+   "label": "claim_expiration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_issuer",
+   "label": "claim_issuer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_scope",
+   "label": "claim_scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cnf",
+   "label": "cnf",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cnf_jkt",
+   "label": "cnf_jkt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lifetime",
+   "label": "lifetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_and_duration",
+   "label": "scope_and_duration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_grant_management_query",
+   "label": "scope_grant_management_query",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_grant_management_revoke",
+   "label": "scope_grant_management_revoke",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#1",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#2",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: access token",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Long-running tasks may outlive initial access tokens"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#1",
+   "source": "RFC9449",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To request an access token that is bound to a public key using DPoP, the client MUST provide a valid DPoP proof JWT in a DPoP header"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#1",
+   "source": "NIST-800-63B",
+   "section": "term: access token",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "An access token (e.g., OAuth [RFC6749]) is used to allow an application to access a set of services on a subscriber's behalf following an authentication event."
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#9",
+   "source": "AU-CDR",
+   "section": "term: access token",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "A Single LoA value is carried in the *acr* claim"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#1",
+   "source": "RFC8693",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "An access token represents a delegated authorization decision, whereas JWT is a token format."
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#4",
+   "source": "OWASP-AISVS",
+   "section": "term: access token",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that MCP servers validate the presented access token's issuer, audience, expiration, and scope claims in accordance with OAuth 2.1."
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#2",
+   "source": "MAS-TRM",
+   "section": "term: access token",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#1",
+   "source": "RFC8707",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Bearer tokens, currently the most commonly utilized type of OAuth access token"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#1",
+   "source": "FAPI2-SEC",
+   "section": "term: access token",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#1",
+   "source": "OAUTH-GM",
+   "section": "term: access token",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#15",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: scoped token",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#1",
+   "source": "RFC9470",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The authentication event associated with the access token presented with the request does not meet the authentication requirements of the protected resource."
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#1",
+   "source": "RFC6749",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "An access token is a string representing an authorization issued to the client."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#1",
+   "source": "RFC9396",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization_details token request parameter can be used to specify the authorization details that a client wants the AS to assign to an access token."
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#1",
+   "source": "CIBA",
+   "section": "term: access token",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#1",
+   "source": "RFC9728",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "This specification uses the terms \"access token\""
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#1",
+   "source": "RFC7009",
+   "section": "term: access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The OAuth 2.0 core specification [RFC6749] defines several ways for a client to obtain refresh and access tokens."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#1",
+   "source": "MCP-AUTHZ",
+   "section": "term: access token",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "capable of accepting and responding to protected resource requests using access tokens."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#1",
+   "source": "MCP-EXT-CC",
+   "section": "term: access token",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Access token"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#2",
+   "source": "TXN-TOKENS",
+   "section": "term: access token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "When creating Txn-Tokens, the Txn-Token MUST NOT contain the access token presented to the external endpoint."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#1",
+   "source": "UK-OB-RW",
+   "section": "term: access token",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Prior to calling the API, the AISP must have an access token issued by the ASPSP using a client credentials grant."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#1",
+   "source": "MCP-EXT-EMA",
+   "section": "term: access token",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "is the authorization server that issues access tokens for the MCP Server"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#76",
+   "source": "ID-JAG",
+   "section": "term: access token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The issued access token SHOULD be bound to the same key."
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#76",
+   "source": "ID-JAG",
+   "section": "9.11.1.2.1 ID-JAG Contains cnf Claim and DPoP Proof is Presented",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The issued access token SHOULD be bound to the same key.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#77",
+   "source": "ID-JAG",
+   "section": "4.4.1 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD be audience-restricted to them (Section 2 of [RFC8707]).",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#78",
+   "source": "ID-JAG",
+   "section": "4.4.1 Processing Rules",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The access token MUST be restricted to resources in the resource claim",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#15",
+   "source": "MAS-TRM",
+   "section": "6.4 Application Programming Interface Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#51",
+   "source": "MCP-AUTHZ",
+   "section": "index > Token Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Access tokens MUST NOT be included in the URI query string",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#43",
+   "source": "RFC6749",
+   "section": "10.3 Access Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Access token credentials (as well as any confidential access token attributes) MUST be kept confidential in transit and storage, and only shared among the authorization server, the resource servers the access token is valid for, and the client to whom the access token is issued.",
+   "verb": "MUST",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#44",
+   "source": "RFC6749",
+   "section": "10.3 Access Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Access token credentials MUST only be transmitted using TLS as described in Section 1.6 with server authentication as defined by [RFC2818].",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#25",
+   "source": "RFC8707",
+   "section": "1 Introduction",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "an access token must only be valid for use at a specific protected resource and for a specific scope of access.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#34",
+   "source": "RFC9396",
+   "section": "7.1 Enriched Authorization Details in Token Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization details attached to the access token MAY differ from what the client requests.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#41",
+   "source": "RFC9449",
+   "section": "6.1 JWK Thumbprint Confirmation Method",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The value of the jkt member MUST be the base64url encoding (as defined in [RFC7515]) of the JWK SHA-256 Thumbprint (according to [RFC7638]) of the DPoP public key (in JWK format) to which the access token is bound.",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "CIBA",
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MAS-TRM",
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "NIST-800-63B",
+  "OAUTH-GM",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AISVS",
+  "RFC6749",
+  "RFC7009",
+  "RFC8693",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470",
+  "RFC9728",
+  "SG-CSA-AGENTIC",
+  "TXN-TOKENS",
+  "UK-OB-RW"
+ ]
+}

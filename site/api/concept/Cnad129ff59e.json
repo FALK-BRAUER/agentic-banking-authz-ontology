@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnad129ff59e",
+ "localName": "Cnad129ff59e",
+ "label": "Prime brokerage client",
+ "definition": "A party role in which a client uses the services of a prime broker and monitors its available credit (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6afa46bf54",
+   "label": "Prime brokerage participant",
+   "url": "Cn6afa46bf54.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn6b7b713212",
+    "targetLabel": "FX e-trading platform",
+    "targetUrl": "Cn6b7b713212.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE-C08#4222",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Prime Client uses an FX E-Trading Platform to execute FX trades"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#31",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Prime Brokerage Client",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Prime Brokerage Clients should strive for Real-Time monitoring of their available"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

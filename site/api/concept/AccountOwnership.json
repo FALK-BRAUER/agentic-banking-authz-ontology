@@ -1,0 +1,48 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountOwnership",
+ "localName": "AccountOwnership",
+ "label": "Account ownership",
+ "definition": "An authority relationship that is the holding of an account by its holder",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#6",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#4",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: account ownership",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "holding of an account"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#6",
+   "source": "FIBO",
+   "section": "term: account ownership",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "holding of an account"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS"
+ ]
+}

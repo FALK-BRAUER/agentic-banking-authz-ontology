@@ -1,0 +1,115 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentOauth",
+ "localName": "ConsentOauth",
+ "label": "Consent (OAuth)",
+ "definition": null,
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpProxyServer",
+    "targetLabel": "MCP proxy server",
+    "targetUrl": "McpProxyServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#11",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP proxy servers using static client IDs MUST obtain user consent for each"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#6",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdFrom",
+    "label": "created from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#11",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP proxy servers using static client IDs MUST obtain user consent for each"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpProxyServer",
+    "fromLabel": "MCP proxy server",
+    "fromUrl": "McpProxyServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OAUTH-GM#6",
+   "source": "OAUTH-GM",
+   "section": null,
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#21",
+   "source": "MCP-AUTHZ",
+   "section": "term: user consent",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP proxy servers using static client IDs **MUST** obtain user consent for each [dynamically registered client]"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#6",
+   "source": "OAUTH-GM",
+   "section": "term: Consent",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ",
+  "OAUTH-GM"
+ ]
+}

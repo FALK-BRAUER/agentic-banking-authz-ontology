@@ -1,0 +1,117 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientIdentifier",
+ "localName": "ClientIdentifier",
+ "label": "Client ID",
+ "definition": "An identifier that the authorisation server issues to a client, which is not a secret and must not be used alone to authenticate it",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assigns__clientidentifier",
+    "label": "assigns",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#7",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "Registered clients have a set of metadata values associated with their client identifier at an authorization server"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+    "fromLabel": "Client metadata",
+    "fromUrl": "ClientMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#5",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "The response contains the client identifier"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8f479a64a0",
+    "fromLabel": "Client information response",
+    "fromUrl": "Cn8f479a64a0.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#107",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#107",
+   "source": "RFC6749",
+   "section": "term: client identifier",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client identifier is not a secret; it is exposed to the resource owner and MUST NOT be used alone for client authentication."
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#4",
+   "source": "RFC7591",
+   "section": "term: client identifier",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "REQUIRED. OAuth 2.0 client identifier string."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#107",
+   "source": "RFC6749",
+   "section": "2.2 Client Identifier",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client identifier is not a secret; it is exposed to the resource owner and MUST NOT be used alone for client authentication.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#100",
+   "source": "RFC7591",
+   "section": "3.2.1 Client Information Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "It SHOULD NOT be currently valid for any other registered client",
+   "verb": "SHOULD NOT",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "RFC6749",
+  "RFC7591"
+ ]
+}

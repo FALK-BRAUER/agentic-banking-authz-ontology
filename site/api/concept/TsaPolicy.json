@@ -1,0 +1,57 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TsaPolicy",
+ "localName": "TsaPolicy",
+ "label": "tsa policy",
+ "definition": "This policy MAY include the following types of information (although this list is certainly not exhaustive):",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/producedUnder",
+    "label": "producedUnder",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "fromLabel": "Time-stamp token",
+    "fromUrl": "Timestamptoken.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/conditions_of_use",
+   "label": "conditions_of_use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_log_availability",
+   "label": "token_log_availability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#10",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

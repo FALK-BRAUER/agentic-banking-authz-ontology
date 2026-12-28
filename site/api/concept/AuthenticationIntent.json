@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationIntent",
+ "localName": "AuthenticationIntent",
+ "label": "Authentication intent",
+ "definition": "An event in which the claimant's intent to authenticate or reauthenticate is confirmed by requiring user intervention in the authentication flow",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnba09503cff",
+    "targetLabel": "Claimant",
+    "targetUrl": "Cnba09503cff.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#3243",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The process of confirming the claimant’s intent to authenticate or reauthenticate by requiring user intervention in the authentication flow."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2025",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "The authenticator itself SHALL establish authentication intent."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+    "fromLabel": "Authenticator",
+    "fromUrl": "Authenticator.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#11",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#11",
+   "source": "NIST-800-63-4",
+   "section": "term: authentication intent",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The process of confirming the claimant's intent to authenticate or reauthenticate by requiring user intervention in the authentication flow."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

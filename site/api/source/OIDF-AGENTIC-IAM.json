@@ -1,0 +1,393 @@
+{
+ "id": "OIDF-AGENTIC-IAM",
+ "title": "OpenID Foundation whitepaper: Identity Management for Agentic AI",
+ "issuer": "OpenID Foundation",
+ "version": "October 2025 whitepaper",
+ "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+ "licence": "CC BY-SA 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "OpenID Foundation and the paper's authors; CC BY-SA 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+   "label": "Digital policy",
+   "url": "../concept/AccessControlPolicyOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#29",
+    "OIDF-AGENTIC-IAM#4",
+    "OIDF-AGENTIC-IAM#50",
+    "OIDF-AGENTIC-IAM#51",
+    "OIDF-AGENTIC-IAM#52",
+    "OIDF-AGENTIC-IAM#53",
+    "OIDF-AGENTIC-IAM#54",
+    "OIDF-AGENTIC-IAM#55",
+    "OIDF-AGENTIC-IAM#56",
+    "OIDF-AGENTIC-IAM#57",
+    "OIDF-AGENTIC-IAM#58",
+    "OIDF-AGENTIC-IAM#59",
+    "OIDF-AGENTIC-IAM#60",
+    "OIDF-AGENTIC-IAM#61",
+    "OIDF-AGENTIC-IAM#62",
+    "OIDF-AGENTIC-IAM#63",
+    "OIDF-AGENTIC-IAM#64",
+    "OIDF-AGENTIC-IAM#65",
+    "OIDF-AGENTIC-IAM#66",
+    "OIDF-AGENTIC-IAM#67",
+    "OIDF-AGENTIC-IAM-C08#202"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityOauth",
+   "label": "agent identity [OAuth]",
+   "url": "../concept/AgentIdentityOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#30",
+    "OIDF-AGENTIC-IAM#68",
+    "OIDF-AGENTIC-IAM#69",
+    "OIDF-AGENTIC-IAM#70"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentOauth",
+   "label": "AI agent as a client that must be authenticated",
+   "url": "../concept/AiAgentOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditLog",
+   "label": "Decision audit log",
+   "url": "../concept/AuditLog.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#6",
+    "OIDF-AGENTIC-IAM#76",
+    "OIDF-AGENTIC-IAM#77"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+   "label": "Client ID metadata document",
+   "url": "../concept/ClientIdMetadataDocument.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#114",
+    "OIDF-AGENTIC-IAM#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationEndpoint",
+   "label": "Registration endpoint",
+   "url": "../concept/ClientRegistrationEndpoint.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#79"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn07dd9d6382",
+   "label": "MCP registry",
+   "url": "../concept/Cn07dd9d6382.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3aec3ed3f2",
+   "label": "Sub-agent",
+   "url": "../concept/Cn3aec3ed3f2.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#10",
+    "OIDF-AGENTIC-IAM#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn55115c00c0",
+   "label": "Delegated user sub-identity",
+   "url": "../concept/Cn55115c00c0.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6d82a8dc32",
+   "label": "Agentic identity resource",
+   "url": "../concept/Cn6d82a8dc32.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn96fa3d7235",
+   "label": "Enhanced service account",
+   "url": "../concept/Cn96fa3d7235.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+   "label": "Audit log",
+   "url": "../concept/Cna2d0d7ad0e.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#5",
+    "OIDF-AGENTIC-IAM-C08#600"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne93977f9c4",
+   "label": "Agent actor",
+   "url": "../concept/Cne93977f9c4.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#116"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+   "label": "Credential",
+   "url": "../concept/CredentialOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegatedCredential",
+   "label": "Delegated credential",
+   "url": "../concept/DelegatedCredential.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#8",
+    "OIDF-AGENTIC-IAM#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationChainOauth",
+   "label": "Delegation chain",
+   "url": "../concept/DelegationChainOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#10",
+    "OIDF-AGENTIC-IAM#82",
+    "OIDF-AGENTIC-IAM#83"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+   "label": "Entitlement",
+   "url": "../concept/Entitlement.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#111"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+   "label": "Guardrail",
+   "url": "../concept/Guardrail.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#12",
+    "OIDF-AGENTIC-IAM#84",
+    "OIDF-AGENTIC-IAM#85",
+    "OIDF-AGENTIC-IAM#86",
+    "OIDF-AGENTIC-IAM#87"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Host",
+   "label": "Host",
+   "url": "../concept/Host.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanUser",
+   "label": "Human principal",
+   "url": "../concept/HumanUser.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#117",
+    "OIDF-AGENTIC-IAM#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+   "label": "IdP",
+   "url": "../concept/IdentityProviderNist.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderOauth",
+   "label": "identity provider [OAuth]",
+   "url": "../concept/IdentityProviderOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#14",
+    "OIDF-AGENTIC-IAM#88",
+    "OIDF-AGENTIC-IAM#89",
+    "OIDF-AGENTIC-IAM#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntentOauth",
+   "label": "Intent",
+   "url": "../concept/IntentOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#17",
+    "OIDF-AGENTIC-IAM#92",
+    "OIDF-AGENTIC-IAM#93"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionAiGovernance",
+   "label": "permission [AI governance]",
+   "url": "../concept/PermissionAiGovernance.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#18",
+    "OIDF-AGENTIC-IAM#94",
+    "OIDF-AGENTIC-IAM#95",
+    "OIDF-AGENTIC-IAM#96",
+    "OIDF-AGENTIC-IAM#97"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "../concept/PolicyEnforcementPoint.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#100",
+    "OIDF-AGENTIC-IAM#101",
+    "OIDF-AGENTIC-IAM#20",
+    "OIDF-AGENTIC-IAM#5",
+    "OIDF-AGENTIC-IAM#98",
+    "OIDF-AGENTIC-IAM#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#102",
+    "OIDF-AGENTIC-IAM#103",
+    "OIDF-AGENTIC-IAM#104",
+    "OIDF-AGENTIC-IAM#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceNist",
+   "label": "Service",
+   "url": "../concept/ServiceNist.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#105"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceOauth",
+   "label": "service [OAuth]",
+   "url": "../concept/ServiceOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#105"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Svid",
+   "label": "SVID",
+   "url": "../concept/Svid.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UrlElicitation",
+   "label": "URL elicitation",
+   "url": "../concept/UrlElicitation.json",
+   "records": [
+    "OIDF-AGENTIC-IAM-C08#464"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserAuthority",
+   "label": "User authority",
+   "url": "../concept/UserAuthority.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#109"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+   "label": "user [OAuth]",
+   "url": "../concept/UserOauth.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#106"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserSessionAiGovernance",
+   "label": "User session",
+   "url": "../concept/UserSessionAiGovernance.json",
+   "records": [
+    "OIDF-AGENTIC-IAM#118"
+   ]
+  }
+ ]
+}

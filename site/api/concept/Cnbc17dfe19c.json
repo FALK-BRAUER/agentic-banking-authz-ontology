@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbc17dfe19c",
+ "localName": "Cnbc17dfe19c",
+ "label": "Software API publisher",
+ "definition": "A party role in which an organization defines a particular web-accessible API that may be deployed in one or more deployment environments",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn3f274248f2",
+    "targetLabel": "Software statement",
+    "targetUrl": "Cn3f274248f2.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591-C08#1727",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "If the software statement is valid and signed by an acceptable authority (such as the software API publisher)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#15",
+   "source": "RFC7591",
+   "section": "term: software API publisher",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The organization that defines a particular web-accessible API that may be deployed in one or more deployment environments."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

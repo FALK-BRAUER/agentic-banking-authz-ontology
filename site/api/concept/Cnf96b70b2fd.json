@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf96b70b2fd",
+ "localName": "Cnf96b70b2fd",
+ "label": "Principal (token exchange)",
+ "definition": "A party role that is held by any party whose rights are carried in a token exchange, whether it impersonates or is impersonated (RFC 8693 uses the term generically)",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#8",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "When principal A impersonates principal B, A is given all the rights that B has within some defined rights context"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Impersonation",
+    "fromLabel": "Impersonation",
+    "fromUrl": "Impersonation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8693#11",
+   "source": "RFC8693",
+   "section": "term: principal",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "When principal A impersonates principal B, A is given all the rights that B has within some defined rights context and is indistinguishable from B in that context."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

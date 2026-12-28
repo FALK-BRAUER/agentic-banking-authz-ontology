@@ -1,0 +1,2241 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+ "localName": "AccountServicingPaymentServiceProvider",
+ "label": "ASPSP",
+ "definition": "A payment service provider role whose holder provides and maintains a payment account for a payer and offers third-party providers an access interface to it",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountProvider",
+   "label": "Account provider",
+   "url": "AccountProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "PaymentServiceProvider.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#5",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#1",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The ASPSP creates the resource and responds with a unique ConsentId to refer to the resource."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates__vrpconsent",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePsd2AndOpenBankingEu",
+    "targetLabel": "Transaction resource",
+    "targetUrl": "ResourcePsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#13",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "the ASPSP generates a new resource representing this transaction."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "targetLabel": "Qualified certificate",
+    "targetUrl": "QualifiedCertificate.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#6",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Creates an account information consent resource at the ASPSP"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#3",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "a payment service provider providing and maintaining a payment account for a payer"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/offers",
+    "label": "offers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Interface",
+    "targetLabel": "interface",
+    "targetUrl": "Interface.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+    "targetLabel": "Transaction monitoring mechanism",
+    "targetUrl": "TransactionMonitoringMechanism.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Interface",
+    "targetLabel": "interface",
+    "targetUrl": "Interface.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#219",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "Each account servicing payment service provider with payment accounts that are accessible online should offer at least one access interface enabling secure communication with account information service providers, payment initiation service providers"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payer",
+    "targetUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#2",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "ASPSP: Provides an XS2A interface to the TPP."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsDenialTo",
+    "label": "reportsDenialTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Fca",
+    "targetLabel": "FCA",
+    "targetUrl": "Fca.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+    "targetLabel": "Transaction monitoring mechanism",
+    "targetUrl": "TransactionMonitoringMechanism.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-2022-C08#77",
+      "source": "EU-RTS-SCA-2022",
+      "section": null,
+      "url": "https://publications.europa.eu/resource/cellar/2506ba15-7440-11ed-9887-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "the transaction monitoring mechanisms of the account servicing payment service provider detect an elevated risk of unauthorised or fraudulent access"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#1",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP accessing the XS2A interface of an ASPSP while executing an account information service (AIS)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#7",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP accessing the XS2A interface of an ASPSP while executing a payment initiation service (PIS)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accessesAccountsAt",
+    "label": "accessesAccountsAt",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticatesTo",
+    "label": "authenticates to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compensates",
+    "label": "compensates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatesOrderAt",
+    "label": "initiates order at",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+    "fromLabel": "PIS",
+    "fromUrl": "PaymentInitiationService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatesOrderAt",
+    "label": "initiates order at",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtains_rectification_from_account_servicing_payment_service__accountservicingpaymentserviceprovider",
+    "label": "obtains rectification from account servicing payment service",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/readsAccountsHeldAt",
+    "label": "readsAccountsHeldAt",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+    "fromLabel": "AIS",
+    "fromUrl": "AccountInformationService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reliesOnAuthenticationOf",
+    "label": "reliesOnAuthenticationOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsAccountInformationFrom",
+    "label": "requestsAccountInformationFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#4",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The multiple authorisation flow response from the ASPSP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+    "fromLabel": "Multi-authorisation",
+    "fromUrl": "Multiauthorisation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/transactsWith",
+    "label": "transactsWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/denial_reason",
+   "label": "denial_reason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#3",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#10",
+   "source": "BERLIN-MCM",
+   "section": "term: account servicing payment service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP may require the TPP to sign request messages in general for using the XS2A Interface."
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#1",
+   "source": "EU-RTS-SCA",
+   "section": "term: account servicing payment service provider",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account servicing payment service providers that offer to a payer a payment account that is accessible online"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#101",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: account servicing payment service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "When offering the signing basket function, the ASPSP might restrict the grouping"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#19",
+   "source": "UK-OB-PIS",
+   "section": "term: account servicing payment service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP can only respond to a funds confirmation request if the domestic-payment-consent resource has an AUTH status. If the status is not AUTH, an ASPSP must respond with a 400 (Bad Request) and a U"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#5",
+   "source": "UK-OB-RW",
+   "section": "term: account servicing payment service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource, retrieve the status of account-access-consent resource and delete the account-ac"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#1",
+   "source": "UK-OB-VRP",
+   "section": "term: account servicing payment service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The ASPSP creates the resource and responds with a unique ConsentId to refer to the resource."
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#3",
+   "source": "UK-PSRS2017",
+   "section": "term: account servicing payment service provider",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“account servicing payment service provider” means a payment service provider providing and maintaining a payment account for a payer;"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#2",
+   "source": "BERLIN-OPRULES",
+   "section": "term: account servicing payment service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "ASPSP: Provides an XS2A interface to the TPP."
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#3",
+   "source": "PSD2",
+   "section": "term: account servicing payment service provider",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘account servicing payment service provider’ means a payment service provider providing and maintaining a payment account for a payer"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#10",
+   "source": "BERLIN-MCM",
+   "section": "4.1 Signing Messages at Application Layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP may require the TPP to sign request messages in general for using the XS2A Interface.",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#11",
+   "source": "BERLIN-MCM",
+   "section": "4.3 Multiple Consents within Establishing a Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP shall inform the TPP about the support of the Multiple Consent Service within the response message.",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#12",
+   "source": "BERLIN-MCM",
+   "section": "1.1 Background",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The intention is, that the ASPSP might offer the TPP to provide multiple recurring consents for the same PSU.",
+   "verb": "might",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#13",
+   "source": "BERLIN-MCM",
+   "section": "1.1 Background",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "which might be used by the ASPSP to control the access of the TPP, e.g. regarding the 4 times a day access without PSU involvement.",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#14",
+   "source": "BERLIN-MCM",
+   "section": "5.1.1 Extension for the Detailed Consent Model (Response Header)",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP might consider the notification content as preferred by the TPP, but can also respond independently of the preferred request.",
+   "verb": "might",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#15",
+   "source": "BERLIN-MCM",
+   "section": "1.2 XS2A Interface Specification",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This document makes no assumption on the fact whether ASPSPs might mandate a contract between TPP and ASPSP to use this extended service.",
+   "verb": "might",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#16",
+   "source": "BERLIN-MCM",
+   "section": "4.1 Signing Messages at Application Layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This requirement shall be stated in the ASPSP documentation.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#101",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "When offering the signing basket function, the ASPSP might restrict the grouping",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#102",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Future dates might get adjusted by ASPSP.",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#103",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.2 Consent Request on Account List or without Indication of Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP will then agree bilaterally directly with the PSU on which accounts the requested access consent should be supported.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#104",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If any data is needed for starting the next action, like selecting an SCA method, this action is not supported through a hyperlink in the response, since all starts of the multiple authorisations are fully equal.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#105",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Nevertheless, single transactions might be cancelled on an individual basis on the XS2A interface.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#106",
+   "source": "BERLIN-NGPSD2",
+   "section": "7 Processes used commonly in AIS and PIS Services",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "These processes usually are used following a hyperlink of the ASPSP.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#107",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "since the related authorisation resource will be automatically created by the ASPSP after the submission of the basket data",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#108",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "all transactions in the addressed                                                                      Approach,              signing basket within the Embedded                                                                      Conditional for        SCA Approach where needed.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#109",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In this case the ASPSP might check whether PSU-ID and token match, according to ASPSP documentation",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#110",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If both parameters TPP-Redirect-Preferred and TPP-Decoupled-Preferred are present and true, the request is still not rejected, but it is up to the ASPSP, which approach will actually be used.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#111",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.6.2 Requirements on HTTP request of PSU browser",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The confirmationCode will only be contained if SCA has been successfully performed.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#112",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In this case, the ASPSP will create the related authorisation sub-resources automatically and will give access to these sub-resources to the TPP by returning corresponding hyperlinks",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#113",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.2 Data Overview Account Information Service",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP will decide in its implementation whether to grant data access to a multicurrency account on aggregation level, on aggregation and sub-account level, or only on sub-account level.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#114",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.5 Cancellation of Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Deletes a created signing basket if it is not yet (partially) authorised.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#115",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.14.1 Status Information for PIS",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "ASPSPs will deliver this status within all response messages after a payment initiation resource has been established and if no error occurs.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#116",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.15 Consent Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "These codes then shall be contained in the ASPSP's documentation of the XS2A interface.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#117",
+   "source": "BERLIN-NGPSD2",
+   "section": "11.3 Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If contained, the payments contained in                                                                                      this bulk will be executed at the                                                                                      addressed date.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#118",
+   "source": "BERLIN-NGPSD2",
+   "section": "11.3 Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If contained, the payments contained in                                                                                      this bulk will be executed at the                                                                                      addressed Date/Time.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#119",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.4 Multi-level SCA for Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If any data is needed for starting the next action, like selecting an SCA method, this action is not supported through a hyperlink in the response, since all starts of the multiple authorisations are fully equal.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#120",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.4 Multilevel SCA for Establish Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For establish account information consent with multilevel SCA, this specification requires an explicit start of the authorisation,",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#121",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For payment initiation with multilevel SCA, this specification requires an explicit start of the authorisation,",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#122",
+   "source": "BERLIN-NGPSD2",
+   "section": "11.3 Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP will                                                                                      follow this preference according to                                                                                      contracts agreed on with the PSU.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#123",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.3.3 Payment Initiation for Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Remark: Please note that the optional batchBookingPreferred flag shall be ignored by the ASPSP if batch booking is not supported.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#124",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the ASPSP should ignore a related consent request extension of the TPP, i.e. not reject the related consent request.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#125",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "this specification still enables the ASPSP to directly start e.g. a Redirect SCA processing after the submission of a payment or a consent, if no other data from the TPP has to be submitted anyhow.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#126",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.1.1 Account Information Consent Flow",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP is asking the TPP to inform the PSU about this authentication by sending a corresponding PSU Message",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#127",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.5 Get SCA Status Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Should refer to next steps if the problem can                                                                           be resolved via the interface e.g. for re-                                                                           submission of credentials.",
+   "verb": "Should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#128",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Read a list of all authorisation sub-  baskets/{basketId}/authoris                                                                resources IDs which have been  ations                                                                                     created.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#129",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.15 Consent Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP might add further codes.",
+   "verb": "might",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#130",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This preference might be ignored by the ASPSP, if a signing basket is not supported as functionality.",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#131",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The parameter might be ignored by the ASPSP.",
+   "verb": "might",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#132",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This header field may by ignored by the ASPSP, cp. also the extended service definition in [XS2A-RSNS].",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#133",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.3.3 Payment Initiation for Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "ASPSPs might make the usage of instructionIds or UETR mandatory for bulk initiations.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#134",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.14.1 Status Information for PIS",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In bulk payment initiation, ASPSPs might choose either to process the bulk only partially and reject some of the contained payments.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#135",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.4 Multilevel SCA for Establish Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "optimisation processes with implicitly generating authorisation sub-resources are not",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#136",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "optimisation processes with implicitly generating authorisation sub-resources are not supported for Multiple SCA to keep the several authorisation processes of different PSUs for the same payment identical",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#137",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "links directly associated with SCA processing like \"scaRedirect\" or \"scaOAuth\" cannot be contained in the response message of a Payment Initiation Request for a payment, where multiple authorisations are needed.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#138",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.4 Multilevel SCA for Establish Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "links directly associated with SCA processing like \"scaRedirect\" or \"scaOAuth\" cannot be contained in the response message of a Establish Account Information Consent Request for a consent, where multiple authorisations are needed.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#139",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Optionally, the ASPSP can support also Consent Requests, where the above mentioned sub- attributes \"accounts\", \"balances\" and \"transactions\" only carry an empty array",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#140",
+   "source": "BERLIN-NGPSD2",
+   "section": "11.3 Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This attribute may be used by ASPSPs                                                                                      or communities as an optional field.",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#141",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Read the SCA               status    of    the  baskets/{basketId}/authoris                                                                authorisation.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#142",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Read the status of the signing basket",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#143",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.3.3 Payment Initiation for Bulk Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If the bulk entry contains transactions without a reference, which are rejected, then the whole bulk should be rejected.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#144",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.14.1 Status Information for PIS",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This transaction status will be returned as long as the cancelled payment initiation resource is addressable.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#145",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.16 SCA Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If the SCA                    method is chosen implicitly since only one SCA method is available,                    then this is the first status to be reported instead of \"received\".",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#146",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.14.1 Status Information for PIS",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the ASPSP will inform the TPP about the status of the technical SCA process for a payment initiation within the GET SCA Status Response Message.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#147",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.1 Establish Signing Basket Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "No optimisation processes for creating                                                                        authorisation resources for signing baskets",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#148",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.2 Consent Request on Account List or without Indication of Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "It is up to the ASPSP to implement the appropriate requirements on customer authentication.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#149",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.3 Get Signing Basket Status Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Only the codes RCVD, PATC,                                            Status                              ACTC, CANC          and RJCT are                                                                                supported for signing baskets.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#150",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Retrieve the signing basket content",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#151",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.4 Get Authorisation Sub-Resources Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Will deliver an array of resource identifications of all generated authorisation sub-resources.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#152",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the only steering hyperlinks returned to the TPP after a payment initiations are \"start authorisation\" hyperlinks",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#153",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.4 Multilevel SCA for Establish Consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the only steering hyperlinks returned to the TPP after starting establishing a consent are \"start authorisation\" hyperlinks",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#154",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.2 Get Signing Basket Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Returns the content of a signing basket object.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#155",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.2 Update PSU Data",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The SCA Approach might depend on the chosen SCA method.",
+   "verb": "might",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#156",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Starts the authorisation process for all transactions contained in the related signing basket.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#157",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "POST                   Mandatory              Create an authorisation sub-resource",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#158",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "PUT                    Mandatory for          Update data on the authorisation  baskets/{basketId}/authoris                                         Embedded               resource if needed.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#159",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This specification mandates the ASPSP to support all POST consent requests with dedicated accounts, i.e. POST requests with the above mentioned sub-attributes",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#160",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.13 Transaction Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "It can only be                                           used after bilateral agreement",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#46",
+   "source": "BERLIN-OPRULES",
+   "section": "6.10 Validity of transactions",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "An ASPSP may decide to set a different validity time for a resource.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#47",
+   "source": "BERLIN-OPRULES",
+   "section": "6.2 Consent of the PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "An ASPSP will reject any transaction at the XS2A interface if the consent of the PSU cannot be proven.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#48",
+   "source": "BERLIN-OPRULES",
+   "section": "6.5 Identification of the TPP and correct role",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "An ASPSP will reject any transaction at the XS2A interface if the TPP cannot be identified correctly, e.g. if the certificate is invalid, or if the TPP does not have the necessary role for the transaction.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#49",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Currently, only the SCA as performed by the ASPSP is directly supported as part of the transaction at the XS2A interface.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#50",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For each individual transaction the ASPSP has to decide if SCA has to be executed.",
+   "verb": "has to",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#51",
+   "source": "BERLIN-OPRULES",
+   "section": "4.12 Use case: Grouping transactions to signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If a strong customer authentication is part of this authorisation process, it is up to the ASPSP to ensure that the SCA complies with all requirements of [RTS] for all transactions included in the basket.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#52",
+   "source": "BERLIN-OPRULES",
+   "section": "6.4 Decision about strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "To execute a transaction as part of a service supported by the XS2A interface, the TPP has to be authorised to use the necessary role, i.e. PISP, AISP or PIISP.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#53",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If several SCA procedures are available for the PSU, then the ASPSP shall offer these procedures to TPP/PSU to choose between these procedures.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#54",
+   "source": "BERLIN-OPRULES",
+   "section": "4.6 Use case: Establish account information consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Subject to the decision of the ASPSP, strong customer authentication of the PSU may be necessary.",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#55",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP decides which of these approaches to SCA are supported by its XS2A interface implementation.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#56",
+   "source": "BERLIN-OPRULES",
+   "section": "6.4 Decision about strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP has to decide",
+   "verb": "has to",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#57",
+   "source": "BERLIN-OPRULES",
+   "section": "6.8 Revocation/cancellation of payment initiations",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP shall ensure that the possibility of the PSU to revoke payment initiations which are submitted via an PIS fulfils the legal requirements as defined in article 80 of [PSD2] and national law respectively.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#58",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.1 ASPSP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP shall implement at least one XS2A interface according to the specifications provided by the Joint Initiative.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#59",
+   "source": "BERLIN-OPRULES",
+   "section": "4.6 Use case: Establish account information consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The requirements of [PSD2] and [RTS] shall be observed during the entire validity period granted and for the allowed frequency of transactions.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#60",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3 Identification of the TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The verification of this role is part of the identification of the TPP.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#61",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.1 ASPSP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "To operate its XS2A interface the ASPSP shall comply with the obligations defined by [PSD2] and [RTS].",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#62",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3 Identification of the TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Additional identification of the TPP at application level is only necessary if requested by the ASPSP.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#63",
+   "source": "BERLIN-OPRULES",
+   "section": "7.4.1 Establish consent transaction",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In all cases, the ASPSP may ask the TPP to update the consent resource created after the Establish Consent Request with additional data via an Update Data Request.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#64",
+   "source": "BERLIN-OPRULES",
+   "section": "4.6 Use case: Establish account information consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP can offer optionally that the TPP submits only the account information type which has been agreed on between TPP and PSU.",
+   "verb": "can",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#65",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.1 ASPSP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP shall respond to incoming requests of any TPP without discrimination in compliance with the requirements from [PSD2] and [RTS], provided that the TPP can be identified correctly and has the correct role corresponding to the service it wants to execute.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#66",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP shall take this indication into account when deciding on the SCA approach to be performed.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#67",
+   "source": "BERLIN-OPRULES",
+   "section": "4.12 Use case: Grouping transactions to signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The ASPSP will reject the transaction if the TPP does not have the necessary roles corresponding to the transactions to be grouped.",
+   "verb": "will",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#68",
+   "source": "BERLIN-OPRULES",
+   "section": "7.4.1 Establish consent transaction",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This data element defines an URL to which the ASPSP shall redirect the PSU browser session once the SCA on bank websites is performed.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#65",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "any change to the technical specification of their interface is made available to authorised payment initiation service providers",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#66",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "shall have in place at least one interface which meets each of the following requirements",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#67",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the technical specification of any of the interfaces is documented specifying a set of routines, protocols, and tools needed by payment initiation service providers",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#68",
+   "source": "EU-RTS-SCA",
+   "section": "Article 33 Contingency measures for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "account servicing payment service providers shall ensure that the payment service providers referred to in Article 30(1) can be identified and can rely on the authentication procedures",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#69",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the account servicing payment service provider shall send a notification message to the payment initiation service provider",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#70",
+   "source": "EU-RTS-SCA",
+   "section": "Article 32 Obligations for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account servicing payment service providers shall publish on their website quarterly statistics on the availability and performance of the dedicated interface",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#71",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "they shall provide account information service providers with the same information from designated payment accounts and associated payment transactions made available to the payment service user",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#72",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "they shall, immediately after receipt of the payment order, provide payment initiation service providers with the same information on the initiation and execution of the payment transaction",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#73",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account servicing payment service providers shall ensure that their interfaces follow standards of communication which are issued by international or European standardisation organisations.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#74",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account servicing payment service providers shall make available a testing facility, including support, for connection and functional testing",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#51",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the account servicing payment service provider allows the payment initiation service provider and the account information service provider to rely on the authentication procedures provided by",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#52",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "communicate securely with the account information service providers in accordance with point (d) of Article 98(1);",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#53",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "communicate securely with payment initiation service providers in accordance with point (d) of Article 98(1);",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#54",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "an account servicing payment service provider shall, upon the request of a payment service provider issuing card-based payment instruments, immediately confirm whether an amount necessary for the",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#55",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the account servicing payment service provider shall perform the actions specified in paragraph 4 of this Article in order to ensure the payer’s right to use the payment initiation service.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#56",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "immediately after receipt of the payment order from a payment initiation service provider, provide or make available all information on the initiation of the payment transaction",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#57",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the account servicing payment service provider shall inform the payer that access to the payment account is denied and the reasons therefor in the form agreed.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#58",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "An account servicing payment service provider may deny an account information service provider or a payment initiation service provider access to a payment account for objectively justified and duly evidenced reasons",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#59",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "treat data requests transmitted through the services of an account information service provider without any discrimi­ nation for other than objective reasons.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#60",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "treat payment orders transmitted through the services of a payment initiation service provider without any discrimi­ nation other than for objective reasons",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#61",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where the payment transaction is initiated through a payment initiation service provider, the account servicing payment service provider shall refund immediately, and in any event no later than by the end of the following business day the amount of the unauthorised payment transaction",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#62",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the account servicing payment service provider shall immediately report the incident relating to the account information service provider or the payment initiation service provider to the competent authority.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#63",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The account servicing payment service provider shall allow access to the payment account once the reasons for denying access no longer exist.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#64",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "and, where applicable, restore the debited payment account to the state in which it would have been had the unauthorised payment transaction not taken place.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#19",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments Consents / GET /domestic-payment-consents/{ConsentId}/funds-confirmation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP can only respond to a funds confirmation request if the domestic-payment-consent resource has an AUTH status. If the status is not AUTH, an ASPSP must respond with a 400 (Bad Request) and a U009 error code.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#20",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP must reject the payment-order consent if the AuthorisationType requested by the PISP does not match the DebtorAccount in the request.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#21",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP must respond with the MultiAuthorisation object if the payment-order requires multiple authorisations.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#22",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP must restrict the selection of DebtorAccount (in the ASPSP online channel) to accounts that match the AuthorisationType requested by the PISP.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#23",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "An ASPSP must set the status of the payment-order consent to 'RJCT' which means 'Rejected', if the AuthorisationType requested by the PISP cannot be satisfied, after PSU Authentication:",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#24",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Any rejections in the multiple authorisation process should result in the MultiAuthorisation status and Status being set to RJCT.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#25",
+   "source": "UK-OB-PIS",
+   "section": "File Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Any rejections in the multiple authorisation process should result in the MultiAuthorisation status being set to RJCT and file-payments Status being set to INFA.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#26",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments / POST /domestic-payments",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the two do not match, the ASPSP must not process the request and must respond with a 400 (Bad Request).",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#27",
+   "source": "UK-OB-PIS",
+   "section": "File Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Once all authorisations have been successfully completed the MultiAuthorisation status must be set to AUTH and file-payments Status updated to INCO.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#28",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Once all authorisations have been successfully completed the MultiAuthorisation status must be set to AUTH and payment-order Status updated to ACSP if any intermediate status are not supported.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#29",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Once the final authorisation is received by the ASPSP, the ASPSP may notify the PISP that the payment-order resource has been fully Authorised using an Event Notification",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#30",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Once the payment is RCVD, the payment-order Status must be set to PATC and the MultiAuthorisation object status updated with the AWAF status.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#31",
+   "source": "UK-OB-PIS",
+   "section": "File Payments / State Model / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Once the payment is received, the file-payments Status must be set to PDNG and the MultiAuthorisation object status updated with the AWAF status.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#32",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP may populate the MultiAuthorisation object with additional details of the multiple authorisation journey including: […] The date and time of the last authorisation update.",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#33",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP may populate the MultiAuthorisation object with additional details of the multiple authorisation journey including: […] The date and time that the authorisation flow must be completed.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#34",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP may populate the MultiAuthorisation object with additional details of the multiple authorisation journey including: […] The number of authorisations complete.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#35",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP may populate the MultiAuthorisation object with additional details of the multiple authorisation journey including: […] The number of required authorisations (total required at the start of the multi authorisation journey).",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#36",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP must populate the MultiAuthorisation object with the Status of the multiple authorisaitons.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#37",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The ASPSP must respond back with an OAuth error response fields ***error*** specified as invalid_request and ***error_description*** containing an appropriate message. The ASPSP must also provide the same status reason in the payment-order consent.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#38",
+   "source": "UK-OB-PIS",
+   "section": "File Payments / POST /file-payments / Status",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The initial file-payments resource status must be PDNG",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#37",
+   "source": "UK-OB-RW",
+   "section": "POST /account-access-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "An ASPSP creates the account-access-consent resource and responds with a unique ConsentId to refer to the resource.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#59",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents/{ConsentId}/funds-confirmation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "An ASPSP can only respond to a funds confirmation request if the resource has a Status of `AUTH`.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#60",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents/{ConsentId}/funds-confirmation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "If resource has any other Status, the ASPSP must respond with a 400 (Bad Request) and a `U009` (UK.OBIE.Resource.InvalidConsentStatus) error code.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#61",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "If the parameters specified by the TPP in this resource are not valid, or fail any rules, the ASPSP must return a 400 Bad Request.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#62",
+   "source": "UK-OB-VRP",
+   "section": "Overview",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The ASPSP may use the scope to limit to functionality to sweeping or non-sweeping usage of the VRP.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#63",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The ASPSP **must** allow a PSU to have multiple VRP consents for a given account.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#64",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The ASPSP **must** reject a consent request that has `Data.ControlParameters.SupplementaryData` that it cannot process.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#65",
+   "source": "UK-OB-VRP",
+   "section": "PUT /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The ASPSP **must** reject request if a TPP attempts to modify an existing resource which does not require migration to the new format.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#66",
+   "source": "UK-OB-VRP",
+   "section": "PUT /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Values originally supplied in the consent such as account information, control parameters, dates or monetary values **must not** change",
+   "verb": "must not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#67",
+   "source": "UK-OB-VRP",
+   "section": "State Model - VRP consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Changes to the Status, such as being rejected, should be captured in `StatusReason`, an array of `StatusReasonCode`, `StatusReasonDescription` and `Path`.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#68",
+   "source": "UK-OB-VRP",
+   "section": "PATCH /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Errors should reflect the underlying cause and indicate which field caused the failure if relevant.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#69",
+   "source": "UK-OB-VRP",
+   "section": "PUT /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "the ASPSP **must** reject any requests which modify these values.",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#70",
+   "source": "UK-OB-VRP",
+   "section": "PATCH /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Successful submission must return the full updated consent resource body.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#71",
+   "source": "UK-OB-VRP",
+   "section": "PUT /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Successful submission must return the updated consent resource body.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#72",
+   "source": "UK-OB-VRP",
+   "section": "Endpoints",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "| domestic-vrp-consents | POST | POST /domestic-vrp-consents | Mandatory | payments | Client Credentials | Signed Request Signed Response | Yes | OBDomesticVRPConsentRequest | OBDomesticVRPConsentResponse |",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#73",
+   "source": "UK-OB-VRP",
+   "section": "Endpoints",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "| domestic-vrp-consents | DELETE | DELETE /domestic-vrp-consents/{ConsentId} | Mandatory | payments | Client Credentials | NA | No | NA | None |",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#74",
+   "source": "UK-OB-VRP",
+   "section": "Endpoints",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "| domestic-vrp-consents | GET | GET /domestic-vrp-consents/{ConsentId} | Mandatory | payments | Client Credentials | Signed Response | No | NA | OBDomesticVRPConsentResponse |",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#75",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "An ASPSP may choose to support Dynamic references for VRP",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#76",
+   "source": "UK-OB-VRP",
+   "section": "Endpoints",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "| domestic-vrp-consents | POST | POST /domestic-vrp-consents/{ConsentId}/funds-confirmation | Mandatory | payments | Authorization Code | Signed Request Signed Response | No | OBVRPFundsConfirmationRequest | OBVRPFundsConfirmationResponse |",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#55",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "An account servicing payment service provider must allow a payment initiation service provider or account information service provider to rely on the authentication procedures provided by the account servicing payment service provider",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#56",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service user's account servicing payment service provider must— (a) communicate securely with the account information service provider",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#57",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer's account servicing payment service provider must— (a) communicate securely with the payment initiation service provider",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#58",
+   "source": "UK-PSRS2017",
+   "section": "Reg 68 Confirmation of availability of funds",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider must also inform the payer of the payment service provider which made the request",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#59",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "An account servicing payment service provider may deny an account information service provider or a payment initiation service provider access to a payment account for reasonably justified and duly evidenced reasons",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#60",
+   "source": "UK-PSRS2017",
+   "section": "reg 82 Refusal of payment orders",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider may not refuse to execute an authorised payment order irrespective of whether the payment order is initiated by the payer, through a payment initiation service provider, or by or through a payee, unless such execution is otherwise unlawful.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#61",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "An account servicing payment service provider must not— (a) include with a confirmation provided under paragraph (4) a statement of the account balance;",
+   "verb": "must not",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#62",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(d) not require the payment initiation service provider to enter into a contract before complying with the preceding sub-paragraphs.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#63",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(c) not require the account information service provider to enter into a contract before complying with the preceding sub-paragraphs.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#64",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider must notify the payment service user of the denial of access and the reason for the denial of access, in the form agreed with the payment service user;",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#65",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "which receives a request under paragraph (2) must provide the requested confirmation, in the form of a ‘yes’ or ‘no’ answer, to the requesting payment service provider immediately.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#66",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "immediately after receipt of the payment order from the payment initiation service provider, provide or make available to the payment initiation service provider all information on the initiation of the payment transaction",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#67",
+   "source": "UK-PSRS2017",
+   "section": "reg 76 Payment service provider's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider must comply with paragraph (1);",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#68",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider must immediately report the incident to the FCA in such form as the FCA may direct",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#69",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the account servicing payment service provider must restore access to the account once the reasons for denying access no longer justify such denial of access.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#70",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "treat a data request from the account information service provider in the same way as a data request received directly from the payer, unless the account servicing payment service provider has objective reasons for treating the request differently;",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#71",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "treat the payment order in the same way as a payment order received directly from the payer, in particular in terms of timing, priority or charges, unless the account servicing payment service provider has objective reasons for treating the payment order differently;",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "EU-RTS-SCA",
+  "PSD2",
+  "UK-OB-PIS",
+  "UK-OB-RW",
+  "UK-OB-VRP",
+  "UK-PSRS2017"
+ ]
+}

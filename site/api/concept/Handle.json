@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Handle",
+ "localName": "Handle",
+ "label": "Handle",
+ "definition": "An identity that is a name for an object on an authenticated MCP server and confers no capability",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdBy",
+    "label": "created by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HandleState",
+    "targetLabel": "HandleState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#3",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#3",
+   "source": "MCP-TOOLS",
+   "section": "term: handle",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "For authenticated servers, a handle is a name, not a capability."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#56",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "For unauthenticated servers, where the handle is   necessarily a bearer token, it should be generated with sufficient entropy   (e.g., a UUIDv4) and given a bounded lifetime.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#57",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "For authenticated servers, a handle is a name, not a capability.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

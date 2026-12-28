@@ -1,0 +1,129 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HumanUser",
+ "localName": "HumanUser",
+ "label": "Human principal",
+ "definition": null,
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+   "label": "Delegating principal",
+   "url": "PrincipalAiGovernanceOauth.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#8",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "parse a delegated credential and differentiate between the user who granted authority and the agent acting on their behalf."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DelegatedCredential",
+    "fromLabel": "Delegated credential",
+    "fromUrl": "DelegatedCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/permissionsSetBy",
+    "label": "permissionsSetBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/tiedToAccountableParty",
+    "label": "tiedToAccountableParty",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "fromLabel": "Agent identity",
+    "fromUrl": "AgentIdentityAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#44",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#117",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: human principal",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the cre- dential presented to the PEP contains distinct identifiers for both the human principal and the agent actor."
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#25",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: user",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The human user must be authenticated, and their intent to delegate specific permissions to the agent must be captured."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#44",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: human user",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#44",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions / Agent identity",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#45",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "may",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC",
+  "OIDF-AGENTIC-IAM"
+ ]
+}

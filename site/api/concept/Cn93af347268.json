@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn93af347268",
+ "localName": "Cn93af347268",
+ "label": "Cryptographic agent identity",
+ "definition": "An agent identity that is unique to one agent instance and cryptographic, so the instance authenticates as a first-class principal",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "AgentIdentityAiGovernance.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#719",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "| **9.4.1** | **Verify that** each agent instance has a unique cryptographic identity and authenticates as a first-class principal to downstream systems. | 2 |"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn7853e77520",
+    "fromLabel": "Agent instance",
+    "fromUrl": "Cn7853e77520.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#88",
+   "source": "OWASP-AISVS",
+   "section": "term: cryptographic identity",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that each agent instance has a unique cryptographic identity and authenticates as a first-class principal to downstream systems."
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS"
+ ]
+}

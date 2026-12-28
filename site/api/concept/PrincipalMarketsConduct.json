@@ -1,0 +1,189 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalMarketsConduct",
+ "localName": "PrincipalMarketsConduct",
+ "label": "Principal capacity",
+ "definition": "A party role in which a market participant transacts for its own account, in the FX market sense",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#13",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#13",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: principal",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Principal: A Market Participant who transacts for its own account."
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#373",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in a Principal role should: […] establish clarity regarding the point at which market risk may transfer;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#374",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in a Principal role should: […] disclose the terms and conditions under which the Principal will interact with the Client, which might include:",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#375",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Factors affecting the execution of Client orders;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#376",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Factors affecting the choice of execution venues; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#377",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Information as to how the Principal provides fair and transparent execution of",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#378",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Be transparent with the Client about terms and conditions, principally setting out fees",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#379",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Establish and disclose a transparent order execution policy including:",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#380",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "it should exercise this discretion reasonably, fairly, and in such a way that is not de- signed or intended to disadvantage the Client.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#381",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 14",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "The Mark Up applied to Client transactions by Market Participants acting as Principal should be fair and reasonable.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#382",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "cution. Where available, this should include the date and time of execution along with",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#383",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in a Principal role should: […] have market-making and risk management activity, such as hedging, commensurate",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#384",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in a Principal role should: […] have internal Mark Up policies consistent with applicable guidelines elsewhere in this",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#385",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Execution Principle 8",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Principals act on their own behalf and there is no obligation to execute the order until both parties are in agreement.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#386",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Operate within the parameters of that written agreement;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#387",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 10",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Make available sufficient information to enable the Client to assess the quality of exe-",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

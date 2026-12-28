@@ -1,0 +1,128 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+ "localName": "Subscriber",
+ "label": "Subscriber",
+ "definition": "A party role that is held by a subject who has completed identity proofing and enrolment or has been authenticated to an online service",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubscriberSIdentity",
+    "targetLabel": "Subscriber identity",
+    "targetUrl": "SubscriberSIdentity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#22",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "rely upon a verifier’s assertion of a subscriber’s identity"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn3e31e2c4c4",
+    "targetLabel": "Identity subject",
+    "targetUrl": "Cn3e31e2c4c4.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#26",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Subscriber — A subject who has successfully completed the identity proofing and enrollment process"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/opensSessionWith",
+    "label": "opensSessionWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+    "fromLabel": "relying party [NIST]",
+    "fromUrl": "RelyingPartyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B#1",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "used to allow an application to access a set of services on a subscriber's behalf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/with__subscriber",
+    "label": "with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+    "fromLabel": "Protected session",
+    "fromUrl": "AuthenticatedSessionNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#26",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#26",
+   "source": "NIST-800-63-4",
+   "section": "term: subscriber",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Subscriber — A subject who has successfully completed the identity proofing and enrollment process or who has been successfully authenticated to an online service."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#65",
+   "source": "NIST-800-63-4",
+   "section": "2.2 Identity Proofing and Enrollment",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Subscribers have a responsibility to maintain control of their authenticators (e.g., guard against theft) and comply with CSP policies to remain in good standing with the CSP.",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

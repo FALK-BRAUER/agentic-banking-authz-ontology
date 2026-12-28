@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8df3394779",
+ "localName": "Cn8df3394779",
+ "label": "Outsourcing agreement",
+ "definition": "A set of contractual terms and conditions that governs the relationships, obligations, responsibilities, rights and expectations of the contracting parties in an outsourcing arrangement",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna225baf87d",
+   "label": "Written agreement for material outsourcing",
+   "url": "Cna225baf87d.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+    "targetLabel": "Outsourcing arrangement",
+    "targetUrl": "OutsourcingArrangement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#7",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#7",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

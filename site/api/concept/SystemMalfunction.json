@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SystemMalfunction",
+ "localName": "SystemMalfunction",
+ "label": "System malfunction",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+    "targetLabel": "Critical system",
+    "targetUrl": "CriticalSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#11",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/failureOf",
+    "label": "failureOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+    "targetLabel": "Critical system",
+    "targetUrl": "CriticalSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a__systemmalfunction",
+    "label": "is a",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+    "fromLabel": "Relevant incident",
+    "fromUrl": "RelevantIncident.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#11",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#11",
+   "source": "MAS-N644",
+   "section": "term: system malfunction",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "MAS-EUPG",
+ "title": "MAS E-Payments User Protection Guidelines",
+ "issuer": "MAS",
+ "version": "E-Payments User Protection Guidelines (amendments effective 16 Dec 2024; issue date 28 Sep 2018)",
+ "url": "https://www.mas.gov.sg/regulation/guidelines",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+   "label": "Account holder (EUPG)",
+   "url": "../concept/AccountHolderSingaporePayments.json",
+   "records": [
+    "MAS-EUPG#11",
+    "MAS-EUPG#29",
+    "MAS-EUPG#3",
+    "MAS-EUPG#30",
+    "MAS-EUPG#31",
+    "MAS-EUPG#32",
+    "MAS-EUPG#33",
+    "MAS-EUPG#34",
+    "MAS-EUPG-C08#1154"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountUser",
+   "label": "Account user (EUPG)",
+   "url": "../concept/AccountUser.json",
+   "records": [
+    "MAS-EUPG#35",
+    "MAS-EUPG#36",
+    "MAS-EUPG#37",
+    "MAS-EUPG#38",
+    "MAS-EUPG#39",
+    "MAS-EUPG#4",
+    "MAS-EUPG#40",
+    "MAS-EUPG#41",
+    "MAS-EUPG#42",
+    "MAS-EUPG#43",
+    "MAS-EUPG#44",
+    "MAS-EUPG-C08R#135"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationDevice",
+   "label": "Authentication device (EUPG)",
+   "url": "../concept/AuthenticationDevice.json",
+   "records": [
+    "MAS-EUPG#5",
+    "MAS-EUPG-C08#140"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn02d085f0fa",
+   "label": "Access code",
+   "url": "../concept/Cn02d085f0fa.json",
+   "records": [
+    "MAS-EUPG#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5f003abae3",
+   "label": "Responsible FI",
+   "url": "../concept/Cn5f003abae3.json",
+   "records": [
+    "MAS-EUPG#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn991d4ccf5d",
+   "label": "Account agreement",
+   "url": "../concept/Cn991d4ccf5d.json",
+   "records": [
+    "MAS-EUPG#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnac4244992d",
+   "label": "High-risk activity",
+   "url": "../concept/Cnac4244992d.json",
+   "records": [
+    "MAS-EUPG#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd7e4ee7d3f",
+   "label": "Notification threshold",
+   "url": "../concept/Cnd7e4ee7d3f.json",
+   "records": [
+    "MAS-EUPG#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfdd59c30e7",
+   "label": "Unauthorised transaction",
+   "url": "../concept/Cnfdd59c30e7.json",
+   "records": [
+    "MAS-EUPG#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KillSwitchSingaporePayments",
+   "label": "Kill switch",
+   "url": "../concept/KillSwitchSingaporePayments.json",
+   "records": [
+    "MAS-EUPG#45",
+    "MAS-EUPG-SPEC#816"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "../concept/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "MAS-EUPG#8",
+    "MAS-EUPG-C08R#1154"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedAccount",
+   "label": "Protected account",
+   "url": "../concept/ProtectedAccount.json",
+   "records": [
+    "MAS-EUPG#9",
+    "MAS-EUPG-C08#231"
+   ]
+  }
+ ]
+}

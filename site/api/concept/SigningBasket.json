@@ -1,0 +1,411 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+ "localName": "SigningBasket",
+ "label": "Signing basket",
+ "definition": "A record that groups several transactions for one common authorisation process",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__consentpsd2andopenbankingeu",
+    "label": "contains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__paymentinitiation",
+    "label": "contains paymentinitiation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiation",
+    "targetLabel": "Payment initiation",
+    "targetUrl": "PaymentInitiation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/groups",
+    "label": "groups",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/groups_transactions_of__thirdpartyproviderpsd2andopenbankingeuukpayments",
+    "label": "groups transactions of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__authorizationsubresource",
+    "label": "has authorizationsubresource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#1345",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "After having grouped the related payment and consent resources by using a grouping command through the signing-baskets endpoint"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1f985396a6",
+    "targetLabel": "Transaction (XS2A)",
+    "targetUrl": "Cn1f985396a6.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1482",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The TPP can use transactions according to this use case to group other transactions into a signing basket."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#10",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The optional function of grouping several transactions for one common authorisation process is supported by the signing-baskets endpoint"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningBasketState",
+    "targetLabel": "SigningBasketState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#1347",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This results in a basket resource with the corresponding authorisation sub-resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "fromLabel": "Authorisation sub-resource",
+    "fromUrl": "AuthorizationSubResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1793",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Establish signing basket request message to group other payment, cancellation and/or \"establish account information consent\" transactions"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasketRequest",
+    "fromLabel": "Signing basket request",
+    "fromUrl": "SigningBasketRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#4",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "As result of the grouping transaction the TPP gets a basketID."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn20139b02ce",
+    "fromLabel": "basketID",
+    "fromUrl": "Cn20139b02ce.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/basketid",
+   "label": "basketid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consent",
+   "label": "consent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentid",
+   "label": "consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/link",
+   "label": "link",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payment",
+   "label": "payment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentid",
+   "label": "paymentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentid_or_consentid",
+   "label": "paymentid_or_consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/transactionstatus",
+   "label": "transactionstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#10",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#10",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: signing basket",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The optional function of grouping several transactions for one common authorisation process is supported by the signing-baskets endpoint, which might be offered by the ASPSP."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#16",
+   "source": "BERLIN-OPRULES",
+   "section": "term: signing basket",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP can use transactions according to this use case to group other transactions into a signing basket."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#196",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.1 Establish Signing Basket Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The body shall contain at least one entry.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#197",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.5 Cancellation of Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A cancellation of a Signing Basket is only permitted where no (partial) authorisation has been applied for the Signing Basket.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#198",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.5 Cancellation of Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A cancellation of a Signing Basket is only permitted where no (partial) authorisation has been applied for the Signing Basket.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#199",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Create a signing basket resource for authorising several transactions with one SCA method.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#200",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.5 Cancellation of Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Deletes a created signing basket if it is not yet (partially) authorised.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#201",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Delete the signing basket structure as long as no authorisation has yet been applied. The underying transactions are not affected by this deletion.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#202",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The signing basket gets the status of being fully authorised as soon as all grouped transactions have been successfully authorised by the applied SCA mechanism.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#203",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The signing basket needs to be authorised yet.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#204",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For this reason, more complex functionality as DELETE processes on partially authorised signing baskets are not supported yet.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#205",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.11.5 Signing-baskets Endpoint",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The signing basket as such is not deletable after a first authorisation has been applied.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#206",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The signing basket needs to be authorised yet.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#207",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.6 Authorisation Endpoints",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "single transactions of the signing basket could be authorised with additional SCAs directly on transaction level, depending on the implementations of the ASPSPs",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#79",
+   "source": "BERLIN-OPRULES",
+   "section": "6.12 Signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Only transactions which have not already been completely authorised (by executing SCA for all PSU required) can be grouped to form a signing basket.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES"
+ ]
+}

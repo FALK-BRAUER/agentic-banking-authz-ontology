@@ -1,0 +1,133 @@
+{
+ "id": "MAS-TRM",
+ "title": "MAS Technology Risk Management Guidelines 2021",
+ "issuer": "MAS",
+ "version": "TRM Guidelines January 2021",
+ "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "MAS-TRM#15",
+    "MAS-TRM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "MAS-TRM#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2fe244ca1a",
+   "label": "Change approver",
+   "url": "../concept/Cn2fe244ca1a.json",
+   "records": [
+    "MAS-TRM#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc6aa5468ce",
+   "label": "Change advisory board",
+   "url": "../concept/Cnc6aa5468ce.json",
+   "records": [
+    "MAS-TRM#4",
+    "MAS-TRM-C08R#997"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+   "label": "Entitlement",
+   "url": "../concept/Entitlement.json",
+   "records": [
+    "MAS-TRM#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+   "label": "Financial institution",
+   "url": "../concept/FinancialInstitution.json",
+   "records": [
+    "MAS-TRM#38",
+    "MAS-TRM#39",
+    "MAS-TRM#40",
+    "MAS-TRM#41",
+    "MAS-TRM#42",
+    "MAS-TRM#43",
+    "MAS-TRM#44",
+    "MAS-TRM#45",
+    "MAS-TRM#46",
+    "MAS-TRM#47",
+    "MAS-TRM#48",
+    "MAS-TRM#49",
+    "MAS-TRM#50",
+    "MAS-TRM#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+   "label": "Information asset",
+   "url": "../concept/InformationAsset.json",
+   "records": [
+    "MAS-TRM#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+   "label": "Privileged account",
+   "url": "../concept/PrivilegedAccount.json",
+   "records": [
+    "MAS-TRM#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+   "label": "Privileged user",
+   "url": "../concept/PrivilegedUser.json",
+   "records": [
+    "MAS-TRM#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "MAS-TRM#9",
+    "MAS-TRM-C08#315"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceAccount",
+   "label": "Service account",
+   "url": "../concept/ServiceAccount.json",
+   "records": [
+    "MAS-TRM#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+   "label": "Service provider",
+   "url": "../concept/ServiceProviderOperationalResilience.json",
+   "records": [
+    "MAS-TRM#10",
+    "MAS-TRM#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+   "label": "Third party",
+   "url": "../concept/ThirdParty.json",
+   "records": [
+    "MAS-TRM#57"
+   ]
+  }
+ ]
+}

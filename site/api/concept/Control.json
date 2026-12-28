@@ -1,0 +1,161 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Control",
+ "localName": "Control",
+ "label": "Control",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4017a4e0dc",
+    "targetLabel": "Autonomy",
+    "targetUrl": "Cn4017a4e0dc.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC-C08#255",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#5",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn90601dc064",
+    "fromLabel": "Controls repository",
+    "fromUrl": "Cn90601dc064.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#15",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn171aa2c157",
+    "fromLabel": "Risk and compliance leadership",
+    "fromUrl": "Cn171aa2c157.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization",
+   "label": "authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/decision_logic",
+   "label": "decision_logic",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/escalation_condition",
+   "label": "escalation_condition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exposure_limit",
+   "label": "exposure_limit",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/permitted_action_type",
+   "label": "permitted_action_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/principal_authority",
+   "label": "principal_authority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validity_period",
+   "label": "validity_period",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-SAFR#5",
+   "source": "MAS-SAFR",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#5",
+   "source": "MAS-SAFR",
+   "section": "term: control",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#5",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: control",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#39",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.2.1 Setting up the testing environment and harness",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT",
+  "MAS-SAFR"
+ ]
+}

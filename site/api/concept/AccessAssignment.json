@@ -1,0 +1,75 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessAssignment",
+ "localName": "AccessAssignment",
+ "label": "Access assignment",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-EM-OVERVIEW-C08R#125",
+      "source": "MS-EM-OVERVIEW",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AssignmentPolicy",
+    "fromLabel": "Assignment policy",
+    "fromUrl": "AssignmentPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-GRAPH-AP-REQUEST-C08#47",
+      "source": "MS-GRAPH-AP-REQUEST",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessRequest",
+    "fromLabel": "access request",
+    "fromUrl": "AccessRequest.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Summary of terminology",
+   "source": "MS-EM-OVERVIEW",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  },
+  {
+   "kind": "term",
+   "record": "MS-EM-OVERVIEW#181",
+   "source": "MS-EM-OVERVIEW",
+   "section": "term: access assignment",
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  }
+ ],
+ "sources": [
+  "MS-EM-OVERVIEW"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAuthentication",
+ "localName": "JwtAuthentication",
+ "label": "JWT authentication",
+ "definition": "An OAuth client authentication in which the client presents a signed JWT assertion as defined in RFC 7523",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates_using__jwtauthentication",
+    "label": "authenticates using",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "fromLabel": "client [MCP]",
+    "fromUrl": "ClientMcp.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-CC#33",
+   "source": "MCP-EXT-CC",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#33",
+   "source": "MCP-EXT-CC",
+   "section": "term: jwt authentication",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Clients use JWT Authentication as defined in     [RFC 7523 Section 2.2](https://datatracker.ietf.org/doc/html/rfc7523#section-2.2)."
+  }
+ ],
+ "sources": [
+  "MCP-EXT-CC"
+ ]
+}

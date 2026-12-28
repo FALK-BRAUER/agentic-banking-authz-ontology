@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityRequirement",
+ "localName": "SecurityRequirement",
+ "label": "Security requirement",
+ "definition": "A constraint that defines the security requirements for an A2A agent",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/referencesScheme",
+    "label": "referencesScheme",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "targetLabel": "Security scheme",
+    "targetUrl": "SecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares_security_requirements__securityrequirement",
+    "label": "declares security requirements",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSkill",
+    "fromLabel": "Agent skill",
+    "fromUrl": "AgentSkill.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scheme",
+   "label": "scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#23",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#23",
+   "source": "A2A-SPEC",
+   "section": "term: security requirement",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines the security requirements for an agent."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

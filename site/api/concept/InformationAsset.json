@@ -1,0 +1,143 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+ "localName": "InformationAsset",
+ "label": "Information asset",
+ "definition": "A collection of information, either tangible or intangible, that is worth protecting",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne96bd7a505",
+   "label": "Critical information asset",
+   "url": "Cne96bd7a505.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__informationsystem",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes_staff_contractors_third_parties__thirdpartyprovideroperationalresilience",
+    "label": "includes staff contractors third parties",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+    "targetLabel": "Third-party provider (ICT)",
+    "targetUrl": "ThirdPartyProviderOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL#18",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "Electronic access by applications to data and ICT systems should be limited to a minimum"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+    "fromLabel": "Application",
+    "fromUrl": "ApplicationOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/criticality",
+   "label": "criticality",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "DORA#13",
+   "source": "DORA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  },
+  {
+   "kind": "term",
+   "record": "DORA#13",
+   "source": "DORA",
+   "section": "term: information asset",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "‘information asset’ means a collection of information, either tangible or intangible, that is worth protecting;"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#5",
+   "source": "MAS-TRM",
+   "section": "term: information asset",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#32",
+   "source": "EBA-ICT-GL",
+   "section": "3.3.3 Classification and risk assessment",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "There should be clearly assigned accountability and responsibility for the information assets.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#33",
+   "source": "EBA-ICT-GL",
+   "section": "3.3.3 Classification and risk assessment",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should classify the identified business functions, supporting processes and information assets referred to in paragraphs 15 and 16 in terms of criticality.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#34",
+   "source": "EBA-ICT-GL",
+   "section": "3.3.2 Identification of functions, processes and assets",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "identify, establish and maintain updated mapping of the information assets supporting their business functions and supporting processes",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#35",
+   "source": "EBA-ICT-GL",
+   "section": "3.3.3 Classification and risk assessment",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should review the adequacy of the classification of the information assets and relevant documentation, when risk assessment is performed.",
+   "verb": "should",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "DORA",
+  "EBA-ICT-GL",
+  "MAS-TRM"
+ ]
+}

@@ -1,0 +1,798 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+ "localName": "PolicyDecisionPoint",
+ "label": "PDP",
+ "definition": "A system role that evaluates applicable policy and renders an authorization decision, typically as a service implementing an authorization API",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basesDecisionsOn",
+    "label": "basesDecisionsOn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BaseDocument",
+    "targetLabel": "Base document",
+    "targetUrl": "BaseDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA#2",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "All data loaded into OPA from the outside world"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContextHandler",
+    "targetLabel": "context handler",
+    "targetUrl": "ContextHandler.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#5069",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The PDP SHALL request the values of attributes in the request context from the context handler."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrationPoint",
+    "targetLabel": "PAP",
+    "targetUrl": "PolicyAdministrationPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#20",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that evaluates applicable policy and renders an authorization decision."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2f858a2f1c",
+    "targetLabel": "Status code",
+    "targetUrl": "Cn2f858a2f1c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#4845",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "However, if a PDP returns one of the following XACML-defined \\<StatusCode\\> values and includes a \\<StatusDetail\\> element, then the following rules apply."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#5",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The result of evaluating applicable policy, returned by the PDP to the PEP."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+    "targetLabel": "Policy engine",
+    "targetUrl": "PolicyEngine.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207-C08#794",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "the policy decision point (PDP) is broken down into two logical components: the policy engine and policy administrator"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isolatedFrom",
+    "label": "isolated from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentExecutionEnvironment",
+    "targetLabel": "Agent execution environment",
+    "targetUrl": "AgentExecutionEnvironment.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#89",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that the policy decision point for agent authorization is isolated from the agent's execution environment."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isolated_from__agentexecutionenvironment",
+    "label": "isolated from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentExecutionEnvironment",
+    "targetLabel": "Agent execution environment",
+    "targetUrl": "AgentExecutionEnvironment.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPointMetadata",
+    "targetLabel": "PDP metadata",
+    "targetUrl": "PolicyDecisionPointMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/renders",
+    "label": "renders",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/renders__authorizationdecision",
+    "label": "renders",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDecision",
+    "targetLabel": "authorization decision",
+    "targetUrl": "AuthorizationDecision.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "targetLabel": "PEP",
+    "targetUrl": "PolicyEnforcementPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/clientOf",
+    "label": "client of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#10",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPointMetadata",
+    "fromLabel": "PDP metadata",
+    "fromUrl": "PolicyDecisionPointMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_separate_from__policydecisionpoint",
+    "label": "is separate from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsDecisionsFrom",
+    "label": "requests decisions from",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#10",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The request by a PEP to a PDP to render an authorization decision"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#18",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#3",
+   "source": "OWASP-AISVS",
+   "section": "term: policy decision point",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that the policy decision point for agent authorization is isolated from the agent's execution environment."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#9",
+   "source": "AUTHZEN",
+   "section": "term: policy decision point",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#18",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: policy decision point",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the PDP is the dedicated service that makes the authorization decision (e.g., \"per- mit\" or \"deny\") based on defined policies."
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#20",
+   "source": "XACML3",
+   "section": "term: policy decision point",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The system entity that evaluates applicable policy and renders an authorization decision."
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#81",
+   "source": "AUTHZEN",
+   "section": "11.2 Policy Confidentiality and Sender Authentication",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#82",
+   "source": "AUTHZEN",
+   "section": "8.1 Semantics",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#83",
+   "source": "AUTHZEN",
+   "section": "10.1.3 Request Identification",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#84",
+   "source": "AUTHZEN",
+   "section": "8.1 Semantics",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#85",
+   "source": "AUTHZEN",
+   "section": "9 Policy Decision Point Metadata",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#86",
+   "source": "AUTHZEN",
+   "section": "8.3 The Search API Response",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#87",
+   "source": "AUTHZEN",
+   "section": "11.7 Availability & Denial of Service",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#88",
+   "source": "AUTHZEN",
+   "section": "10 Transport",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#89",
+   "source": "AUTHZEN",
+   "section": "8.2.1 Paginated Requests",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#90",
+   "source": "AUTHZEN",
+   "section": "8.5.1 The Resource Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#91",
+   "source": "AUTHZEN",
+   "section": "8.4.1 The Subject Search API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#92",
+   "source": "AUTHZEN",
+   "section": "9.2 Obtaining Policy Decision Point Metadata",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#93",
+   "source": "AUTHZEN",
+   "section": "10.1.1 JSON Serialization",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#94",
+   "source": "AUTHZEN",
+   "section": "11.6 Authorization Response Integrity",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#95",
+   "source": "AUTHZEN",
+   "section": "2 Model",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#96",
+   "source": "AUTHZEN",
+   "section": "11.2 Policy Confidentiality and Sender Authentication",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#97",
+   "source": "AUTHZEN",
+   "section": "11.2 Policy Confidentiality and Sender Authentication",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#98",
+   "source": "AUTHZEN",
+   "section": "11.2 Policy Confidentiality and Sender Authentication",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#99",
+   "source": "AUTHZEN",
+   "section": "10.1.3 Request Identification",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#94",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "A policy decision point can assess the risk of an agent's requested action in real-time. Routine, low-risk actions are permitted automatically.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#95",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "an anomalous request would dynamically trigger a Client Initiated Backchannel Authentication (CIBA) flow to request explicit, out-of- band human approval.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#96",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.10 Operationalizing Agent Identity and Authorization",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "While an agent itself is a decision point for its own operational logic, the infrastructure it interacts with requires a separate authorization decision point to govern its actions.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#97",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.10 Operationalizing Agent Identity and Authorization",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the PDP is the dedicated service that makes the authorization decision",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#67",
+   "source": "OWASP-AISVS",
+   "section": "C5.2 AI Resource Authorization & Classification",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that the policy decision point for agent authorization is isolated from the agent's execution environment.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#132",
+   "source": "XACML3",
+   "section": "9.2.4 Policy integrity",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "However, the PDP must verify that the key used to sign the policy is one controlled by the purported issuer of the policy.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#133",
+   "source": "XACML3",
+   "section": "7.17 Authorization decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the PDP cannot make a decision, then an \"Indeterminate\" \\<Decision\\> element SHALL be returned.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#134",
+   "source": "XACML3",
+   "section": "9.2.1 Authentication",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "It is equally important for a PDP to authenticate the identity of the PEP and assess the level of trust to determine what, if any, sensitive data should be passed.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#135",
+   "source": "XACML3",
+   "section": "7.19.3 Missing attributes",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "it MUST NOT list the names and data-types of any attribute for which values were supplied in the original request.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#136",
+   "source": "XACML3",
+   "section": "7.18 Obligations and advice",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "no obligations or advice SHALL be returned to the PEP if the rule, policies, or policy sets from which they are drawn are not evaluated, or if their evaluated result is \"Indeterminate\" or \"NotApplicable\"",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#137",
+   "source": "XACML3",
+   "section": "7.17 Authorization decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PDP MUST evaluate the policy set as specified in Sections 5 and 7.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#138",
+   "source": "XACML3",
+   "section": "7.12 Policy evaluation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The value of a policy SHALL be determined only by its contents, considered in relation to the contents of the request context.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#139",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the \\<Target\\> element within the \\<PolicySet\\> element matches the request context, then the \\<PolicySet\\> element MAY be used by the PDP in making its authorization decision.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#140",
+   "source": "XACML3",
+   "section": "5.14 Element \\<Policy\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the \\<Target\\> element within the \\<Policy\\> element matches the request context, then the \\<Policy\\> element MAY be used by the PDP in making its authorization decision.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#141",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<AdviceExpressions\\> element contains a set of advice expressions that MUST be evaluated into advice by the PDP.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#142",
+   "source": "XACML3",
+   "section": "5.14 Element \\<Policy\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A conjunctive sequence of advice expressions which MUST evaluated into advice by the PDP.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#143",
+   "source": "XACML3",
+   "section": "5.14 Element \\<Policy\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A conjunctive sequence of obligation expressions which MUST be evaluated into obligations byt the PDP.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#144",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<ObligationExpressions\\> element contains a set of obligation expressions that MUST be evaluated into obligations by the PDP",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#145",
+   "source": "XACML3",
+   "section": "7.18 Obligations and advice",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "When such a rule, policy, or policy set is evaluated, the obligation or advice expression SHALL be evaluated to an obligation or advice respectively",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#146",
+   "source": "XACML3",
+   "section": "7.18 Obligations and advice",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If any of the attribute assignment expressions in an obligation or advice expression with a matching FulfillOn or AppliesTo attribute evaluates to “Indeterminate”, then the whole rule, policy, or policy set SHALL be “Indeterminate”.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#147",
+   "source": "XACML3",
+   "section": "5.42 Element \\<Request\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "any system conforming to the XACML specification MUST produce exactly the same authorization decisions as if all the inputs had been transformed into the form of an \\<Request\\> element.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#148",
+   "source": "XACML3",
+   "section": "7.18 Obligations and advice",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "SHALL be passed up to the next level of evaluation (the enclosing or referencing policy, policy set, or authorization decision) only if the result of the rule, policy, or policy set being evaluated matches the value of the FulfillOn attribute of the obligation",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#149",
+   "source": "XACML3",
+   "section": "3.1 Data-flow model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PDP requests any additional subject, resource, action, environment and other categories (not shown) attributes from the context handler.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#150",
+   "source": "XACML3",
+   "section": "5.48 Element \\<Result\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the ReturnPolicyIdList attribute in the \\<Request\\> is true (see section 5.42), a PDP that implements this optional feature MUST return a list of all policies which were found to be fully applicable.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#151",
+   "source": "XACML3",
+   "section": "5.42 Element \\<Request\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the implementation does not implement this element, it MUST return an Indeterminate result if it encounters this element.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#152",
+   "source": "XACML3",
+   "section": "7.17 Authorization decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PDP MUST return a response context, with one \\<Decision\\> element of value \"Permit\", \"Deny\", \"Indeterminate\" or \"NotApplicable\".",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#153",
+   "source": "XACML3",
+   "section": "7.17 Authorization decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PDP SHALL return a response context as if it had evaluated a single policy set consisting of this policy-combining algorithm and the set of policies and/or policy sets.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#154",
+   "source": "XACML3",
+   "section": "7.19.3 Missing attributes",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "\"urn:oasis:names:tc:xacml:1.0:status:missing-attribute\"  SHALL be used, to indicate that more information is needed in order for a definitive decision to be rendered.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#155",
+   "source": "XACML3",
+   "section": "9.2.6 Trust model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "They may collect data from it, (for example authentication data) but are responsible for verifying it themselves.",
+   "verb": "may",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AISVS",
+  "XACML3"
+ ]
+}

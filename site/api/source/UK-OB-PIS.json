@@ -1,0 +1,156 @@
+{
+ "id": "UK-OB-PIS",
+ "title": "UK Open Banking Read/Write API Payment Initiation API Profile and Domestic/File Payment (Consent) resource pages, v4.0.1",
+ "issuer": "OBIE (Open Banking Limited)",
+ "version": "Open Banking Read/Write API v4.0.1, Payment Initiation: profile, Domestic and File Payment Consents, Domestic and File Payments",
+ "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+ "licence": "MIT (Open Banking Limited Open Licence)",
+ "policy": "quote",
+ "attribution": "Copyright 2023 Open Banking Limited; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "UK-OB-PIS#19",
+    "UK-OB-PIS#20",
+    "UK-OB-PIS#21",
+    "UK-OB-PIS#22",
+    "UK-OB-PIS#23",
+    "UK-OB-PIS#24",
+    "UK-OB-PIS#25",
+    "UK-OB-PIS#26",
+    "UK-OB-PIS#27",
+    "UK-OB-PIS#28",
+    "UK-OB-PIS#29",
+    "UK-OB-PIS#30",
+    "UK-OB-PIS#31",
+    "UK-OB-PIS#32",
+    "UK-OB-PIS#33",
+    "UK-OB-PIS#34",
+    "UK-OB-PIS#35",
+    "UK-OB-PIS#36",
+    "UK-OB-PIS#37",
+    "UK-OB-PIS#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn73c1245d8a",
+   "label": "Consent authorisation",
+   "url": "../concept/Cn73c1245d8a.json",
+   "records": [
+    "UK-OB-PIS#1",
+    "UK-OB-PIS-SPEC#149",
+    "UK-OB-PIS-SPEC#493"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "UK-OB-PIS#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPayment",
+   "label": "Domestic payment",
+   "url": "../concept/DomesticPayment.json",
+   "records": [
+    "UK-OB-PIS#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPaymentConsent",
+   "label": "Domestic payment consent",
+   "url": "../concept/DomesticPaymentConsent.json",
+   "records": [
+    "UK-OB-PIS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FilePayment",
+   "label": "File payment",
+   "url": "../concept/FilePayment.json",
+   "records": [
+    "UK-OB-PIS#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+   "label": "Multi-authorisation",
+   "url": "../concept/Multiauthorisation.json",
+   "records": [
+    "UK-OB-PIS#2",
+    "UK-OB-PIS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Obauthorisation1",
+   "label": "Authorisation type request",
+   "url": "../concept/Obauthorisation1.json",
+   "records": [
+    "UK-OB-PIS#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Obmultiauthorisation1",
+   "label": "OB multi authorisation",
+   "url": "../concept/Obmultiauthorisation1.json",
+   "records": [
+    "UK-OB-PIS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentDetails",
+   "label": "payment details",
+   "url": "../concept/PaymentDetails.json",
+   "records": [
+    "UK-OB-PIS · https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+    "UK-OB-PIS-C08#2278"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "UK-OB-PIS#43",
+    "UK-OB-PIS#44",
+    "UK-OB-PIS#45",
+    "UK-OB-PIS#46",
+    "UK-OB-PIS-C08#738",
+    "UK-OB-PIS-SPEC#177"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+   "label": "Payment-order consent",
+   "url": "../concept/PaymentOrderConsent.json",
+   "records": [
+    "UK-OB-PIS#41",
+    "UK-OB-PIS#42",
+    "UK-OB-PIS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-OB-PIS#2",
+    "UK-OB-PIS#52"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-OB-PIS#47",
+    "UK-OB-PIS#48"
+   ]
+  }
+ ]
+}

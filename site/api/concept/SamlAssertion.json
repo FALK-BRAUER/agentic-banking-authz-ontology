@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+ "localName": "SamlAssertion",
+ "label": "SAML assertion",
+ "definition": "An identity assertion in the OASIS SAML format that an identity provider issues for single sign-on",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "IdentityAssertion.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cddb4b3d6",
+   "label": "SAML 2.0 assertion",
+   "url": "Cn4cddb4b3d6.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbfc2acb8a7",
+   "label": "SAML 1.1 assertion",
+   "url": "Cnbfc2acb8a7.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "targetLabel": "End user",
+    "targetUrl": "EndUserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "targetLabel": "MCP client",
+    "targetUrl": "McpClient.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#16",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#16",
+   "source": "MCP-EXT-EMA",
+   "section": "term: saml assertion",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Identity Assertion (ID Token or SAML assertion)"
+  }
+ ],
+ "sources": [
+  "MCP-EXT-EMA"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestOpenBankingApac",
+ "localName": "AuthorizationRequestOpenBankingApac",
+ "label": "authorization request [Open banking APAC]",
+ "definition": "this scope **MUST** be present on each authentication request.",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "targetLabel": "Data holder",
+    "targetUrl": "Cn914dd8962e.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3724",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "This example demonstrates how an ADR may send a staged authorisation request (using PAR) in the back-channel to the Data Holder."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/openid",
+   "label": "openid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/profile",
+   "label": "profile",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDR#10",
+   "source": "AU-CDR",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/"
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

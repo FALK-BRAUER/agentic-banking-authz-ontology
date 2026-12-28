@@ -1,0 +1,95 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenErrorResponse",
+ "localName": "TokenErrorResponse",
+ "label": "Token error response",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#21",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OpenidProvider",
+    "fromLabel": "OpenID provider",
+    "fromUrl": "OpenidProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_denied",
+   "label": "access_denied",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/invalid_grant",
+   "label": "invalid_grant",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/invalid_request",
+   "label": "invalid_request",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/invalid_target",
+   "label": "invalid_target",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CIBA#21",
+   "source": "CIBA",
+   "section": null,
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#21",
+   "source": "CIBA",
+   "section": "term: token error response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#54",
+   "source": "ID-JAG",
+   "section": "term: token error response",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "access_denied: the ID-JAG is valid but the End-User or Client is not authorized at the Resource Authorization Server (for example the End-User lacks a license, entitlement, or provisioning record, or"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "ID-JAG"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "id": "EBICS-30",
+ "title": "EBICS 3.0 specification (incl. distributed electronic signature / VEU)",
+ "issuer": "EBICS company",
+ "version": "V 3.0.2 (valid from 30 December 2022; per ebics.org specification page)",
+ "url": "https://www.ebics.org/en/technical-information/ebics-specification",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": []
+}

@@ -1,0 +1,169 @@
+{
+ "id": "RFC3161",
+ "title": "RFC 3161 Time-Stamp Protocol (TSP)",
+ "issuer": "IETF",
+ "version": "RFC 3161 (updated by RFC 5816)",
+ "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Accuracy",
+   "label": "Accuracy",
+   "url": "../concept/Accuracy.json",
+   "records": [
+    "RFC3161#1",
+    "RFC3161#42"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaac9f470ed",
+   "label": "Requesting entity",
+   "url": "../concept/Cnaac9f470ed.json",
+   "records": [
+    "RFC3161#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne409619806",
+   "label": "PKI status info",
+   "url": "../concept/Cne409619806.json",
+   "records": [
+    "RFC3161#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee872ca005",
+   "label": "Valid request",
+   "url": "../concept/Cnee872ca005.json",
+   "records": [
+    "RFC3161#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DigitalCertificate",
+   "label": "Digital certificate",
+   "url": "../concept/DigitalCertificate.json",
+   "records": [
+    "RFC3161#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EvidenceRecordingAuthority",
+   "label": "Evidence recording authority",
+   "url": "../concept/EvidenceRecordingAuthority.json",
+   "records": [
+    "RFC3161#109"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Messageimprint",
+   "label": "Message imprint",
+   "url": "../concept/Messageimprint.json",
+   "records": [
+    "RFC3161#16",
+    "RFC3161#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivateKey",
+   "label": "Private key",
+   "url": "../concept/PrivateKey.json",
+   "records": [
+    "RFC3161#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Timestampreq",
+   "label": "Time-stamp request",
+   "url": "../concept/Timestampreq.json",
+   "records": [
+    "RFC3161#6",
+    "RFC3161#60",
+    "RFC3161#61"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Timestampresp",
+   "label": "Time-stamp response",
+   "url": "../concept/Timestampresp.json",
+   "records": [
+    "RFC3161#62",
+    "RFC3161#63",
+    "RFC3161#64",
+    "RFC3161#65",
+    "RFC3161#66",
+    "RFC3161#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+   "label": "Time-stamp token",
+   "url": "../concept/Timestamptoken.json",
+   "records": [
+    "RFC3161#11",
+    "RFC3161#67",
+    "RFC3161#68",
+    "RFC3161#69",
+    "RFC3161#70",
+    "RFC3161#71",
+    "RFC3161#72",
+    "RFC3161#8",
+    "RFC3161-C08#1115"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Tsa",
+   "label": "TSA",
+   "url": "../concept/Tsa.json",
+   "records": [
+    "RFC3161#73",
+    "RFC3161#74",
+    "RFC3161#75",
+    "RFC3161#76",
+    "RFC3161#77",
+    "RFC3161#78",
+    "RFC3161#79",
+    "RFC3161#80",
+    "RFC3161#81",
+    "RFC3161#82",
+    "RFC3161#83",
+    "RFC3161#84",
+    "RFC3161#85",
+    "RFC3161#86",
+    "RFC3161#87",
+    "RFC3161#88",
+    "RFC3161#89",
+    "RFC3161#9",
+    "RFC3161#90",
+    "RFC3161#91",
+    "RFC3161#92",
+    "RFC3161#93",
+    "RFC3161-C08#261"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TsaPolicy",
+   "label": "tsa policy",
+   "url": "../concept/TsaPolicy.json",
+   "records": [
+    "RFC3161#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Tstinfo",
+   "label": "Time-stamp token info",
+   "url": "../concept/Tstinfo.json",
+   "records": [
+    "RFC3161#100",
+    "RFC3161#101",
+    "RFC3161#102",
+    "RFC3161#103",
+    "RFC3161#104",
+    "RFC3161#11",
+    "RFC3161#99"
+   ]
+  }
+ ]
+}

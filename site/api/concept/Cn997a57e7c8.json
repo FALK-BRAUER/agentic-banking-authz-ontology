@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn997a57e7c8",
+ "localName": "Cn997a57e7c8",
+ "label": "Credential status object",
+ "definition": "A record that is the value of a verifiable credential's credentialStatus property, telling verifiers the credential's status",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2-C08#2876",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "**credentialStatus** [property](#dfn-property) for discovering information related to the status of a [verifiable credential](#dfn-verifiable-credential)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#4",
+   "source": "W3C-VC2",
+   "section": "term: credential status object",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "If present, the value associated with the `credentialStatus` [property](#dfn-property) is a single object or a set of one or more objects."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

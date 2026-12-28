@@ -1,0 +1,171 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+ "localName": "AuthenticationContextClass",
+ "label": "Authentication context class",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfiedBy",
+    "label": "satisfiedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationMethodReference",
+    "targetLabel": "amr",
+    "targetUrl": "AuthenticationMethodReference.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#5",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne7976663a0",
+    "fromLabel": "acr",
+    "fromUrl": "Cne7976663a0.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8176#28",
+      "source": "RFC8176",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+      "quote": "Interactions using \"acr_values\" request that the specified Authentication Context Classes be used"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AcrClaimRequest",
+    "fromLabel": "acr claim request",
+    "fromUrl": "AcrClaimRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8176#28",
+      "source": "RFC8176",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+      "quote": "Interactions using \"acr_values\" request that the specified Authentication Context Classes be used"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+    "fromLabel": "Authentication request",
+    "fromUrl": "AuthenticationRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#13",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "acr_values: A space-separated string listing the authentication context class reference values in order of preference."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequirementsChallenge",
+    "fromLabel": "Step-up challenge",
+    "fromUrl": "AuthenticationRequirementsChallenge.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfies",
+    "label": "satisfies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#50",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+    "fromLabel": "Authentication event",
+    "fromUrl": "AuthenticationEventNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfies",
+    "label": "satisfies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+    "fromLabel": "authentication event [OAuth]",
+    "fromUrl": "AuthenticationEventOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDC-CORE#4",
+   "source": "OIDC-CORE",
+   "section": null,
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#4",
+   "source": "OIDC-CORE",
+   "section": "term: authentication context class",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8176#1",
+   "source": "RFC8176",
+   "section": "term: authentication context class",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "An Authentication Context Class specifies a set of business rules that authentications are being requested to satisfy."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#3",
+   "source": "RFC9470",
+   "section": "term: authentication context class",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "acr: String specifying an authentication context class reference value that identifies the authentication context class that was satisfied by the user-authentication event performed."
+  }
+ ],
+ "sources": [
+  "OIDC-CORE",
+  "RFC8176",
+  "RFC9470"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractDataProtection",
+ "localName": "ContractDataProtection",
+ "label": "contract [Data protection]",
+ "definition": "the personal data provided by P that A may disclose to another organisation; or",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+    "targetLabel": "Personal data",
+    "targetUrl": "PersonalData.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA#11",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "the personal data provided by P that A may disclose to another organisation"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/disclosure_purpose",
+   "label": "disclosure_purpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/personal_data_that_a_may_disclose_to_another_organization",
+   "label": "personal_data_that_a_may_disclose_to_another_organization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#11",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

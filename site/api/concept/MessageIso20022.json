@@ -1,0 +1,203 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+ "localName": "MessageIso20022",
+ "label": "Payment status report",
+ "definition": "A message that an instructed agent sends to the previous party in the payment chain (our wording from usage; the source names the CustomerPaymentStatusReport message)",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originalgroupinformationandstatus",
+    "targetLabel": "Original group information and status",
+    "targetUrl": "Originalgroupinformationandstatus.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#20",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Definition: Original group information concerning the group of transactions, to which the status report message refers to."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originalpaymentinformationandstatus",
+    "targetLabel": "Original payment information and status",
+    "targetUrl": "Originalpaymentinformationandstatus.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#21",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Information concerning the original payment information, to which the status report message refers."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Paymentinformation",
+    "targetLabel": "Payment information",
+    "targetUrl": "Paymentinformation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#23",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Definition: Set of characteristics that applies to the debit side of the payment transactions included in the credit transfer initiation."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Transactioninformationandstatus",
+    "targetLabel": "Transaction information and status",
+    "targetUrl": "Transactioninformationandstatus.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#25",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Provides information on the original transactions to which the status report message refers."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+    "targetLabel": "Financial institution",
+    "targetUrl": "FinancialInstitution.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#18",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "sent by an instructed agent to the previous party in the payment chain"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#20",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "to which the status report message refers to"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Originalgroupinformationandstatus",
+    "fromLabel": "Original group information and status",
+    "fromUrl": "Originalgroupinformationandstatus.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#21",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Information concerning the original payment information, to which the status report message refers."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Originalpaymentinformationandstatus",
+    "fromLabel": "Original payment information and status",
+    "fromUrl": "Originalpaymentinformationandstatus.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#25",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Provides information on the original transactions to which the status report message refers."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Transactioninformationandstatus",
+    "fromLabel": "Transaction information and status",
+    "fromUrl": "Transactioninformationandstatus.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#18",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#18",
+   "source": "ISO20022-PAY",
+   "section": "term: message",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The CustomerPaymentStatusReport message is sent by an instructed agent to the previous party in the payment chain."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#144",
+   "source": "ISO20022-PAY",
+   "section": "1.1 List of MessageDefinitions",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "It is used to inform this party about the positive or negative status of an instruction (either single or file).",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

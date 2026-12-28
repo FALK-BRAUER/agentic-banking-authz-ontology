@@ -1,0 +1,194 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SystemOperationalResilience",
+ "localName": "SystemOperationalResilience",
+ "label": "System",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+   "label": "Critical system",
+   "url": "CriticalSystem.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#10",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#10",
+   "source": "MAS-N644",
+   "section": "term: system",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#35",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management, paragraph 6",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#84",
+   "source": "NIST-800-53",
+   "section": "AU-9 Protection of Audit Information",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Alert [Assignment: organization-defined personnel or roles] upon detection of unauthorized access, modification, or deletion of audit information.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#85",
+   "source": "NIST-800-53",
+   "section": "AU-10(1) Non-repudiation | Association of Identities",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Bind the identity of the information producer with the information to [Assignment: organization-defined strength of binding]; and",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#86",
+   "source": "NIST-800-53",
+   "section": "AC-3 Access Enforcement",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Employ an audited override of automated access control mechanisms under [Assignment: organization-defined conditions] by [Assignment: organization-defined roles].",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#87",
+   "source": "NIST-800-53",
+   "section": "AC-3(7) Access Enforcement | Role-based Access Control",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce a role-based access control policy over defined subjects and objects and control access based upon [Assignment: organization-defined roles and users authorized to assume such roles].",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#88",
+   "source": "NIST-800-53",
+   "section": "AC-3 Access Enforcement",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce approved authorizations for logical access to information and system resources in accordance with applicable access control policies.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#89",
+   "source": "NIST-800-53",
+   "section": "AC-3(13) Access Enforcement | Attribute-based Access Control",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce attribute-based access control policy over defined subjects and objects and control access based upon [Assignment: organization-defined attributes to assume access permissions].",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#90",
+   "source": "NIST-800-53",
+   "section": "AC-3 Access Enforcement",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce dual authorization for [Assignment: organization-defined privileged commands and/or other organization-defined actions].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#91",
+   "source": "NIST-800-53",
+   "section": "AC-3 Access Enforcement",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce the revocation of access authorizations resulting from changes to the security attributes of subjects and objects based on [Assignment: organization-defined rules governing the timing of revocations of access authorizations].",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#92",
+   "source": "NIST-800-53",
+   "section": "AU-3 Content of Audit Records",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Ensure that audit records contain information that establishes the following:",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#93",
+   "source": "NIST-800-53",
+   "section": "AC-6(10) Least Privilege | Prohibit Non-privileged Users from Executing Privileged Functions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Prevent non-privileged users from executing privileged functions.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#94",
+   "source": "NIST-800-53",
+   "section": "AU-9 Protection of Audit Information",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion; and",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#95",
+   "source": "NIST-800-53",
+   "section": "AU-10 Non-repudiation",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Provide irrefutable evidence that an individual (or process acting on behalf of an individual) has performed [Assignment: organization-defined actions to be covered by non- repudiation].",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#96",
+   "source": "NIST-800-53",
+   "section": "AU-10(1) Non-repudiation | Association of Identities",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Provide the means for authorized individuals to determine the identity of the producer of the information.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#97",
+   "source": "NIST-800-53",
+   "section": "IA-9 Service Identification and Authentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Uniquely identify and authenticate [Assignment: organization-defined system services and applications] before establishing communications with devices, users, or other services or applications.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "MAS-N644",
+  "NIST-800-53"
+ ]
+}

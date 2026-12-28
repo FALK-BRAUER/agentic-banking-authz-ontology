@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgencyNist",
+ "localName": "AgencyNist",
+ "label": "Agency (government)",
+ "definition": "An organisation that is a government agency bound to document enforced session limits in its system security plan",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InactivityTimeout",
+    "targetLabel": "Inactivity timeout",
+    "targetUrl": "InactivityTimeout.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2874",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OverallTimeout",
+    "targetLabel": "Overall timeout",
+    "targetUrl": "OverallTimeout.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63B-C08#2874",
+      "source": "NIST-800-63B",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+      "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63B#16",
+   "source": "NIST-800-63B",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63B#16",
+   "source": "NIST-800-63B",
+   "section": "term: Agency",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced in a system security plan"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#16",
+   "source": "NIST-800-63B",
+   "section": "5.2 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Agencies SHALL establish and document the inactivity and overall time limits being enforced in a system security plan",
+   "verb": "SHALL",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "NIST-800-63B"
+ ]
+}

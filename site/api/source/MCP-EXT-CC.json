@@ -1,0 +1,152 @@
+{
+ "id": "MCP-EXT-CC",
+ "title": "MCP authorization extension: OAuth Client Credentials (stable)",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": "2026-07-28",
+ "url": "https://github.com/modelcontextprotocol/ext-auth",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "MCP-EXT-CC#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "MCP-EXT-CC#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AdministrativeChannel",
+   "label": "Administrative channel",
+   "url": "../concept/AdministrativeChannel.json",
+   "records": [
+    "MCP-EXT-CC#34"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "MCP-EXT-CC#2",
+    "MCP-EXT-CC#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "MCP-EXT-CC#24",
+    "MCP-EXT-CC#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+   "label": "Client credentials",
+   "url": "../concept/ClientCredential.json",
+   "records": [
+    "MCP-EXT-CC#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientCredentialsFlow",
+   "label": "Client credentials flow",
+   "url": "../concept/ClientCredentialsFlow.json",
+   "records": [
+    "MCP-EXT-CC#27",
+    "MCP-EXT-CC#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+   "label": "client [MCP]",
+   "url": "../concept/ClientMcp.json",
+   "records": [
+    "MCP-EXT-CC#25",
+    "MCP-EXT-CC#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientSecret",
+   "label": "Client secret",
+   "url": "../concept/ClientSecret.json",
+   "records": [
+    "MCP-EXT-CC#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "MCP-EXT-CC#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationMcp",
+   "label": "implementation [MCP]",
+   "url": "../concept/ImplementationMcp.json",
+   "records": [
+    "MCP-EXT-CC#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAssertion",
+   "label": "JWT assertion",
+   "url": "../concept/JwtAssertion.json",
+   "records": [
+    "MCP-EXT-CC#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAuthentication",
+   "label": "JWT authentication",
+   "url": "../concept/JwtAuthentication.json",
+   "records": [
+    "MCP-EXT-CC#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "MCP-EXT-CC#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "MCP-EXT-CC#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+   "label": "Protected resource metadata",
+   "url": "../concept/ProtectedResourceMetadata.json",
+   "records": [
+    "MCP-EXT-CC#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateHeader",
+   "label": "WWW-Authenticate",
+   "url": "../concept/WwwAuthenticateHeader.json",
+   "records": [
+    "MCP-EXT-CC#12"
+   ]
+  }
+ ]
+}

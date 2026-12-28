@@ -1,0 +1,253 @@
+{
+ "id": "RFC8693",
+ "title": "OAuth 2.0 Token Exchange",
+ "issuer": "IETF",
+ "version": "RFC 8693",
+ "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC8693#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+   "label": "Actor",
+   "url": "../concept/ActorOauth.json",
+   "records": [
+    "RFC8693#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC8693#3",
+    "RFC8693#61",
+    "RFC8693#62",
+    "RFC8693#63",
+    "RFC8693#64",
+    "RFC8693#65",
+    "RFC8693#66",
+    "RFC8693#67",
+    "RFC8693#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC8693#4",
+    "RFC8693#69"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19456f26a5",
+   "label": "Token type identifier",
+   "url": "../concept/Cn19456f26a5.json",
+   "records": [
+    "RFC8693#21",
+    "RFC8693#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cddb4b3d6",
+   "label": "SAML 2.0 assertion",
+   "url": "../concept/Cn4cddb4b3d6.json",
+   "records": [
+    "RFC8693#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb594325cd6",
+   "label": "act claim",
+   "url": "../concept/Cnb594325cd6.json",
+   "records": [
+    "RFC8693#22",
+    "RFC8693-C08#679",
+    "RFC8693-C08#712"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbfc2acb8a7",
+   "label": "SAML 1.1 assertion",
+   "url": "../concept/Cnbfc2acb8a7.json",
+   "records": [
+    "RFC8693#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf96b70b2fd",
+   "label": "Principal (token exchange)",
+   "url": "../concept/Cnf96b70b2fd.json",
+   "records": [
+    "RFC8693#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+   "label": "Composite token",
+   "url": "../concept/CompositeToken.json",
+   "records": [
+    "RFC8693#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationOauth",
+   "label": "Delegation (token exchange)",
+   "url": "../concept/DelegationOauth.json",
+   "records": [
+    "RFC8693#6",
+    "RFC8693#72",
+    "RFC8693-C08#215"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "RFC8693#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Impersonation",
+   "label": "Impersonation",
+   "url": "../concept/Impersonation.json",
+   "records": [
+    "RFC8693#74",
+    "RFC8693#75",
+    "RFC8693#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "RFC8693#10",
+    "RFC8693#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+   "label": "JWT",
+   "url": "../concept/Jwt.json",
+   "records": [
+    "RFC8693#76",
+    "RFC8693#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth20TokenIntrospectionResponse",
+   "label": "oauth 2 0 token introspection response",
+   "url": "../concept/Oauth20TokenIntrospectionResponse.json",
+   "records": [
+    "RFC8693#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+   "label": "Delegating principal",
+   "url": "../concept/PrincipalAiGovernanceOauth.json",
+   "records": [
+    "RFC8693#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "RFC8693#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC8693#120"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+   "label": "Security token",
+   "url": "../concept/SecurityToken.json",
+   "records": [
+    "RFC8693#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityTokenService",
+   "label": "STS",
+   "url": "../concept/SecurityTokenService.json",
+   "records": [
+    "RFC8693#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectOauth",
+   "label": "Token subject",
+   "url": "../concept/SubjectOauth.json",
+   "records": [
+    "RFC8693#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+   "label": "Subject token",
+   "url": "../concept/SubjectToken.json",
+   "records": [
+    "RFC8693#127"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+   "label": "Token exchange request",
+   "url": "../concept/TokenExchangeRequest.json",
+   "records": [
+    "RFC8693#127",
+    "RFC8693#19",
+    "RFC8693#83",
+    "RFC8693#84",
+    "RFC8693#85",
+    "RFC8693#86",
+    "RFC8693#87",
+    "RFC8693#88",
+    "RFC8693#89",
+    "RFC8693#90",
+    "RFC8693#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeResponse",
+   "label": "Token exchange response",
+   "url": "../concept/TokenExchangeResponse.json",
+   "records": [
+    "RFC8693#20",
+    "RFC8693#92",
+    "RFC8693#93",
+    "RFC8693#94",
+    "RFC8693#95",
+    "RFC8693#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIntrospectionResponseOauth",
+   "label": "token introspection response [OAuth]",
+   "url": "../concept/TokenIntrospectionResponseOauth.json",
+   "records": [
+    "RFC8693#57"
+   ]
+  }
+ ]
+}

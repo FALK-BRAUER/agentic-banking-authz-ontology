@@ -1,0 +1,234 @@
+{
+ "id": "DORA",
+ "title": "DORA (Reg 2022/2554) + RTS ICT risk management framework (Reg 2024/1774)",
+ "issuer": "EU",
+ "version": "Regulation (EU) 2022/2554, OJ L 333, 27.12.2022",
+ "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn064c01e1e3",
+   "label": "Critical or important function",
+   "url": "../concept/Cn064c01e1e3.json",
+   "records": [
+    "DORA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d217284a5",
+   "label": "Network and information system",
+   "url": "../concept/Cn3d217284a5.json",
+   "records": [
+    "DORA#16",
+    "DORA-C08#1642"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn522127e180",
+   "label": "Critical ICT third-party service provider",
+   "url": "../concept/Cn522127e180.json",
+   "records": [
+    "DORA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn757cab762a",
+   "label": "ICT concentration risk",
+   "url": "../concept/Cn757cab762a.json",
+   "records": [
+    "DORA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c7f9745e6",
+   "label": "ICT subcontractor established in a third country",
+   "url": "../concept/Cn7c7f9745e6.json",
+   "records": [
+    "DORA#9",
+    "DORA-C08#1719"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c10846e99",
+   "label": "ICT third-party service provider established in a third country",
+   "url": "../concept/Cn8c10846e99.json",
+   "records": [
+    "DORA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c717d0197",
+   "label": "Register of information",
+   "url": "../concept/Cn8c717d0197.json",
+   "records": [
+    "DORA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9346d0b9af",
+   "label": "Legacy ICT system",
+   "url": "../concept/Cn9346d0b9af.json",
+   "records": [
+    "DORA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbb14c5423c",
+   "label": "ICT third-party risk",
+   "url": "../concept/Cnbb14c5423c.json",
+   "records": [
+    "DORA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd58e8a6000",
+   "label": "Information security policy",
+   "url": "../concept/Cnd58e8a6000.json",
+   "records": [
+    "DORA-C08#2136"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne21ff17e7b",
+   "label": "ICT asset",
+   "url": "../concept/Cne21ff17e7b.json",
+   "records": [
+    "DORA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne4c93b90c8",
+   "label": "ICT service",
+   "url": "../concept/Cne4c93b90c8.json",
+   "records": [
+    "DORA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnea6ef2d597",
+   "label": "ICT risk",
+   "url": "../concept/Cnea6ef2d597.json",
+   "records": [
+    "DORA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfd159cd38a",
+   "label": "ICT intra-group service provider",
+   "url": "../concept/Cnfd159cd38a.json",
+   "records": [
+    "DORA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CriticalOrImportantFunction",
+   "label": "critical or important function",
+   "url": "../concept/CriticalOrImportantFunction.json",
+   "records": [
+    "DORA · https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CyberAttack",
+   "label": "Cyber-attack",
+   "url": "../concept/CyberAttack.json",
+   "records": [
+    "DORA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+   "label": "Financial entity",
+   "url": "../concept/FinancialEntity.json",
+   "records": [
+    "DORA#38",
+    "DORA#39",
+    "DORA#40",
+    "DORA#41",
+    "DORA#42",
+    "DORA#43",
+    "DORA#44",
+    "DORA#45",
+    "DORA#46",
+    "DORA#47",
+    "DORA#48",
+    "DORA#49",
+    "DORA#50",
+    "DORA#51",
+    "DORA#52",
+    "DORA#53",
+    "DORA#54",
+    "DORA#55",
+    "DORA#56",
+    "DORA#57",
+    "DORA#58",
+    "DORA#59",
+    "DORA#60",
+    "DORA#61",
+    "DORA#62",
+    "DORA#63",
+    "DORA#64",
+    "DORA#65",
+    "DORA#66",
+    "DORA#67",
+    "DORA#68",
+    "DORA#69",
+    "DORA#70",
+    "DORA#71",
+    "DORA#72",
+    "DORA#73",
+    "DORA#74",
+    "DORA#75",
+    "DORA#76",
+    "DORA#77",
+    "DORA#78",
+    "DORA-C08#1899",
+    "DORA-C08#2096",
+    "DORA-C08R#1642"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+   "label": "Information asset",
+   "url": "../concept/InformationAsset.json",
+   "records": [
+    "DORA#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InventoryOperationalResilience",
+   "label": "Inventory",
+   "url": "../concept/InventoryOperationalResilience.json",
+   "records": [
+    "DORA#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ManagementBody",
+   "label": "Management body",
+   "url": "../concept/ManagementBody.json",
+   "records": [
+    "DORA#15",
+    "DORA#86",
+    "DORA#87",
+    "DORA#88",
+    "DORA#89",
+    "DORA#90",
+    "DORA#91",
+    "DORA#92",
+    "DORA#93",
+    "DORA#94"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+   "label": "Third-party provider (ICT)",
+   "url": "../concept/ThirdPartyProviderOperationalResilience.json",
+   "records": [
+    "DORA#11"
+   ]
+  }
+ ]
+}

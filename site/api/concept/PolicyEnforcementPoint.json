@@ -1,0 +1,747 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+ "localName": "PolicyEnforcementPoint",
+ "label": "PEP",
+ "definition": "A system role that intercepts requests between a subject and a resource, makes decision requests and enforces authorization decisions by enabling, monitoring and terminating access",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbd37b0370f",
+   "label": "Base PEP",
+   "url": "Cnbd37b0370f.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbfacd5954e",
+   "label": "Deny-biased PEP",
+   "url": "Cnbfacd5954e.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnead9847bd3",
+   "label": "Permit-biased PEP",
+   "url": "Cnead9847bd3.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/clientOf",
+    "label": "client of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "targetLabel": "PDP",
+    "targetUrl": "PolicyDecisionPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/communicatesWith",
+    "label": "communicates with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrator",
+    "targetLabel": "Policy administrator (PA)",
+    "targetUrl": "PolicyAdministrator.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "targetLabel": "PDP",
+    "targetUrl": "PolicyDecisionPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDecision",
+    "targetLabel": "authorization decision",
+    "targetUrl": "AuthorizationDecision.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#21",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that performs access control, by making decision requests and enforcing authorization decisions."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces__decision",
+    "label": "enforces",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuditLog",
+    "targetLabel": "Decision audit log",
+    "targetUrl": "AuditLog.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+    "targetLabel": "Audit log",
+    "targetUrl": "Cna2d0d7ad0e.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#5",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "This enables the PEP to generate enriched audit logs"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_separate_from__policydecisionpoint",
+    "label": "is separate from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "targetLabel": "PDP",
+    "targetUrl": "PolicyDecisionPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesTo",
+    "label": "issues to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPointState",
+    "targetLabel": "PolicyEnforcementPointState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/parses",
+    "label": "parses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegatedCredential",
+    "targetLabel": "Delegated credential",
+    "targetUrl": "DelegatedCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4f93cd376b",
+    "targetLabel": "Obligation",
+    "targetUrl": "Cn4f93cd376b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#16",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "An operation specified in a rule, policy or policy set that should be performed by the PEP"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsDecisionsFrom",
+    "label": "requests decisions from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "targetLabel": "PDP",
+    "targetUrl": "PolicyDecisionPoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#10",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The request by a PEP to a PDP to render an authorization decision"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#7",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "This component is responsible for establishing and/or shutting down the communication path between a subject and a resource (via commands to relevant PEPs)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrator",
+    "fromLabel": "Policy administrator (PA)",
+    "fromUrl": "PolicyAdministrator.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08R#1607",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8bbf435fbc",
+    "fromLabel": "Request identifier",
+    "fromUrl": "Cn8bbf435fbc.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1066",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn62350f21bb",
+    "fromLabel": "Resource search request",
+    "fromUrl": "Cn62350f21bb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#5",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The result of evaluating applicable policy, returned by the PDP to the PEP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "fromLabel": "Policy decision",
+    "fromUrl": "Decision.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#15",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#15",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: policy enforcement point",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "A pre- execution Policy Enforcement Point (PEP/PDP) validates intent and arguments, enforces schemas and rate limits, issues short-lived credentials, and revokes or audits on drift."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#11",
+   "source": "AUTHZEN",
+   "section": "term: policy enforcement point",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#20",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: policy enforcement point",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The PEP is the component that inter- cepts an incoming request (e.g., an API gateway, service mesh sidecar, or middleware)"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-207#8",
+   "source": "NIST-800-207",
+   "section": "term: policy enforcement point",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Policy enforcement point (PEP): This system is responsible for enabling, monitoring, and eventually terminating connections between a subject and an enterprise resource."
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#21",
+   "source": "XACML3",
+   "section": "term: policy enforcement point",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The system entity that performs access control, by making decision requests and enforcing authorization decisions."
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#105",
+   "source": "AUTHZEN",
+   "section": "5.5 Decision",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#106",
+   "source": "AUTHZEN",
+   "section": "9.2.3 Policy Decision Point Metadata Validation",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#107",
+   "source": "AUTHZEN",
+   "section": "11.1 Communication Integrity and Confidentiality",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#108",
+   "source": "AUTHZEN",
+   "section": "7.1 The Access Evaluations API Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#109",
+   "source": "AUTHZEN",
+   "section": "10.1 HTTPS JSON Binding",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#110",
+   "source": "AUTHZEN",
+   "section": "11.4 Trust",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#111",
+   "source": "AUTHZEN",
+   "section": "10.1.3 Request Identification",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#112",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#113",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#114",
+   "source": "AUTHZEN",
+   "section": "5.5 Decision",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#115",
+   "source": "AUTHZEN",
+   "section": "9.1.3 Signature Parameter",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#116",
+   "source": "AUTHZEN",
+   "section": "9.2.3 Policy Decision Point Metadata Validation",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#117",
+   "source": "AUTHZEN",
+   "section": "10.1 HTTPS JSON Binding",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#118",
+   "source": "AUTHZEN",
+   "section": "10.1.3 Request Identification",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "RECOMMENDED",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#119",
+   "source": "AUTHZEN",
+   "section": "9.2.3 Policy Decision Point Metadata Validation",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#44",
+   "source": "NIST-800-207",
+   "section": "3.1.1 ZTA Using Enhanced Identity Governance",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "components protecting the resource must have a way to forward requests to a policy engine service or authenticate the subject and approve the request before granting access.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#100",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.11 Closing the Auditability Gap",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "This enables the PEP to generate enriched audit logs that unambiguously record not only who authorized an action but also which specific agent instance performed it.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#101",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.10 Operationalizing Agent Identity and Authorization",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The PEP is the component that inter- cepts an incoming request",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#98",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.10 Operationalizing Agent Identity and Authorization",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "It can inspect a modern, rich agent identity token and exchange it for a simple API key or legacy credential expected by a downstream service",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#99",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.10 Operationalizing Agent Identity and Authorization",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The PEP is the ideal place to parse a delegated credential and differentiate between the user who granted authority and the agent acting on their behalf.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#147",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "A pre- execution Policy Enforcement Point (PEP/PDP) validates intent and arguments, enforces schemas and rate limits, issues short-lived credentials, and revokes or audits on drift.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#148",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Treat LLM or planner outputs as untrusted.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#156",
+   "source": "XACML3",
+   "section": "7.2.1 Base PEP",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If obligations accompany the decision, then the PEP SHALL permit access only if it understands and it can and will discharge those obligations.",
+   "verb": "SHALL",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#157",
+   "source": "XACML3",
+   "section": "5.14 Element <Policy>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the PEP does not understand, or cannot fulfill, any of the obligations, then it MUST act according to the PEP bias.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#158",
+   "source": "XACML3",
+   "section": "9.2.1 Authentication",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "it is important for a PEP to authenticate the identity of the PDP to which it sends decision requests.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#159",
+   "source": "XACML3",
+   "section": "3.1 Data-flow model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PEP fulfills the obligations.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#160",
+   "source": "XACML3",
+   "section": "7.2 Policy enforcement point",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The PEP MUST abide by the authorization decision as described in one of the following sub-sections",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#161",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The resulting advice MAY be safely ignored by the PEP in conjunction with the authorization decision.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#162",
+   "source": "XACML3",
+   "section": "5.48 Element \\<Result\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "It MAY include a set of advice with supplemental information which MAY be safely ignored by the PEP.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#163",
+   "source": "XACML3",
+   "section": "5.35 Element \\<Advice\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The values of the advice arguments MAY be interpreted by the PEP.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#164",
+   "source": "XACML3",
+   "section": "5.35 Element \\<Advice\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The value of the advice identifier MAY be interpreted by the PEP.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#165",
+   "source": "XACML3",
+   "section": "7.19.3 Missing attributes",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A PEP MAY resubmit a refined request context in response to a \\<Decision\\> element contents of \"Indeterminate\" with a status code of  \"urn:oasis:names:tc:xacml:1.0:status:missing-attribute\"",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#166",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the PEP does not understand or cannot fulfill any of the obligations, then it MUST act according to the PEP bias.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#167",
+   "source": "XACML3",
+   "section": "9.2.6 Trust model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The correct operation of the system depends on the ability of the PEP to actually enforce policy decisions.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#168",
+   "source": "XACML3",
+   "section": "5.14 Element \\<Policy\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The corresponsding obligations MUST be fulfilled by the PEP in conjunction with the authorization decision.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#169",
+   "source": "XACML3",
+   "section": "5.48 Element \\<Result\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A list of obligations that MUST be fulfilled by the PEP.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#170",
+   "source": "XACML3",
+   "section": "5.48 Element \\<Result\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "It MAY include a set of obligations that MUST be fulfilled by the PEP.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#171",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "the resulting obligations MUST be fulfilled by the PEP in conjunction with the authorization decision.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#172",
+   "source": "XACML3",
+   "section": "5.34 Element \\<Obligation\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The values of the obligation arguments SHALL be interpreted by the PEP.",
+   "verb": "SHALL",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#173",
+   "source": "XACML3",
+   "section": "5.34 Element \\<Obligation\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The value of the obligation identifier SHALL be interpreted by the PEP.",
+   "verb": "SHALL",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#174",
+   "source": "XACML3",
+   "section": "3.1 Data-flow model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If access is permitted, then the PEP permits access to the resource; otherwise, it denies access.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "NIST-800-207",
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AGENTIC-TOP10",
+  "XACML3"
+ ]
+}

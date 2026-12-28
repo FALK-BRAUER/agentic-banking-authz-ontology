@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0ac6d23f56",
+ "localName": "Cn0ac6d23f56",
+ "label": "Outsourcing management control group",
+ "definition": "A group role whose holder monitors and controls an outsourced relevant service on an ongoing basis",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+    "targetLabel": "Outsourcing arrangement",
+    "targetUrl": "OutsourcingArrangement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08#816",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#9",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: outsourcing management control group",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientRegistration",
+ "localName": "ClientRegistration",
+ "label": "Client registration",
+ "definition": "A record that registers a client at an authorisation server for one relationship and may expire",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationState",
+    "targetLabel": "ClientRegistrationState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#143",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "an authorization server MAY decide to expire registrations for existing clients"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#40",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP clients MUST specify an appropriate application_type during Dynamic Client Registration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/application_type",
+   "label": "application_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#40",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#6",
+   "source": "ID-JAG",
+   "section": "term: client registration",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Each relationship is typically represented by independent client registrations between each party."
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#143",
+   "source": "RFC7591",
+   "section": "term: client registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "an authorization server MAY decide to expire registrations for existing clients meeting certain criteria after a period of time has elapsed."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#40",
+   "source": "MCP-AUTHZ",
+   "section": "term: client registration",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP clients MUST specify an appropriate application_type during Dynamic Client Registration."
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "RFC7591"
+ ]
+}

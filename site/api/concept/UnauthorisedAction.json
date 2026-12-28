@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UnauthorisedAction",
+ "localName": "UnauthorisedAction",
+ "label": "Unauthorised action",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "Action.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENTIC-TESTKIT#14",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#15",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: unauthorised action",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#14",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: unauthorised action",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT",
+  "IMDA-MGF-AGENTIC"
+ ]
+}

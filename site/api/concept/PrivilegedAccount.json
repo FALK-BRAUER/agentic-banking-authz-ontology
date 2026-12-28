@@ -1,0 +1,160 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+ "localName": "PrivilegedAccount",
+ "label": "Privileged account",
+ "definition": "An identity that is a user or service account able to perform security-relevant functions ordinary users are not authorised to perform",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedToUse",
+    "label": "authorizedToUse",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEntitlement",
+    "label": "has entitlement",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "targetLabel": "Entitlement",
+    "targetUrl": "Entitlement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL#41",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "accounts with elevated system access entitlements"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53#15",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Establish and administer privileged user accounts"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+    "fromLabel": "Privileged user",
+    "fromUrl": "PrivilegedUser.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security_relevant_function",
+   "label": "security_relevant_function",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#82",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#82",
+   "source": "NIST-800-53",
+   "section": "term: Privileged account",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Restrict privileged accounts on the system to [Assignment: organization-defined personnel or roles]."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#15",
+   "source": "NIST-800-53",
+   "section": "term: Privileged user account",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Establish and administer privileged user accounts in accordance with [Selection: a role- based access scheme; an attribute-based access scheme];"
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#9",
+   "source": "NYDFS-500",
+   "section": "term: Privileged account",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#4",
+   "source": "HKMA-TMG1",
+   "section": "term: Privileged and emergency ID",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#41",
+   "source": "EBA-ICT-GL",
+   "section": "term: privileged account",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "strictly limiting and closely supervising accounts with elevated system access entitlements"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#41",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should implement strong controls over privileged system access by strictly limiting and closely supervising accounts with elevated system access entitlements",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#54",
+   "source": "MAS-TRM",
+   "section": "9.2 Privileged Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#82",
+   "source": "NIST-800-53",
+   "section": "AC-6 Least Privilege",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Restrict privileged accounts on the system to [Assignment: organization-defined personnel or roles].",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "HKMA-TMG1",
+  "MAS-TRM",
+  "NIST-800-53",
+  "NYDFS-500"
+ ]
+}

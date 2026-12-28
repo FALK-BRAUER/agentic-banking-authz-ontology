@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbd37b0370f",
+ "localName": "Cnbd37b0370f",
+ "label": "Base PEP",
+ "definition": "A policy enforcement point that permits on Permit and denies on Deny, leaving other decisions to its own behaviour; our wording from XACML 3.0 section 7.2.1, the quote is the heading",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "PolicyEnforcementPoint.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#6",
+   "source": "XACML3",
+   "section": "term: base pep",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "### 7.2.1 Base PEP"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

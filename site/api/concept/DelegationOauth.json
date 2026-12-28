@@ -1,0 +1,108 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationOauth",
+ "localName": "DelegationOauth",
+ "label": "Delegation (token exchange)",
+ "definition": "An authority relationship in a token exchange in which the acting party keeps its own identity separate from the party it acts for",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "targetLabel": "Actor",
+    "targetUrl": "ActorOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#215",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "Delegation semantics are typically expressed in a token by including information about both the primary subject of the token as well as the actor to whom that subject has delegated some of its rights."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectOauth",
+    "targetLabel": "Token subject",
+    "targetUrl": "SubjectOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#215",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "Delegation semantics are typically expressed in a token by including information about both the primary subject of the token as well as the actor to whom that subject has delegated some of its rights."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#679",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "The \"act\" (actor) claim provides a means within a JWT to express that delegation has occurred and identify the acting party"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb594325cd6",
+    "fromLabel": "act claim",
+    "fromUrl": "Cnb594325cd6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#6",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#6",
+   "source": "RFC8693",
+   "section": "term: Delegation",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "With delegation semantics, principal A still has its own identity separate from B"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#72",
+   "source": "RFC8693",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "Any time one principal is delegated the rights of another principal, the potential for abuse is a concern.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

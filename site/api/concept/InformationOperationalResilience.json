@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InformationOperationalResilience",
+ "localName": "InformationOperationalResilience",
+ "label": "information [Operational resilience]",
+ "definition": "the people, technology, processes, information, facilities, and the interconnections",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BCBS-OPRES#8",
+   "source": "BCBS-OPRES",
+   "section": null,
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

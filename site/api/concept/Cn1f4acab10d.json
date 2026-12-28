@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f4acab10d",
+ "localName": "Cn1f4acab10d",
+ "label": "Blast radius",
+ "definition": "An outcome that is the maximum extent of harm when one component of an agentic system is compromised; our wording, the IMDA kit defines no terms",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#4",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: blast radius",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT"
+ ]
+}

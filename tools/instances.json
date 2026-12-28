@@ -1,0 +1,184 @@
+{
+ "about": "Explorer instance of this repository: one codebase (site/app/), one entry page and one data file (site/ref/index.html, site/ref/data.js). Paths are relative to this file. Rebuild: tools/build.sh.",
+ "instances": {
+  "ref": {
+   "name": "Reference ontology",
+   "release": "0.4",
+   "ontology": [
+    "../ontology/reference.owl.ttl"
+   ],
+   "shapes": [
+    "../ontology/reference.shacl.ttl"
+   ],
+   "examples": [],
+   "process": [
+    "../ontology/process.ttl"
+   ],
+   "area_annotation": "https://w3id.org/agentic-banking-authz/ref/area",
+   "obligations": [
+    "../ontology/obligations.ttl"
+   ],
+   "obligation_iri_map": [
+    "../ontology/iri-map.csv"
+   ],
+   "_obligations_about": "Quoted obligations (rv:Obligation nodes in ontology/obligations.ttl). Each row is bound to its current class by rv:boundConcept; else rv:boundEntity renamed through obligation_iri_map. Rows of reference-only sources carry no quote text.",
+   "rules": {
+    "about": "This release states transitions as ref:hasTransition nodes (fromState, toState, transitionTrigger, quote, locator, recordId); a creation transition states ref:initialTransition \"true\" instead of fromState (release 0.4). state_marks: ref:terminalState / ref:notAState on the owner class, each with its quote on an owl:Axiom. axiom_evidence.provenance: ref:provenance on a relation axiom without a quote. annotation_fields adds the class fields prefLabel, fsn, kind, coreAt, fieldOf, deprecated, replacedBy, scope, scopeReason; axiom_evidence reads owl:Axiom nodes (annotatedSource/Property/Target) with a quote and a record id onto the relation row; relation_labels keeps whether an object property has a stated rdfs:label and its owl:inverseOf; property_definition_comment reads skos:definition when a property has no rdfs:comment.",
+    "transition_fields": {
+     "from": "fromState",
+     "to": "toState",
+     "trigger": "transitionTrigger",
+     "initial": "initialTransition"
+    },
+    "state_marks": {
+     "about": "Annotations on the owner class that mark one value of its state list: terminal = a final state; not_a_state = a value of the list that is no state (not drawn as a state). The quote of each mark sits on an owl:Axiom over the triple.",
+     "terminal": "terminalState",
+     "not_a_state": "notAState"
+    },
+    "annotation_fields": {
+     "sourceRef": "sourceRef",
+     "issue": "issue",
+     "pendingQuestion": "pendingQuestion",
+     "processStage": "processStage",
+     "relevance": "relevance",
+     "stages": "stages",
+     "definitionSource": "definitionSource",
+     "definitionRecord": "definitionRecord",
+     "sources": "sources",
+     "prefLabel": "prefLabel",
+     "fsn": "fsn",
+     "kind": "kind",
+     "coreAt": "coreAt",
+     "fieldOf": "fieldOf",
+     "deprecated": "deprecated",
+     "replacedBy": "isReplacedBy",
+     "scope": "scope",
+     "scopeReason": "scopeReason"
+    },
+    "transition_owner_predicate": "hasTransition",
+    "axiom_evidence": {
+     "quote": "quote",
+     "record": "recordId",
+     "provenance": "provenance"
+    },
+    "relation_labels": true,
+    "property_definition_comment": true
+   }
+  }
+ },
+ "areas": {
+  "overrides": "area-overrides.csv",
+  "use_taxonomy": false,
+  "use_closematch": false,
+  "_about": "The ontology places each class by its ref:area annotation; area-overrides.csv can move single classes.",
+  "catalogue": [
+   {
+    "id": "A1",
+    "name": "entitlement & authorisation"
+   },
+   {
+    "id": "A2",
+    "name": "API banking, open banking & TPP"
+   },
+   {
+    "id": "A3",
+    "name": "identity, credentials & authentication"
+   },
+   {
+    "id": "A4",
+    "name": "delegation & mandate"
+   },
+   {
+    "id": "A5",
+    "name": "payments & approval workflows"
+   },
+   {
+    "id": "A6",
+    "name": "agentic workflows"
+   },
+   {
+    "id": "A7",
+    "name": "evidence, audit & records"
+   },
+   {
+    "id": "A8",
+    "name": "legal & regulatory"
+   },
+   {
+    "id": "A9",
+    "name": "digital money instruments"
+   },
+   {
+    "id": "other",
+    "name": "other"
+   }
+  ]
+ },
+ "sources": {
+  "registry": "sources.csv",
+  "_about": "Source list with licence, quote policy and attribution; shown on source pages."
+ },
+ "rules": {
+  "external_namespaces": [
+   "http://www.w3.org/",
+   "https://w3id.org/linkml/"
+  ],
+  "annotation_fields": {
+   "sourceRef": "sourceRef",
+   "issue": "issue",
+   "pendingQuestion": "pendingQuestion",
+   "processStage": "processStage",
+   "relevance": "relevance",
+   "stages": "stages",
+   "definitionSource": "definitionSource",
+   "definitionRecord": "definitionRecord",
+   "sources": "sources"
+  },
+  "state_property_pattern": "(?i)(state|status)$",
+  "state_list_pattern": "(?i)(state|status|outcome)",
+  "window_property_pattern": "(?i)(start|end|validfrom|validuntil|effectiveat|expiresat)$",
+  "transition_predicates": [
+   "transitionTo",
+   "canTransitionTo",
+   "nextState"
+  ],
+  "transition_fields": {
+   "from": "fromState",
+   "to": "toState",
+   "trigger": "trigger"
+  },
+  "stage_fields": {
+   "about": "An instance's stage set: individuals in its 'process' files typed with the class of this local name, ordered by the 'order' value. No 'process' files = the explorer's fallback list.",
+   "type": "Stage",
+   "order": "order"
+  },
+  "sequence_fields": {
+   "about": "Quotes that name two stages in one sentence (process files): individuals of 'type' with first/then stage, quote, record id and source.",
+   "type": "SequenceEvidence",
+   "first": "firstStage",
+   "then": "thenStage",
+   "quote": "quote",
+   "record": "recordId",
+   "source": "source"
+  },
+  "obligation_fields": {
+   "about": "Obligation nodes in an instance's 'obligations' files, by local name. verb_quote/verb_locator/verb_from: the sentence a verb was read from when the quote does not hold it; condition: nodes with the list items that complete the quote (text, locator, order). concept: the current class a release binds the row to (wins over entity when stated); section_key: one key form per source section, shown with the record. Predicates not named here (family, verbGap, bindingGap) are not read.",
+   "type": "Obligation",
+   "entity": "boundEntity",
+   "concept": "boundConcept",
+   "section_key": "sectionKey",
+   "verb": "verb",
+   "stage": "stage",
+   "quote": "quote",
+   "locator": "locator",
+   "record": "recordId",
+   "source": "source",
+   "verb_quote": "verbQuote",
+   "verb_locator": "verbLocator",
+   "verb_from": "verbFrom",
+   "condition": "condition",
+   "condition_text": "value",
+   "condition_order": "order"
+  }
+ }
+}

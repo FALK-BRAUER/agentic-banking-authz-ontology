@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfdc2f5f56d",
+ "localName": "Cnfdc2f5f56d",
+ "label": "Prescribed responsibility for outsourcing",
+ "definition": "A responsibility for a firm's regulatory obligations in relation to outsourcing that the firm allocates to a senior management function holder",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4cdabe1fc0",
+    "targetLabel": "SMF24",
+    "targetUrl": "Cn4cdabe1fc0.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#79",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#5",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnaec933e2c0",
+    "fromLabel": "SMF",
+    "fromUrl": "Cnaec933e2c0.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#5",
+   "source": "PRA-SS2-21",
+   "section": "term: Prescribed Responsibility for outsourcing",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS2-21"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/StandardSettlementInstruction",
+ "localName": "StandardSettlementInstruction",
+ "label": "Standard settlement instructions",
+ "definition": "A set of payment instructions that are agreed in advance and used to transfer funds every time a trade is executed with the same counterparty for a given product",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/counterparty",
+   "label": "counterparty",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/currency",
+   "label": "currency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/product",
+   "label": "product",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/start_date",
+   "label": "start_date",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#15",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#15",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Standard Settlement Instructions",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Standard Settlement Instructions (SSIs): Payment instructions that have been agreed in advance, and used to transfer funds every time a trade is executed with the same counterparty for a given product"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

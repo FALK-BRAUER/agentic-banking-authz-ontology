@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Uuidv4identifier",
+ "localName": "Uuidv4identifier",
+ "label": "UUIDv4 identifier",
+ "definition": "An identifier that is a universally unique identifier of version 4 as described in RFC 4122",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#901",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "name=\"PaymentIdentification6\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"InstrId\" type=\"Max35Text\"/> <xs:element name=\"EndToEndId\" type=\"Max35Text\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"UETR\" type=\"UUIDv4Identifier\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Paymentidentification6",
+    "fromLabel": "Payment identification",
+    "fromUrl": "Paymentidentification6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#26",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#26",
+   "source": "ISO20022-PAY",
+   "section": "term: UUIDv4Identifier",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Universally Unique IDentifier (UUID) version 4, as described in IETC RFC 4122"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectOauth",
+ "localName": "SubjectOauth",
+ "label": "Token subject",
+ "definition": "A system role in which a party is the primary subject of a token, whose rights the token carries and who may delegate some of them to an actor",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorityTo",
+    "label": "delegates authority to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "targetLabel": "Actor",
+    "targetUrl": "ActorOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#2",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "this claim identifies the actor that is acting on behalf of the subject (sub)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "fromLabel": "Actor",
+    "fromUrl": "ActorOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#215",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "Delegation semantics are typically expressed in a token by including information about both the primary subject of the token as well as the actor to whom that subject has delegated some of its rights."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DelegationOauth",
+    "fromLabel": "Delegation (token exchange)",
+    "fromUrl": "DelegationOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorized_to_act_on_behalf_of__subjectoauth",
+    "label": "authorized to act on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "fromLabel": "Actor",
+    "fromUrl": "ActorOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorized_to_use_token_and_act_on_behalf_of__subjectoauth",
+    "label": "authorized to use token and act on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "fromLabel": "Actor",
+    "fromUrl": "ActorOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "fromLabel": "Subject token",
+    "fromUrl": "SubjectToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/receivesDelegatedRightsFrom",
+    "label": "receivesDelegatedRightsFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorOauth",
+    "fromLabel": "Actor",
+    "fromUrl": "ActorOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#127",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "the \"subject_token\" represents the identity of the party on behalf of whom the token is being requested"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "fromLabel": "Subject token",
+    "fromUrl": "SubjectToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#18",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#18",
+   "source": "RFC8693",
+   "section": "term: subject",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "Delegation semantics are typically expressed in a token by including information about both the primary subject of the token as well as the actor to whom that subject has delegated some of its rights."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

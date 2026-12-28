@@ -1,0 +1,122 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MultiFactorAuthentication",
+ "localName": "MultiFactorAuthentication",
+ "label": "MFA",
+ "definition": "An identity authentication that uses more than one distinct authentication factor",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+   "label": "Authentication",
+   "url": "AuthenticationNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationFactor",
+    "targetLabel": "Authentication factor",
+    "targetUrl": "AuthenticationFactor.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#19",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "Multi-factor authentication (MFA) refers to the use of more than one distinct factor."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inherence_factor",
+   "label": "inherence_factor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/knowledge_factor",
+   "label": "knowledge_factor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/possession_factor",
+   "label": "possession_factor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#19",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#19",
+   "source": "NIST-800-63-4",
+   "section": "term: multi-factor authentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Multi-factor authentication (MFA) refers to the use of more than one distinct factor."
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#7",
+   "source": "NYDFS-500",
+   "section": "term: multi-factor authentication",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#181",
+   "source": "NYDFS-500",
+   "section": "500.12 Multi-factor authentication.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#182",
+   "source": "NYDFS-500",
+   "section": "500.12 Multi-factor authentication.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#183",
+   "source": "NYDFS-500",
+   "section": "500.12 Multi-factor authentication.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4",
+  "NYDFS-500"
+ ]
+}

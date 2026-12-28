@@ -1,0 +1,122 @@
+{
+ "id": "BCBS-OPRES",
+ "title": "BCBS Principles for Operational Resilience 2021",
+ "issuer": "BCBS",
+ "version": "d516",
+ "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+ "licence": "BIS terms (limited extract: max 400 words)",
+ "policy": "quote",
+ "attribution": "Source: Basel Committee on Banking Supervision, Bank for International Settlements (bis.org).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+   "label": "Bank",
+   "url": "../concept/BankOperationalResilience.json",
+   "records": [
+    "BCBS-OPRES#24",
+    "BCBS-OPRES#25",
+    "BCBS-OPRES#26",
+    "BCBS-OPRES#27",
+    "BCBS-OPRES#28",
+    "BCBS-OPRES#29",
+    "BCBS-OPRES#30",
+    "BCBS-OPRES#31",
+    "BCBS-OPRES#32",
+    "BCBS-OPRES#33",
+    "BCBS-OPRES#34",
+    "BCBS-OPRES#35",
+    "BCBS-OPRES#36",
+    "BCBS-OPRES#5",
+    "BCBS-OPRES-C08#197"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "BCBS-OPRES#1",
+    "BCBS-OPRES#14",
+    "BCBS-OPRES#37",
+    "BCBS-OPRES#38",
+    "BCBS-OPRES#39",
+    "BCBS-OPRES-C08#251"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn49a7be6004",
+   "label": "Intragroup entity",
+   "url": "../concept/Cn49a7be6004.json",
+   "records": [
+    "BCBS-OPRES#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn559f1138f9",
+   "label": "ICT policy",
+   "url": "../concept/Cn559f1138f9.json",
+   "records": [
+    "BCBS-OPRES#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c8400e153",
+   "label": "Respective function",
+   "url": "../concept/Cn7c8400e153.json",
+   "records": [
+    "BCBS-OPRES#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne96bd7a505",
+   "label": "Critical information asset",
+   "url": "../concept/Cne96bd7a505.json",
+   "records": [
+    "BCBS-OPRES#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationOperationalResilience",
+   "label": "information [Operational resilience]",
+   "url": "../concept/InformationOperationalResilience.json",
+   "records": [
+    "BCBS-OPRES#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProcessOperationalResilience",
+   "label": "process [Operational resilience]",
+   "url": "../concept/ProcessOperationalResilience.json",
+   "records": [
+    "BCBS-OPRES#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "BCBS-OPRES#14",
+    "BCBS-OPRES#42",
+    "BCBS-OPRES#43",
+    "BCBS-OPRES#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+   "label": "Third party",
+   "url": "../concept/ThirdParty.json",
+   "records": [
+    "BCBS-OPRES#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToleranceForDisruption",
+   "label": "tolerance for disruption",
+   "url": "../concept/ToleranceForDisruption.json",
+   "records": [
+    "BCBS-OPRES · https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+   ]
+  }
+ ]
+}

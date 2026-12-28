@@ -1,0 +1,292 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+ "localName": "AiInventory",
+ "label": "AI inventory",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiAiGovernance",
+    "targetLabel": "AI",
+    "targetUrl": "AiAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#1",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs should maintain a comprehensive inventory of AI systems in use across their operations."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "targetLabel": "AI use case",
+    "targetUrl": "AiUseCase.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#3",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedTo",
+    "label": "linked to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InventoryAiGovernance",
+    "targetLabel": "inventory [AI governance]",
+    "targetUrl": "InventoryAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "targetLabel": "AI use case",
+    "targetUrl": "AiUseCase.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InventoryOperationalResilience",
+    "targetLabel": "Inventory",
+    "targetUrl": "InventoryOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#129",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-RTF-C08#1196",
+      "source": "MAS-AIRM-RTF",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna145576a5c",
+    "fromLabel": "Control function",
+    "fromUrl": "Cna145576a5c.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agent_attribute",
+   "label": "agent_attribute",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ai_models_and_algorithm",
+   "label": "ai_models_and_algorithm",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/approved_scope_of_use",
+   "label": "approved_scope_of_use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assigned_risk_materiality_rating",
+   "label": "assigned_risk_materiality_rating",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dependency",
+   "label": "dependency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grievance",
+   "label": "grievance",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/key_roles_and_responsibility",
+   "label": "key_roles_and_responsibility",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_status",
+   "label": "lifecycle_status",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purpose_and_description",
+   "label": "purpose_and_description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_categorisation",
+   "label": "risk_categorisation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/use_cases_and_application",
+   "label": "use_cases_and_application",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#3",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#20",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: AI inventory",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#1",
+   "source": "RBI-FREE-AI",
+   "section": "term: AI inventory",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs should maintain a comprehensive inventory of AI systems in use across their operations."
+  },
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#6",
+   "source": "NIST-AIRMF",
+   "section": "term: AI system inventory",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Mechanisms are in place to inventory AI systems"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#3",
+   "source": "MAS-AIRM",
+   "section": "term: AI inventory",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#43",
+   "source": "MAS-AIRM",
+   "section": "4.7 AI Inventory",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#44",
+   "source": "MAS-AIRM",
+   "section": "2.2 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#45",
+   "source": "MAS-AIRM",
+   "section": "4.8 AI Inventory",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#46",
+   "source": "MAS-AIRM",
+   "section": "4.5 AI Inventory",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#20",
+   "source": "MAS-AIRM-RTF",
+   "section": "6.15 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#26",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.69",
+   "url": "https://www.rbi.org.in/",
+   "quote": "This inventory should be updated semi-annually and must be readily available for supervisory inspections, audits, and ongoing risk monitoring efforts.",
+   "verb": "must",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM",
+  "MAS-AIRM-RTF",
+  "NIST-AIRMF",
+  "RBI-FREE-AI"
+ ]
+}

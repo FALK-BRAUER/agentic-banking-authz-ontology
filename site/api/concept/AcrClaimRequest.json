@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AcrClaimRequest",
+ "localName": "AcrClaimRequest",
+ "label": "acr claim request",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+    "targetLabel": "Authentication context class",
+    "targetUrl": "AuthenticationContextClass.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8176#28",
+      "source": "RFC8176",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+      "quote": "Interactions using \"acr_values\" request that the specified Authentication Context Classes be used"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/essential",
+   "label": "essential",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/value",
+   "label": "value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDC-CORE#1",
+   "source": "OIDC-CORE",
+   "section": null,
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#1",
+   "source": "OIDC-CORE",
+   "section": "term: acr claim request",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "OIDC-CORE"
+ ]
+}

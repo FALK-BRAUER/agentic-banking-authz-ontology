@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Aal1",
+ "localName": "Aal1",
+ "label": "AAL1",
+ "definition": "An authentication assurance level that provides basic confidence that the claimant controls an authenticator bound to the subscriber account",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationAssuranceLevel",
+   "label": "AAL",
+   "url": "AuthenticationAssuranceLevel.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assurance_that_claimant_is_the_registered_individual",
+   "label": "assurance_that_claimant_is_the_registered_individual",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#2",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#2",
+   "source": "NIST-800-63-4",
+   "section": "term: aal1",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "AAL1 provides basic confidence that the claimant controls an authenticator that is bound to the subscriber account."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#35",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level — Table 2. AAL Summary",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Deter password-   available to any users, but                    focused attacks.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#36",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level — Table 2. AAL Summary",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Provide minimal protections        No personal information is                    against attacks.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#37",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Successful authentication requires the claimant to prove possession and control of the authenticator through a secure authentication protocol.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#38",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "AAL1 requires either single-factor or multi-factor authentication using a wide range of available authentication",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

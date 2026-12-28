@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/NotificationDataProtection",
+ "localName": "NotificationDataProtection",
+ "label": "notification [Data protection]",
+ "definition": "on request by the individual, the business contact information of a person who is able to answer on behalf of the organisation the individual’s questions",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IndividualDataProtection",
+    "targetLabel": "individual [Data protection]",
+    "targetUrl": "IndividualDataProtection.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA-C08#560",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "an organisation must inform the individual of"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/business_contact_information_of_person_who_can_answer_question",
+   "label": "business_contact_information_of_person_who_can_answer_question",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/other_purpose_of_use_or_disclosure_not_previously_informed",
+   "label": "other_purpose_of_use_or_disclosure_not_previously_informed",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purposes_for_collection_use_or_disclosure",
+   "label": "purposes_for_collection_use_or_disclosure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#13",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

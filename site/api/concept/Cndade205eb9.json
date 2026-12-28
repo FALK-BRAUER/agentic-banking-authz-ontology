@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndade205eb9",
+ "localName": "Cndade205eb9",
+ "label": "Access evaluations request",
+ "definition": "A record that carries several distinct decision requests in one evaluations array for the decision point to evaluate",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+    "targetLabel": "Decision request",
+    "targetUrl": "Cn2e746f7962.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#2",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AUTHZEN#2",
+   "source": "AUTHZEN",
+   "section": "term: Access Evaluations Request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa607c0754",
+ "localName": "Cnaa607c0754",
+ "label": "Registration request",
+ "definition": "A request record that carries the client metadata a client asks to have registered",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+    "targetLabel": "Client metadata",
+    "targetUrl": "ClientMetadata.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#9",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "The request includes any client metadata parameters being specified for the client during the registration."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#9",
+   "source": "RFC7591",
+   "section": "term: client registration request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The request includes any client metadata parameters being specified for the client during the registration."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnae00883d18",
+ "localName": "Cnae00883d18",
+ "label": "Action space",
+ "definition": "A boundary that is the range of actions an agent can take, commonly set by its tools and its permissions on them; our wording, the IMDA kit defines no terms",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENTIC-TESTKIT#1",
+      "source": "IMDA-AGENTIC-TESTKIT",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "fromLabel": "Tool",
+    "fromUrl": "ToolAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#1",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: action-space",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT"
+ ]
+}

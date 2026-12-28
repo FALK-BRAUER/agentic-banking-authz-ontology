@@ -1,0 +1,11 @@
+{
+ "id": "ONTOLEX",
+ "title": "method vocabulary (A4)",
+ "issuer": "W3C OntoLex CG",
+ "version": "W3C Community Group report",
+ "url": "https://www.w3.org/ns/lemon/ontolex.ttl",
+ "licence": "W3C Community Final Specification Agreement",
+ "policy": "quote",
+ "attribution": "© the Contributors to the OntoLex specification (W3C Community Group).",
+ "concepts": []
+}

@@ -1,0 +1,117 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CapabilityMcp",
+ "localName": "CapabilityMcp",
+ "label": "MCP capability",
+ "definition": "A record that an MCP client or server declares to unlock specific protocol features on a per-request basis",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares",
+    "label": "declares",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "fromLabel": "client [MCP]",
+    "fromUrl": "ClientMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares",
+    "label": "declares",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+    "fromLabel": "server [MCP]",
+    "fromUrl": "ServerMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#2",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Capabilities a client may support."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Clientcapability",
+    "fromLabel": "Client capabilities",
+    "fromUrl": "Clientcapability.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#9",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Capabilities that a server may support."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Servercapability",
+    "fromLabel": "Server capabilities",
+    "fromUrl": "Servercapability.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH#8",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Servers provide specialized context and capabilities:"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#1",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#1",
+   "source": "MCP-ARCH",
+   "section": "term: capability",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Each capability unlocks specific protocol features on a per-request basis."
+  }
+ ],
+ "sources": [
+  "MCP-ARCH"
+ ]
+}

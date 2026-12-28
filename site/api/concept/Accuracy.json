@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Accuracy",
+ "localName": "Accuracy",
+ "label": "Accuracy",
+ "definition": "A constraint that represents the time deviation around the UTC time contained in a time-stamp's GeneralizedTime",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accuracy",
+    "label": "accuracy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Tstinfo",
+    "fromLabel": "Time-stamp token info",
+    "fromUrl": "Tstinfo.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/second",
+   "label": "second",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#1",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#1",
+   "source": "RFC3161",
+   "section": "term: accuracy",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "accuracy represents the time deviation around the UTC time contained in GeneralizedTime."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#42",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "If either seconds, millis or micros is missing, then a value of zero MUST be taken for the missing field.",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

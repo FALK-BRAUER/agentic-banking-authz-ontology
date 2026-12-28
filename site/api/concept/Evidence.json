@@ -1,0 +1,76 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Evidence",
+ "localName": "Evidence",
+ "label": "Evidence",
+ "definition": "A record that documents evidence about a component collected through extraction or analysis",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviewedBy",
+    "label": "reviewedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EvidenceReviewer",
+    "targetLabel": "Evidence reviewer",
+    "targetUrl": "EvidenceReviewer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasEvidence",
+    "label": "has evidence",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "fromLabel": "Component",
+    "fromUrl": "Component.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bom_ref",
+   "label": "bom_ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#20",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#20",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: evidence",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Provides the ability to document evidence collected through various forms of extraction or analysis."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

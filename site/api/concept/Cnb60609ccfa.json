@@ -1,0 +1,40 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb60609ccfa",
+ "localName": "Cnb60609ccfa",
+ "label": "Trader mandate",
+ "definition": "A constraint that a market participant maintains for a trader or desk and that details which products and activities they may trade",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#18",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: trader mandate",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "trader or desk mandates, which detail what prod-"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#19",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: trader or desk mandate",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants should maintain trader or desk mandates"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

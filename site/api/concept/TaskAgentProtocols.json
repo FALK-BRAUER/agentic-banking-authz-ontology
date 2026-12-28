@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TaskAgentProtocols",
+ "localName": "TaskAgentProtocols",
+ "label": "Task",
+ "definition": "A unit of work managed by A2A that is identified by a unique ID, is stateful and progresses through a defined lifecycle",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TaskArtifact",
+    "targetLabel": "task artifact",
+    "targetUrl": "TaskArtifact.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#229",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "- [`Task`](#411-task): Current state and artifacts of the requested task"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TaskAgentProtocolsState",
+    "targetLabel": "TaskAgentProtocolsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#25",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#25",
+   "source": "A2A-SPEC",
+   "section": "term: task",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Task: The fundamental unit of work managed by A2A, identified by a unique ID. Tasks are stateful and progress through a defined lifecycle."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31044b9e18",
+ "localName": "Cn31044b9e18",
+ "label": "CA bundle",
+ "definition": "A set of signing certificates that is required for validation",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn698acdcc0c",
+    "targetLabel": "X509-SVID CA certificate",
+    "targetUrl": "Cn698acdcc0c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE-C08#356",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "The X509-SVID CA bundle is then the union of CA certificates extracted from the `x509-svid` JWK entries."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn878c4d79c3",
+    "targetLabel": "Signing certificate",
+    "targetUrl": "Cn878c4d79c3.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE-C08#328",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "The set of signing certificates required for validation is known as the CA bundle."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SPIFFE#1",
+   "source": "SPIFFE",
+   "section": "term: CA bundle",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The set of signing certificates required for validation is known as the CA bundle."
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

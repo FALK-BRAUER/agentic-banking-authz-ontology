@@ -1,0 +1,154 @@
+{
+ "id": "ODRL22",
+ "title": "W3C ODRL Information Model 2.2 + Vocabulary",
+ "issuer": "W3C",
+ "version": "2.2",
+ "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+ "licence": "W3C Software and Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Source title and URI given; changes stated.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "../concept/Action.json",
+   "records": [
+    "ODRL22#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgreementPolicyEngines",
+   "label": "Agreement",
+   "url": "../concept/AgreementPolicyEngines.json",
+   "records": [
+    "ODRL22#3",
+    "ODRL22#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+   "label": "Asset collection",
+   "url": "../concept/AssetCollection.json",
+   "records": [
+    "ODRL22#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+   "label": "Asset",
+   "url": "../concept/AssetPolicyEngines.json",
+   "records": [
+    "ODRL22#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3997353e9f",
+   "label": "Offer",
+   "url": "../concept/Cn3997353e9f.json",
+   "records": [
+    "ODRL22#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn97040f9807",
+   "label": "Set",
+   "url": "../concept/Cn97040f9807.json",
+   "records": [
+    "ODRL22#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConflictTerm",
+   "label": "Conflict term",
+   "url": "../concept/ConflictTerm.json",
+   "records": [
+    "ODRL22#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+   "label": "Constraint",
+   "url": "../concept/Constraint.json",
+   "records": [
+    "ODRL22#59",
+    "ODRL22#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Duty",
+   "label": "Duty",
+   "url": "../concept/Duty.json",
+   "records": [
+    "ODRL22#10",
+    "ODRL22#45",
+    "ODRL22#46",
+    "ODRL22#47",
+    "ODRL22#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Leftoperand",
+   "label": "Left operand",
+   "url": "../concept/Leftoperand.json",
+   "records": [
+    "ODRL22#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+   "label": "Logical constraint",
+   "url": "../concept/LogicalConstraint.json",
+   "records": [
+    "ODRL22#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+   "label": "Rule party",
+   "url": "../concept/PartyPolicyEngines.json",
+   "records": [
+    "ODRL22#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partycollection",
+   "label": "Party collection",
+   "url": "../concept/Partycollection.json",
+   "records": [
+    "ODRL22#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionPolicyEngines",
+   "label": "Permission",
+   "url": "../concept/PermissionPolicyEngines.json",
+   "records": [
+    "ODRL22#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "ODRL22#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+   "label": "Prohibition",
+   "url": "../concept/Prohibition.json",
+   "records": [
+    "ODRL22#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+   "label": "Rule",
+   "url": "../concept/Rule.json",
+   "records": [
+    "ODRL22#19"
+   ]
+  }
+ ]
+}

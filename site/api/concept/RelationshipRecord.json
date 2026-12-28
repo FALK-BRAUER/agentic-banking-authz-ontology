@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipRecord",
+ "localName": "RelationshipRecord",
+ "label": "relationship record",
+ "definition": "An Relationship Record describes a single LEI registration.",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceData",
+    "targetLabel": "Relationship (LEI)",
+    "targetUrl": "RelationshipLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registration",
+   "label": "registration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationship",
+   "label": "relationship",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#9",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#107",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / Relationship Record · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "Each Relationship Record in a file conforming to this standard SHALL include data elements as described below:",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

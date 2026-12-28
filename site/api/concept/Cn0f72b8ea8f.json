@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f72b8ea8f",
+ "localName": "Cn0f72b8ea8f",
+ "label": "Contextual tuple",
+ "definition": "A record that is a tuple added to one check, list or expand request and not persisted in the datastore",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+   "label": "Relationship tuple",
+   "url": "Cn435613fa4b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#51",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Contextual tuples are tuples that can be added to a Check request, a ListObjects request, a ListUsers request, or an Expand request."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf8407e61d0",
+    "fromLabel": "Check request",
+    "fromUrl": "Cnf8407e61d0.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#5",
+   "source": "OPENFGA",
+   "section": "term: Contextual tuple",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "They only exist within the context of that particular request and are not persisted in the datastore."
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#51",
+   "source": "OPENFGA",
+   "section": "term: contextual tuple",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "Contextual tuples are tuples that can be added to a Check request, a ListObjects request, a ListUsers request, or an Expand request."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

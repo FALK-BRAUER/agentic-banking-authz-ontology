@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserAiGovernance",
+ "localName": "EndUserAiGovernance",
+ "label": "end user [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY-C08#282",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#4",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#43",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Annex Working Document on Actors in the Agentic AI Value Chain",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "required to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#44",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Annex Working Document on Actors in the Agentic AI Value Chain",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

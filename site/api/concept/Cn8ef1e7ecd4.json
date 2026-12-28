@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ef1e7ecd4",
+ "localName": "Cn8ef1e7ecd4",
+ "label": "Account issuance service",
+ "definition": "A payment service that issues accounts, as listed in the Singapore Payment Services Act",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PSA-C08#1440",
+      "source": "SG-PSA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "quote": "a licensee that carries on a business of providing an account issuance service"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3fc1311c1e",
+    "fromLabel": "Licensee",
+    "fromUrl": "Cn3fc1311c1e.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-PSA#2",
+   "source": "SG-PSA",
+   "section": "term: account issuance service",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“account issuance service” means any of the following services:"
+  }
+ ],
+ "sources": [
+  "SG-PSA"
+ ]
+}

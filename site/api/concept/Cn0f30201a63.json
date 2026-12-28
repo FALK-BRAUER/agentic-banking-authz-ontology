@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f30201a63",
+ "localName": "Cn0f30201a63",
+ "label": "Mandate acceptance report",
+ "definition": "A record that is a message confirming the acceptance or rejection of a mandate request",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE-SPEC#1643",
+      "source": "ISO20022-MANDATE-SPEC",
+      "section": null,
+      "url": "https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4defd33bc5",
+    "targetLabel": "Mandate initiation request",
+    "targetUrl": "Cn4defd33bc5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#9",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateAcceptanceReport message is used to confirm the acceptance or rejection of a MandateRequest message."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#9",
+   "source": "ISO20022-MANDATE",
+   "section": "term: mandate acceptance report",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "A MandateAcceptanceReport message is used to confirm the acceptance or rejection of a MandateRequest message."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessRight",
+ "localName": "AccessRight",
+ "label": "access right",
+ "definition": "access rights should be granted, withdrawn or modified in a timely manner, according to predefined approval workflows that involve the business owner of the information being accessed (information ass",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "targetLabel": "Service provider",
+    "targetUrl": "ServiceProviderOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-TMG1-C08#622",
+      "source": "HKMA-TMG1",
+      "section": null,
+      "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn2465891689",
+    "fromLabel": "Security administration function",
+    "fromUrl": "Cn2465891689.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#13",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#13",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "access rights should be granted, withdrawn or modified in a timely manner, according to predefined approval workflows that involve the business owner of the information being accessed (information asset owner).",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#14",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "access rights should be periodically reviewed to ensure that users do not possess excessive privileges and that access rights are withdrawn when no longer required.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#15",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "In the case of termination of employment, access rights should be promptly withdrawn.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#16",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should manage access rights to information assets and their supporting systems on a ‘need-to- know’ basis, including for remote access.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#17",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "to prevent the allocation of combinations of access rights that may be used to circumvent controls (principle of ‘segregation of duties’).",
+   "verb": "required to",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL"
+ ]
+}

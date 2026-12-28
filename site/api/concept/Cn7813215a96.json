@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7813215a96",
+ "localName": "Cn7813215a96",
+ "label": "Voice broker",
+ "definition": "An interdealer broker role whose holder has responsibility to both counterparties",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5452c7178c",
+   "label": "Interdealer broker",
+   "url": "Cn5452c7178c.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#20",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Voice Broker",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Voice Broker: An Interdealer Broker with responsibility to both counterparties, who"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

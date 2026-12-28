@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnddbf10962c",
+ "localName": "Cnddbf10962c",
+ "label": "Information asset",
+ "definition": "A piece of data, device or other component of the environment that supports information-related activities, including information systems, data, hardware and software",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#14",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Any piece of data, device or other component of the environment that supports information-related activities. Information Assets include information system, data, hardware and software."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#14",
+   "source": "RBI-ITGRCA",
+   "section": "term: Information Asset",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Any piece of data, device or other component of the environment that supports information-related activities. Information Assets include information system, data, hardware and software."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

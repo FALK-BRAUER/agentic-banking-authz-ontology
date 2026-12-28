@@ -1,0 +1,62 @@
+{
+ "id": "FIBO-ROLES",
+ "title": "FIBO module (Parties; Roles.rdf 404)",
+ "issuer": "EDM Council",
+ "version": "master latest",
+ "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+ "licence": "MIT",
+ "policy": "quote",
+ "attribution": "Copyright (c) 2020 Enterprise Data Management Council; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn376ef383e3",
+   "label": "Autonomous agent",
+   "url": "../concept/Cn376ef383e3.json",
+   "records": [
+    "FIBO-ROLES#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IndependentParty",
+   "label": "independent party",
+   "url": "../concept/IndependentParty.json",
+   "records": [
+    "FIBO-ROLES#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "FIBO-ROLES#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentificationScheme",
+   "label": "Party role identification scheme",
+   "url": "../concept/PartyRoleIdentificationScheme.json",
+   "records": [
+    "FIBO-ROLES#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentifier",
+   "label": "Party role identifier",
+   "url": "../concept/PartyRoleIdentifier.json",
+   "records": [
+    "FIBO-ROLES#2",
+    "FIBO-ROLES#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "../concept/PartySemanticWeb.json",
+   "records": [
+    "FIBO-ROLES#1",
+    "FIBO-ROLES#4"
+   ]
+  }
+ ]
+}

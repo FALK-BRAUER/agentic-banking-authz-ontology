@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgencyAiGovernance",
+ "localName": "AgencyAiGovernance",
+ "label": "Agency",
+ "definition": null,
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "targetLabel": "Delegating principal",
+    "targetUrl": "PrincipalAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+    "targetLabel": "Third party",
+    "targetUrl": "ThirdParty.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#1",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#1",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: Agency",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

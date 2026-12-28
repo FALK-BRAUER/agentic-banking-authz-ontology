@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SecondarySystem",
+ "localName": "SecondarySystem",
+ "label": "Secondary system",
+ "definition": "A system role of a system in which workload identities and their attributes are registered and which may provide metadata about them",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SpiffeId",
+    "fromLabel": "SPIFFE ID",
+    "fromUrl": "SpiffeId.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#138",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#138",
+   "source": "SPIFFE",
+   "section": "term: secondary system",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Metadata, such as geographic location, logical system partitioning and/or service name, may be provided by a secondary system, where identities and their attributes are registered."
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

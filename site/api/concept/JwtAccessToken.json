@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAccessToken",
+ "localName": "JwtAccessToken",
+ "label": "JWT access token",
+ "definition": "An OAuth access token that is represented as a JWT and conveys the time and context of the user authentication in its auth_time and acr claims",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormat",
+    "label": "has format",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+    "targetLabel": "JWT",
+    "targetUrl": "Jwt.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#24",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "When access tokens are represented as JSON Web Tokens (JWTs)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/JwtAccessTokenState",
+    "targetLabel": "JwtAccessTokenState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr",
+   "label": "acr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/auth_time",
+   "label": "auth_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9470#24",
+   "source": "RFC9470",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#24",
+   "source": "RFC9470",
+   "section": "term: jwt access token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "When access tokens are represented as JSON Web Tokens (JWTs) [RFC7519], the auth_time and acr claims (per Section 2.2.1 of [RFC9068]) are used to convey the time and context of the user- authenticatio"
+  }
+ ],
+ "sources": [
+  "RFC9470"
+ ]
+}

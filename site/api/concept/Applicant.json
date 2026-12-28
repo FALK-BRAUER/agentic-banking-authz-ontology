@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Applicant",
+ "localName": "Applicant",
+ "label": "applicant",
+ "definition": "A subject to be identity-proofed and enrolled.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn742b1f3f38",
+    "targetLabel": "CSP",
+    "targetUrl": "Cn742b1f3f38.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#711",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "CSP functions include identity proofing applicants, enrolling them into their identity service"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Defs",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

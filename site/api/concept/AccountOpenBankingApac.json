@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountOpenBankingApac",
+ "localName": "AccountOpenBankingApac",
+ "label": "account [Open banking APAC]",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "targetLabel": "Customer",
+    "targetUrl": "Customer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/linkedFor",
+    "label": "linkedFor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "targetLabel": "Customer",
+    "targetUrl": "Customer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/link_reference_number",
+   "label": "link_reference_number",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/masked_account_information",
+   "label": "masked_account_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IN-AA#2",
+   "source": "IN-AA",
+   "section": null,
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

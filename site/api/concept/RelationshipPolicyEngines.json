@@ -1,0 +1,206 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+ "localName": "RelationshipPolicyEngines",
+ "label": "Relationship",
+ "definition": "An authority relationship that is the realization of a relation between a user and an object",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0ac76f430f",
+   "label": "Implied relationship",
+   "url": "Cn0ac76f430f.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn586399d2bc",
+   "label": "Direct relationship",
+   "url": "Cn586399d2bc.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasObject",
+    "label": "hasObject",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "targetLabel": "object",
+    "targetUrl": "Object.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasUser",
+    "label": "hasUser",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "targetLabel": "Relationship user",
+    "targetUrl": "UserPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEnginesState",
+    "targetLabel": "RelationshipPolicyEnginesState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/realizes",
+    "label": "realizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Relation",
+    "targetLabel": "Relation",
+    "targetUrl": "Relation.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#14",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relationship** is the realization of a relation between a user and an object."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all objects of a given type that a user has a specified relationship with."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn06771238fd",
+    "fromLabel": "List objects request",
+    "fromUrl": "Cn06771238fd.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#10",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all users of a given type that have a specified relationship with an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf3eaa6a339",
+    "fromLabel": "List users request",
+    "fromUrl": "Cnf3eaa6a339.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#13",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relation definition** lists the conditions or requirements under which a relationship is possible."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn89809a1b1b",
+    "fromLabel": "Relation definition",
+    "fromUrl": "Cn89809a1b1b.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Relation",
+    "fromLabel": "Relation",
+    "fromUrl": "Relation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#2",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returning whether the user has a certain relationship with an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf8407e61d0",
+    "fromLabel": "Check request",
+    "fromUrl": "Cnf8407e61d0.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#4",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "is a [relationship tuple](#what-is-a-relationship-tuple) that represents a [relationship](#what-is-a-relationship)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+    "fromLabel": "Relationship tuple",
+    "fromUrl": "Cn435613fa4b.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPENFGA#14",
+   "source": "OPENFGA",
+   "section": null,
+   "url": "https://openfga.dev/docs/concepts"
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#14",
+   "source": "OPENFGA",
+   "section": "term: Relationship",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **relationship** is the realization of a relation between a user and an object."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

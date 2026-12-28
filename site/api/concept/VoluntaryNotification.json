@@ -1,0 +1,120 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VoluntaryNotification",
+ "localName": "VoluntaryNotification",
+ "label": "Voluntary notification",
+ "definition": "A notification that a financial entity submits voluntarily in relation to a significant cyber threat, as referred to in Article 19(2) of Regulation (EU) 2022/2554",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignificantCyberThreat",
+    "targetLabel": "Significant cyber threat",
+    "targetUrl": "SignificantCyberThreat.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-RTS#9",
+      "source": "EU-DORA-INC-RTS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "a description of the significant cyber threat;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isAbout",
+    "label": "is about",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignificantCyberThreat",
+    "targetLabel": "Significant cyber threat",
+    "targetUrl": "SignificantCyberThreat.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/date_of_detection_of_the_significant_cyber_threat",
+   "label": "date_of_detection_of_the_significant_cyber_threat",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/notification_of_the_significant_cyber_threat_to_other_financial_entity",
+   "label": "notification_of_the_significant_cyber_threat_to_other_financial_entity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/potential_impact_on_client",
+   "label": "potential_impact_on_client",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/potential_impact_on_the_financial_entity",
+   "label": "potential_impact_on_the_financial_entity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/status_of_the_significant_cyber_threat",
+   "label": "status_of_the_significant_cyber_threat",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/time_of_detection_of_the_significant_cyber_threat",
+   "label": "time_of_detection_of_the_significant_cyber_threat",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-RTS#92",
+   "source": "EU-DORA-INC-RTS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#10",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: voluntary notification of significant cyber threat",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "The content of the voluntary notification in relation to significant cyber threats as referred to in Article 19(2) of Regulation       (EU) 2022/2554 shall cover all of the following:"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#92",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: voluntary notification",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the date and time of detection of the significant cyber threat and any other relevant timestamps related to the              significant cyber threat;"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-RTS"
+ ]
+}

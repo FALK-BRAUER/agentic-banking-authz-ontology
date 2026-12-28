@@ -1,0 +1,196 @@
+{
+ "id": "MCP-TOOLS",
+ "title": "MCP specification 2026-07-28: Server tools",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": "2026-07-28",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationMcp",
+   "label": "application [MCP]",
+   "url": "../concept/ApplicationMcp.json",
+   "records": [
+    "MCP-TOOLS#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+   "label": "Application",
+   "url": "../concept/ApplicationOperationalResilience.json",
+   "records": [
+    "MCP-TOOLS#1",
+    "MCP-TOOLS#33",
+    "MCP-TOOLS#34",
+    "MCP-TOOLS#35",
+    "MCP-TOOLS#36"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+   "label": "client [MCP]",
+   "url": "../concept/ClientMcp.json",
+   "records": [
+    "MCP-TOOLS#37",
+    "MCP-TOOLS#38",
+    "MCP-TOOLS#39",
+    "MCP-TOOLS#40",
+    "MCP-TOOLS#41",
+    "MCP-TOOLS#42",
+    "MCP-TOOLS#43",
+    "MCP-TOOLS#44",
+    "MCP-TOOLS#45",
+    "MCP-TOOLS#46",
+    "MCP-TOOLS#47",
+    "MCP-TOOLS#48",
+    "MCP-TOOLS#49",
+    "MCP-TOOLS#50",
+    "MCP-TOOLS#51",
+    "MCP-TOOLS#52",
+    "MCP-TOOLS#53",
+    "MCP-TOOLS#54",
+    "MCP-TOOLS#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Handle",
+   "label": "Handle",
+   "url": "../concept/Handle.json",
+   "records": [
+    "MCP-TOOLS#3",
+    "MCP-TOOLS#56",
+    "MCP-TOOLS#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Inputrequiredresult",
+   "label": "Input required result",
+   "url": "../concept/Inputrequiredresult.json",
+   "records": [
+    "MCP-TOOLS#5",
+    "MCP-TOOLS-C08#176",
+    "MCP-TOOLS-C08R#176"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LanguageModel",
+   "label": "Language model",
+   "url": "../concept/LanguageModel.json",
+   "records": [
+    "MCP-TOOLS#58",
+    "MCP-TOOLS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "MCP-TOOLS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "MCP-TOOLS#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Proxy",
+   "label": "Proxy",
+   "url": "../concept/Proxy.json",
+   "records": [
+    "MCP-TOOLS#59",
+    "MCP-TOOLS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+   "label": "MCP resource",
+   "url": "../concept/ResourceMcp.json",
+   "records": [
+    "MCP-TOOLS#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+   "label": "server [MCP]",
+   "url": "../concept/ServerMcp.json",
+   "records": [
+    "MCP-TOOLS#60",
+    "MCP-TOOLS#61",
+    "MCP-TOOLS#62",
+    "MCP-TOOLS#63",
+    "MCP-TOOLS#64",
+    "MCP-TOOLS#65",
+    "MCP-TOOLS#66",
+    "MCP-TOOLS#67",
+    "MCP-TOOLS#68",
+    "MCP-TOOLS#69",
+    "MCP-TOOLS#70",
+    "MCP-TOOLS#71",
+    "MCP-TOOLS#72",
+    "MCP-TOOLS#73",
+    "MCP-TOOLS#74",
+    "MCP-TOOLS#75",
+    "MCP-TOOLS#76",
+    "MCP-TOOLS#77",
+    "MCP-TOOLS#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+   "label": "tools/call request",
+   "url": "../concept/ToolCallRequest.json",
+   "records": [
+    "MCP-TOOLS#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolExecutionError",
+   "label": "Tool execution error",
+   "url": "../concept/ToolExecutionError.json",
+   "records": [
+    "MCP-TOOLS#12",
+    "MCP-TOOLS-C08#790"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+   "label": "MCP tool",
+   "url": "../concept/ToolMcp.json",
+   "records": [
+    "MCP-TOOLS#10",
+    "MCP-TOOLS#79",
+    "MCP-TOOLS#80",
+    "MCP-TOOLS#81",
+    "MCP-TOOLS#82",
+    "MCP-TOOLS#83",
+    "MCP-TOOLS#84",
+    "MCP-TOOLS#85",
+    "MCP-TOOLS#86"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolResult",
+   "label": "Tool result",
+   "url": "../concept/ToolResult.json",
+   "records": [
+    "MCP-TOOLS#13",
+    "MCP-TOOLS#87"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolsCallRequest",
+   "label": "tools call request",
+   "url": "../concept/ToolsCallRequest.json",
+   "records": [
+    "MCP-TOOLS#14"
+   ]
+  }
+ ]
+}

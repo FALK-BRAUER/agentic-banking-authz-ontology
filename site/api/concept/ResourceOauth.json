@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOauth",
+ "localName": "ResourceOauth",
+ "label": "resource [OAuth]",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enables_access_after_original_credential_becomes_invalid__resourceoauth",
+    "label": "enables access after original credential becomes invalid",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8707#42",
+   "source": "RFC8707",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#42",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "verb": "MAY",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "RFC8707"
+ ]
+}

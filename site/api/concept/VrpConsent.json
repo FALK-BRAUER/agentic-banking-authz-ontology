@@ -1,0 +1,226 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+ "localName": "VrpConsent",
+ "label": "VRP consent",
+ "definition": "A record that a TPP creates for a variable recurring payment consent and can retrieve at any time to check its status",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasInitiation",
+    "label": "hasInitiation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpInitiation",
+    "targetLabel": "VRP initiation",
+    "targetUrl": "VrpInitiation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsentState",
+    "targetLabel": "VrpConsentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operatesUnder",
+    "label": "operatesUnder",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+    "targetLabel": "Control parameters",
+    "targetUrl": "ControlParameter.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/status",
+    "label": "status",
+    "target": "http://www.w3.org/2001/XMLSchema#string",
+    "targetLabel": "string",
+    "targetUrl": null,
+    "min": 1,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#9",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "Maximum amount that can be specified in a payment instruction under this VRP consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+    "fromLabel": "Control parameters",
+    "fromUrl": "ControlParameter.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorises__vrpconsent",
+    "label": "authorises",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#2",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBVRPFundsConfirmationRequest object must be used to request funds availability for a specific amount in the Debtor Account included in the VRP consents."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn234fb76f25",
+    "fromLabel": "Funds confirmation request",
+    "fromUrl": "Cn234fb76f25.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#1",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The ASPSP creates the resource and responds with a unique ConsentId to refer to the resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates__vrpconsent",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers",
+    "label": "registers",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#6",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Domestic VRP Consents resource is used by a TPP to register a consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentid",
+   "label": "consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/path",
+   "label": "path",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusreasondescription",
+   "label": "statusreasondescription",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusupdatedatetime",
+   "label": "statusupdatedatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-VRP#7",
+   "source": "UK-OB-VRP",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#7",
+   "source": "UK-OB-VRP",
+   "section": "term: VRP consent",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "A TPP can retrieve a VRP consent resource that they have created to check its status at any point of time using this API."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#81",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Remittance Information **MAY** be provided in the Initiation section when a VRP Consent is setup.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#82",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "If each VRP Payment requires dynamic Remittance Information for each VRP Payment then the Remittance Information at the VRP Consent level **MUST NOT** be captured.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

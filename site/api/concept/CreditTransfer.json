@@ -1,0 +1,125 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+ "localName": "CreditTransfer",
+ "label": "Credit transfer",
+ "definition": "An event type that is a payment service crediting a payee's payment account with payment transactions from a payer's payment account",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#6",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘credit transfer’ means a payment service for crediting a payee’s payment account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#1644",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘credit transfer’ means a payment service for crediting a payee’s payment account with a payment transaction or a series of payment transactions from a payer’s payment account"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CreditTransferState",
+    "targetLabel": "CreditTransferState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+    "fromLabel": "Credit transfer mandate",
+    "fromUrl": "Cn4963677d9e.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payer_and_payee_same_person",
+   "label": "payer_and_payee_same_person",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#18",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#18",
+   "source": "EU-RTS-SCA",
+   "section": "term: credit transfer",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the payer and the payee are the same natural or legal person and both payment accounts are held by the same account servicing payment service provider"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#6",
+   "source": "PSD2",
+   "section": "term: credit transfer",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘credit transfer’ means a payment service for crediting a payee’s payment account with a payment transaction or a series of payment transactions from a payer’s payment account"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA",
+  "PSD2"
+ ]
+}

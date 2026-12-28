@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna4fe54265d",
+ "localName": "Cna4fe54265d",
+ "label": "IT control",
+ "definition": "A control that a bank implements to protect customer information from unauthorised access or disclosure",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "targetLabel": "Customer information",
+    "targetUrl": "CustomerInformation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#128",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-N644#5",
+   "source": "MAS-N644",
+   "section": "term: IT control",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn082b982d73",
+ "localName": "Cn082b982d73",
+ "label": "Mandate copy request",
+ "definition": "A record that is a message requesting a copy of an existing mandate",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+    "targetLabel": "Mandate (direct debit)",
+    "targetUrl": "MandateIso20022.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#12",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateCopyRequest message is used to request a copy of an existing mandate."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#12",
+   "source": "ISO20022-MANDATE",
+   "section": "term: mandate copy request",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "A MandateCopyRequest message is used to request a copy of an existing mandate."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

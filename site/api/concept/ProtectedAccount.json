@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedAccount",
+ "localName": "ProtectedAccount",
+ "label": "Protected account",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "PaymentAccount.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn5f003abae3",
+    "targetLabel": "Responsible FI",
+    "targetUrl": "Cn5f003abae3.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08#231",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/blocksAccessTo",
+    "label": "blocksAccessTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/KillSwitchSingaporePayments",
+    "fromLabel": "Kill switch",
+    "fromUrl": "KillSwitchSingaporePayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08R#1154",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment transaction",
+    "fromUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/balance_capability",
+   "label": "balance_capability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-EUPG#9",
+   "source": "MAS-EUPG",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#9",
+   "source": "MAS-EUPG",
+   "section": "term: protected account",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+ "localName": "CompetentAuthority",
+ "label": "Competent authority",
+ "definition": "A party role in which a public authority supervises financial entities or payment service providers under EU law and receives their incident communications (our wording from usage; the sources use the term without defining it)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#173",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment service providers that wish to benefit from the exemptions from strong customer authentication should regularly monitor and make available to competent authorities"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ExemptionMonitoringRecord",
+    "fromLabel": "Exemption monitoring record",
+    "fromUrl": "ExemptionMonitoringRecord.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportTo",
+    "label": "submitsReportTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "fromLabel": "Financial entity",
+    "fromUrl": "FinancialEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#1",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#1",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: competent authority",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the contact details of the persons responsible for communicating with the competent authority on the major ICT-                related incident;"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#1",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: competent authority",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "secure electronic channels as made available by their competent authority"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#80",
+   "source": "EU-RTS-SCA",
+   "section": "term: competent authority",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "competent authorities shall ensure that the provision of payment initiation services and account information services is not prevented or disrupted"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#108",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5(6)",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "The decision of the competent authority shall only apply in respect of incidents reported       after the date of notification of the decision by the competent authority to the identified financial entities.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#109",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "may decide that paragraph 4 shall not apply for the submission of an initial notification or an       intermediate report by financial entities, other than those referred to in paragraph 5, which are significant or have a       systemic character for the financial sector",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#110",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 5 Time limits for the initial notification, and for the intermediate and final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Competent authorities shall notify their decision to the identified financial entities.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#80",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "competent authorities shall ensure that the provision of payment initiation services and account information services is not prevented or disrupted",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#81",
+   "source": "EU-RTS-SCA",
+   "section": "Article 17 Secure corporate payment processes and protocols",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "where the competent authorities are satisfied that those processes or protocols guarantee at least equivalent levels of security",
+   "verb": "shall",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS",
+  "EU-DORA-INC-RTS",
+  "EU-RTS-SCA"
+ ]
+}

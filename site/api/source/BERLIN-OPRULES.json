@@ -1,0 +1,270 @@
+{
+ "id": "BERLIN-OPRULES",
+ "title": "Berlin Group NextGenPSD2 Operational Rules",
+ "issuer": "Berlin Group",
+ "version": "Operational Rules Draft 1.3",
+ "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+ "licence": "CC BY-ND 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "The Berlin Group; CC BY-ND 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "../concept/AccountInformationServiceProvider.json",
+   "records": [
+    "BERLIN-OPRULES#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "BERLIN-OPRULES#13",
+    "BERLIN-OPRULES#2",
+    "BERLIN-OPRULES#46",
+    "BERLIN-OPRULES#47",
+    "BERLIN-OPRULES#48",
+    "BERLIN-OPRULES#49",
+    "BERLIN-OPRULES#50",
+    "BERLIN-OPRULES#51",
+    "BERLIN-OPRULES#52",
+    "BERLIN-OPRULES#53",
+    "BERLIN-OPRULES#54",
+    "BERLIN-OPRULES#55",
+    "BERLIN-OPRULES#56",
+    "BERLIN-OPRULES#57",
+    "BERLIN-OPRULES#58",
+    "BERLIN-OPRULES#59",
+    "BERLIN-OPRULES#60",
+    "BERLIN-OPRULES#61",
+    "BERLIN-OPRULES#62",
+    "BERLIN-OPRULES#63",
+    "BERLIN-OPRULES#64",
+    "BERLIN-OPRULES#65",
+    "BERLIN-OPRULES#66",
+    "BERLIN-OPRULES#67",
+    "BERLIN-OPRULES#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPsd2AndOpenBankingEu",
+   "label": "Start authorisation request",
+   "url": "../concept/AuthorizationRequestPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-OPRULES-C08#2776"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+   "label": "Authorisation sub-resource",
+   "url": "../concept/AuthorizationSubResource.json",
+   "records": [
+    "BERLIN-OPRULES#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f985396a6",
+   "label": "Transaction (XS2A)",
+   "url": "../concept/Cn1f985396a6.json",
+   "records": [
+    "BERLIN-OPRULES#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20139b02ce",
+   "label": "basketID",
+   "url": "../concept/Cn20139b02ce.json",
+   "records": [
+    "BERLIN-OPRULES#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5e9f13ddd6",
+   "label": "PIISP",
+   "url": "../concept/Cn5e9f13ddd6.json",
+   "records": [
+    "BERLIN-OPRULES#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "BERLIN-OPRULES#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn93551ae3eb",
+   "label": "Qualified electronic seal certificate",
+   "url": "../concept/Cn93551ae3eb.json",
+   "records": [
+    "BERLIN-OPRULES#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9a66f3b83a",
+   "label": "SCA approach",
+   "url": "../concept/Cn9a66f3b83a.json",
+   "records": [
+    "BERLIN-OPRULES#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne1712016b4",
+   "label": "QWAC",
+   "url": "../concept/Cne1712016b4.json",
+   "records": [
+    "BERLIN-OPRULES#12",
+    "BERLIN-OPRULES-C08#3403"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+   "label": "Consent (XS2A)",
+   "url": "../concept/ConsentPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-OPRULES#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "BERLIN-OPRULES#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BERLIN-OPRULES#69",
+    "BERLIN-OPRULES#70",
+    "BERLIN-OPRULES#71",
+    "BERLIN-OPRULES#72",
+    "BERLIN-OPRULES#73",
+    "BERLIN-OPRULES#74",
+    "BERLIN-OPRULES#75",
+    "BERLIN-OPRULES#76",
+    "BERLIN-OPRULES#77",
+    "BERLIN-OPRULES#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Qtsp",
+   "label": "QTSP",
+   "url": "../concept/Qtsp.json",
+   "records": [
+    "BERLIN-OPRULES#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+   "label": "Qualified certificate",
+   "url": "../concept/QualifiedCertificate.json",
+   "records": [
+    "BERLIN-OPRULES#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePsd2AndOpenBankingEu",
+   "label": "Transaction resource",
+   "url": "../concept/ResourcePsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-OPRULES#127",
+    "BERLIN-OPRULES#13",
+    "BERLIN-OPRULES-C08#2607"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+   "label": "Signing basket",
+   "url": "../concept/SigningBasket.json",
+   "records": [
+    "BERLIN-OPRULES#16",
+    "BERLIN-OPRULES#79",
+    "BERLIN-OPRULES-C08#1482"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasketRequest",
+   "label": "Signing basket request",
+   "url": "../concept/SigningBasketRequest.json",
+   "records": [
+    "BERLIN-OPRULES-C08#1793"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+   "label": "SCA",
+   "url": "../concept/StrongCustomerAuthentication.json",
+   "records": [
+    "BERLIN-OPRULES#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TechnicalServiceProvider",
+   "label": "Technical service provider",
+   "url": "../concept/TechnicalServiceProvider.json",
+   "records": [
+    "BERLIN-OPRULES#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "../concept/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "BERLIN-OPRULES#10",
+    "BERLIN-OPRULES#100",
+    "BERLIN-OPRULES#101",
+    "BERLIN-OPRULES#102",
+    "BERLIN-OPRULES#103",
+    "BERLIN-OPRULES#104",
+    "BERLIN-OPRULES#105",
+    "BERLIN-OPRULES#106",
+    "BERLIN-OPRULES#107",
+    "BERLIN-OPRULES#108",
+    "BERLIN-OPRULES#109",
+    "BERLIN-OPRULES#110",
+    "BERLIN-OPRULES#111",
+    "BERLIN-OPRULES#17",
+    "BERLIN-OPRULES#18",
+    "BERLIN-OPRULES#80",
+    "BERLIN-OPRULES#81",
+    "BERLIN-OPRULES#82",
+    "BERLIN-OPRULES#83",
+    "BERLIN-OPRULES#84",
+    "BERLIN-OPRULES#85",
+    "BERLIN-OPRULES#86",
+    "BERLIN-OPRULES#87",
+    "BERLIN-OPRULES#88",
+    "BERLIN-OPRULES#89",
+    "BERLIN-OPRULES#90",
+    "BERLIN-OPRULES#91",
+    "BERLIN-OPRULES#92",
+    "BERLIN-OPRULES#93",
+    "BERLIN-OPRULES#94",
+    "BERLIN-OPRULES#95",
+    "BERLIN-OPRULES#96",
+    "BERLIN-OPRULES#97",
+    "BERLIN-OPRULES#98",
+    "BERLIN-OPRULES#99",
+    "BERLIN-OPRULES-C08#1231",
+    "BERLIN-OPRULES-C08#1942"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionResource",
+   "label": "transaction resource",
+   "url": "../concept/TransactionResource.json",
+   "records": [
+    "BERLIN-OPRULES#127"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorGoverningBody",
+ "localName": "SeniorGoverningBody",
+ "label": "Senior governing body",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#331",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+    "fromLabel": "CISO",
+    "fromUrl": "ChiefInformationSecurityOfficer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NYDFS-500#11",
+   "source": "NYDFS-500",
+   "section": null,
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#11",
+   "source": "NYDFS-500",
+   "section": "term: senior governing body",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#186",
+   "source": "NYDFS-500",
+   "section": "500.4 Cybersecurity governance.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#187",
+   "source": "NYDFS-500",
+   "section": "500.4 Cybersecurity governance.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#188",
+   "source": "NYDFS-500",
+   "section": "500.4(d)(3) Cybersecurity governance",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#189",
+   "source": "NYDFS-500",
+   "section": "500.4 Cybersecurity governance.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#190",
+   "source": "NYDFS-500",
+   "section": "500.4(d)(2) Cybersecurity governance",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#191",
+   "source": "NYDFS-500",
+   "section": "500.4 Cybersecurity governance.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

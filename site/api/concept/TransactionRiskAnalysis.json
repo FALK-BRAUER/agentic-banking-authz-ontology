@@ -1,0 +1,177 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionRiskAnalysis",
+ "localName": "TransactionRiskAnalysis",
+ "label": "Transaction risk analysis",
+ "definition": "A constraint under which a payment service provider may apply the transaction risk analysis exemption only when, among other conditions, the transaction amount does not exceed the relevant exemption threshold value (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+    "targetLabel": "Remote payment transaction",
+    "targetUrl": "Cnee3410d5f2.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#695",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "Payment service providers shall be allowed not to apply strong customer authentication where the payer initiates a remote electronic payment transaction identified by the payment service provider as posing a low level of risk"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exemptsFrom",
+    "label": "exempts from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+    "targetLabel": "SCA",
+    "targetUrl": "StrongCustomerAuthentication.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#158",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "In the case of real-time transaction risk analysis that categorise a payment transaction as low risk, it is also appropriate to introduce an exemption for the payment service provider that intends not to apply strong customer authentication"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount_within_exemption_threshold_value",
+   "label": "amount_within_exemption_threshold_value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/factor_abnormal_payment_patterns_against_history",
+   "label": "factor_abnormal_payment_patterns_against_history",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/factor_location_of_payer_and_payee_at_time_of_transaction",
+   "label": "factor_location_of_payer_and_payee_at_time_of_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/factor_payment_transaction_history_of_each_user",
+   "label": "factor_payment_transaction_history_of_each_user",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/factor_previous_spending_patterns_of_the_user",
+   "label": "factor_previous_spending_patterns_of_the_user",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_abnormal_location_of_the_payer",
+   "label": "flag_abnormal_location_of_the_payer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_abnormal_spending_or_behavioural_pattern_of_the_payer",
+   "label": "flag_abnormal_spending_or_behavioural_pattern_of_the_payer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_high_risk_location_of_the_payee",
+   "label": "flag_high_risk_location_of_the_payee",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_known_fraud_scenario",
+   "label": "flag_known_fraud_scenario",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_malware_infection_in_authentication_session",
+   "label": "flag_malware_infection_in_authentication_session",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flag_unusual_device_software_access_information",
+   "label": "flag_unusual_device_software_access_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fraud_rate_at_or_below_reference_fraud_rate",
+   "label": "fraud_rate_at_or_below_reference_fraud_rate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/real_time_risk_analysis",
+   "label": "real_time_risk_analysis",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_scoring_per_individual_transaction",
+   "label": "risk_scoring_per_individual_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#47",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#47",
+   "source": "EU-RTS-SCA",
+   "section": "term: transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the amount of the transaction does not exceed the relevant exemption threshold value (‘ETV’) specified in the table set out in the Annex"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Lou",
+ "localName": "Lou",
+ "label": "LOU",
+ "definition": "A party role whose holder assigns LEIs and maintains their registration data (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceData",
+    "targetLabel": "Registration",
+    "targetUrl": "RegistrationLegalEntityReferenceData.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#7",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Attributes describing the registration of this LEI with an LOU. The Registration data is maintained by the LOU."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedBy",
+    "label": "assignedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Lei",
+    "fromLabel": "LEI",
+    "fromUrl": "Lei.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#117",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "The LEI is assigned by the LOU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Lei",
+    "fromLabel": "LEI",
+    "fromUrl": "Lei.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintainedBy",
+    "label": "maintained by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceData",
+    "fromLabel": "Registration",
+    "fromUrl": "RegistrationLegalEntityReferenceData.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#117",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#117",
+   "source": "GLEIF-L2",
+   "section": "term: LOU",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The LEI is assigned by the LOU."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

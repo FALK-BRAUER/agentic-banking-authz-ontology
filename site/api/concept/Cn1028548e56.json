@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1028548e56",
+ "localName": "Cn1028548e56",
+ "label": "Self-signed JWT",
+ "definition": "A JWT that a requesting workload signs itself and may use as the subject token in a transaction token request",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormat",
+    "label": "has format",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+    "targetLabel": "JWT",
+    "targetUrl": "Jwt.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#7",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "A requester MAY use a self-signed JWT as a subject_token value."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedAs",
+    "label": "used as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "targetLabel": "Subject token",
+    "targetUrl": "SubjectToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#7",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "A requester MAY use a self-signed JWT as a subject_token value."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#7",
+   "source": "TXN-TOKENS",
+   "section": "term: self-signed jwt",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A requester MAY use a self-signed JWT as a subject_token value."
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

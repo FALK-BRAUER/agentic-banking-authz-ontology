@@ -1,0 +1,62 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceSoftwareBillOfMaterials",
+ "localName": "ResourceSoftwareBillOfMaterials",
+ "label": "External reference",
+ "definition": "A record in a bill of materials that refers to an externally accessible resource",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/externalreference",
+   "label": "externalreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ref",
+   "label": "ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#264",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#264",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: resource",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Reference to an externally accessible resource."
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#307",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: target",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Reference to an externally accessible resource."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

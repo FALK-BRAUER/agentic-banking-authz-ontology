@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2f1ef6fcc9",
+ "localName": "Cn2f1ef6fcc9",
+ "label": "User-agent-based application",
+ "definition": "A public client role whose client code is downloaded from a web server and runs in a user agent on the resource owner's device",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicClient",
+   "label": "Public client",
+   "url": "PublicClient.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC6749#22",
+   "source": "RFC6749",
+   "section": "term: user-agent-based application",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "A user-agent-based application is a public client in which the client code is downloaded from a web server and executes within a user-agent (e.g., web browser) on the device used by the resource owner"
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

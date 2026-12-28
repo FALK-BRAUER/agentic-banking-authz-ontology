@@ -1,0 +1,168 @@
+{
+ "id": "OWASP-AISVS",
+ "title": "OWASP AISVS",
+ "issuer": "OWASP",
+ "version": "1.0",
+ "url": "https://github.com/OWASP/AISVS",
+ "licence": "CC BY-SA 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "OWASP Foundation; title as listed; CC BY-SA 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "OWASP-AISVS#4",
+    "OWASP-AISVS-C08#793"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "OWASP-AISVS#20",
+    "OWASP-AISVS#21",
+    "OWASP-AISVS#22",
+    "OWASP-AISVS#23",
+    "OWASP-AISVS#24",
+    "OWASP-AISVS#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentExecutionEnvironment",
+   "label": "Agent execution environment",
+   "url": "../concept/AgentExecutionEnvironment.json",
+   "records": [
+    "OWASP-AISVS#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+   "label": "ai agent [AI governance]",
+   "url": "../concept/AiAgentAiGovernance.json",
+   "records": [
+    "OWASP-AISVS#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+   "label": "AI system",
+   "url": "../concept/AiSystemAiGovernance.json",
+   "records": [
+    "OWASP-AISVS#39",
+    "OWASP-AISVS#40",
+    "OWASP-AISVS-C08#1900"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationContextAiGovernance",
+   "label": "authorization context [AI governance]",
+   "url": "../concept/AuthorizationContextAiGovernance.json",
+   "records": [
+    "OWASP-AISVS#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationContextOauth",
+   "label": "Authorization context",
+   "url": "../concept/AuthorizationContextOauth.json",
+   "records": [
+    "OWASP-AISVS#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn07d4cc43ff",
+   "label": "Tool manifest",
+   "url": "../concept/Cn07d4cc43ff.json",
+   "records": [
+    "OWASP-AISVS#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7853e77520",
+   "label": "Agent instance",
+   "url": "../concept/Cn7853e77520.json",
+   "records": [
+    "OWASP-AISVS#1",
+    "OWASP-AISVS-C08#719"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn93af347268",
+   "label": "Cryptographic agent identity",
+   "url": "../concept/Cn93af347268.json",
+   "records": [
+    "OWASP-AISVS#88"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnde3ed646ca",
+   "label": "High-risk AI operation",
+   "url": "../concept/Cnde3ed646ca.json",
+   "records": [
+    "OWASP-AISVS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KillSwitchAiGovernance",
+   "label": "Kill switch",
+   "url": "../concept/KillSwitchAiGovernance.json",
+   "records": [
+    "OWASP-AISVS#56",
+    "OWASP-AISVS-C08#673"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "OWASP-AISVS#57",
+    "OWASP-AISVS#58",
+    "OWASP-AISVS#59",
+    "OWASP-AISVS#60",
+    "OWASP-AISVS#61",
+    "OWASP-AISVS#62",
+    "OWASP-AISVS#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "OWASP-AISVS#3",
+    "OWASP-AISVS#67",
+    "OWASP-AISVS#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "../concept/PolicyEngine.json",
+   "records": [
+    "OWASP-AISVS#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Scope",
+   "label": "Scope",
+   "url": "../concept/Scope.json",
+   "records": [
+    "OWASP-AISVS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+   "label": "Tool",
+   "url": "../concept/ToolAiGovernance.json",
+   "records": [
+    "OWASP-AISVS#78",
+    "OWASP-AISVS#79",
+    "OWASP-AISVS#80"
+   ]
+  }
+ ]
+}

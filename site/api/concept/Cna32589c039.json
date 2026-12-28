@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna32589c039",
+ "localName": "Cna32589c039",
+ "label": "Terms of use policy",
+ "definition": "A policy under which the creator issued a verifiable credential or presentation, specified in its termsOfUse property",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#11",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "The value of the `termsOfUse` [property](#dfn-property) *MUST* specify one or more terms of use policies under which the creator issued the [credential](#dfn-credential) or [presentation](#dfn-present"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#11",
+   "source": "W3C-VC2",
+   "section": "term: terms of use policy",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The value of the `termsOfUse` [property](#dfn-property) *MUST* specify one or more terms of use policies under which the creator issued the [credential](#dfn-credential) or [presentation](#dfn-present"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

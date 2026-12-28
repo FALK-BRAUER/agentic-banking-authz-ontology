@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cdabe1fc0",
+ "localName": "Cn4cdabe1fc0",
+ "label": "SMF24",
+ "definition": "A senior management function role whose holder performs the Chief Operations function (SMF24) and generally holds the prescribed responsibility for outsourcing",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaec933e2c0",
+   "label": "SMF",
+   "url": "Cnaec933e2c0.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#79",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfdc2f5f56d",
+    "fromLabel": "Prescribed responsibility for outsourcing",
+    "fromUrl": "Cnfdc2f5f56d.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#79",
+   "source": "PRA-SS2-21",
+   "section": "term: SMF24",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS2-21"
+ ]
+}

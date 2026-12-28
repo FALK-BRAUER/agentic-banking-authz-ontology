@@ -1,0 +1,140 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+ "localName": "Guardrail",
+ "label": "Guardrail",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+    "targetLabel": "ai agent [AI governance]",
+    "targetUrl": "AiAgentAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#6",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#45",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#12",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: guardrail",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Guardrails act as a critical layer of defense, preventing undesirable agent behaviors and ensuring adherence to predefined boundaries."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#6",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: guardrail",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#45",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: guardrail",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#104",
+   "source": "MAS-AIRM",
+   "section": "term: guardrail",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#45",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Foreseeability",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#104",
+   "source": "MAS-AIRM",
+   "section": "5.15 Evaluation and Testing",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#84",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "By defining permissible actions and outputs, guardrails can stop agents from performing actions outside their intended scope, even if their core programming has a bug or misinterprets an instruction.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#85",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Guardrails can set rate limits and resource quotas to prevent system overload and unnecessary costs.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#86",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent / Guardrails as Risk Mitigation",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Guardrails can programmatically enforce these compliance requirements, reducing legal and reputational risks.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#87",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent / Guardrails as Risk Mitigation",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Guardrails can enforce strict access controls, ensuring that only approved data and resources are exchanged with AI models.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "IMDA-MGF-AGENTIC",
+  "MAS-AIRM",
+  "OIDF-AGENTIC-IAM"
+ ]
+}

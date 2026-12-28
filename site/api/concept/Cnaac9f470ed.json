@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaac9f470ed",
+ "localName": "Cnaac9f470ed",
+ "label": "Requesting entity",
+ "definition": "A system role in which an entity requests a time-stamp token and verifies the status returned in the response",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC3161#5",
+   "source": "RFC3161",
+   "section": "term: requesting entity",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "the requesting entity SHALL verify the status error returned in the response"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

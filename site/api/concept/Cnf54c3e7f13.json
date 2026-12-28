@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf54c3e7f13",
+ "localName": "Cnf54c3e7f13",
+ "label": "Third-party payment",
+ "definition": "An event in which funds are transferred in settlement of an FX transaction to a party other than the counterparty",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#17",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: third-party payment",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Third-Party Payment: The transfer of funds in settlement of an FX transaction to the"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SpiffeId",
+ "localName": "SpiffeId",
+ "label": "SPIFFE ID",
+ "definition": "An identifier that is a structured string naming a resource or caller under the SPIFFE standard",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WorkloadWorkloadIdentity",
+    "targetLabel": "workload [Workload identity]",
+    "targetUrl": "WorkloadWorkloadIdentity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mapsTo",
+    "label": "maps to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceAccount",
+    "targetLabel": "Service account",
+    "targetUrl": "ServiceAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecondarySystem",
+    "targetLabel": "Secondary system",
+    "targetUrl": "SecondarySystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE-C08#84",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "The meaning behind the path is left open-ended and is the responsibility of the administrator to define."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorWorkloadIdentity",
+    "fromLabel": "Administrator",
+    "fromUrl": "AdministratorWorkloadIdentity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#7",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "An SVID is a mechanism through which a compute endpoint can present its SPIFFE ID"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "fromLabel": "SVID",
+    "fromUrl": "Svid.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/case_sensitivity",
+   "label": "case_sensitivity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fragment",
+   "label": "fragment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/host",
+   "label": "host",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/path",
+   "label": "path",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/port",
+   "label": "port",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/query",
+   "label": "query",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/trust_domain_name",
+   "label": "trust_domain_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/userinfo",
+   "label": "userinfo",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#6",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#6",
+   "source": "SPIFFE",
+   "section": "term: spiffe id",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The SPIFFE ID is a structured string used to identify a resource or caller, and is the cornerstone of the SPIFFE standard."
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#89",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Paths MAY be hierarchical - similar to filesystem paths.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#90",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The path component MUST NOT include segments that are empty or are relative path modifiers (i.e. ., ..)",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#91",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The path component MUST NOT include percent-encoded characters.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#92",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The path component MUST NOT include a trailing /.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#93",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Individual path segments MUST contain only letters, numbers, dots, dashes, and underscores ([a-zA-Z0-9.-_]).",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#94",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2 SPIFFE Identity · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Valid SPIFFE IDs MUST have the scheme set to spiffe, include a non-zero trust domain name, and MUST NOT include a query or fragment component.",
+   "verb": "MUST",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

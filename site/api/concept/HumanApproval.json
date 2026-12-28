@@ -1,0 +1,119 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HumanApproval",
+ "localName": "HumanApproval",
+ "label": "Human approval",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#7",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC-C08#375",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENTIC-TESTKIT#6",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#6",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: human approval",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#7",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: human approval",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#40",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.2.3 Defining test tasks, metrics and evaluators",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#39",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#40",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#41",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT",
+  "IMDA-MGF-AGENTIC"
+ ]
+}

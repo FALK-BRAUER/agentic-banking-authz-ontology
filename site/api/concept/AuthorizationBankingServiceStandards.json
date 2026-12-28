@@ -1,0 +1,40 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationBankingServiceStandards",
+ "localName": "AuthorizationBankingServiceStandards",
+ "label": "authorization [Banking service standards]",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#163",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#163",
+   "source": "BIAN-SL",
+   "section": "01-PaymentOrderInitiation-v14 / Payment Order Initiation",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

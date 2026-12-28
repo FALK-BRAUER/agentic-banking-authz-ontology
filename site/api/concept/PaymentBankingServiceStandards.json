@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentBankingServiceStandards",
+ "localName": "PaymentBankingServiceStandards",
+ "label": "payment [Banking service standards]",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/settledThrough",
+    "label": "settledThrough",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentSettlement",
+    "targetLabel": "Payment settlement",
+    "targetUrl": "PaymentSettlement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#238",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

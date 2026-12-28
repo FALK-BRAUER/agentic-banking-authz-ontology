@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MasAiGovernance",
+ "localName": "MasAiGovernance",
+ "label": "mas [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM-RTF#38",
+   "source": "MAS-AIRM-RTF",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM-RTF"
+ ]
+}

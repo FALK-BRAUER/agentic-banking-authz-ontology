@@ -1,0 +1,163 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+ "localName": "Cn8c7f4cb421",
+ "label": "PSU (open banking)",
+ "definition": "A person role that authenticates with the account servicer, agrees or authorises a consent for a third-party provider and instructs it",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#8",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The PSU **must** authenticate with the ASPSP and authorise the account-access-consent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#192",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This consent is then authorised by the PSU towards the ASPSP"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#8",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The PSU implicitly or explicitly instructs the TPP to perform a PSD2 service towards its ASPSP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#5",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Each transaction at the XS2A interface is subject to the consent of the PSU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#47",
+   "source": "UK-OB-PIS",
+   "section": "term: payment service user",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A PSU cannot revoke a payment-order consent once it has been authorized."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#39",
+   "source": "BERLIN-MCM",
+   "section": "term: tpp psu",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "until cancellation of the token by the TPP or the PSU"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#8",
+   "source": "BERLIN-OPRULES",
+   "section": "term: payment service user",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "PSU: The PSU implicitly or explicitly instructs the TPP to perform a PSD2 service towards its ASPSP."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#35",
+   "source": "BERLIN-MCM",
+   "section": "term: payment service user",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "a PSU can always have only one recurring consent agreed with a TPP within an ASPSP system"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#192",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: payment service user",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This consent is then authorised by the PSU towards the ASPSP with the SCA as mandated by [EBA-RTS]."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#5",
+   "source": "UK-OB-VRP",
+   "section": "term: payment service user",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The Domestic VRP Consents resource is used by a TPP to register a consent to initiate one or more of domestic payments within the control parameters agreed with the PSU."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#8",
+   "source": "UK-OB-RW",
+   "section": "term: payment service user",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The PSU **must** authenticate with the ASPSP and authorise the account-access-consent for the account-access-consent to be successfully setup."
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "UK-OB-PIS",
+  "UK-OB-RW",
+  "UK-OB-VRP"
+ ]
+}

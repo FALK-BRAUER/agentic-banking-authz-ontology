@@ -1,0 +1,154 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+ "localName": "ResourceIdentifier",
+ "label": "Resource identifier",
+ "definition": "An identifier that is the https URI of a protected resource, sent as the resource parameter or published in its metadata",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#11",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "The protected resource's resource identifier, which is a URL that uses the https scheme and has no fragment component."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#42",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "fromLabel": "Protected resource",
+    "fromUrl": "ProtectedResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#2",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used on an access token request made to the token endpoint, for all grant types, it indicates the target service or protected resource"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "fromLabel": "Token request",
+    "fromUrl": "AccessTokenRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#5",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used in an authorization request to the authorization endpoint, it indicates the identity of the protected resource(s) to which access is being requested."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+    "fromLabel": "Authorization request",
+    "fromUrl": "AuthorizationRequestMcpOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9728#11",
+   "source": "RFC9728",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#11",
+   "source": "RFC9728",
+   "section": "term: resource identifier",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The protected resource's resource identifier, which is a URL that uses the https scheme and has no fragment component."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#42",
+   "source": "RFC8707",
+   "section": "term: resource",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#74",
+   "source": "RFC9728",
+   "section": "1.2 Terminology",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "As specified in Section 2 of [RFC8707], it also SHOULD NOT include a query component",
+   "verb": "SHOULD NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#75",
+   "source": "RFC9728",
+   "section": "3.1 Protected Resource Metadata Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If the resource identifier value contains a path or query component, any terminating slash (/) following the host component MUST be removed before inserting /.well-known/ and the well-known URI path suffix between the host component and the path and/or query components.",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "RFC8707",
+  "RFC9728"
+ ]
+}

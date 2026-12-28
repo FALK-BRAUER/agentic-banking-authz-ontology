@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn33c37d45cc",
+ "localName": "Cn33c37d45cc",
+ "label": "JIT provisioning",
+ "definition": "A process in which the resource authorization server or a relying service creates or updates a local account or subject record using trusted identity claims",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#13",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The process by which the Resource Authorization Server or a relying service creates a new local account or subject record, or updates an existing one, using trusted identity claims presented during th"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ID-JAG#13",
+   "source": "ID-JAG",
+   "section": "term: JIT provisioning",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The process by which the Resource Authorization Server or a relying service creates a new local account or subject record, or updates an existing one, using trusted identity claims presented during th"
+  }
+ ],
+ "sources": [
+  "ID-JAG"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+ "localName": "Cn4963677d9e",
+ "label": "Credit transfer mandate",
+ "definition": "An authority relationship in which the creditor authorises the creditor agent to initiate a credit transfer from the creditor's own account",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+   "label": "Mandate",
+   "url": "Cn1f08fa77d9.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+    "targetLabel": "Credit transfer",
+    "targetUrl": "CreditTransfer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+    "targetLabel": "Creditor",
+    "targetUrl": "Cne31b1b432a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cndd2864e627",
+    "targetLabel": "Creditor agent",
+    "targetUrl": "Cndd2864e627.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-BM#5263",
+   "source": "ISO20022-BM",
+   "section": "term: credit transfer mandate",
+   "url": "https://www.iso20022.org/",
+   "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Tsp",
+ "localName": "Tsp",
+ "label": "tsp",
+ "definition": null,
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredWith",
+    "label": "registered with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+    "targetLabel": "bank [Open banking APAC]",
+    "targetUrl": "BankOpenBankingApac.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+    "fromLabel": "bank [Open banking APAC]",
+    "fromUrl": "BankOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-OAPI#3",
+   "source": "HKMA-OAPI",
+   "section": null,
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#55",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 7",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#56",
+   "source": "HKMA-OAPI",
+   "section": "B 5 Security",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#57",
+   "source": "HKMA-OAPI",
+   "section": "34.3.3 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#58",
+   "source": "HKMA-OAPI",
+   "section": "34.3.1 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#59",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 7 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#60",
+   "source": "HKMA-OAPI",
+   "section": "39 Common baseline",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#61",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 7 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#62",
+   "source": "HKMA-OAPI",
+   "section": "31.2.2 Onboarding check",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#63",
+   "source": "HKMA-OAPI",
+   "section": "50 Liability",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#64",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 6 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "HKMA-OAPI"
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+ "localName": "PaymentOrderConsent",
+ "label": "Payment-order consent",
+ "definition": "A record of the consent that a PISP claims the PSU has given, which stays unauthorised until the ASPSP verifies it with the PSU",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPaymentConsent",
+   "label": "Domestic payment consent",
+   "url": "DomesticPaymentConsent.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "targetLabel": "PISP",
+    "targetUrl": "PaymentInitiationServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#6",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "These resources indicate the *consent* that the PISP claims it has been given by the PSU. At this stage, the consent is not yet authorised as the ASPSP has not yet verified this claim with the PSU."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsentState",
+    "targetLabel": "PaymentOrderConsentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+    "targetLabel": "Payment consent",
+    "targetUrl": "ConsentUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#6",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "These resources indicate the *consent* that the PISP claims it has been given by the PSU."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsAuthorizationType",
+    "label": "requestsAuthorizationType",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Obauthorisation1",
+    "targetLabel": "Authorisation type request",
+    "targetUrl": "Obauthorisation1.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-SPEC#149",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The Status Code field for the payment-order consent reflects the status of the PSU consent authorisation."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn73c1245d8a",
+    "fromLabel": "Consent authorisation",
+    "fromUrl": "Cn73c1245d8a.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-SPEC#177",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The PISP connects to the ASPSP that services the PSU's payment account and creates a new **payment-order consent** resource."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusreason",
+   "label": "statusreason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#6",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#6",
+   "source": "UK-OB-PIS",
+   "section": "term: Payment-order consent",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "These resources indicate the *consent* that the PISP claims it has been given by the PSU. At this stage, the consent is not yet authorised as the ASPSP has not yet verified this claim with the PSU."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#41",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Changes to Selected Account",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "For a payment-order consent, the selected debtor account cannot be changed once the consent has been authorized.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#42",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Consent Re-authentication",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "Payment consents are short-lived and cannot be re-authenticated by the PSU.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

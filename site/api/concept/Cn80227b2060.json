@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn80227b2060",
+ "localName": "Cn80227b2060",
+ "label": "Termination provision",
+ "definition": "A contractual element that specifies the circumstances under which the parties can dissolve their legal relationship",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+   "label": "Contractual element",
+   "url": "ContractualElement.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#20",
+   "source": "FIBO",
+   "section": "term: termination provision",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "contractual element that specifies the circumstances under which the parties can dissolve their legal relationship"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

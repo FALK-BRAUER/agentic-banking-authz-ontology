@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31b5a54443",
+ "localName": "Cn31b5a54443",
+ "label": "Data custodian",
+ "definition": "A party role whose holder is responsible for the safe custody, transport and storage of data",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#12",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: data custodian",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Data custodians are responsible for the safe custody, transport, and storage of data."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

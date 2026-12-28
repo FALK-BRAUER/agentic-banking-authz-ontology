@@ -1,0 +1,286 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Svid",
+ "localName": "Svid",
+ "label": "SVID",
+ "definition": "An identity document through which a workload presents its SPIFFE ID in a cryptographically verifiable way",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn53bdfff094",
+   "label": "Leaf certificate",
+   "url": "Cn53bdfff094.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtSvid",
+   "label": "JWT-SVID",
+   "url": "JwtSvid.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/X509Svid",
+   "label": "X.509-SVID",
+   "url": "X509Svid.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+    "targetLabel": "Workload",
+    "targetUrl": "WorkloadOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#24",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "issuing cryptographically verifiable identity documents (SVIDs) to workloads"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SvidState",
+    "targetLabel": "SvidState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SpiffeId",
+    "targetLabel": "SPIFFE ID",
+    "targetUrl": "SpiffeId.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#7",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "An SVID is a mechanism through which a compute endpoint can present its SPIFFE ID"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "targetLabel": "Signing authority",
+    "targetUrl": "SigningAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/carries",
+    "label": "carries",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "fromLabel": "Signing authority",
+    "fromUrl": "SigningAuthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/communicatesIdentityVia",
+    "label": "communicatesIdentityVia",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/WorkloadWorkloadIdentity",
+    "fromLabel": "workload [Workload identity]",
+    "fromUrl": "WorkloadWorkloadIdentity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#4",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "this signing authority MUST carry an SVID of its own."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "fromLabel": "Signing authority",
+    "fromUrl": "SigningAuthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#10",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "A SPIFFE Verifiable Identity Document (SVID) is the mechanism through which a workload communicates its identity to a resource or caller."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+    "fromLabel": "Workload",
+    "fromUrl": "WorkloadOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#129",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "Chaining of trust, if desired, can be achieved by signing the authority's SVID with the private key of a foreign trust domain's authority."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbeae1b8007",
+    "fromLabel": "Foreign trust domain authority",
+    "fromUrl": "Cnbeae1b8007.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/spiffe_id",
+   "label": "spiffe_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#24",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#24",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: svid",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "SPIFFE offers a standardized identity format and a mechanism for issuing cryptographically verifiable identity documents (SVIDs) to workloads automatically, regardless of where they are running."
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#7",
+   "source": "SPIFFE",
+   "section": "term: svid",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "An SVID is a mechanism through which a compute endpoint can present its SPIFFE ID in a way that can be cryptographically verified and deemed trustworthy."
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#100",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 SVID Components · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The SPIFFE ID and the public key (if present) MUST be included in a portion of the payload which is signed.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#101",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3 SPIFFE Verifiable Identity Document · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "An SVID is considered valid if it has been signed by an authority within the SPIFFE ID's trust domain.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#102",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.1 Temporal Accuracy · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The name of a service owner, role or group membership, and access policies are all examples of assertions that are more likely to change between the time of SVID issuance and the time of validation or use.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#96",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.3 SVID Format · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "In order for an SVID to be considered valid, it MUST leverage a document type for which a corresponding specification has been defined.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#97",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 SVID Components · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Individual SVID specifications MAY require or otherwise allow information to be included in an SVID beyond what is described here.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#98",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 SVID Components · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "If a public key is included, then the corresponding private key is retained by the entity to which the SVID has been issued, and is used to prove ownership of the SVID itself.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#99",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.1 Temporal Accuracy · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "effecting a change to this assertion (or revoking it) on a live system will be protracted as all SVIDs with the old assertion must first expire.",
+   "verb": "must",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM",
+  "SPIFFE"
+ ]
+}

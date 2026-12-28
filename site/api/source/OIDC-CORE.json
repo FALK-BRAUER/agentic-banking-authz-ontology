@@ -1,0 +1,240 @@
+{
+ "id": "OIDC-CORE",
+ "title": "OpenID Connect Core 1.0 incorporating errata set 2",
+ "issuer": "OpenID Foundation",
+ "version": "OpenID Connect Core 1.0 incorporating errata set 2 (Final)",
+ "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AcrClaimRequest",
+   "label": "acr claim request",
+   "url": "../concept/AcrClaimRequest.json",
+   "records": [
+    "OIDC-CORE#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+   "label": "Authentication context class",
+   "url": "../concept/AuthenticationContextClass.json",
+   "records": [
+    "OIDC-CORE#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+   "label": "Authentication",
+   "url": "../concept/AuthenticationNist.json",
+   "records": [
+    "OIDC-CORE#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationOauth",
+   "label": "authentication [OAuth]",
+   "url": "../concept/AuthenticationOauth.json",
+   "records": [
+    "OIDC-CORE#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+   "label": "Authentication request",
+   "url": "../concept/AuthenticationRequest.json",
+   "records": [
+    "OIDC-CORE#44",
+    "OIDC-CORE#45",
+    "OIDC-CORE#46",
+    "OIDC-CORE#47",
+    "OIDC-CORE#48",
+    "OIDC-CORE#49",
+    "OIDC-CORE#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+   "label": "Authorization response",
+   "url": "../concept/AuthorizationResponseMcpOauth.json",
+   "records": [
+    "OIDC-CORE-C08#789"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "OIDC-CORE#50",
+    "OIDC-CORE#51",
+    "OIDC-CORE#52",
+    "OIDC-CORE#53",
+    "OIDC-CORE#54",
+    "OIDC-CORE#55",
+    "OIDC-CORE#56",
+    "OIDC-CORE#57",
+    "OIDC-CORE#58",
+    "OIDC-CORE#59",
+    "OIDC-CORE#60",
+    "OIDC-CORE#61",
+    "OIDC-CORE#62",
+    "OIDC-CORE#63",
+    "OIDC-CORE#64",
+    "OIDC-CORE#65",
+    "OIDC-CORE#66",
+    "OIDC-CORE#67",
+    "OIDC-CORE#68",
+    "OIDC-CORE#69",
+    "OIDC-CORE#7",
+    "OIDC-CORE#70",
+    "OIDC-CORE#71",
+    "OIDC-CORE#72",
+    "OIDC-CORE#73",
+    "OIDC-CORE#74",
+    "OIDC-CORE#75",
+    "OIDC-CORE#76"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimOauth",
+   "label": "Claim",
+   "url": "../concept/ClaimOauth.json",
+   "records": [
+    "OIDC-CORE#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "OIDC-CORE#77",
+    "OIDC-CORE#78",
+    "OIDC-CORE#79",
+    "OIDC-CORE#80",
+    "OIDC-CORE#81",
+    "OIDC-CORE#82",
+    "OIDC-CORE#83",
+    "OIDC-CORE#84",
+    "OIDC-CORE#85",
+    "OIDC-CORE#86",
+    "OIDC-CORE#87",
+    "OIDC-CORE#88",
+    "OIDC-CORE#89",
+    "OIDC-CORE#9",
+    "OIDC-CORE#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn392a081a3b",
+   "label": "Authentication context",
+   "url": "../concept/Cn392a081a3b.json",
+   "records": [
+    "OIDC-CORE#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a3f4310f0",
+   "label": "Essential claim",
+   "url": "../concept/Cn6a3f4310f0.json",
+   "records": [
+    "OIDC-CORE#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn83d913d447",
+   "label": "Voluntary claim",
+   "url": "../concept/Cn83d913d447.json",
+   "records": [
+    "OIDC-CORE#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna8013bdd21",
+   "label": "Subject identifier",
+   "url": "../concept/Cna8013bdd21.json",
+   "records": [
+    "OIDC-CORE#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne7976663a0",
+   "label": "acr",
+   "url": "../concept/Cne7976663a0.json",
+   "records": [
+    "OIDC-CORE#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+   "label": "End user",
+   "url": "../concept/EndUserOauth.json",
+   "records": [
+    "OIDC-CORE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "OIDC-CORE#100",
+    "OIDC-CORE#101",
+    "OIDC-CORE#102",
+    "OIDC-CORE#103",
+    "OIDC-CORE#104",
+    "OIDC-CORE#105",
+    "OIDC-CORE#106",
+    "OIDC-CORE#107",
+    "OIDC-CORE#12",
+    "OIDC-CORE#91",
+    "OIDC-CORE#92",
+    "OIDC-CORE#93",
+    "OIDC-CORE#94",
+    "OIDC-CORE#95",
+    "OIDC-CORE#96",
+    "OIDC-CORE#97",
+    "OIDC-CORE#98",
+    "OIDC-CORE#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "OIDC-CORE#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OpenidProvider",
+   "label": "OpenID provider",
+   "url": "../concept/OpenidProvider.json",
+   "records": [
+    "OIDC-CORE#109",
+    "OIDC-CORE#110",
+    "OIDC-CORE#111",
+    "OIDC-CORE#112",
+    "OIDC-CORE#113",
+    "OIDC-CORE#114",
+    "OIDC-CORE#115",
+    "OIDC-CORE#116",
+    "OIDC-CORE#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyOauth.json",
+   "records": [
+    "OIDC-CORE#117",
+    "OIDC-CORE#118",
+    "OIDC-CORE#119",
+    "OIDC-CORE#15",
+    "OIDC-CORE-C08#277"
+   ]
+  }
+ ]
+}

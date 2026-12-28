@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8b7d7d3657",
+ "localName": "Cn8b7d7d3657",
+ "label": "Cloud register",
+ "definition": "A register that a firm maintains of its cloud outsourcing arrangements",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+    "targetLabel": "Outsourcing arrangement",
+    "targetUrl": "OutsourcingArrangement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#3",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#3",
+   "source": "PRA-SS2-21",
+   "section": "term: Cloud Register",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS2-21"
+ ]
+}

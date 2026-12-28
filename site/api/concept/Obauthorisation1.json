@@ -1,0 +1,85 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Obauthorisation1",
+ "localName": "Obauthorisation1",
+ "label": "Authorisation type request",
+ "definition": "A record in which the payment initiation provider requests the type of authorisation a payment order needs",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#3",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The authorisation type request from the TPP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsAuthorizationType",
+    "label": "requestsAuthorizationType",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+    "fromLabel": "Payment-order consent",
+    "fromUrl": "PaymentOrderConsent.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorisationtype",
+   "label": "authorisationtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/completiondatetime",
+   "label": "completiondatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#3",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#3",
+   "source": "UK-OB-PIS",
+   "section": "term: obauthorisation1",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The authorisation type request from the TPP."
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

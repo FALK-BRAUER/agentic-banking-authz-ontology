@@ -1,0 +1,96 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+ "localName": "Cnee3410d5f2",
+ "label": "Remote payment transaction",
+ "definition": "A payment transaction that is initiated via internet or through a device that can be used for distance communication",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#695",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "Payment service providers shall be allowed not to apply strong customer authentication where the payer initiates a remote electronic payment transaction identified by the payment service provider as posing a low level of risk"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransactionRiskAnalysis",
+    "fromLabel": "Transaction risk analysis",
+    "fromUrl": "TransactionRiskAnalysis.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#499",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment transactions for which the payer has given consent to execute a batch of remote electronic payment transactions to one or several payees"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+    "fromLabel": "Payment consent",
+    "fromUrl": "ConsentUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017-C08#4422",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "Where a payer initiates an electronic remote payment transaction directly or through a payment initiation service provider"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payer",
+    "fromUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PSD2#23",
+   "source": "PSD2",
+   "section": "term: remote payment transaction",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘remote payment transaction’ means a payment transaction initiated via internet or through a device that can be used for distance communication"
+  }
+ ],
+ "sources": [
+  "PSD2"
+ ]
+}

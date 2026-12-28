@@ -1,0 +1,313 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+ "localName": "AccountSemanticWeb",
+ "label": "Account",
+ "definition": "A record that serves as container for records associated with a business arrangement for regular transactions and services",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessibleAccount",
+   "label": "Accessible account",
+   "url": "AccessibleAccount.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+   "label": "Customer account",
+   "url": "CustomerAccount.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "PaymentAccount.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#5",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "service-agreement that is account-specific"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountSpecificServiceAgreement",
+    "fromLabel": "Account-specific service agreement",
+    "fromUrl": "AccountSpecificServiceAgreement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#21",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "record of transactions associated with an account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn82acdadc08",
+    "fromLabel": "Transaction record",
+    "fromUrl": "Cn82acdadc08.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08#1881",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn14526cefbc",
+    "fromLabel": "Open date",
+    "fromUrl": "Cn14526cefbc.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#47",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "fromLabel": "Customer information",
+    "fromUrl": "CustomerInformation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#2",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "party that owns an account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+    "fromLabel": "Account holder",
+    "fromUrl": "AccountHolderSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#3",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "identifier that denotes an account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountIdentifier",
+    "fromLabel": "Account identifier",
+    "fromUrl": "AccountIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#6",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Provides the details to identify an account."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cashaccount40",
+    "fromLabel": "Cash account identification block",
+    "fromUrl": "Cashaccount40.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA#5",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3c8226e4da",
+    "fromLabel": "Account linkage",
+    "fromUrl": "Cn3c8226e4da.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#44",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "relates an account to a client or customer that is considered the primary owner of the account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfd279a76ce",
+    "fromLabel": "Primary account ownership",
+    "fromUrl": "Cnfd279a76ce.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#4",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "party that provides and services an account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountProvider",
+    "fromLabel": "Account provider",
+    "fromUrl": "AccountProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountProvider",
+    "fromLabel": "Account provider",
+    "fromUrl": "AccountProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#136",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProductAgreement",
+    "fromLabel": "Product agreement",
+    "fromUrl": "ProductAgreement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/transactsOn",
+    "label": "transactsOn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+    "fromLabel": "Account holder",
+    "fromUrl": "AccountHolderSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hasclosedate",
+   "label": "hasclosedate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hasopendate",
+   "label": "hasopendate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#1",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "IN-AA#2",
+   "source": "IN-AA",
+   "section": "term: account",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#1",
+   "source": "FIBO",
+   "section": "term: account",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "container for records associated with a business arrangement for regular transactions and services"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#1",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: account",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "container for records associated with a business arrangement for regular transactions and services"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS",
+  "IN-AA"
+ ]
+}

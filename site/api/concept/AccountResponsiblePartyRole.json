@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountResponsiblePartyRole",
+ "localName": "AccountResponsiblePartyRole",
+ "label": "account responsible party role",
+ "definition": "Party which is responsible for creating and managing an account owned by another party.",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM:14",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

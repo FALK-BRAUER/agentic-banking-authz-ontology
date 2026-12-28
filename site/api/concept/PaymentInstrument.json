@@ -1,0 +1,149 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+ "localName": "PaymentInstrument",
+ "label": "Payment instrument",
+ "definition": "A personalised device or procedure set that the payment service user and the provider agree and that is used to initiate a payment order",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrumentState",
+    "targetLabel": "PaymentInstrumentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment order",
+    "targetUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#16",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "used in order to initiate a payment order"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#4",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "verify the identity of a payment service user or the validity of the use of a specific payment instrument"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "Authentication (PSD2)",
+    "fromUrl": "AuthenticationPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreed_between_user_and_provider",
+   "label": "agreed_between_user_and_provider",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/personalized_device_or_personalized_set_of_procedure",
+   "label": "personalized_device_or_personalized_set_of_procedure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/spending_limit",
+   "label": "spending_limit",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#16",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#10",
+   "source": "EBA-ICT-GL",
+   "section": "term: payment instrument",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "a PSP has agreed with the payer spending limits for payment transactions executed through specific payment instruments"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#16",
+   "source": "PSD2",
+   "section": "term: payment instrument",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment instrument’ means a personalised device(s) and/or set of procedures agreed between the payment service user and the payment service provider and used in order to initiate a payment order;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#16",
+   "source": "UK-PSRS2017",
+   "section": "term: payment instrument",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment instrument” means any— (a) personalised device; or (b) personalised set of procedures agreed between the payment service user and the payment service provider,"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#95",
+   "source": "UK-PSRS2017",
+   "section": "reg 75 Evidence on authentication and execution of payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the use of a payment instrument recorded by the payment service provider, including a payment initiation service provider where appropriate, is not in itself necessarily sufficient to prove either that—",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#96",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer and its payment service provider may agree on spending limits for any payment transactions executed through that payment instrument.",
+   "verb": "may",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "id": "PSD2",
+ "title": "PSD2 (Directive 2015/2366)",
+ "issuer": "EU",
+ "version": "Directive (EU) 2015/2366, OJ L 337, 23.12.2015",
+ "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+   "label": "AIS",
+   "url": "../concept/AccountInformationService.json",
+   "records": [
+    "PSD2#1",
+    "PSD2#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "../concept/AccountInformationServiceProvider.json",
+   "records": [
+    "PSD2#2",
+    "PSD2#44",
+    "PSD2#45",
+    "PSD2#46",
+    "PSD2#47",
+    "PSD2#48",
+    "PSD2#49",
+    "PSD2#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "PSD2#3",
+    "PSD2#51",
+    "PSD2#52",
+    "PSD2#53",
+    "PSD2#54",
+    "PSD2#55",
+    "PSD2#56",
+    "PSD2#57",
+    "PSD2#58",
+    "PSD2#59",
+    "PSD2#60",
+    "PSD2#61",
+    "PSD2#62",
+    "PSD2#63",
+    "PSD2#64"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPsd2AndOpenBankingEuUkPayments",
+   "label": "Authentication (PSD2)",
+   "url": "../concept/AuthenticationPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "PSD2#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+   "label": "Remote payment transaction",
+   "url": "../concept/Cnee3410d5f2.json",
+   "records": [
+    "PSD2#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+   "label": "Consent (XS2A)",
+   "url": "../concept/ConsentPsd2AndOpenBankingEu.json",
+   "records": [
+    "PSD2#68",
+    "PSD2#69"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+   "label": "Payment consent",
+   "url": "../concept/ConsentUkPayments.json",
+   "records": [
+    "PSD2#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerPsd2AndOpenBankingEuUkPayments",
+   "label": "Consumer",
+   "url": "../concept/ConsumerPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "PSD2#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+   "label": "Credit transfer",
+   "url": "../concept/CreditTransfer.json",
+   "records": [
+    "PSD2#6",
+    "PSD2-C08#1644"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+   "label": "Direct debit",
+   "url": "../concept/DirectDebit.json",
+   "records": [
+    "PSD2#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FrameworkContract",
+   "label": "Framework contract",
+   "url": "../concept/FrameworkContract.json",
+   "records": [
+    "PSD2#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MicroEnterprise",
+   "label": "Micro-enterprise",
+   "url": "../concept/MicroEnterprise.json",
+   "records": [
+    "PSD2#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/NotificationPsd2AndOpenBankingEu",
+   "label": "Notification",
+   "url": "../concept/NotificationPsd2AndOpenBankingEu.json",
+   "records": [
+    "PSD2#10",
+    "PSD2#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Payee",
+   "label": "Payee",
+   "url": "../concept/Payee.json",
+   "records": [
+    "PSD2#11",
+    "PSD2#76",
+    "PSD2#77"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayeePayer",
+   "label": "payee payer",
+   "url": "../concept/PayeePayer.json",
+   "records": [
+    "PSD2#152"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPayee",
+   "label": "payer payee",
+   "url": "../concept/PayerPayee.json",
+   "records": [
+    "PSD2#161"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "../concept/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "PSD2#12",
+    "PSD2#152",
+    "PSD2#78",
+    "PSD2#79",
+    "PSD2#80",
+    "PSD2#81",
+    "PSD2#82",
+    "PSD2#83",
+    "PSD2#84",
+    "PSD2#85",
+    "PSD2#86",
+    "PSD2#87",
+    "PSD2#88",
+    "PSD2#89",
+    "PSD2#90",
+    "PSD2#91",
+    "PSD2#92",
+    "PSD2#93",
+    "PSD2#94",
+    "PSD2#95"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "../concept/PaymentAccount.json",
+   "records": [
+    "PSD2#13",
+    "PSD2#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+   "label": "PIS",
+   "url": "../concept/PaymentInitiationService.json",
+   "records": [
+    "PSD2#14",
+    "PSD2#97"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "PSD2#100",
+    "PSD2#101",
+    "PSD2#102",
+    "PSD2#103",
+    "PSD2#104",
+    "PSD2#105",
+    "PSD2#106",
+    "PSD2#107",
+    "PSD2#108",
+    "PSD2#15",
+    "PSD2#98",
+    "PSD2#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+   "label": "Payment instrument",
+   "url": "../concept/PaymentInstrument.json",
+   "records": [
+    "PSD2#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "PSD2#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "../concept/PaymentServiceProvider.json",
+   "records": [
+    "PSD2#109",
+    "PSD2#110",
+    "PSD2#111",
+    "PSD2#112",
+    "PSD2#113",
+    "PSD2#114",
+    "PSD2#115",
+    "PSD2#116",
+    "PSD2#117",
+    "PSD2#118",
+    "PSD2#119",
+    "PSD2#120",
+    "PSD2#121",
+    "PSD2#122",
+    "PSD2#123",
+    "PSD2#124",
+    "PSD2#125",
+    "PSD2#126",
+    "PSD2#127",
+    "PSD2#128",
+    "PSD2#129",
+    "PSD2#130",
+    "PSD2#131",
+    "PSD2#132",
+    "PSD2#133",
+    "PSD2#134",
+    "PSD2#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "PSD2#13",
+    "PSD2#135",
+    "PSD2#136",
+    "PSD2#137",
+    "PSD2#138",
+    "PSD2#139",
+    "PSD2#140",
+    "PSD2#141",
+    "PSD2#142",
+    "PSD2#143",
+    "PSD2#144",
+    "PSD2#145",
+    "PSD2#146",
+    "PSD2#147",
+    "PSD2#161",
+    "PSD2#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "../concept/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "PSD2#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+   "label": "Personalised security credentials",
+   "url": "../concept/PersonalizedSecurityCredential.json",
+   "records": [
+    "PSD2#21",
+    "PSD2-C08#1679"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Refund",
+   "label": "Refund",
+   "url": "../concept/Refund.json",
+   "records": [
+    "PSD2#22",
+    "PSD2-C08#4245",
+    "PSD2-C08#4250"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SensitivePaymentData",
+   "label": "Sensitive payment data",
+   "url": "../concept/SensitivePaymentData.json",
+   "records": [
+    "PSD2#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+   "label": "SCA",
+   "url": "../concept/StrongCustomerAuthentication.json",
+   "records": [
+    "PSD2#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+   "label": "Unique identifier",
+   "url": "../concept/UniqueIdentifier.json",
+   "records": [
+    "PSD2#26",
+    "PSD2-C08#1689"
+   ]
+  }
+ ]
+}

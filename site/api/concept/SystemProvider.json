@@ -1,0 +1,57 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SystemProvider",
+ "localName": "SystemProvider",
+ "label": "System provider",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_share_liability_with__systemprovider",
+    "label": "may share liability with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ModelDeveloper",
+    "fromLabel": "Model developer",
+    "fromUrl": "ModelDeveloper.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#70",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#81",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: system provider",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#70",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: system provider",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "IMDA-MGF-AGENTIC"
+ ]
+}

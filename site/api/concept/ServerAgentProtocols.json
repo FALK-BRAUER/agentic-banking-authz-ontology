@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServerAgentProtocols",
+ "localName": "ServerAgentProtocols",
+ "label": "A2A server",
+ "definition": "A system role in which a remote agent receives A2A requests, interprets them and routes them",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#24",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Defines a security scheme that can be used to secure an agent's endpoints."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "fromLabel": "Security scheme",
+    "fromUrl": "SecurityScheme.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#238",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#238",
+   "source": "A2A-SPEC",
+   "section": "term: server",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The server is responsible for // interpreting the value and routing requests accordingly; the protocol // does not define its format or semantics."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#238",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · AgentInterface · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The server is responsible for // interpreting the value and routing requests accordingly; the protocol // does not define its format or semantics.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#239",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.6. Caching · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Servers and clients **SHOULD** use standard HTTP caching mechanisms to reduce unnecessary network overhead.",
+   "verb": "SHOULD",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

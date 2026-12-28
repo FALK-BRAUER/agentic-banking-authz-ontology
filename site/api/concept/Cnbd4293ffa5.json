@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbd4293ffa5",
+ "localName": "Cnbd4293ffa5",
+ "label": "Board-approved AI policy",
+ "definition": "A policy approved by the board that explicitly articulates the institution's position on AI governance, ethics and accountability",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI-C08#2192",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs should establish a board-approved AI policy which covers key areas such as governance structure"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+    "fromLabel": "Regulated entity",
+    "fromUrl": "RegulatedEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#3",
+   "source": "RBI-FREE-AI",
+   "section": "term: board-approved AI policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "they should put in place a board-approved AI policy that explicitly articulates the institution’s position on AI governance, ethics, and accountability"
+  }
+ ],
+ "sources": [
+  "RBI-FREE-AI"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolOutputschema",
+ "localName": "ToolOutputschema",
+ "label": "Tool output schema",
+ "definition": "A schema that a tool may define and to which its structured result conforms (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolResult",
+    "targetLabel": "Tool result",
+    "targetUrl": "ToolResult.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#83",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "that conforms to the tool's outputSchema if one is defined."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/conformsTo",
+    "label": "conformsTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolCallResult",
+    "fromLabel": "tool call result",
+    "fromUrl": "ToolCallResult.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#83",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#83",
+   "source": "MCP-SCHEMA",
+   "section": "term: outputSchema",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "that conforms to the tool's outputSchema if one is defined."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

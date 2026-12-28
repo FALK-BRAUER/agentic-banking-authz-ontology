@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DataIntermediary",
+ "localName": "DataIntermediary",
+ "label": "Data intermediary",
+ "definition": "A party role whose holder collects, uses or discloses personal data for an organisation and must be made to cease when the organisation must cease (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationDataProtection",
+   "label": "Organisation (PDPA)",
+   "url": "OrganizationDataProtection.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__dataintermediary",
+    "label": "has",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OrganizationDataProtection",
+    "fromLabel": "Organisation (PDPA)",
+    "fromUrl": "OrganizationDataProtection.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PDPA#68",
+   "source": "SG-PDPA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PDPA#68",
+   "source": "SG-PDPA",
+   "section": "term: data intermediary",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "the organisation must cease (and cause its data intermediaries and agents to cease) collecting, using or disclosing the personal data (as the case may be)"
+  }
+ ],
+ "sources": [
+  "SG-PDPA"
+ ]
+}

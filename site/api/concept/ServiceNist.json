@@ -1,0 +1,48 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceNist",
+ "localName": "ServiceNist",
+ "label": "Service",
+ "definition": "A software service or application of a system that is to be uniquely identified and authenticated and that decides whether an agent may act on behalf of an entity (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#19",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#105",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: Service",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The central question for any service is one of authorization: is this agent permitted to perform this action on behalf of this entity at this time?"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#19",
+   "source": "NIST-800-53",
+   "section": "term: Service",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Uniquely identify and authenticate [Assignment: organization-defined system services and applications]"
+  }
+ ],
+ "sources": [
+  "NIST-800-53",
+  "OIDF-AGENTIC-IAM"
+ ]
+}

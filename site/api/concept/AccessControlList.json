@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlList",
+ "localName": "AccessControlList",
+ "label": "access control list",
+ "definition": "A mechanism that implements access control for a system resource by enumerating the system entities that are permitted to access the resource",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "targetLabel": "object",
+    "targetUrl": "Object.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162-C08#638",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "IBAC employs mechanisms such as access control lists (ACLs) to capture the identities of those allowed to access the object."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "$ access control list",
+   "source": "RFC4949",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc4949.txt"
+  }
+ ],
+ "sources": [
+  "RFC4949"
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+ "localName": "ContractSemanticWeb",
+ "label": "Contract",
+ "definition": "An agreement that competent parties voluntarily and deliberately enter, agreeing to be legally bound and providing valuable consideration",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgreementBankingServiceStandardsSemanticWeb",
+   "label": "Agreement",
+   "url": "AgreementBankingServiceStandardsSemanticWeb.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn716fde2f16",
+   "label": "Master agreement",
+   "url": "Cn716fde2f16.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna85ca82b92",
+   "label": "Written contract",
+   "url": "Cna85ca82b92.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSingaporePayments",
+   "label": "Contract",
+   "url": "ContractSingaporePayments.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ForeignExchangeContract",
+   "label": "Foreign exchange contract",
+   "url": "ForeignExchangeContract.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+    "targetLabel": "Counterparty",
+    "targetUrl": "Counterparty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/definesTermsFor",
+    "label": "definesTermsFor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enteredIntoBy",
+    "label": "enteredIntoBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+    "targetLabel": "Contract party",
+    "targetUrl": "ContractPartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governedBy",
+    "label": "governed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jurisdiction",
+    "targetLabel": "Jurisdiction",
+    "targetUrl": "Jurisdiction.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPrincipalParty",
+    "label": "hasPrincipalParty",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractPrincipal",
+    "targetLabel": "Contract principal",
+    "targetUrl": "ContractPrincipal.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasThirdParty",
+    "label": "hasThirdParty",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractThirdParty",
+    "targetLabel": "Contract third party",
+    "targetUrl": "ContractThirdParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inForceFor",
+    "label": "inForceFor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+    "targetLabel": "Duration",
+    "targetUrl": "DurationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/supersedes",
+    "label": "supersedes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#37",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "indicates the period of time during which a contract is intended to be in force"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+    "fromLabel": "Duration",
+    "fromUrl": "DurationSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#40",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "indicates the jurisdiction governing the contract, as agreed by all parties"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Jurisdiction",
+    "fromLabel": "Jurisdiction",
+    "fromUrl": "Jurisdiction.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-CONTRACTS-C08#817",
+      "source": "FIBO-CONTRACTS",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Agreements/Contracts.rdf",
+      "quote": "indicates the date a contract, relationship, or policy comes into force"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn047e7fc70a",
+    "fromLabel": "Date",
+    "fromUrl": "Cn047e7fc70a.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/supersedes",
+    "label": "supersedes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hascontractduration",
+   "label": "hascontractduration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/haseffectivedate",
+   "label": "haseffectivedate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/hasexecutiondate",
+   "label": "hasexecutiondate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#9",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-OAPI#45",
+   "source": "HKMA-OAPI",
+   "section": "term: contract",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#3",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: contract",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#9",
+   "source": "FIBO",
+   "section": "term: contract",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "voluntary, deliberate agreement between competent parties to which the parties agree to be legally bound, and for which the parties provide valuable consideration"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#23",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.3 Use of third party providers",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should ensure that contracts and service level agreements",
+   "verb": "should",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "FIBO",
+  "HKMA-OAPI",
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

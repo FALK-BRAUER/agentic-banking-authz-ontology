@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn74d91e6981",
+ "localName": "Cn74d91e6981",
+ "label": "Secure electronic record",
+ "definition": "An electronic record that is treated as a secure electronic record by virtue of section 17(1) of the Electronic Transactions Act",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicRecord",
+   "label": "Electronic record",
+   "url": "ElectronicRecord.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-ETA#12",
+   "source": "SG-ETA",
+   "section": "term: secure electronic record",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“secure electronic record” means an electronic record that is treated as a secure electronic record by virtue of section 17(1)"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "id": "CYCLONEDX-MLBOM",
+ "title": "ECMA-424 CycloneDX Bill of Materials specification",
+ "issuer": "Ecma International / OWASP CycloneDX",
+ "version": "ECMA-424 2nd edition (CycloneDX)",
+ "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+ "licence": "Ecma text copyright policy / CycloneDX Apache-2.0",
+ "policy": "quote",
+ "attribution": "© Ecma International; ECMA-424 (CycloneDX).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Affirmation",
+   "label": "Affirmation",
+   "url": "../concept/Affirmation.json",
+   "records": [
+    "CYCLONEDX-MLBOM#1",
+    "CYCLONEDX-MLBOM#349"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Approach",
+   "label": "Approach",
+   "url": "../concept/Approach.json",
+   "records": [
+    "CYCLONEDX-MLBOM#42"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Assessor",
+   "label": "Assessor",
+   "url": "../concept/Assessor.json",
+   "records": [
+    "CYCLONEDX-MLBOM#350",
+    "CYCLONEDX-MLBOM#351"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Attestation",
+   "label": "Attestation",
+   "url": "../concept/Attestation.json",
+   "records": [
+    "CYCLONEDX-MLBOM#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Author",
+   "label": "author",
+   "url": "../concept/Author.json",
+   "records": [
+    "CYCLONEDX-MLBOM#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Bom",
+   "label": "BOM",
+   "url": "../concept/Bom.json",
+   "records": [
+    "CYCLONEDX-MLBOM#352",
+    "CYCLONEDX-MLBOM#353",
+    "CYCLONEDX-MLBOM#354",
+    "CYCLONEDX-MLBOM#355",
+    "CYCLONEDX-MLBOM#356",
+    "CYCLONEDX-MLBOM#357",
+    "CYCLONEDX-MLBOM#59",
+    "CYCLONEDX-MLBOM-C08#658"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BomManufacturer",
+   "label": "BOM manufacturer",
+   "url": "../concept/BomManufacturer.json",
+   "records": [
+    "CYCLONEDX-MLBOM#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BomSupplier",
+   "label": "BOM supplier",
+   "url": "../concept/BomSupplier.json",
+   "records": [
+    "CYCLONEDX-MLBOM#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimSoftwareBillOfMaterials",
+   "label": "Claim",
+   "url": "../concept/ClaimSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#18",
+    "CYCLONEDX-MLBOM#358",
+    "CYCLONEDX-MLBOM#359",
+    "CYCLONEDX-MLBOM#6",
+    "CYCLONEDX-MLBOM-C08#30011"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31b5a54443",
+   "label": "Data custodian",
+   "url": "../concept/Cn31b5a54443.json",
+   "records": [
+    "CYCLONEDX-MLBOM#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5066aca19b",
+   "label": "Data owner",
+   "url": "../concept/Cn5066aca19b.json",
+   "records": [
+    "CYCLONEDX-MLBOM#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7dc8b5b013",
+   "label": "Machine learning model",
+   "url": "../concept/Cn7dc8b5b013.json",
+   "records": [
+    "CYCLONEDX-MLBOM#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9014c60dfd",
+   "label": "Resource reference",
+   "url": "../concept/Cn9014c60dfd.json",
+   "records": [
+    "CYCLONEDX-MLBOM#32"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn90959bd81e",
+   "label": "Data steward",
+   "url": "../concept/Cn90959bd81e.json",
+   "records": [
+    "CYCLONEDX-MLBOM#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cneaaa7d0419",
+   "label": "Assessor",
+   "url": "../concept/Cneaaa7d0419.json",
+   "records": [
+    "CYCLONEDX-MLBOM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Commit",
+   "label": "Commit",
+   "url": "../concept/Commit.json",
+   "records": [
+    "CYCLONEDX-MLBOM#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Committer",
+   "label": "Committer",
+   "url": "../concept/Committer.json",
+   "records": [
+    "CYCLONEDX-MLBOM#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Component",
+   "label": "Component",
+   "url": "../concept/Component.json",
+   "records": [
+    "CYCLONEDX-MLBOM#360",
+    "CYCLONEDX-MLBOM#361",
+    "CYCLONEDX-MLBOM#362",
+    "CYCLONEDX-MLBOM#363",
+    "CYCLONEDX-MLBOM#364",
+    "CYCLONEDX-MLBOM#365",
+    "CYCLONEDX-MLBOM#366",
+    "CYCLONEDX-MLBOM#367",
+    "CYCLONEDX-MLBOM#368",
+    "CYCLONEDX-MLBOM#369",
+    "CYCLONEDX-MLBOM#370",
+    "CYCLONEDX-MLBOM#371",
+    "CYCLONEDX-MLBOM#372",
+    "CYCLONEDX-MLBOM#373",
+    "CYCLONEDX-MLBOM#374",
+    "CYCLONEDX-MLBOM#375",
+    "CYCLONEDX-MLBOM#376",
+    "CYCLONEDX-MLBOM#377",
+    "CYCLONEDX-MLBOM#378",
+    "CYCLONEDX-MLBOM#379",
+    "CYCLONEDX-MLBOM#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ComponentManufacturer",
+   "label": "Component manufacturer",
+   "url": "../concept/ComponentManufacturer.json",
+   "records": [
+    "CYCLONEDX-MLBOM#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ComponentOrService",
+   "label": "component or service",
+   "url": "../concept/ComponentOrService.json",
+   "records": [
+    "CYCLONEDX-MLBOM#446"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ComponentSupplier",
+   "label": "Component supplier",
+   "url": "../concept/ComponentSupplier.json",
+   "records": [
+    "CYCLONEDX-MLBOM#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Consideration",
+   "label": "Considerations",
+   "url": "../concept/Consideration.json",
+   "records": [
+    "CYCLONEDX-MLBOM#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerSoftwareBillOfMaterials",
+   "label": "BOM consumer",
+   "url": "../concept/ConsumerSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#380",
+    "CYCLONEDX-MLBOM#381",
+    "CYCLONEDX-MLBOM#382",
+    "CYCLONEDX-MLBOM#383"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Data",
+   "label": "Data",
+   "url": "../concept/Data.json",
+   "records": [
+    "CYCLONEDX-MLBOM#131",
+    "CYCLONEDX-MLBOM#384"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DataComponent",
+   "label": "Data component",
+   "url": "../concept/DataComponent.json",
+   "records": [
+    "CYCLONEDX-MLBOM#458"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DataOwnerStewardCustodian",
+   "label": "Data governance",
+   "url": "../concept/DataOwnerStewardCustodian.json",
+   "records": [
+    "CYCLONEDX-MLBOM#435"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Dataset",
+   "label": "Dataset",
+   "url": "../concept/Dataset.json",
+   "records": [
+    "CYCLONEDX-MLBOM#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+   "label": "Declaration",
+   "url": "../concept/Declaration.json",
+   "records": [
+    "CYCLONEDX-MLBOM#16",
+    "CYCLONEDX-MLBOM#388",
+    "CYCLONEDX-MLBOM#389",
+    "CYCLONEDX-MLBOM#390",
+    "CYCLONEDX-MLBOM-C08#931"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DeclarationEvidence",
+   "label": "Declaration evidence",
+   "url": "../concept/DeclarationEvidence.json",
+   "records": [
+    "CYCLONEDX-MLBOM#145"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DeclarationsEvidence",
+   "label": "Declarations evidence",
+   "url": "../concept/DeclarationsEvidence.json",
+   "records": [
+    "CYCLONEDX-MLBOM#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DeclarationsTarget",
+   "label": "Declarations target",
+   "url": "../concept/DeclarationsTarget.json",
+   "records": [
+    "CYCLONEDX-MLBOM#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DistributionConstraint",
+   "label": "Distribution constraint",
+   "url": "../concept/DistributionConstraint.json",
+   "records": [
+    "CYCLONEDX-MLBOM#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Evidence",
+   "label": "Evidence",
+   "url": "../concept/Evidence.json",
+   "records": [
+    "CYCLONEDX-MLBOM#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EvidenceReviewer",
+   "label": "Evidence reviewer",
+   "url": "../concept/EvidenceReviewer.json",
+   "records": [
+    "CYCLONEDX-MLBOM#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ExternalReference",
+   "label": "External reference",
+   "url": "../concept/ExternalReference.json",
+   "records": [
+    "CYCLONEDX-MLBOM#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Formula",
+   "label": "Formula",
+   "url": "../concept/Formula.json",
+   "records": [
+    "CYCLONEDX-MLBOM#23",
+    "CYCLONEDX-MLBOM#391",
+    "CYCLONEDX-MLBOM#392"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Formulation",
+   "label": "formulation",
+   "url": "../concept/Formulation.json",
+   "records": [
+    "CYCLONEDX-MLBOM#178"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Hash",
+   "label": "Hash",
+   "url": "../concept/Hash.json",
+   "records": [
+    "CYCLONEDX-MLBOM#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentitySoftwareBillOfMaterials",
+   "label": "Component identity",
+   "url": "../concept/IdentitySoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#184",
+    "CYCLONEDX-MLBOM#393"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InputSoftwareBillOfMaterials",
+   "label": "Input",
+   "url": "../concept/InputSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#189"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Lifecycle",
+   "label": "Lifecycle",
+   "url": "../concept/Lifecycle.json",
+   "records": [
+    "CYCLONEDX-MLBOM#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Manufacturer",
+   "label": "manufacturer",
+   "url": "../concept/Manufacturer.json",
+   "records": [
+    "CYCLONEDX-MLBOM#200",
+    "CYCLONEDX-MLBOM#394",
+    "CYCLONEDX-MLBOM-C08#2547"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Metadata",
+   "label": "metadata",
+   "url": "../concept/Metadata.json",
+   "records": [
+    "CYCLONEDX-MLBOM#204",
+    "CYCLONEDX-MLBOM#395"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+   "label": "Model",
+   "url": "../concept/ModelAiGovernance.json",
+   "records": [
+    "CYCLONEDX-MLBOM#15",
+    "CYCLONEDX-MLBOM#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelCard",
+   "label": "Model card",
+   "url": "../concept/ModelCard.json",
+   "records": [
+    "CYCLONEDX-MLBOM#27",
+    "CYCLONEDX-MLBOM#396"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelParameter",
+   "label": "Model parameters",
+   "url": "../concept/ModelParameter.json",
+   "records": [
+    "CYCLONEDX-MLBOM#28",
+    "CYCLONEDX-MLBOM#397",
+    "CYCLONEDX-MLBOM#398"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSoftwareBillOfMaterials",
+   "label": "BOM organisation entry",
+   "url": "../concept/OrganizationSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#227",
+    "CYCLONEDX-MLBOM#399",
+    "CYCLONEDX-MLBOM#400"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Output",
+   "label": "Output",
+   "url": "../concept/Output.json",
+   "records": [
+    "CYCLONEDX-MLBOM#235"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Patch",
+   "label": "Patch",
+   "url": "../concept/Patch.json",
+   "records": [
+    "CYCLONEDX-MLBOM#29",
+    "CYCLONEDX-MLBOM#401"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Pedigree",
+   "label": "Pedigree",
+   "url": "../concept/Pedigree.json",
+   "records": [
+    "CYCLONEDX-MLBOM#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProviderSoftwareBillOfMaterials",
+   "label": "provider [Software bill of materials]",
+   "url": "../concept/ProviderSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#259"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/QuantitativeAnalysis",
+   "label": "Quantitative analysis",
+   "url": "../concept/QuantitativeAnalysis.json",
+   "records": [
+    "CYCLONEDX-MLBOM#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceSoftwareBillOfMaterials",
+   "label": "External reference",
+   "url": "../concept/ResourceSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#264",
+    "CYCLONEDX-MLBOM#307"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ReviewerSoftwareBillOfMaterials",
+   "label": "reviewer [Software bill of materials]",
+   "url": "../concept/ReviewerSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#268"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceData",
+   "label": "service data",
+   "url": "../concept/ServiceData.json",
+   "records": [
+    "CYCLONEDX-MLBOM#286"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceSoftwareBillOfMaterials",
+   "label": "Service provider",
+   "url": "../concept/ServiceSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#33",
+    "CYCLONEDX-MLBOM#405",
+    "CYCLONEDX-MLBOM#406",
+    "CYCLONEDX-MLBOM#407",
+    "CYCLONEDX-MLBOM#408",
+    "CYCLONEDX-MLBOM#409",
+    "CYCLONEDX-MLBOM#410"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Signatory",
+   "label": "Signatory",
+   "url": "../concept/Signatory.json",
+   "records": [
+    "CYCLONEDX-MLBOM#34"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureSoftwareBillOfMaterials",
+   "label": "Digital signature (BOM)",
+   "url": "../concept/SignatureSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#35",
+    "CYCLONEDX-MLBOM#411",
+    "CYCLONEDX-MLBOM#412"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Source",
+   "label": "source",
+   "url": "../concept/Source.json",
+   "records": [
+    "CYCLONEDX-MLBOM#299"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Supplier",
+   "label": "supplier",
+   "url": "../concept/Supplier.json",
+   "records": [
+    "CYCLONEDX-MLBOM#303",
+    "CYCLONEDX-MLBOM#413",
+    "CYCLONEDX-MLBOM-C08#2543"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TargetSoftwareBillOfMaterials",
+   "label": "target [Software bill of materials]",
+   "url": "../concept/TargetSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#307"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TaskSoftwareBillOfMaterials",
+   "label": "Task",
+   "url": "../concept/TaskSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#36",
+    "CYCLONEDX-MLBOM#414"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolSoftwareBillOfMaterials",
+   "label": "Tool (BOM)",
+   "url": "../concept/ToolSoftwareBillOfMaterials.json",
+   "records": [
+    "CYCLONEDX-MLBOM#37"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Trigger",
+   "label": "Trigger",
+   "url": "../concept/Trigger.json",
+   "records": [
+    "CYCLONEDX-MLBOM#469"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Workflow",
+   "label": "Workflow",
+   "url": "../concept/Workflow.json",
+   "records": [
+    "CYCLONEDX-MLBOM#36",
+    "CYCLONEDX-MLBOM#38",
+    "CYCLONEDX-MLBOM#416"
+   ]
+  }
+ ]
+}

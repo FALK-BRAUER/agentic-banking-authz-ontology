@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9346d0b9af",
+ "localName": "Cn9346d0b9af",
+ "label": "Legacy ICT system",
+ "definition": "An ICT system that has reached the end of its lifecycle",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#2096",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "Financial entities, other than microenterprises, shall on a regular basis, and at least yearly, conduct a specific ICT risk assessment on all legacy ICT systems"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "fromLabel": "Financial entity",
+    "fromUrl": "FinancialEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#14",
+   "source": "DORA",
+   "section": "term: legacy ICT system",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "an ICT system that has reached the end of its lifecycle (end-of-life)"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

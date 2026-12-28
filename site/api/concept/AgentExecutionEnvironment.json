@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentExecutionEnvironment",
+ "localName": "AgentExecutionEnvironment",
+ "label": "Agent execution environment",
+ "definition": "A runtime environment in which an agent executes and from which the policy decision point for agent authorization is to be isolated (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isolatedFrom",
+    "label": "isolated from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#56",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "kill-switch commands are implemented through an out-of-band channel that is isolated from the agent runtime."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/KillSwitchAiGovernance",
+    "fromLabel": "Kill switch",
+    "fromUrl": "KillSwitchAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isolatedFrom",
+    "label": "isolated from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#89",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that the policy decision point for agent authorization is isolated from the agent's execution environment."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/isolated_from__agentexecutionenvironment",
+    "label": "isolated from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AISVS#89",
+   "source": "OWASP-AISVS",
+   "section": null,
+   "url": "https://github.com/OWASP/AISVS"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#89",
+   "source": "OWASP-AISVS",
+   "section": "term: agent execution environment",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that the policy decision point for agent authorization is isolated from the agent's execution environment."
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS"
+ ]
+}

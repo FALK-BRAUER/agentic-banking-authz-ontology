@@ -1,0 +1,471 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+ "localName": "RefreshToken",
+ "label": "Refresh token",
+ "definition": "A security token that is a string representing the authorization granted to the client by the resource owner and that the client uses to obtain new access tokens without the resource owner",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "TokenOauth.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM-C08#539",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__clientoauth",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__publickey",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enables_access_after_original_credential_becomes_invalid__resourceoauth",
+    "label": "enables access after original credential becomes invalid",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOauth",
+    "targetLabel": "resource [OAuth]",
+    "targetUrl": "ResourceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#6",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "OAuth refresh tokens are used to obtain access tokens"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__clientoauth",
+    "label": "is bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__publickey",
+    "label": "is bound to publickey",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#12",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "an OAuth 2.0 refresh token issued by the given authorization server."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_based_on__grant",
+    "label": "issued based on grant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshTokenState",
+    "targetLabel": "RefreshTokenState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#10",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representsAuthorizationOf",
+    "label": "represents authorization of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/senderConstrainedTo",
+    "label": "senderConstrainedTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+    "targetLabel": "Confidential client",
+    "targetUrl": "ConfidentialClient.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedOnlyWith",
+    "label": "usedOnlyWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/correspondsTo",
+    "label": "correspondsTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/correspondsTo",
+    "label": "correspondsTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#3",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization server issues an access token and optional refresh token, and constructs the response"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+    "fromLabel": "Token response",
+    "fromUrl": "AccessTokenResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues__refreshtoken",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3897",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Consent revocation **MUST** also revoke associated refresh and/or access tokens."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+    "fromLabel": "Arrangement revocation request",
+    "fromUrl": "RevocationRequestOpenBankingApac.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_for_sender_constraining_key_rotation_without_loss_of_gr__refreshtoken",
+    "label": "uses for sender constraining key rotation without loss of gr",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#17",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#10",
+   "source": "OAUTH-GM",
+   "section": "term: refresh token",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#8",
+   "source": "RFC7009",
+   "section": "term: refresh token",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The OAuth 2.0 core specification [RFC6749] defines several ways for a client to obtain refresh and access tokens."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#11",
+   "source": "RFC8707",
+   "section": "term: refresh token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "In the \"authorization_code\" case where the requested resources are a subset of the set of resources originally granted"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#17",
+   "source": "RFC6749",
+   "section": "term: refresh token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "A refresh token is a string representing the authorization granted to the client by the resource owner."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#14",
+   "source": "RFC9449",
+   "section": "term: refresh token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "When an authorization server supporting DPoP issues a refresh token to a public client that presents a valid DPoP proof at the token endpoint, the refresh token MUST be bound to the respective public"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#6",
+   "source": "TXN-TOKENS",
+   "section": "term: refresh token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "OAuth refresh tokens are used to obtain access tokens as defined in [RFC6749] and MUST NOT be used to request transaction tokens"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#17",
+   "source": "CIBA",
+   "section": "term: refresh token",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#15",
+   "source": "MCP-AUTHZ",
+   "section": "term: refresh token",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST NOT** assume refresh tokens will be issued; the AS retains discretion"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#18",
+   "source": "FAPI2-SEC",
+   "section": "term: refresh token",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#14",
+   "source": "MCP-EXT-EMA",
+   "section": "term: refresh token",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The MCP Client sends a Token Exchange request to the Identity Provider with the SAML assertion, and obtains a Refresh Token."
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#5",
+   "source": "AU-CDR",
+   "section": "term: refresh token",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "Refresh Tokens **MUST** be supported by Data Holders in accordance with [section 12]"
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#278",
+   "source": "ID-JAG",
+   "section": "term: refresh token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#12",
+   "source": "RFC8693",
+   "section": "term: refresh token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "urn:ietf:params:oauth:token-type:refresh_token Indicates that the token is an OAuth 2.0 refresh token issued by the given authorization server."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#108",
+   "source": "RFC6749",
+   "section": "10.4 Refresh Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Refresh tokens MUST be kept confidential in transit and storage, and shared only among the authorization server and the client to whom the refresh tokens were issued.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#109",
+   "source": "RFC6749",
+   "section": "10.4 Refresh Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Refresh tokens MUST only be transmitted using TLS as described in Section 1.6 with server authentication as defined by [RFC2818].",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#47",
+   "source": "TXN-TOKENS",
+   "section": "13.3 Refresh Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "OAuth refresh tokens are used to obtain access tokens as defined in [RFC6749] and MUST NOT be used to request transaction tokens",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "CIBA",
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "MCP-EXT-EMA",
+  "OAUTH-GM",
+  "RFC6749",
+  "RFC7009",
+  "RFC8693",
+  "RFC8707",
+  "RFC9449",
+  "TXN-TOKENS"
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+ "localName": "ClientMetadata",
+ "label": "Client metadata",
+ "definition": "A record that holds the metadata values associated with a client identifier at an authorisation server, such as grant types and token binding settings",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientIdentifier",
+    "targetLabel": "Client ID",
+    "targetUrl": "ClientIdentifier.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#7",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "Registered clients have a set of metadata values associated with their client identifier at an authorization server"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#9",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "the URL points to a JSON document containing client metadata."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+    "fromLabel": "Client ID metadata document",
+    "fromUrl": "ClientIdMetadataDocument.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#9",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "The request includes any client metadata parameters being specified for the client during the registration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnaa607c0754",
+    "fromLabel": "Registration request",
+    "fromUrl": "Cnaa607c0754.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_details_type",
+   "label": "authorization_details_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_grant_profiles_supported",
+   "label": "authorization_grant_profiles_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_client_notification_endpoint",
+   "label": "backchannel_client_notification_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_token_delivery_mode",
+   "label": "backchannel_token_delivery_mode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_user_code_parameter",
+   "label": "backchannel_user_code_parameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_name",
+   "label": "client_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_uri",
+   "label": "client_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/contact",
+   "label": "contact",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop_bound_access_token",
+   "label": "dpop_bound_access_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwk",
+   "label": "jwk",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwks_uri",
+   "label": "jwks_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/logo_uri",
+   "label": "logo_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/redirect_uris",
+   "label": "redirect_uris",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/response_type",
+   "label": "response_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/software_id",
+   "label": "software_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/software_version",
+   "label": "software_version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_method",
+   "label": "token_endpoint_auth_method",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tos_uri",
+   "label": "tos_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/use_mtls_endpoint_alias",
+   "label": "use_mtls_endpoint_alias",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#26",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#49",
+   "source": "CIBA",
+   "section": "term: client metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#39",
+   "source": "MCP-AUTHZ",
+   "section": "term: client metadata",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**SHOULD** include `refresh_token` in their `grant_types` client metadata"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#7",
+   "source": "RFC7591",
+   "section": "term: client metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "Registered clients have a set of metadata values associated with their client identifier at an authorization server"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#25",
+   "source": "RFC9449",
+   "section": "term: client metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "dpop_bound_access_tokens: A boolean value specifying whether the client always uses DPoP for token requests. If omitted, the default value is false."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#26",
+   "source": "RFC9396",
+   "section": "term: client metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "Clients MAY indicate the authorization details types they will use when requesting authorization with the client registration metadata parameter authorization_details_types, which is a JSON array."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#5",
+   "source": "ID-JAG",
+   "section": "term: client metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "A client can advertise support for authorization grant profiles in its client metadata using the authorization_grant_profiles_supported parameter."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#38",
+   "source": "FAPI2-SEC",
+   "section": "term: client metadata",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#106",
+   "source": "ID-JAG",
+   "section": "8 Client Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Each string MUST identify an authorization grant profile that the client implements.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#104",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "If the token endpoint is used in the grant type, the value of this parameter MUST be the same as the value of the \"grant_type\" parameter passed to the token endpoint defined in the grant type definition.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#105",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The \"jwks_uri\" and \"jwks\" parameters MUST NOT both be present in the same request or response.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#106",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of the \"software_version\" SHOULD change on any update to the client software identified by the same \"software_id\".",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#107",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "Unlike \"client_id\", which is issued by the authorization server and SHOULD vary between instances, the \"software_id\" SHOULD remain the same for all instances of the client software.",
+   "verb": "SHOULD",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "RFC7591",
+  "RFC9396",
+  "RFC9449"
+ ]
+}

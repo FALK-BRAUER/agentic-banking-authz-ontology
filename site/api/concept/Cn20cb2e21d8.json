@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20cb2e21d8",
+ "localName": "Cn20cb2e21d8",
+ "label": "Agent documentation card",
+ "definition": "A documentation record that describes an agent for governance, used next to model cards, data cards and SBOMs",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#1",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: agent card",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

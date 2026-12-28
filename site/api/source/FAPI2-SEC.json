@@ -1,0 +1,301 @@
+{
+ "id": "FAPI2-SEC",
+ "title": "FAPI 2.0 Security Profile",
+ "issuer": "OpenID Foundation",
+ "version": "2.0 Final",
+ "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "FAPI2-SEC#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+   "label": "Authorization code",
+   "url": "../concept/AuthorizationCodeOauth.json",
+   "records": [
+    "FAPI2-SEC#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "FAPI2-SEC#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+   "label": "Authorization response",
+   "url": "../concept/AuthorizationResponseMcpOauth.json",
+   "records": [
+    "FAPI2-SEC#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "FAPI2-SEC#45",
+    "FAPI2-SEC#46",
+    "FAPI2-SEC#47",
+    "FAPI2-SEC#48",
+    "FAPI2-SEC#49",
+    "FAPI2-SEC#50",
+    "FAPI2-SEC#51",
+    "FAPI2-SEC#52",
+    "FAPI2-SEC#53",
+    "FAPI2-SEC#54",
+    "FAPI2-SEC#55",
+    "FAPI2-SEC#56",
+    "FAPI2-SEC#57",
+    "FAPI2-SEC#58",
+    "FAPI2-SEC#59",
+    "FAPI2-SEC#60",
+    "FAPI2-SEC#61",
+    "FAPI2-SEC#62",
+    "FAPI2-SEC#63",
+    "FAPI2-SEC#64",
+    "FAPI2-SEC#65",
+    "FAPI2-SEC#66",
+    "FAPI2-SEC#67",
+    "FAPI2-SEC#68",
+    "FAPI2-SEC#69",
+    "FAPI2-SEC#7",
+    "FAPI2-SEC#70",
+    "FAPI2-SEC#71",
+    "FAPI2-SEC#72",
+    "FAPI2-SEC#73",
+    "FAPI2-SEC#74",
+    "FAPI2-SEC#75",
+    "FAPI2-SEC#76",
+    "FAPI2-SEC#77",
+    "FAPI2-SEC#78",
+    "FAPI2-SEC#79",
+    "FAPI2-SEC#80",
+    "FAPI2-SEC#81",
+    "FAPI2-SEC#82",
+    "FAPI2-SEC#83",
+    "FAPI2-SEC#84",
+    "FAPI2-SEC#85",
+    "FAPI2-SEC#86",
+    "FAPI2-SEC#87",
+    "FAPI2-SEC#88",
+    "FAPI2-SEC#89",
+    "FAPI2-SEC#90",
+    "FAPI2-SEC#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "FAPI2-SEC#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "FAPI2-SEC#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "FAPI2-SEC#100",
+    "FAPI2-SEC#101",
+    "FAPI2-SEC#102",
+    "FAPI2-SEC#103",
+    "FAPI2-SEC#104",
+    "FAPI2-SEC#105",
+    "FAPI2-SEC#106",
+    "FAPI2-SEC#107",
+    "FAPI2-SEC#108",
+    "FAPI2-SEC#109",
+    "FAPI2-SEC#110",
+    "FAPI2-SEC#111",
+    "FAPI2-SEC#112",
+    "FAPI2-SEC#113",
+    "FAPI2-SEC#114",
+    "FAPI2-SEC#115",
+    "FAPI2-SEC#116",
+    "FAPI2-SEC#8",
+    "FAPI2-SEC#92",
+    "FAPI2-SEC#93",
+    "FAPI2-SEC#94",
+    "FAPI2-SEC#95",
+    "FAPI2-SEC#96",
+    "FAPI2-SEC#97",
+    "FAPI2-SEC#98",
+    "FAPI2-SEC#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb575b2d9fc",
+   "label": "PAR",
+   "url": "../concept/Cnb575b2d9fc.json",
+   "records": [
+    "FAPI2-SEC#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+   "label": "Confidential client",
+   "url": "../concept/ConfidentialClient.json",
+   "records": [
+    "FAPI2-SEC#10",
+    "FAPI2-SEC#117",
+    "FAPI2-SEC#118"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+   "label": "Credential",
+   "url": "../concept/CredentialOauth.json",
+   "records": [
+    "FAPI2-SEC#11",
+    "FAPI2-SEC#119"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+   "label": "Key",
+   "url": "../concept/CryptographicKey.json",
+   "records": [
+    "FAPI2-SEC#12",
+    "FAPI2-SEC#120",
+    "FAPI2-SEC#132"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+   "label": "DPoP proof",
+   "url": "../concept/DpopProof.json",
+   "records": [
+    "FAPI2-SEC#121"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Grant",
+   "label": "Grant",
+   "url": "../concept/Grant.json",
+   "records": [
+    "FAPI2-SEC#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "FAPI2-SEC#126",
+    "FAPI2-SEC#127"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+   "label": "JWT",
+   "url": "../concept/Jwt.json",
+   "records": [
+    "FAPI2-SEC#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAssertion",
+   "label": "JWT assertion",
+   "url": "../concept/JwtAssertion.json",
+   "records": [
+    "FAPI2-SEC#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KeyOauth",
+   "label": "key [OAuth]",
+   "url": "../concept/KeyOauth.json",
+   "records": [
+    "FAPI2-SEC#132",
+    "FAPI2-SEC#133"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OauthTokenOauth",
+   "label": "oauth token [OAuth]",
+   "url": "../concept/OauthTokenOauth.json",
+   "records": [
+    "FAPI2-SEC#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "../concept/ProtectedResource.json",
+   "records": [
+    "FAPI2-SEC#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "FAPI2-SEC#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RequestUri",
+   "label": "request_uri",
+   "url": "../concept/RequestUri.json",
+   "records": [
+    "FAPI2-SEC#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "../concept/ResourceOwner.json",
+   "records": [
+    "FAPI2-SEC#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "FAPI2-SEC#136",
+    "FAPI2-SEC#137",
+    "FAPI2-SEC#138",
+    "FAPI2-SEC#139",
+    "FAPI2-SEC#140",
+    "FAPI2-SEC#141",
+    "FAPI2-SEC#142",
+    "FAPI2-SEC#143",
+    "FAPI2-SEC#144",
+    "FAPI2-SEC#145",
+    "FAPI2-SEC#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "../concept/TokenOauth.json",
+   "records": [
+    "FAPI2-SEC#15"
+   ]
+  }
+ ]
+}

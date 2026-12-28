@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2676728235",
+ "localName": "Cn2676728235",
+ "label": "Agent registry",
+ "definition": "A curated catalogue record that clients query to discover agents",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "targetLabel": "Agent card",
+    "targetUrl": "AgentCardAgentProtocols.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1979",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Clients can find Agent Cards through: - **Well-Known URI:** Accessing `https://{server_domain}/.well-known/agent-card.json` (see [Section 8.6](#86-caching) for caching guidance) - **Registries/Catalogs:** Querying curated catalogs of agents"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1979",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Clients can find Agent Cards through: - **Well-Known URI:** Accessing `https://{server_domain}/.well-known/agent-card.json` (see [Section 8.6](#86-caching) for caching guidance) - **Registries/Catalogs:** Querying curated catalogs of agents"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientAgentProtocols",
+    "fromLabel": "A2A client",
+    "fromUrl": "ClientAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#10",
+   "source": "A2A-SPEC",
+   "section": "term: agent registry",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Registries/Catalogs: Querying curated catalogs of agents"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

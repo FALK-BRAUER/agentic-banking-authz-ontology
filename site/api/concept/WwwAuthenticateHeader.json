@@ -1,0 +1,76 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateHeader",
+ "localName": "WwwAuthenticateHeader",
+ "label": "WWW-Authenticate",
+ "definition": "A record that is the HTTP response header field which carries authentication challenges, for example with an HTTP 401 response",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+    "targetLabel": "WWW-Authenticate challenge",
+    "targetUrl": "WwwAuthenticateChallenge.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#8",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "A client receiving a challenge from the resource server carrying the insufficient_user_authentication error code SHOULD parse the WWW- Authenticate header"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_metadata",
+   "label": "resource_metadata",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-CC#12",
+   "source": "MCP-EXT-CC",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#14",
+   "source": "RFC9728",
+   "section": "term: www-authenticate",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "A protected resource MAY use the WWW-Authenticate HTTP response header field, as discussed in [RFC9110], to return a URL to its protected resource metadata to the client."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#12",
+   "source": "MCP-EXT-CC",
+   "section": "term: www-authenticate header",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "HTTP 401 Unauthorized with WWW-Authenticate header"
+  }
+ ],
+ "sources": [
+  "MCP-EXT-CC",
+  "RFC9728"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8f741f7618",
+ "localName": "Cn8f741f7618",
+ "label": "Head",
+ "definition": "A role that corresponds to the org:headOf property, held by the head of an organisation (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-ORG#5",
+   "source": "W3C-ORG",
+   "section": "term: head",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "A role corresponding to the `org:headOf` property"
+  }
+ ],
+ "sources": [
+  "W3C-ORG"
+ ]
+}

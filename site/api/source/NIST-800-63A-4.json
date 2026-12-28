@@ -1,0 +1,11 @@
+{
+ "id": "NIST-800-63A-4",
+ "title": "NIST SP 800-63A-4 Digital Identity Guidelines: Identity Proofing and Enrollment",
+ "issuer": "NIST",
+ "version": null,
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63A-4.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": []
+}

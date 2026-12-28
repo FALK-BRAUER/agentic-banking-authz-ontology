@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureSoftwareBillOfMaterials",
+ "localName": "SignatureSoftwareBillOfMaterials",
+ "label": "Digital signature (BOM)",
+ "definition": "A record that is an enveloped digital signature embedded within and specific to one object of a bill of materials",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSignature",
+    "label": "has signature",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Component",
+    "fromLabel": "Component",
+    "fromUrl": "Component.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/enveloped",
+   "label": "enveloped",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#35",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#35",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: signature",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "An enveloped digital signature embedded within and specific to this object within the BOM."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#411",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.36 Signature",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "CycloneDX signatures enable integrity and authenticity verification without separating the signature from the BOM.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#412",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.36 Signature",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Enveloped signatures enable each party in the supply chain to take responsibility for and sign their specific data, ensuring its integrity and authenticity.",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

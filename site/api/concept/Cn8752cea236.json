@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8752cea236",
+ "localName": "Cn8752cea236",
+ "label": "System identifier",
+ "definition": "An identifier that an organisation manages to name users, devices, services and other system entities",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#12",
+   "source": "NIST-800-53",
+   "section": "term: identifier",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Manage system identifiers by:"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

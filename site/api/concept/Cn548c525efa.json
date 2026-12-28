@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn548c525efa",
+ "localName": "Cn548c525efa",
+ "label": "Access control mechanism",
+ "definition": "A system role that assembles policy, subject attributes and object attributes and renders and enforces a decision",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#2",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "The ACM assembles the policy, subject attributes, and object attributes"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDecision",
+    "targetLabel": "authorization decision",
+    "targetUrl": "AuthorizationDecision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#2",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "then renders and enforces a decision based on the logic provided in the policy."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#2940",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Employ an audited override of automated access control mechanisms under [Assignment: organization-defined conditions] by [Assignment: organization-defined roles]."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbaaa1b50eb",
+    "fromLabel": "Override",
+    "fromUrl": "Cnbaaa1b50eb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#2",
+   "source": "NIST-800-162",
+   "section": "term: Access control mechanism",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "The ACM assembles the policy, subject attributes, and object attributes, then renders and enforces a decision based on the logic provided in the policy."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

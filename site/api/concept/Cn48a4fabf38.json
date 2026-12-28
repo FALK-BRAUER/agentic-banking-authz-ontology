@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn48a4fabf38",
+ "localName": "Cn48a4fabf38",
+ "label": "Behavioral manifest",
+ "definition": "A signed record that declares an agent's expected capabilities, tools and goals and that orchestration services validate before each action",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "targetLabel": "Tool",
+    "targetUrl": "ToolAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#6",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "signed behavioral manifests declaring expected capabilities, tools, and goals"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#12",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Attach signed behavioral manifests declaring expected capabilities, tools, and goals that are validated by orchestration services before each action."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnffe8f24e82",
+    "fromLabel": "Orchestration service",
+    "fromUrl": "Cnffe8f24e82.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#6",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: behavioral manifest",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Attach signed behavioral manifests declaring expected capabilities, tools, and goals that are validated by orchestration services before each action."
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnefb668da99",
+ "localName": "Cnefb668da99",
+ "label": "Verification",
+ "definition": "An evaluation that checks whether a verifiable credential or verifiable presentation is an authentic and current statement of the issuer or presenter",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#16",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "The evaluation of whether a [verifiable credential](#dfn-verifiable-credential) or [verifiable presentation](#dfn-verifiable-presentation) is an authentic and current statement of the issuer or presen"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#16",
+   "source": "W3C-VC2",
+   "section": "term: verification",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The evaluation of whether a [verifiable credential](#dfn-verifiable-credential) or [verifiable presentation](#dfn-verifiable-presentation) is an authentic and current statement of the issuer or presen"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

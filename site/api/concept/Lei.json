@@ -1,0 +1,127 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Lei",
+ "localName": "Lei",
+ "label": "LEI",
+ "definition": "An identifier that conforms to ISO 17442 and identifies the legal entity described by an LEI data record",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedBy",
+    "label": "assignedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Lou",
+    "targetLabel": "LOU",
+    "targetUrl": "Lou.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Lou",
+    "targetLabel": "LOU",
+    "targetUrl": "Lou.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#117",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "The LEI is assigned by the LOU."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#2",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "The ISO 17442-compliant LEI of the legal entity described by this LEI Data Record. The LEI is assigned by the LOU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LeiDataRecord",
+    "fromLabel": "LEI data record",
+    "fromUrl": "LeiDataRecord.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/leitype",
+   "label": "leitype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#2",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#2",
+   "source": "GLEIF-L2",
+   "section": "term: LEI",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The ISO 17442-compliant LEI of the legal entity described by this LEI Data Record. The LEI is assigned by the LOU."
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#95",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / RegistrationStatusEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "the DUPLICATE status is assigned to the non-surviving registration (i.e. the LEI that should no longer be used).",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#96",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / LEI · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "A value of type `LEIType` in a file conforming to this standard SHALL be a 20-character Legal Entity Identifier conforming to ISO 17422.",
+   "verb": "SHALL",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#97",
+   "source": "GLEIF-L2",
+   "section": "LEI-CDF 3.1 Introduction",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "the GLEIS should uniquely and unambiguously identify participants to financial transactions.",
+   "verb": "should",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+ "localName": "StatementSequence",
+ "label": "Statement sequence",
+ "definition": "A sequence of signed statements that is captured by a verifiable data structure",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AppendOnlyLog",
+   "label": "Append-only log",
+   "url": "AppendOnlyLog.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/capturedBy",
+    "label": "capturedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+    "targetLabel": "Verifiable data structure",
+    "targetUrl": "VerifiableDataStructure.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "targetLabel": "Signed statement",
+    "targetUrl": "SignedStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "targetLabel": "Signed statement",
+    "targetUrl": "SignedStatement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#13",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement Sequence: a sequence of Signed Statements captured by a VDS."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StatementSequenceState",
+    "targetLabel": "StatementSequenceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#13",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement Sequence: a sequence of Signed Statements captured by a VDS."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+    "fromLabel": "Verifiable data structure",
+    "fromUrl": "VerifiableDataStructure.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#13",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#13",
+   "source": "IETF-SCITT",
+   "section": "term: statement sequence",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Statement Sequence: a sequence of Signed Statements captured by a VDS."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

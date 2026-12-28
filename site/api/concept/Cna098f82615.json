@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna098f82615",
+ "localName": "Cna098f82615",
+ "label": "Duty (job)",
+ "definition": "A constraint that is an organisation-defined duty of individuals, identified and documented for separation of duties",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#10",
+   "source": "NIST-800-53",
+   "section": "term: Duty",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Identify and document [Assignment: organization-defined duties of individuals requiring"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IntentOauth",
+ "localName": "IntentOauth",
+ "label": "Intent",
+ "definition": "A record of what a user wants an agent to achieve, which the system translates into a bundle of specific least-privilege permissions",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#142",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind OAuth tokens to a signed intent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "fromLabel": "OAuth token",
+    "fromUrl": "TokenOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#91",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "The system translates this into a bundle of specific, least-privilege permissions"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PermissionAiGovernance",
+    "fromLabel": "permission [AI governance]",
+    "fromUrl": "PermissionAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#91",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#91",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: intent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The system translates this into a bundle of specific, least-privilege permissions, which are then enforced under the hood."
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#91",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.4 Scalable Human Governance and Consent",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The system translates this into a bundle of specific, least-privilege permissions, which are then enforced under the hood.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

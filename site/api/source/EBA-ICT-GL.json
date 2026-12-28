@@ -1,0 +1,184 @@
+{
+ "id": "EBA-ICT-GL",
+ "title": "EBA Guidelines on ICT and security risk management (EBA/GL/2019/04)",
+ "issuer": "EBA",
+ "version": "EBA/GL/2019/04 (amended by EBA/GL/2025/02, not merged)",
+ "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+ "licence": "EBA legal notice (reproduction authorised)",
+ "policy": "quote",
+ "attribution": "Source: European Banking Authority.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessRight",
+   "label": "access right",
+   "url": "../concept/AccessRight.json",
+   "records": [
+    "EBA-ICT-GL#13",
+    "EBA-ICT-GL#14",
+    "EBA-ICT-GL#15",
+    "EBA-ICT-GL#16",
+    "EBA-ICT-GL#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+   "label": "Application",
+   "url": "../concept/ApplicationOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeOperationalResilience",
+   "label": "Change",
+   "url": "../concept/ChangeOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#22",
+    "EBA-ICT-GL-C08#1130"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractOperationalResilience",
+   "label": "contract [Operational resilience]",
+   "url": "../concept/ContractOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "../concept/ContractSemanticWeb.json",
+   "records": [
+    "EBA-ICT-GL#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+   "label": "Entitlement",
+   "url": "../concept/Entitlement.json",
+   "records": [
+    "EBA-ICT-GL#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+   "label": "Financial institution",
+   "url": "../concept/FinancialInstitution.json",
+   "records": [
+    "EBA-ICT-GL#25",
+    "EBA-ICT-GL#26",
+    "EBA-ICT-GL#27",
+    "EBA-ICT-GL#28",
+    "EBA-ICT-GL#29",
+    "EBA-ICT-GL#30",
+    "EBA-ICT-GL#31",
+    "EBA-ICT-GL-C08#724"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+   "label": "Information asset",
+   "url": "../concept/InformationAsset.json",
+   "records": [
+    "EBA-ICT-GL#32",
+    "EBA-ICT-GL#33",
+    "EBA-ICT-GL#34",
+    "EBA-ICT-GL#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InventoryOperationalResilience",
+   "label": "Inventory",
+   "url": "../concept/InventoryOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL-C08#957"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ManagementBody",
+   "label": "Management body",
+   "url": "../concept/ManagementBody.json",
+   "records": [
+    "EBA-ICT-GL#1",
+    "EBA-ICT-GL#38",
+    "EBA-ICT-GL#39",
+    "EBA-ICT-GL#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+   "label": "Payment instrument",
+   "url": "../concept/PaymentInstrument.json",
+   "records": [
+    "EBA-ICT-GL#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "../concept/PaymentServiceProvider.json",
+   "records": [
+    "EBA-ICT-GL#2",
+    "EBA-ICT-GL-C08#1277"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserOperationalResilience",
+   "label": "payment service user [Operational resilience]",
+   "url": "../concept/PaymentServiceUserOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "EBA-ICT-GL#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+   "label": "Privileged account",
+   "url": "../concept/PrivilegedAccount.json",
+   "records": [
+    "EBA-ICT-GL#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+   "label": "Privileged user",
+   "url": "../concept/PrivilegedUser.json",
+   "records": [
+    "EBA-ICT-GL#42"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+   "label": "Third-party provider (ICT)",
+   "url": "../concept/ThirdPartyProviderOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+   "label": "System user",
+   "url": "../concept/UserNist.json",
+   "records": [
+    "EBA-ICT-GL#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserOperationalResilience",
+   "label": "user [Operational resilience]",
+   "url": "../concept/UserOperationalResilience.json",
+   "records": [
+    "EBA-ICT-GL#49",
+    "EBA-ICT-GL#5"
+   ]
+  }
+ ]
+}

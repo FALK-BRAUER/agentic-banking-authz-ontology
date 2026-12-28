@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2465891689",
+ "localName": "Cn2465891689",
+ "label": "Security administration function",
+ "definition": "A function role whose holder administers the allocation of access rights to system resources and application systems under formal procedures",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessRight",
+    "targetLabel": "access right",
+    "targetUrl": "AccessRight.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-TMG1-C08#622",
+      "source": "HKMA-TMG1",
+      "section": null,
+      "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#5",
+   "source": "HKMA-TMG1",
+   "section": "term: security administration function",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  }
+ ],
+ "sources": [
+  "HKMA-TMG1"
+ ]
+}

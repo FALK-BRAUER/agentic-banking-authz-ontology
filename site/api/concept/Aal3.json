@@ -1,0 +1,83 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Aal3",
+ "localName": "Aal3",
+ "label": "AAL3",
+ "definition": "An authentication assurance level that provides very high confidence that the claimant controls authenticators bound to the subscriber account",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationAssuranceLevel",
+   "label": "AAL",
+   "url": "AuthenticationAssuranceLevel.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assurance_that_claimant_is_the_registered_individual",
+   "label": "assurance_that_claimant_is_the_registered_individual",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#4",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#4",
+   "source": "NIST-800-63-4",
+   "section": "term: aal3",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "AAL3 provides very high confidence that the claimant controls authenticators that are bound to the subscriber account."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#42",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "AAL3 authentication requires the use of a public-key cryptographic authenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required.",
+   "verb": "required",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#43",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Authentication at AAL3 is based on the proof of possession of a key through the use of a cryptographic protocol and either an activation factor or a password.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#44",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level — Table 2. AAL Summary",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Require phishing resistance and    Highly sensitive information can                    verifier compromise protections.",
+   "verb": null,
+   "stage": null
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

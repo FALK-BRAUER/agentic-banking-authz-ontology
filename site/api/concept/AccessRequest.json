@@ -1,0 +1,60 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessRequest",
+ "localName": "AccessRequest",
+ "label": "access request",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessRequestState",
+    "targetLabel": "AccessRequestState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessAssignment",
+    "targetLabel": "Access assignment",
+    "targetUrl": "AccessAssignment.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-GRAPH-AP-REQUEST-C08#47",
+      "source": "MS-GRAPH-AP-REQUEST",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "accessPackageAssignmentRequest resource type",
+   "source": "MS-GRAPH-AP-REQUEST",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest"
+  }
+ ],
+ "sources": [
+  "MS-GRAPH-AP-REQUEST"
+ ]
+}

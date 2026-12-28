@@ -1,0 +1,178 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+ "localName": "AgentMarketsConduct",
+ "label": "Agent (FX)",
+ "definition": "A party role in which a market participant executes orders on behalf of clients under the client mandate without taking market risk, in the FX market sense",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMarketsConduct",
+    "targetLabel": "Client (FX)",
+    "targetUrl": "ClientMarketsConduct.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#1",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "executes orders on behalf of its Clients"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+    "targetLabel": "Counterparty",
+    "targetUrl": "Counterparty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsPursuantTo",
+    "label": "acts pursuant to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMandate",
+    "targetLabel": "Client mandate",
+    "targetUrl": "ClientMandate.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#1",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "executes orders on behalf of its Clients pursuant to the Client mandate"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/executesOrdersOnBehalfOf",
+    "label": "executesOrdersOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMarketsConduct",
+    "targetLabel": "Client (FX)",
+    "targetUrl": "ClientMarketsConduct.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#1",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#1",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: agent",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Agent: A Market Participant that executes orders on behalf of its Clients pursuant to the Client mandate, and without taking on market risk in connection with the order."
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#54",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Confirmation and Settlement Principle 47",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Each underlying counterparty in a block transaction should be an approved and existing counterparty of the dealer-counterparty prior to allocation.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#55",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 11",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "When a Market Participant is acting as an Agent, the Market Participant should not",
+   "verb": "should not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#56",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in an Agent role should: […] communicate with the Client regarding the nature of their relationship;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#57",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in an Agent role should: […] be transparent with the Client about their terms and conditions",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#58",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "establish a transparent order execution policy that should supply information relevant",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#59",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in an Agent role should: […] share information relating to orders accepted on an Agency basis with any market-",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#60",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Market Participants handling Client orders in an Agent role should: […] seek to obtain the result requested by the Client;",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#61",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 47",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "counterparties may undertake block transactions that are subsequently allocated to specific",
+   "verb": "may",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrivateKey",
+ "localName": "PrivateKey",
+ "label": "Private key",
+ "definition": "A cryptographic key that its holder keeps secret and uses to sign, such as a client's DPoP proof or a time-stamping authority's tokens",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+   "label": "Key",
+   "url": "CryptographicKey.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrivateKeyState",
+    "targetLabel": "PrivateKeyState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "targetLabel": "DPoP proof",
+    "targetUrl": "DpopProof.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9449#10",
+      "source": "RFC9449",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+      "quote": "signed (using JSON Web Signature (JWS) [RFC7515]) with a private key chosen by the client"
+     },
+     {
+      "kind": "relation",
+      "record": "RFC9449#11",
+      "source": "RFC9449",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+      "quote": "A DPoP proof is a JWT [RFC7519] that is signed (using JSON Web Signature (JWS) [RFC7515]) with a private key chosen by the client"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/choosesKey",
+    "label": "choosesKey",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedWith",
+    "label": "signedWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9449#11",
+   "source": "RFC9449",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#11",
+   "source": "RFC9449",
+   "section": "term: private key",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "A DPoP proof is a JWT [RFC7519] that is signed (using JSON Web Signature (JWS) [RFC7515]) with a private key chosen by the client (see below)."
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#4",
+   "source": "RFC3161",
+   "section": "term: private key",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "A TSA MAY have distinct private keys,"
+  }
+ ],
+ "sources": [
+  "RFC3161",
+  "RFC9449"
+ ]
+}

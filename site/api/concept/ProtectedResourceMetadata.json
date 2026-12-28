@@ -1,0 +1,428 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+ "localName": "ProtectedResourceMetadata",
+ "label": "Protected resource metadata",
+ "definition": "A metadata record that describes a protected resource's configuration and lists at least one authorization server it accepts tokens from",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#10",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "Protected resources can have metadata describing their configuration."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#201",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The Protected Resource Metadata document returned by the MCP server **MUST** include the `authorization_servers` field containing at least one authorization server."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes__signedmetadata",
+    "label": "includes signedmetadata",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "targetLabel": "Signed metadata",
+    "targetUrl": "SignedMetadata.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lists",
+    "label": "lists",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/advertisedIn",
+    "label": "advertisedIn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describedBy",
+    "label": "described by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "fromLabel": "Protected resource",
+    "fromUrl": "ProtectedResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has__protectedresourcemetadata",
+    "label": "has",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#13",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "metadata values MAY also be provided as a signed_metadata value, which is a JSON Web Token (JWT) [JWT] that asserts metadata values about the protected resource as a bundle."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+    "fromLabel": "Signed metadata",
+    "fromUrl": "SignedMetadata.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9728#33",
+      "source": "RFC9728",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+      "quote": "resource_metadata: The URL of the protected resource metadata."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+    "fromLabel": "WWW-Authenticate challenge",
+    "fromUrl": "WwwAuthenticateChallenge.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_details_types_supported",
+   "label": "authorization_details_types_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_server",
+   "label": "authorization_server",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bearer_methods_supported",
+   "label": "bearer_methods_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop_bound_access_tokens_required",
+   "label": "dpop_bound_access_tokens_required",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop_signing_alg_values_supported",
+   "label": "dpop_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwks_uri",
+   "label": "jwks_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_documentation",
+   "label": "resource_documentation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_name",
+   "label": "resource_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_policy_uri",
+   "label": "resource_policy_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_signing_alg_values_supported",
+   "label": "resource_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource_tos_uri",
+   "label": "resource_tos_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scopes_supported",
+   "label": "scopes_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signed_metadata",
+   "label": "signed_metadata",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tls_client_certificate_bound_access_token",
+   "label": "tls_client_certificate_bound_access_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#14",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#14",
+   "source": "MCP-AUTHZ",
+   "section": "term: protected resource metadata",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The Protected Resource Metadata document returned by the MCP server MUST include the authorization_servers field containing at least one authorization server."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#13",
+   "source": "MCP-EXT-EMA",
+   "section": "term: protected resource metadata",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "as advertised in the MCP Server's Protected Resource Metadata"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#10",
+   "source": "RFC9728",
+   "section": "term: protected resource metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Protected resources can have metadata describing their configuration."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#201",
+   "source": "MCP-AUTHZ",
+   "section": "term: protected resource metadata document",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The Protected Resource Metadata document returned by the MCP server **MUST** include the `authorization_servers` field containing at least one authorization server."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#11",
+   "source": "MCP-EXT-CC",
+   "section": "term: protected resource metadata",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Request Protected Resource Metadata"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#62",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "This URL MUST use the https scheme.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#63",
+   "source": "RFC9728",
+   "section": "3.2 Protected Resource Metadata Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Additional metadata parameters MAY be defined and used",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#64",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The value none MUST NOT be used.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#65",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "REQUIRED.  The protected resource's resource identifier, as defined in Section 1.2.",
+   "verb": "REQUIRED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#66",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "It is RECOMMENDED that protected resource metadata include this field.",
+   "verb": "RECOMMENDED",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#67",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "RECOMMENDED.  JSON array containing a list of scope values, as defined in OAuth 2.0 [RFC6749], that are used in authorization requests to request access to this protected resource.",
+   "verb": "RECOMMENDED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#68",
+   "source": "RFC9728",
+   "section": "3.3 Protected Resource Metadata Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If the protected resource metadata was retrieved from a URL returned by the protected resource via the WWW-Authenticate resource_metadata parameter, then the resource value returned MUST be identical to the URL that the client used to make the request to the resource server.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#69",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "metadata values MAY also be provided as a signed_metadata value, which is a JSON Web Token (JWT) [JWT] that asserts metadata values about the protected resource as a bundle.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#70",
+   "source": "RFC9728",
+   "section": "3.3 Protected Resource Metadata Validation",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If these values are not identical, the data contained in the response MUST NOT be used.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#71",
+   "source": "RFC9728",
+   "section": "3.2 Protected Resource Metadata Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "MUST use the 200 OK HTTP status code and return a JSON object using the application/json content type that contains a set of metadata parameters as its members that are a subset of the metadata parameters defined in Section 2.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#72",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Additional protected resource metadata parameters MAY also be used.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#73",
+   "source": "RFC9728",
+   "section": "3 Obtaining Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The well-known URI path suffix used MUST be registered in the \"Well-Known URIs\" registry [IANA.well-known].",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "RFC9728"
+ ]
+}

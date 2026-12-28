@@ -1,0 +1,252 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardSignature",
+ "localName": "AgentCardSignature",
+ "label": "Agent card signature",
+ "definition": "A record that is a JWS signature of an agent card",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "targetLabel": "Agent card",
+    "targetUrl": "AgentCardAgentProtocols.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#6",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "AgentCardSignature represents a JWS signature of an AgentCard."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSignature",
+    "label": "has signature",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/header",
+   "label": "header",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/protected",
+   "label": "protected",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#6",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#6",
+   "source": "A2A-SPEC",
+   "section": "term: agent card signature",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "AgentCardSignature represents a JWS signature of an AgentCard."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#178",
+   "source": "A2A-SPEC",
+   "section": "8.4.3 Signature Verification",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Multiple signatures MAY be present to support key rotation",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#179",
+   "source": "A2A-SPEC",
+   "section": "8.4.1 Canonicalization Requirements",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Signature Field Exclusion: The signatures field itself MUST be excluded from the content being signed to avoid circular dependencies.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#180",
+   "source": "A2A-SPEC",
+   "section": "8.4.2 Signature Format",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The protected header MUST include: […] alg: Algorithm used for signing",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#181",
+   "source": "A2A-SPEC",
+   "section": "8.4.2 Signature Format",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The protected header MUST include: […] kid: Key ID for identifying the signing key",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#190",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Construct a JSON object with the required header parameters (`alg`, `typ`, `kid`) and any optional parameters (`jku`)",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#191",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Construct the JWS Signing Input: `ASCII(BASE64URL(UTF8(JWS Protected Header)) || '.' || BASE64URL(JWS Payload))`",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#192",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Base64url-encode the serialized header to produce the `protected` field value",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#193",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Base64url-encode the resulting signature bytes to produce the `signature` field value",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#194",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Exclude the `signatures` field",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#195",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Optionally set `header` to a JSON object containing any unprotected header parameters.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#196",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Canonicalize the resulting JSON using RFC 8785 to produce the canonical payload",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#197",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Remove properties with default values from the Agent Card",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#198",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Serialize the header to JSON",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#199",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Set `protected` to the base64url-encoded protected header from step 2",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#200",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Set `signature` to the base64url-encoded signature value from step 3",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#201",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.2. Signature Format · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Sign the JWS Signing Input using the algorithm specified in the `alg` header parameter and the private key",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequirementsChallenge",
+ "localName": "AuthenticationRequirementsChallenge",
+ "label": "Step-up challenge",
+ "definition": "A WWW-Authenticate challenge in which a resource server states the acr values and maximum authentication age a token must meet",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+   "label": "WWW-Authenticate challenge",
+   "url": "WwwAuthenticateChallenge.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+    "targetLabel": "Authentication context class",
+    "targetUrl": "AuthenticationContextClass.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#13",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "acr_values: A space-separated string listing the authentication context class reference values in order of preference."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr_value",
+   "label": "acr_value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error_insufficient_user_authentication",
+   "label": "error_insufficient_user_authentication",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/max_age",
+   "label": "max_age",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/max_age_format",
+   "label": "max_age_format",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9470#13",
+   "source": "RFC9470",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#13",
+   "source": "RFC9470",
+   "section": "term: authentication requirements challenge",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "acr_values: A space-separated string listing the authentication context class reference values in order of preference."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#7",
+   "source": "RFC9470",
+   "section": "term: challenge",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The auth-params max_age and acr_values MAY both occur in the same challenge if the resource server needs to express requirements about both recency and authentication level."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#26",
+   "source": "RFC9470",
+   "section": "3 Authentication Requirements Challenge",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The auth-params max_age and acr_values MAY both occur in the same challenge if the resource server needs to express requirements about both recency and authentication level.",
+   "verb": "MAY",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "RFC9470"
+ ]
+}

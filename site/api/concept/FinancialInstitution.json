@@ -1,0 +1,981 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+ "localName": "FinancialInstitution",
+ "label": "Financial institution",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+   "label": "Debtor agent",
+   "url": "DebtorAgent.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+    "targetLabel": "Third-party provider (ICT)",
+    "targetUrl": "ThirdPartyProviderOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnd58e8a6000",
+    "targetLabel": "Information security policy",
+    "targetUrl": "Cnd58e8a6000.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL-C08#724",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "Financial institutions should develop and document an information security policy"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna145576a5c",
+    "targetLabel": "Control function",
+    "targetUrl": "Cna145576a5c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-C08R#510",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL-C08#1130",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "Financial institutions should determine whether changes in the existing operational environment influence the existing security measures"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChangeOperationalResilience",
+    "fromLabel": "Change",
+    "fromUrl": "ChangeOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#18",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "sent by an instructed agent to the previous party in the payment chain"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+    "fromLabel": "Payment status report",
+    "fromUrl": "MessageIso20022.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/size_and_risk_profile",
+   "label": "size_and_risk_profile",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-SAFR#8",
+   "source": "MAS-SAFR",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#29",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: FI",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#8",
+   "source": "MAS-SAFR",
+   "section": "term: financial institution",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#38",
+   "source": "MAS-TRM",
+   "section": "term: FI",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#34",
+   "source": "MAS-AIRM",
+   "section": "term: FI",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#25",
+   "source": "EBA-ICT-GL",
+   "section": "3.6.3 ICT change management",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "an ICT change management process to ensure that all changes to ICT systems are recorded, tested, assessed, approved, implemented and verified in a controlled manner.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#26",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should define, document and implement procedures for logical access control (identity and access management).",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#27",
+   "source": "EBA-ICT-GL",
+   "section": "3.3.2 Identification of functions, processes and assets",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should identify, establish and maintain updated mapping of their business functions, roles and supporting processes",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#28",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should limit, as much as possible, the use of generic and shared user accounts and ensure that users can be identified for the actions performed in the ICT systems.",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#29",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.3 Use of third party providers",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should monitor and seek assurance on the level of compliance of these providers with the security objectives, measures and performance targets of the financial institution.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#30",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.5 Security monitoring",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should establish and implement policies and procedures to detect anomalous activities that may impact financial institutions’ information security",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#31",
+   "source": "EBA-ICT-GL",
+   "section": "3.2.3 Use of third party providers",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "financial institutions should ensure the effectiveness of the risk-mitigating measures as defined by their risk management framework",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#100",
+   "source": "MAS-AIRM",
+   "section": "2.2 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#101",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#102",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#103",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#69",
+   "source": "MAS-AIRM",
+   "section": "5.22 Technology and Cybersecurity Risks",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#70",
+   "source": "MAS-AIRM",
+   "section": "5.16 Technology and Cybersecurity Risks",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#71",
+   "source": "MAS-AIRM",
+   "section": "5.23 Monitoring",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#72",
+   "source": "MAS-AIRM",
+   "section": "4.10 AI Risk Materiality Assessment",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#73",
+   "source": "MAS-AIRM",
+   "section": "4.5 AI Inventory",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#74",
+   "source": "MAS-AIRM",
+   "section": "4.2 AI Identification",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#75",
+   "source": "MAS-AIRM",
+   "section": "5.9 Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#76",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#77",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#78",
+   "source": "MAS-AIRM",
+   "section": "5.9 Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#79",
+   "source": "MAS-AIRM",
+   "section": "5.15 Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#80",
+   "source": "MAS-AIRM",
+   "section": "5.3 AI Life Cycle Controls",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#81",
+   "source": "MAS-AIRM",
+   "section": "2.5 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#82",
+   "source": "MAS-AIRM",
+   "section": "1.7 Introduction",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "expects",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#83",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#84",
+   "source": "MAS-AIRM",
+   "section": "5.11 Third-party AI",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#85",
+   "source": "MAS-AIRM",
+   "section": "4.11 AI Risk Materiality Assessment",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#86",
+   "source": "MAS-AIRM",
+   "section": "1.5 Introduction",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#87",
+   "source": "MAS-AIRM",
+   "section": "2.3 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#88",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#89",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#90",
+   "source": "MAS-AIRM",
+   "section": "2.3 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#91",
+   "source": "MAS-AIRM",
+   "section": "2.3 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#92",
+   "source": "MAS-AIRM",
+   "section": "2.2 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#93",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#94",
+   "source": "MAS-AIRM",
+   "section": "5.26 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#95",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#96",
+   "source": "MAS-AIRM",
+   "section": "5.25 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#97",
+   "source": "MAS-AIRM",
+   "section": "2.1 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#98",
+   "source": "MAS-AIRM",
+   "section": "2.2 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#99",
+   "source": "MAS-AIRM",
+   "section": "2.2 Application of the Guidelines",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#29",
+   "source": "MAS-AIRM-RTF",
+   "section": "10.49 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#30",
+   "source": "MAS-AIRM-RTF",
+   "section": "12.3 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#31",
+   "source": "MAS-AIRM-RTF",
+   "section": "10.48 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#32",
+   "source": "MAS-AIRM-RTF",
+   "section": "10.70 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#33",
+   "source": "MAS-AIRM-RTF",
+   "section": "9.4 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "expects",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#34",
+   "source": "MAS-AIRM-RTF",
+   "section": "12.8 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#35",
+   "source": "MAS-AIRM-RTF",
+   "section": "9.3 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#36",
+   "source": "MAS-AIRM-RTF",
+   "section": "9.5 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#37",
+   "source": "MAS-AIRM-RTF",
+   "section": "10.48 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#39",
+   "source": "MAS-SAFR",
+   "section": "p. 17 How Institutions Implement SAFR",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#40",
+   "source": "MAS-SAFR",
+   "section": "p. 19 Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#41",
+   "source": "MAS-SAFR",
+   "section": "p. 19 Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#42",
+   "source": "MAS-SAFR",
+   "section": "p. 9 The Governance Envelope",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#43",
+   "source": "MAS-SAFR",
+   "section": "p. 13 The Audit Log",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#44",
+   "source": "MAS-SAFR",
+   "section": "p. 17 How Institutions Implement SAFR",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#45",
+   "source": "MAS-SAFR",
+   "section": "p. 17 How Institutions Implement SAFR",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#46",
+   "source": "MAS-SAFR",
+   "section": "p. 5 Introduction",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#47",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#48",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#49",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#50",
+   "source": "MAS-SAFR",
+   "section": "p. 10 The Agent Identity",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should not",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#51",
+   "source": "MAS-SAFR",
+   "section": "p. 9 The Governance Envelope",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#52",
+   "source": "MAS-SAFR",
+   "section": "p. 5 Introduction",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#53",
+   "source": "MAS-SAFR",
+   "section": "p. 19 Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#54",
+   "source": "MAS-SAFR",
+   "section": "p. 19 Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#55",
+   "source": "MAS-SAFR",
+   "section": "p. 9 The Governance Envelope",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#56",
+   "source": "MAS-SAFR",
+   "section": "p. 25 Conclusion",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#57",
+   "source": "MAS-SAFR",
+   "section": "p. 9 The Governance Envelope",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#58",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#59",
+   "source": "MAS-SAFR",
+   "section": "p. 9 The Governance Envelope",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#60",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#61",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#62",
+   "source": "MAS-SAFR",
+   "section": "p. 18 Controls Configurations",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#63",
+   "source": "MAS-SAFR",
+   "section": "p. 19 Activating Human Reviewer Escalation",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#38",
+   "source": "MAS-TRM",
+   "section": "12.2 Security Operations",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#39",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#40",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#41",
+   "source": "MAS-TRM",
+   "section": "6.4 Application Programming Interface Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#42",
+   "source": "MAS-TRM",
+   "section": "7.6 Software Release Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#43",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#44",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#45",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#46",
+   "source": "MAS-TRM",
+   "section": "7.5 Change Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#47",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#48",
+   "source": "MAS-TRM",
+   "section": "6.3 DevSecOps",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#49",
+   "source": "MAS-TRM",
+   "section": "6.4 Application Programming Interface Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#50",
+   "source": "MAS-TRM",
+   "section": "6.4 Application Programming Interface Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#51",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "MAS-AIRM",
+  "MAS-AIRM-RTF",
+  "MAS-SAFR",
+  "MAS-TRM"
+ ]
+}

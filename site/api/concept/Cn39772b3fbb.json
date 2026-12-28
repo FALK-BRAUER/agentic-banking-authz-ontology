@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn39772b3fbb",
+ "localName": "Cn39772b3fbb",
+ "label": "Authorised representative",
+ "definition": "A party role that is held by a person established in the Union who has received and accepted a written mandate from an AI system provider",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#2",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "who has received and accepted a written mandate from a provider"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+    "fromLabel": "Provider",
+    "fromUrl": "ProviderAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-AIA#2",
+   "source": "EU-AIA",
+   "section": "term: authorised representative",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘authorised representative’ means a natural or legal person located or established in the Union who has received and accepted a written mandate from a provider"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

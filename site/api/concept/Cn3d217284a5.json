@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d217284a5",
+ "localName": "Cn3d217284a5",
+ "label": "Network and information system",
+ "definition": "A system that is a network and information system as defined in Article 6, point 1, of Directive (EU) 2022/2555",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne21ff17e7b",
+    "targetLabel": "ICT asset",
+    "targetUrl": "Cne21ff17e7b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#1642",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "means a software or hardware asset in the network and information systems used by the financial entity"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#16",
+   "source": "DORA",
+   "section": "term: network and information system",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "a network and information system as defined in Article 6, point 1, of Directive (EU) 2022/2555"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SuccessorEntity",
+ "localName": "SuccessorEntity",
+ "label": "Successor entity",
+ "definition": "A party role whose holder is a legal entity that continues or replaces the entity of an LEI",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/succeededBy",
+    "label": "succeededBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "fromLabel": "legal entity [Legal entity reference data]",
+    "fromUrl": "LegalEntityLegalEntityReferenceData.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#116",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#116",
+   "source": "GLEIF-L2",
+   "section": "term: successor entity",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "One or more Legal Entities that continue or replace this LEI."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1d73fed865",
+ "localName": "Cn1d73fed865",
+ "label": "Senior officer",
+ "definition": "A person role whose holder, alone or collectively, is responsible for the management, operations, security, information systems, compliance or risk of a covered entity",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#744",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Certification",
+    "fromLabel": "certification",
+    "fromUrl": "Certification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500-C08#331",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+    "fromLabel": "CISO",
+    "fromUrl": "ChiefInformationSecurityOfficer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NYDFS-500#12",
+   "source": "NYDFS-500",
+   "section": "term: senior officer",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

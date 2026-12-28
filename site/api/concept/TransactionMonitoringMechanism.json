@@ -1,0 +1,145 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+ "localName": "TransactionMonitoringMechanism",
+ "label": "Transaction monitoring mechanism",
+ "definition": "A mechanism of a payment service provider that enables it to detect unauthorised or fraudulent payment transactions",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+    "fromLabel": "AISP",
+    "fromUrl": "AccountInformationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "fromLabel": "PISP",
+    "fromUrl": "PaymentInitiationServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "fromLabel": "PSP",
+    "fromUrl": "PaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-2022-C08#77",
+      "source": "EU-RTS-SCA-2022",
+      "section": null,
+      "url": "https://publications.europa.eu/resource/cellar/2506ba15-7440-11ed-9887-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "the transaction monitoring mechanisms of the account servicing payment service provider detect an elevated risk of unauthorised or fraudulent access"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_factor_amount_of_each_payment_transaction",
+   "label": "risk_factor_amount_of_each_payment_transaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_factor_compromised_or_stolen_authentication_element",
+   "label": "risk_factor_compromised_or_stolen_authentication_element",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_factor_known_fraud_scenario",
+   "label": "risk_factor_known_fraud_scenario",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_factor_log_of_use_of_access_device_or_software",
+   "label": "risk_factor_log_of_use_of_access_device_or_software",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/risk_factor_signs_of_malware_infection",
+   "label": "risk_factor_signs_of_malware_infection",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#8",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#8",
+   "source": "EU-RTS-SCA",
+   "section": "term: transaction monitoring mechanism",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "transaction monitoring mechanisms in place that enable them to detect unauthorised or fraudulent payment transactions"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#157",
+   "source": "EU-RTS-SCA",
+   "section": "Article 2 General authentication requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Those mechanisms shall be based on the analysis of payment transactions taking into account elements which are typical of the payment service user in the circumstances of a normal use of the personalised security credentials.",
+   "verb": "shall",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

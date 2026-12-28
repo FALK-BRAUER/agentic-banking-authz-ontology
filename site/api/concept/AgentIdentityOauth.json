@@ -1,0 +1,124 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityOauth",
+ "localName": "AgentIdentityOauth",
+ "label": "agent identity [OAuth]",
+ "definition": "Agent identity must be enriched with metadata about its underlying model, version, and capa- bilities to enable risk-based access control.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_linked_to__userauthority",
+    "label": "is linked to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserAuthority",
+    "targetLabel": "User authority",
+    "targetUrl": "UserAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityOauthState",
+    "targetLabel": "AgentIdentityOauthState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#172",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "bind protocol authentication to agent identity"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProtocolAuthentication",
+    "fromLabel": "Protocol authentication",
+    "fromUrl": "ProtocolAuthentication.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/model",
+   "label": "model",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/underlying_model",
+   "label": "underlying_model",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#30",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#68",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.8 Identity for AI Agents",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Agent identity must be enriched with metadata about its underlying model, version, and capa- bilities to enable risk-based access control.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#69",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.8 Identity for AI Agents",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "their identities must be highly portable and natively designed to integrate with the delegated authorization models of OAuth 2.1.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#70",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.8 Identity for AI Agents",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "These platforms aim to support the discovery, approval, and auditing of agents using workflows similar to those for human users.",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

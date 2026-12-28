@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentAiGovernance",
+ "localName": "RiskAssessmentAiGovernance",
+ "label": "risk assessment [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgenticSystem",
+    "targetLabel": "Agentic system",
+    "targetUrl": "AgenticSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC-C08#597",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENTIC-TESTKIT#50",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#50",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.1 Identify the relevant risks for testing",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#51",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.1 Identify the relevant risks for testing",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#52",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.1 Identify the relevant risks for testing",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT"
+ ]
+}

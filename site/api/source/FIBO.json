@@ -1,0 +1,268 @@
+{
+ "id": "FIBO",
+ "title": "FIBO (Financial Industry Business Ontology), several modules",
+ "issuer": "EDM Council",
+ "version": null,
+ "url": "https://spec.edmcouncil.org/fibo/",
+ "licence": "MIT",
+ "policy": "quote",
+ "attribution": "Copyright (c) 2020 Enterprise Data Management Council; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSemanticWeb",
+   "label": "Account holder",
+   "url": "../concept/AccountHolderSemanticWeb.json",
+   "records": [
+    "FIBO#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountIdentifier",
+   "label": "Account identifier",
+   "url": "../concept/AccountIdentifier.json",
+   "records": [
+    "FIBO#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountOwnership",
+   "label": "Account ownership",
+   "url": "../concept/AccountOwnership.json",
+   "records": [
+    "FIBO#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountProvider",
+   "label": "Account provider",
+   "url": "../concept/AccountProvider.json",
+   "records": [
+    "FIBO#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "../concept/AccountSemanticWeb.json",
+   "records": [
+    "FIBO#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSpecificServiceAgreement",
+   "label": "Account-specific service agreement",
+   "url": "../concept/AccountSpecificServiceAgreement.json",
+   "records": [
+    "FIBO#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgreementBankingServiceStandardsSemanticWeb",
+   "label": "Agreement",
+   "url": "../concept/AgreementBankingServiceStandardsSemanticWeb.json",
+   "records": [
+    "FIBO#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn047e7fc70a",
+   "label": "Date",
+   "url": "../concept/Cn047e7fc70a.json",
+   "records": [
+    "FIBO#29"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14526cefbc",
+   "label": "Open date",
+   "url": "../concept/Cn14526cefbc.json",
+   "records": [
+    "FIBO#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1caa3ab38d",
+   "label": "Balance",
+   "url": "../concept/Cn1caa3ab38d.json",
+   "records": [
+    "FIBO#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2cba6aefa8",
+   "label": "Contractual commitment",
+   "url": "../concept/Cn2cba6aefa8.json",
+   "records": [
+    "FIBO#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn716fde2f16",
+   "label": "Master agreement",
+   "url": "../concept/Cn716fde2f16.json",
+   "records": [
+    "FIBO#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn80227b2060",
+   "label": "Termination provision",
+   "url": "../concept/Cn80227b2060.json",
+   "records": [
+    "FIBO#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn82acdadc08",
+   "label": "Transaction record",
+   "url": "../concept/Cn82acdadc08.json",
+   "records": [
+    "FIBO#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn869b5039d0",
+   "label": "Close date",
+   "url": "../concept/Cn869b5039d0.json",
+   "records": [
+    "FIBO#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ee81632c9",
+   "label": "Condition precedent",
+   "url": "../concept/Cn8ee81632c9.json",
+   "records": [
+    "FIBO#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna85ca82b92",
+   "label": "Written contract",
+   "url": "../concept/Cna85ca82b92.json",
+   "records": [
+    "FIBO#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb6fa1711b",
+   "label": "Non-binding term",
+   "url": "../concept/Cndb6fa1711b.json",
+   "records": [
+    "FIBO#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfd279a76ce",
+   "label": "Primary account ownership",
+   "url": "../concept/Cnfd279a76ce.json",
+   "records": [
+    "FIBO#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+   "label": "Contract party",
+   "url": "../concept/ContractPartySemanticWeb.json",
+   "records": [
+    "FIBO#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPrincipal",
+   "label": "Contract principal",
+   "url": "../concept/ContractPrincipal.json",
+   "records": [
+    "FIBO#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "../concept/ContractSemanticWeb.json",
+   "records": [
+    "FIBO#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractThirdParty",
+   "label": "Contract third party",
+   "url": "../concept/ContractThirdParty.json",
+   "records": [
+    "FIBO#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+   "label": "Contractual element",
+   "url": "../concept/ContractualElement.json",
+   "records": [
+    "FIBO#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+   "label": "Counterparty",
+   "url": "../concept/Counterparty.json",
+   "records": [
+    "FIBO#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+   "label": "Customer account",
+   "url": "../concept/CustomerAccount.json",
+   "records": [
+    "FIBO#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+   "label": "Duration",
+   "url": "../concept/DurationSemanticWeb.json",
+   "records": [
+    "FIBO#37"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Jurisdiction",
+   "label": "Jurisdiction",
+   "url": "../concept/Jurisdiction.json",
+   "records": [
+    "FIBO#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentifier",
+   "label": "Party role identifier",
+   "url": "../concept/PartyRoleIdentifier.json",
+   "records": [
+    "FIBO#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "../concept/PartySemanticWeb.json",
+   "records": [
+    "FIBO#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Thing",
+   "label": "thing",
+   "url": "../concept/Thing.json",
+   "records": [
+    "FIBO#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionBankingServiceStandards",
+   "label": "Transaction",
+   "url": "../concept/TransactionBankingServiceStandards.json",
+   "records": [
+    "FIBO#16"
+   ]
+  }
+ ]
+}

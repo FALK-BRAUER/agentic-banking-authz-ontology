@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna8013bdd21",
+ "localName": "Cna8013bdd21",
+ "label": "Subject identifier",
+ "definition": "An identifier that is locally unique and never reassigned within an issuer for the end-user, and is consumed by the client",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#16",
+   "source": "OIDC-CORE",
+   "section": "term: subject identifier",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "OIDC-CORE"
+ ]
+}

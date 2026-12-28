@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98806dab8b",
+ "localName": "Cn98806dab8b",
+ "label": "Validation",
+ "definition": "An outcome that is the assurance that a claim from a specific issuer satisfies the business requirements of a verifier for a particular use",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#12",
+   "source": "W3C-VC2",
+   "section": "term: validation",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "The assurance that a [claim](#dfn-claims) from a specific [issuer](#dfn-issuers) satisfies the business requirements of a [verifier](#dfn-verifier) for a particular use."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

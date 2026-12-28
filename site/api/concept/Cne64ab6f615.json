@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne64ab6f615",
+ "localName": "Cne64ab6f615",
+ "label": "MRM function",
+ "definition": "A function role whose holder is a designated model risk function within a firm's risk management or compliance department",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#5",
+   "source": "PRA-SS1-23",
+   "section": "term: MRM function",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23"
+ ]
+}

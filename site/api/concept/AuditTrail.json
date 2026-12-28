@@ -1,0 +1,125 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+ "localName": "AuditTrail",
+ "label": "Audit trail",
+ "definition": null,
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2929070980",
+    "targetLabel": "Order record",
+    "targetUrl": "Cn2929070980.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#10",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "to create an effective audit trail for review"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+    "targetLabel": "Audit record",
+    "targetUrl": "Cne3d6541222.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#5996",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "(2) AUDIT RECORD GENERATION | STANDARDIZED FORMATS Produce a system-wide (logical or physical) audit trail composed of audit records in a standardized format."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/retention_period",
+   "label": "retention_period",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NYDFS-500#16",
+   "source": "NYDFS-500",
+   "section": "term: audit trail",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#2",
+   "source": "RBI-ITGRCA",
+   "section": "term: audit trail",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The audit trails must be detailed enough to facilitate the conduct of audit, serve as forensic evidence when required and assist in dispute resolution, including for non-repudiation purposes."
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#27",
+   "source": "NYDFS-500",
+   "section": "500.6 Audit trail.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NYDFS-500#28",
+   "source": "NYDFS-500",
+   "section": "500.6 Audit trail.",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#49",
+   "source": "RBI-ITGRCA",
+   "section": "15 Audit Trails",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The audit trails must be detailed enough to facilitate the conduct of audit, serve as forensic evidence when required and assist in dispute resolution, including for non-repudiation purposes.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#50",
+   "source": "RBI-ITGRCA",
+   "section": "15 Audit Trails",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The audit trails shall satisfy a RE’s business requirements apart from regulatory and legal requirements.",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "NYDFS-500",
+  "RBI-ITGRCA"
+ ]
+}

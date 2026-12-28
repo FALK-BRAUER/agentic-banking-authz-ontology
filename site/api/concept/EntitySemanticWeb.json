@@ -1,0 +1,178 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+ "localName": "EntitySemanticWeb",
+ "label": "entity [Semantic web]",
+ "definition": "An entity is a physical, digital, conceptual, or other kind of thing with some fixed aspects; entities may be real or imaginary.",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attributedTo",
+    "label": "attributedTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs__rolesemanticweb",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+    "targetLabel": "Organisational role",
+    "targetUrl": "RoleSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasGeneratedBy",
+    "label": "wasGeneratedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasInvalidatedBy",
+    "label": "wasInvalidatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasRevisionOf",
+    "label": "wasRevisionOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_role_performed_by__entitysemanticweb",
+    "label": "is role performed by entitysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_role_performed_by__entitysemanticweb",
+    "label": "is role performed by entitysemanticweb",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesOnAuthorityOf",
+    "label": "issuesOnAuthorityOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/used",
+    "label": "used",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "fromLabel": "Activity",
+    "fromUrl": "Activity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasRevisionOf",
+    "label": "wasRevisionOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/generatedattime",
+   "label": "generatedattime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/invalidatedattime",
+   "label": "invalidatedattime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PROV-O#5",
+   "source": "PROV-O",
+   "section": null,
+   "url": "https://www.w3.org/ns/prov-o.ttl"
+  },
+  {
+   "kind": "obligation",
+   "record": "PROV-O#17",
+   "source": "PROV-O",
+   "section": ":wasDerivedFrom",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "The more specific subproperties of prov:wasDerivedFrom (i.e., prov:wasQuotedFrom, prov:wasRevisionOf, prov:hadPrimarySource) should be used when applicable.",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

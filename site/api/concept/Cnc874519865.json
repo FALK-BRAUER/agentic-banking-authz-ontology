@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc874519865",
+ "localName": "Cnc874519865",
+ "label": "Namespace",
+ "definition": "A string prefix for a type that is separated from it by a pair of colons",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-SCHEMA-C08#28",
+      "source": "CEDAR-SCHEMA",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/schema/schema.html",
+      "quote": "A namespace declaration identifies and defines a scope for all entity types, actions, and common types defined within it."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-SCHEMA-C08#36",
+      "source": "CEDAR-SCHEMA",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/schema/schema.html",
+      "quote": "If you change a declared namespace in your schema"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+    "fromLabel": "Schema",
+    "fromUrl": "Cne0c3d827fe.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#11",
+   "source": "CEDAR",
+   "section": "term: namespace",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "A namespace is a string prefix for a type, separated by a pair of colons (`::`) as a delimiter."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

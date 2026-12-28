@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OauthTokenAiGovernance",
+ "localName": "OauthTokenAiGovernance",
+ "label": "oauth token [AI governance]",
+ "definition": "Bind OAuth tokens to a signed intent that includes subject, audience, purpose, and session.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IntentAiGovernance",
+    "targetLabel": "Signed intent",
+    "targetUrl": "IntentAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10-C08#641",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Bind OAuth tokens to a signed intent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10-C08#554",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "Identity in this context includes both the agent’s assigned persona and any authentication material (API keys, OAuth tokens, delegated user sessions) that represent it."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#142",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#142",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Bind OAuth tokens to a signed intent that includes subject, audience, purpose, and session.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

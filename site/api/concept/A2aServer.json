@@ -1,0 +1,353 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/A2aServer",
+ "localName": "A2aServer",
+ "label": "a2a server",
+ "definition": "A2A Server (Remote Agent): An agent or agentic system that exposes an A2A-compliant endpoint, processing tasks and providing responses.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/publishes",
+    "label": "publishes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "targetLabel": "Agent card",
+    "targetUrl": "AgentCardAgentProtocols.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/publishedBy",
+    "label": "publishedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#2",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#122",
+   "source": "A2A-SPEC",
+   "section": "8.1 Purpose",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "A2A Servers MUST make an Agent Card available. The Agent Card describes the server's identity, capabilities, skills, and interaction requirements.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#123",
+   "source": "A2A-SPEC",
+   "section": "7 Authentication and Authorization",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "A2A treats agents as standard enterprise applications, relying on established web security practices. Identity information is handled at the protocol layer, not within A2A semantics.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#124",
+   "source": "A2A-SPEC",
+   "section": "8.6.1 Server Requirements",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agent Card HTTP endpoints SHOULD include an ETag response header derived from the Agent Card's version field or a hash of the card content",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#125",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents MAY return different extended card content based on the authenticated client's identity or authorization level",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#126",
+   "source": "A2A-SPEC",
+   "section": "3.6.2 Server Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents MUST process requests using the semantics of the requested A2A-Version (matching Major.Minor). If the version is not supported by the interface, agents MUST return a",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#127",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents MUST validate that clients have appropriate permissions before returning privileged information in extended cards",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#128",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents SHOULD document their authorization model and access control policies",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#129",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents SHOULD document which capabilities are available at different authentication levels",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#130",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agents SHOULD version extended cards appropriately and honor client cache invalidation",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#131",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization checks MUST occur before any database queries or operations that could leak information about the existence of resources outside the caller's authorization scope",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#132",
+   "source": "A2A-SPEC",
+   "section": "7.5 Server Authorization Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization logic is implementation-specific and MAY consider: […] OAuth scopes (if applicable)",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#133",
+   "source": "A2A-SPEC",
+   "section": "7.5 Server Authorization Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization logic is implementation-specific and MAY consider: […] Specific skills requested",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#134",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization models are agent-defined and MAY be based on: […] Organizational or tenant boundaries (multi-tenant authorization)",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#135",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization models are agent-defined and MAY be based on: […] Organizational roles or groups (role-based authorization)",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#136",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Extended cards SHOULD NOT include sensitive information that could be exploited if leaked",
+   "verb": "SHOULD NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#137",
+   "source": "A2A-SPEC",
+   "section": "3.1.11 Get Extended Agent Card",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Extended Information: The operation MAY return different details based on client authentication level, including additional skills, capabilities, or configuration not available in the public Agent Card.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#138",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Implementations MUST ensure appropriate scope limitation based on the authenticated caller's authorization boundaries.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#139",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Implementations MUST scope results to the caller's authorized access boundaries as defined by the agent's authorization model",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#140",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "MUST verify the authenticated client has access to the requested task according to the agent's authorization model",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#141",
+   "source": "A2A-SPEC",
+   "section": "7.5 Server Authorization Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Once authenticated, the A2A Server authorizes requests based on the authenticated identity and its own policies. Authorization logic is implementation-specific and MAY consider:",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#142",
+   "source": "A2A-SPEC",
+   "section": "13.3 Extended Agent Card Access Control",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "operation MUST require authentication",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#143",
+   "source": "A2A-SPEC",
+   "section": "13.1 Data Access and Authorization Scoping",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Servers MUST implement authorization checks on every",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#144",
+   "source": "A2A-SPEC",
+   "section": "7.4 Server Authentication Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "SHOULD use appropriate binding-specific error codes for authentication challenges or rejections.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#145",
+   "source": "A2A-SPEC",
+   "section": "7.4 Server Authentication Responsibilities",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The A2A Server: […] MUST authenticate every incoming request based on the provided credentials and its declared authentication requirements.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#146",
+   "source": "A2A-SPEC",
+   "section": "3.3.4 Capability Validation",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "When a server requests use of an extension marked as required: true in the Agent Card but the client does not declare support for it, the agent MUST return",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#147",
+   "source": "A2A-SPEC",
+   "section": "3.3.4 Capability Validation",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "When clients attempt to use operations or features that require capabilities not declared as supported in the Agent Card, the agent MUST return an appropriate error response",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#148",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.5. Server Authorization Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization logic is implementation-specific and **MAY** consider: […] Actions attempted within tasks",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#149",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.5. Server Authorization Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Authorization logic is implementation-specific and **MAY** consider: […] Data access policies",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#150",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 7.4. Server Authentication Responsibilities · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "**SHOULD** provide relevant authentication challenge information with error responses.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#151",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 3.1.11. Get Extended Agent Card · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "This operation is only available if the public Agent Card declares `capabilities.extendedAgentCard: true`.",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

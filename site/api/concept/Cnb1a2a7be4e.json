@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb1a2a7be4e",
+ "localName": "Cnb1a2a7be4e",
+ "label": "Operation and monitoring actor",
+ "definition": "An AI actor role whose holders are responsible for operating the AI system and regularly assessing system output and impacts with others",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "Cn1fc8a5bb6b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#10",
+   "source": "NIST-AIRMF",
+   "section": "term: Operation and Monitoring actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "These tasks are carried out by AI actors who are responsible for operating the AI system and working with others to regularly assess system output and impacts."
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

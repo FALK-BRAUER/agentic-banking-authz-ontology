@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn22bf5a85b6",
+ "localName": "Cn22bf5a85b6",
+ "label": "Authentication error response",
+ "definition": "A response record that the backchannel authentication endpoint returns directly when it rejects an authentication request",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8e77384b0a",
+    "targetLabel": "CIBA authentication request",
+    "targetUrl": "Cn8e77384b0a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#3",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#3",
+   "source": "CIBA",
+   "section": "term: authentication error response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "id": "IETF-SCITT",
+ "title": "RFC 9943 An Architecture for Trustworthy and Transparent Digital Supply Chains (SCITT)",
+ "issuer": "IETF",
+ "version": "RFC 9943 (published from draft-ietf-scitt-architecture)",
+ "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AppendOnlyLog",
+   "label": "Append-only log",
+   "url": "../concept/AppendOnlyLog.json",
+   "records": [
+    "IETF-SCITT#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Artifact",
+   "label": "Artifact",
+   "url": "../concept/Artifact.json",
+   "records": [
+    "IETF-SCITT#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientTransparencyAndTimeStamping",
+   "label": "SCITT client",
+   "url": "../concept/ClientTransparencyAndTimeStamping.json",
+   "records": [
+    "IETF-SCITT#4",
+    "IETF-SCITT#46",
+    "IETF-SCITT#47",
+    "IETF-SCITT#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d39e5231b",
+   "label": "Envelope",
+   "url": "../concept/Cn3d39e5231b.json",
+   "records": [
+    "IETF-SCITT#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5d7699f9bf",
+   "label": "Issuer",
+   "url": "../concept/Cn5d7699f9bf.json",
+   "records": [
+    "IETF-SCITT#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn735e5493a1",
+   "label": "Auditor",
+   "url": "../concept/Cn735e5493a1.json",
+   "records": [
+    "IETF-SCITT#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndc5e302c36",
+   "label": "Trust anchor",
+   "url": "../concept/Cndc5e302c36.json",
+   "records": [
+    "IETF-SCITT#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationTransparencyAndTimeStamping",
+   "label": "implementation [Transparency and time-stamping]",
+   "url": "../concept/ImplementationTransparencyAndTimeStamping.json",
+   "records": [
+    "IETF-SCITT#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "IETF-SCITT#5",
+    "IETF-SCITT#50",
+    "IETF-SCITT#51",
+    "IETF-SCITT#52",
+    "IETF-SCITT#53",
+    "IETF-SCITT#54",
+    "IETF-SCITT#55",
+    "IETF-SCITT#56",
+    "IETF-SCITT#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+   "label": "Receipt",
+   "url": "../concept/Receipt.json",
+   "records": [
+    "IETF-SCITT#63",
+    "IETF-SCITT#64",
+    "IETF-SCITT#7",
+    "IETF-SCITT#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationPolicy",
+   "label": "Registration policy",
+   "url": "../concept/RegistrationPolicy.json",
+   "records": [
+    "IETF-SCITT#66",
+    "IETF-SCITT#8",
+    "IETF-SCITT#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+   "label": "Registration",
+   "url": "../concept/RegistrationTransparencyAndTimeStamping.json",
+   "records": [
+    "IETF-SCITT#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyTransparencyAndTimeStamping",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyTransparencyAndTimeStamping.json",
+   "records": [
+    "IETF-SCITT#10",
+    "IETF-SCITT#67",
+    "IETF-SCITT#68",
+    "IETF-SCITT#69",
+    "IETF-SCITT#70",
+    "IETF-SCITT#71",
+    "IETF-SCITT#72",
+    "IETF-SCITT#73",
+    "IETF-SCITT#74",
+    "IETF-SCITT#75",
+    "IETF-SCITT#76",
+    "IETF-SCITT#77",
+    "IETF-SCITT#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+   "label": "Signed statement",
+   "url": "../concept/SignedStatement.json",
+   "records": [
+    "IETF-SCITT#11",
+    "IETF-SCITT#81",
+    "IETF-SCITT#82",
+    "IETF-SCITT#83",
+    "IETF-SCITT#84",
+    "IETF-SCITT#85",
+    "IETF-SCITT#86",
+    "IETF-SCITT#87",
+    "IETF-SCITT#88",
+    "IETF-SCITT#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Statement",
+   "label": "Statement",
+   "url": "../concept/Statement.json",
+   "records": [
+    "IETF-SCITT#12",
+    "IETF-SCITT#90",
+    "IETF-SCITT#91",
+    "IETF-SCITT#92"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+   "label": "Statement sequence",
+   "url": "../concept/StatementSequence.json",
+   "records": [
+    "IETF-SCITT#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+   "label": "Transparency service",
+   "url": "../concept/TransparencyService.json",
+   "records": [
+    "IETF-SCITT#100",
+    "IETF-SCITT#101",
+    "IETF-SCITT#102",
+    "IETF-SCITT#103",
+    "IETF-SCITT#104",
+    "IETF-SCITT#105",
+    "IETF-SCITT#106",
+    "IETF-SCITT#107",
+    "IETF-SCITT#108",
+    "IETF-SCITT#109",
+    "IETF-SCITT#110",
+    "IETF-SCITT#111",
+    "IETF-SCITT#112",
+    "IETF-SCITT#113",
+    "IETF-SCITT#114",
+    "IETF-SCITT#115",
+    "IETF-SCITT#116",
+    "IETF-SCITT#14",
+    "IETF-SCITT#16",
+    "IETF-SCITT#8",
+    "IETF-SCITT#93",
+    "IETF-SCITT#94",
+    "IETF-SCITT#95",
+    "IETF-SCITT#96",
+    "IETF-SCITT#97",
+    "IETF-SCITT#98",
+    "IETF-SCITT#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+   "label": "Transparent statement",
+   "url": "../concept/TransparentStatement.json",
+   "records": [
+    "IETF-SCITT#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+   "label": "Verifiable data structure",
+   "url": "../concept/VerifiableDataStructure.json",
+   "records": [
+    "IETF-SCITT#119",
+    "IETF-SCITT#13",
+    "IETF-SCITT#17"
+   ]
+  }
+ ]
+}

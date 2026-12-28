@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn07d4cc43ff",
+ "localName": "Cn07d4cc43ff",
+ "label": "Tool manifest",
+ "definition": "A record that declares a tool's required privileges, resource limits and output validation requirements",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "targetLabel": "Tool",
+    "targetUrl": "ToolAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#18",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that tool manifests declare required privileges, resource limits, and output validation requirements."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#18",
+   "source": "OWASP-AISVS",
+   "section": "term: tool manifest",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that tool manifests declare required privileges, resource limits, and output validation requirements."
+  }
+ ],
+ "sources": [
+  "OWASP-AISVS"
+ ]
+}

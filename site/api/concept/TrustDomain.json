@@ -1,0 +1,228 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+ "localName": "TrustDomain",
+ "label": "Trust domain",
+ "definition": "A security and administrative boundary within which systems share a trust root, controls and policies and trust each other's identifiers and credentials",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/encompasses",
+    "label": "encompasses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+    "targetLabel": "Workload",
+    "targetUrl": "WorkloadOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/federatesWith",
+    "label": "federatesWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "targetLabel": "Trust domain",
+    "targetUrl": "TrustDomain.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "targetLabel": "Signing authority",
+    "targetUrl": "SigningAuthority.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#4",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "A signing authority MUST exist in each trust domain"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TrustDomainState",
+    "targetLabel": "TrustDomainState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/servedBy",
+    "label": "servedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionTokenService",
+    "targetLabel": "Transaction token service",
+    "targetUrl": "TransactionTokenService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/existsIn",
+    "label": "existsIn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "fromLabel": "Signing authority",
+    "fromUrl": "SigningAuthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/federatesWith",
+    "label": "federatesWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "fromLabel": "Trust domain",
+    "fromUrl": "TrustDomain.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/formsBasisOfTrustFor",
+    "label": "formsBasisOfTrustFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+    "fromLabel": "Signing authority",
+    "fromUrl": "SigningAuthority.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ID-JAG#21",
+   "source": "ID-JAG",
+   "section": null,
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#10",
+   "source": "TXN-TOKENS",
+   "section": "term: trust domain",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Trust Domain: A logical grouping of systems that share a common set of security controls and policies."
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#8",
+   "source": "SPIFFE",
+   "section": "term: trust domain",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The trust domain corresponds to the trust root of a system. A trust domain could represent an individual, organization, environment or department running their own independent SPIFFE infrastructure."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#21",
+   "source": "ID-JAG",
+   "section": "term: trust domain",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Trust Domain A deployment-specific security and administrative boundary within which a set of entities, identifiers, credentials, and policy decisions are mutually trusted according to established tru"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#105",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The host part of the authority MUST contain only letters, numbers, dots, dashes, and underscores ([a-z0-9.-_]).",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#106",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The host part of the authority MUST NOT be empty.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#107",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The host part of the authority MUST be lowercase.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#108",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The host part of the authority MUST NOT contain percent-encoded characters.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#109",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The userinfo and port parts of the authority component MUST be empty.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#110",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2.1 Trust Domain · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Trust domain names are nominally self-registered, unlike public DNS there is no delegating authority that acts to assert and register a base domain name to an actual legal real-world entity",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#97",
+   "source": "TXN-TOKENS",
+   "section": "3 Terminology",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Each Trust Domain using Txn-Tokens MUST have exactly one logical TTS.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#98",
+   "source": "TXN-TOKENS",
+   "section": "10 Txn-Token Service (TTS)",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Each Trust Domain that uses Txn-Tokens MUST have exactly one logical TTS.",
+   "verb": "MUST",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "ID-JAG",
+  "SPIFFE",
+  "TXN-TOKENS"
+ ]
+}

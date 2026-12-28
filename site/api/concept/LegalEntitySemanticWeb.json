@@ -1,0 +1,242 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+ "localName": "LegalEntitySemanticWeb",
+ "label": "Legal entity",
+ "definition": "A legal person that is a partnership, corporation or other organisation able to contract and assume financial obligations under the laws of a jurisdiction",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+   "label": "Formal organisation",
+   "url": "FormalOrganization.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+   "label": "Legal person",
+   "url": "Legalperson.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/changedBy",
+    "label": "changedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ChangeEvent",
+    "targetLabel": "Change event",
+    "targetUrl": "ChangeEvent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasUnit",
+    "label": "has unit",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+    "targetLabel": "Organisational unit",
+    "targetUrl": "OrganizationalUnit.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a_subclass_of__partysemanticweb",
+    "label": "is a subclass of partysemanticweb",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_disjoint_with__informalorganization",
+    "label": "is disjoint with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Informalorganization",
+    "targetLabel": "Informal organisation",
+    "targetUrl": "Informalorganization.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultedFrom",
+    "label": "resultedFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ChangeEvent",
+    "targetLabel": "Change event",
+    "targetUrl": "ChangeEvent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/subOrganizationOf",
+    "label": "subOrganizationOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/transitiveSubOrganizationOf",
+    "label": "transitiveSubOrganizationOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#1",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Attributes describing the legal entity itself."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "fromLabel": "LEI entity data",
+    "fromUrl": "EntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#1095",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "The jurisdiction of legal formation of the legal entity; i.e. where the LegalForm of the legal entity originates."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Legalform",
+    "fromLabel": "Legal form",
+    "fromUrl": "Legalform.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3104",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI or ISO 17442-compatible ID for the entity at the \"end\" of a directional relationship."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Endnode",
+    "fromLabel": "End node",
+    "fromUrl": "Endnode.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3098",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI or ISO 17442-compatible ID for the entity at the \"start\" of a directional relationship."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Startnode",
+    "fromLabel": "Start node",
+    "fromUrl": "Startnode.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#1202",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Information about the (primary) official authority in the legal entity's jurisdiction of legal registration, for example a business registry, and the corresponding identification of the legal entity by that official source"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Validationauthority",
+    "fromLabel": "Validation authority",
+    "fromUrl": "Validationauthority.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#15",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#50",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: legal entity",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#15",
+   "source": "OMG-COMMONS",
+   "section": "term: legal entity",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "legal person that is a partnership, corporation, or other organization having the capacity to negotiate contracts, assume financial obligations, and pay off debts, organized under the laws of some jur"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#93",
+   "source": "GLEIF-L2",
+   "section": "term: legal entity",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The next date by which the relationship information SHALL be renewed and re-certified by the legal entity."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2",
+  "IMDA-AGENT-LIABILITY",
+  "OMG-COMMONS"
+ ]
+}

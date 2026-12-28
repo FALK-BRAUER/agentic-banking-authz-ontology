@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentificationScheme",
+ "localName": "PartyRoleIdentificationScheme",
+ "label": "Party role identification scheme",
+ "definition": "A scheme that allocates identifiers to roles that parties play",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ROLES#2",
+      "source": "FIBO-ROLES",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+      "quote": "system for allocating identifiers to roles that parties play"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ROLES#2",
+      "source": "FIBO-ROLES",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+      "quote": "system for allocating identifiers to roles that parties play"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentifier",
+    "fromLabel": "Party role identifier",
+    "fromUrl": "PartyRoleIdentifier.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO-ROLES#2",
+   "source": "FIBO-ROLES",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ROLES#2",
+   "source": "FIBO-ROLES",
+   "section": "term: party role identification scheme",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+   "quote": "system for allocating identifiers to roles that parties play"
+  }
+ ],
+ "sources": [
+  "FIBO-ROLES"
+ ]
+}

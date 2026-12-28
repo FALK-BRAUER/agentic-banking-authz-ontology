@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9b59415839",
+ "localName": "Cn9b59415839",
+ "label": "CIBA",
+ "definition": "An identity authentication in which a client initiates the authentication of an end-user through an out-of-band mechanism",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+   "label": "Authentication",
+   "url": "AuthenticationNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn17a58836d9",
+    "targetLabel": "Authentication device",
+    "targetUrl": "Cn17a58836d9.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#2",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#7",
+   "source": "CIBA",
+   "section": "term: backchannel authentication",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ActionGroup",
+ "localName": "ActionGroup",
+ "label": "Action group",
+ "definition": "A record that groups actions so that a policy can refer to the whole collection",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#55",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "You can also group actions, where an action like `viewPhoto` can be classified as a member of the `readOnly` actions collection."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#83",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "A schema also cannot define any attributes or tags for an action entity, though it may define parent entities (action groups)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+    "fromLabel": "Schema",
+    "fromUrl": "Cne0c3d827fe.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inGroup",
+    "label": "in group",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "fromLabel": "Action",
+    "fromUrl": "Action.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#55",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#55",
+   "source": "CEDAR",
+   "section": "term: action group",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "You can also group actions, where an action like `viewPhoto` can be classified as a member of the `readOnly` actions collection."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "EU-AIA",
+ "title": "EU AI Act",
+ "issuer": "EU",
+ "version": "Regulation (EU) 2024/1689",
+ "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+   "label": "AI system",
+   "url": "../concept/AiSystemAiGovernance.json",
+   "records": [
+    "EU-AIA#1",
+    "EU-AIA#23",
+    "EU-AIA#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2b4d89d38d",
+   "label": "Importer",
+   "url": "../concept/Cn2b4d89d38d.json",
+   "records": [
+    "EU-AIA#6",
+    "EU-AIA-C08#1027"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn30b31a5332",
+   "label": "Intended purpose",
+   "url": "../concept/Cn30b31a5332.json",
+   "records": [
+    "EU-AIA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn39772b3fbb",
+   "label": "Authorised representative",
+   "url": "../concept/Cn39772b3fbb.json",
+   "records": [
+    "EU-AIA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn80bf7a8a2d",
+   "label": "Reasonably foreseeable misuse",
+   "url": "../concept/Cn80bf7a8a2d.json",
+   "records": [
+    "EU-AIA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd0e6422d2c",
+   "label": "Distributor",
+   "url": "../concept/Cnd0e6422d2c.json",
+   "records": [
+    "EU-AIA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+   "label": "Deployer",
+   "url": "../concept/Deployer.json",
+   "records": [
+    "EU-AIA#25",
+    "EU-AIA#26",
+    "EU-AIA#27",
+    "EU-AIA#28",
+    "EU-AIA#29",
+    "EU-AIA#3",
+    "EU-AIA#30",
+    "EU-AIA#31",
+    "EU-AIA#32",
+    "EU-AIA#33",
+    "EU-AIA#34",
+    "EU-AIA#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DistributorImporterDeployerOrOtherThirdParty",
+   "label": "Deemed provider",
+   "url": "../concept/DistributorImporterDeployerOrOtherThirdParty.json",
+   "records": [
+    "EU-AIA#64"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HighRiskAiSystem",
+   "label": "High-risk AI system",
+   "url": "../concept/HighRiskAiSystem.json",
+   "records": [
+    "EU-AIA#36",
+    "EU-AIA#37",
+    "EU-AIA#38",
+    "EU-AIA#39",
+    "EU-AIA#40",
+    "EU-AIA#41",
+    "EU-AIA#42",
+    "EU-AIA#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+   "label": "Human oversight",
+   "url": "../concept/HumanOversight.json",
+   "records": [
+    "EU-AIA#44",
+    "EU-AIA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAiGovernance",
+   "label": "information [AI governance]",
+   "url": "../concept/InformationAiGovernance.json",
+   "records": [
+    "EU-AIA#14",
+    "EU-AIA#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Log",
+   "label": "Log",
+   "url": "../concept/Log.json",
+   "records": [
+    "EU-AIA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonAiGovernance",
+   "label": "natural person [AI governance]",
+   "url": "../concept/NaturalPersonAiGovernance.json",
+   "records": [
+    "EU-AIA#46",
+    "EU-AIA#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OperatorAiGovernance",
+   "label": "Operator (AI Act)",
+   "url": "../concept/OperatorAiGovernance.json",
+   "records": [
+    "EU-AIA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "../concept/Person.json",
+   "records": [
+    "EU-AIA#46"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PostMarketMonitoringSystem",
+   "label": "post market monitoring system",
+   "url": "../concept/PostMarketMonitoringSystem.json",
+   "records": [
+    "EU-AIA · https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+   "label": "Provider",
+   "url": "../concept/ProviderAiGovernance.json",
+   "records": [
+    "EU-AIA#10",
+    "EU-AIA#2",
+    "EU-AIA#50",
+    "EU-AIA#51",
+    "EU-AIA#52",
+    "EU-AIA#53",
+    "EU-AIA#54",
+    "EU-AIA#55",
+    "EU-AIA#7",
+    "EU-AIA-C08#1021",
+    "EU-AIA-C08R#3309"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubstantialModification",
+   "label": "Substantial modification",
+   "url": "../concept/SubstantialModification.json",
+   "records": [
+    "EU-AIA#12",
+    "EU-AIA-C08#1069"
+   ]
+  }
+ ]
+}

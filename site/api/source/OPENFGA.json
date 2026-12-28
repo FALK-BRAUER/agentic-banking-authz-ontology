@@ -1,0 +1,188 @@
+{
+ "id": "OPENFGA",
+ "title": "OpenFGA concepts and modeling language",
+ "issuer": "OpenFGA (CNCF)",
+ "version": "docs as retrieved",
+ "url": "https://openfga.dev/docs/concepts",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "Project documentation; Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06771238fd",
+   "label": "List objects request",
+   "url": "../concept/Cn06771238fd.json",
+   "records": [
+    "OPENFGA#9",
+    "OPENFGA-C08#305"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0ac76f430f",
+   "label": "Implied relationship",
+   "url": "../concept/Cn0ac76f430f.json",
+   "records": [
+    "OPENFGA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f72b8ea8f",
+   "label": "Contextual tuple",
+   "url": "../concept/Cn0f72b8ea8f.json",
+   "records": [
+    "OPENFGA#5",
+    "OPENFGA#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1643bdc1d1",
+   "label": "Conditional relationship tuple",
+   "url": "../concept/Cn1643bdc1d1.json",
+   "records": [
+    "OPENFGA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+   "label": "Relationship tuple",
+   "url": "../concept/Cn435613fa4b.json",
+   "records": [
+    "OPENFGA#15",
+    "OPENFGA#4",
+    "OPENFGA#6",
+    "OPENFGA-C08#335"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn586399d2bc",
+   "label": "Direct relationship",
+   "url": "../concept/Cn586399d2bc.json",
+   "records": [
+    "OPENFGA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn88114bdbba",
+   "label": "Store",
+   "url": "../concept/Cn88114bdbba.json",
+   "records": [
+    "OPENFGA#16",
+    "OPENFGA-C08#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn89809a1b1b",
+   "label": "Relation definition",
+   "url": "../concept/Cn89809a1b1b.json",
+   "records": [
+    "OPENFGA#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna525e909a2",
+   "label": "Userset",
+   "url": "../concept/Cna525e909a2.json",
+   "records": [
+    "OPENFGA#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna7092545eb",
+   "label": "Authorization model",
+   "url": "../concept/Cna7092545eb.json",
+   "records": [
+    "OPENFGA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna87001d4ec",
+   "label": "Directly related user type",
+   "url": "../concept/Cna87001d4ec.json",
+   "records": [
+    "OPENFGA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbc53634698",
+   "label": "Type definition",
+   "url": "../concept/Cnbc53634698.json",
+   "records": [
+    "OPENFGA#12",
+    "OPENFGA#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndd17b82c17",
+   "label": "Type-bound public access",
+   "url": "../concept/Cndd17b82c17.json",
+   "records": [
+    "OPENFGA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf3eaa6a339",
+   "label": "List users request",
+   "url": "../concept/Cnf3eaa6a339.json",
+   "records": [
+    "OPENFGA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf8407e61d0",
+   "label": "Check request",
+   "url": "../concept/Cnf8407e61d0.json",
+   "records": [
+    "OPENFGA#2",
+    "OPENFGA#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+   "label": "Condition",
+   "url": "../concept/ConditionPolicyEngines.json",
+   "records": [
+    "OPENFGA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Relation",
+   "label": "Relation",
+   "url": "../concept/Relation.json",
+   "records": [
+    "OPENFGA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+   "label": "Relationship",
+   "url": "../concept/RelationshipPolicyEngines.json",
+   "records": [
+    "OPENFGA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "OPENFGA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Type",
+   "label": "Type",
+   "url": "../concept/Type.json",
+   "records": [
+    "OPENFGA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+   "label": "Relationship user",
+   "url": "../concept/UserPolicyEngines.json",
+   "records": [
+    "OPENFGA#20"
+   ]
+  }
+ ]
+}

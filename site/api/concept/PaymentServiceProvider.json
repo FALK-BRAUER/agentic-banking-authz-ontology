@@ -1,0 +1,1374 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+ "localName": "PaymentServiceProvider",
+ "label": "PSP",
+ "definition": "A party role whose holder provides a payment service as a body named in law or a person benefiting from an exemption",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "AccountInformationServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "AccountServicingPaymentServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn372a0ffbea",
+   "label": "Exempt PSP",
+   "url": "Cn372a0ffbea.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3fc1311c1e",
+   "label": "Licensee",
+   "url": "Cn3fc1311c1e.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "PaymentInitiationServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "targetLabel": "Qualified certificate",
+    "targetUrl": "QualifiedCertificate.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ExemptionMonitoringRecord",
+    "targetLabel": "Exemption monitoring record",
+    "targetUrl": "ExemptionMonitoringRecord.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08R#796",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment service providers shall record and monitor the following data"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+    "targetLabel": "Transaction monitoring mechanism",
+    "targetUrl": "TransactionMonitoringMechanism.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentService",
+    "targetLabel": "Payment service",
+    "targetUrl": "PaymentService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserOperationalResilience",
+    "targetLabel": "payment service user [Operational resilience]",
+    "targetUrl": "PaymentServiceUserOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL-C08#1277",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "PSPs should provide PSUs with the option to receive alerts"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#4",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "“agent” means a person who acts on behalf of an [F3authorised payment institution"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentOperationalResilienceSingaporePaymentsUkPayments",
+    "fromLabel": "Payment agent",
+    "fromUrl": "AgentOperationalResilienceSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/addressedTo",
+    "label": "addressedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment order",
+    "fromUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#26",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "specified to the payment service user by the payment service provider"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+    "fromLabel": "Unique identifier",
+    "fromUrl": "UniqueIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_agree_derogations_with__paymentserviceprovider",
+    "label": "may agree derogations with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/notifies",
+    "label": "notifies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#18",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#18",
+   "source": "PSD2",
+   "section": "term: payment service provider",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment service provider’ means a body referred to in Article 1(1) or a natural or legal person benefiting from an exemption pursuant to Article 32 or 33"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#95",
+   "source": "EU-RTS-SCA",
+   "section": "term: payment service provider",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "For the purpose of identification, as referred to in Article 30(1)(a), payment service providers shall rely on qualified certificates for electronic seals"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#13",
+   "source": "SG-PSA",
+   "section": "term: payment service provider",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payment service provider” means any person that provides a payment service;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#18",
+   "source": "UK-PSRS2017",
+   "section": "term: payment service provider",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment service provider” means any of the following when they carry out payment services—"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#2",
+   "source": "EBA-ICT-GL",
+   "section": "term: psp",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "PSPs should provide PSUs with the option to receive alerts"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#100",
+   "source": "EU-RTS-SCA",
+   "section": "Article 24 Association with the payment service user",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that only the payment service user is associated, in a secure manner, with the personalised security credentials, the authentication devices and the software.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#101",
+   "source": "EU-RTS-SCA",
+   "section": "Article 26 Renewal of personalised security credentials",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that the renewal or re-activation of personalised security credentials adhere to the procedures for the creation, association and delivery of the credentials",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#102",
+   "source": "EU-RTS-SCA",
+   "section": "Article 29 Traceability",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall have processes in place which ensure that all payment transactions and other interactions with the payment services user, with other payment service providers and with other entities, including merchants, in the context of the provision of the payment service are traceable",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#103",
+   "source": "EU-RTS-SCA",
+   "section": "Article 4 Authentication code",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "The authentication code shall be only accepted once by the payment service provider",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#104",
+   "source": "EU-RTS-SCA",
+   "section": "Article 5 Dynamic linking",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the payer is made aware of the amount of the payment transaction and of the payee;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#105",
+   "source": "EU-RTS-SCA",
+   "section": "Article 27 Destruction, deactivation and revocation",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the association by means of a remote channel of the payment service user's identity with the personalised security credentials and with authentication devices or software is performed using strong customer authentication",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#106",
+   "source": "EU-RTS-SCA",
+   "section": "Article 25 Delivery of credentials, authentication devices and software",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the activation shall take place in a secure environment in accordance with the association procedures referred to in Article 24",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#107",
+   "source": "EU-RTS-SCA",
+   "section": "Article 24 Association with the payment service user",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the association of the payment service user's identity with personalised security credentials, authentication devices and software is carried out in secure environments under the payment service provider's responsibility",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#108",
+   "source": "EU-RTS-SCA",
+   "section": "Article 22 General requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure the confidentiality and integrity of the personalised security credentials of the payment service user",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#109",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "these are not readable, directly or indirectly, by any staff at any time",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#110",
+   "source": "EU-RTS-SCA",
+   "section": "Article 25 Delivery of credentials, authentication devices and software",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "effective and secure delivery mechanisms ensuring that the personalised security credentials, authentication devices and software are delivered to the legitimate payment service user",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#111",
+   "source": "EU-RTS-SCA",
+   "section": "Article 22 General requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall fully document the process related to the management of cryptographic material",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#112",
+   "source": "EU-RTS-SCA",
+   "section": "Article 27 Destruction, deactivation and revocation",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that they have effective processes in place to apply each of the following security measures:",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#113",
+   "source": "EU-RTS-SCA",
+   "section": "Article 13 Trusted beneficiaries",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, subject to compliance with the general authentication requirements, where the payer initiates a payment transaction and the payee is included in a list of trusted beneficiaries previously created by the payer.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#114",
+   "source": "EU-RTS-SCA",
+   "section": "Article 10 Payment account information",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, subject to compliance with the requirements laid down in Article 2 and to paragraph 2 of this Article and, where a payment service user is limited to accessing either or both of the following items online",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#115",
+   "source": "EU-RTS-SCA",
+   "section": "Article 14 Recurring transactions",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, subject to compliance with the general authentication requirements, for the initiation of all subsequent payment transactions",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#116",
+   "source": "EU-RTS-SCA",
+   "section": "Article 15 Credit transfers between accounts held by the same natural or legal person",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, subject to compliance with the requirements laid down in Article 2, where the payer initiates a credit transfer in circumstances where the payer and the payee are the same natural or legal person",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#117",
+   "source": "EU-RTS-SCA",
+   "section": "Article 33 Contingency measures for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "payment service providers referred to in Article 30(1) shall be allowed to make use of the interfaces made available to the payment service users for the authentication and communication with their account servicing payment service provider",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#118",
+   "source": "EU-RTS-SCA",
+   "section": "Article 5 Dynamic linking",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "payment service providers shall adopt security measures which ensure the confidentiality, authenticity and integrity of each of the following",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#119",
+   "source": "EU-RTS-SCA",
+   "section": "Article 33 Contingency measures for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "duly justify to their competent national authority, upon request and without undue delay, the use of the interface made available to the payment service users",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#120",
+   "source": "EU-RTS-SCA",
+   "section": "Article 33 Contingency measures for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "log the data that are accessed through the interface operated by the account servicing payment service provider for its payment service users",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#121",
+   "source": "EU-RTS-SCA",
+   "section": "Article 18 Transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "An electronic payment transaction referred to in paragraph 1 shall be considered as posing a low level of risk where all the following conditions are met:",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#122",
+   "source": "EU-RTS-SCA",
+   "section": "Article 16 Low-value transactions",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, where the payer initiates a remote electronic payment transaction provided that the following conditions are met:",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#123",
+   "source": "EU-RTS-SCA",
+   "section": "Article 18 Transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers that intend to exempt electronic remote payment transactions from strong customer authentication on the ground that they pose a low risk shall take into account at a minimum, the following risk-based factors:",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#124",
+   "source": "EU-RTS-SCA",
+   "section": "Article 2 General authentication requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that the transaction monitoring mechanisms take into account, at a minimum, each of the following risk-based factors:",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#125",
+   "source": "EU-RTS-SCA",
+   "section": "Article 23 Creation and transmission of credentials",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "They shall mitigate the risks of unauthorised use of the personalised security credentials and of the authentication devices and software following their loss, theft or copying before their delivery to the payer.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#126",
+   "source": "EU-RTS-SCA",
+   "section": "Article 28 Requirements for identification",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the risks of misdirection of communication to unauthorised parties in mobile applications and other payment services users' interfaces offering electronic payment services are effectively mitigated",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#127",
+   "source": "EU-RTS-SCA",
+   "section": "Article 21 Monitoring",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall make the results of the monitoring in accordance with paragraph 1 available to competent authorities and to EBA, with prior notification to the relevant competent authority(ies), upon their request.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#128",
+   "source": "EU-RTS-SCA",
+   "section": "Article 4 Authentication code",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "it shall not be possible to identify which of the elements referred to in that paragraph was incorrect",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#129",
+   "source": "EU-RTS-SCA",
+   "section": "Article 10 Payment account information",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "payment service providers shall not be exempted from the application of strong customer authentication where either of the following condition is met: […] the payment service user is accessing online the information specified in paragraph 1 for the first time",
+   "verb": "shall not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#130",
+   "source": "EU-RTS-SCA",
+   "section": "Article 25 Delivery of credentials, authentication devices and software",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "no unauthorised party can obtain more than one feature of the personalised security credentials",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#131",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "those providers shall inform without undue delay the payment services user associated with them and the issuer of the personalised security credentials",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#132",
+   "source": "EU-RTS-SCA",
+   "section": "Article 33 Contingency measures for a dedicated interface",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "take the necessary measures to ensure that they do not access, store or process data for purposes other than for the provision of the service as requested by the payment service user",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#133",
+   "source": "EU-RTS-SCA",
+   "section": "Article 18 Transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "payment service providers as a result of performing a real time risk analysis have not identified any of the following",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#134",
+   "source": "EU-RTS-SCA",
+   "section": "Article 21 Monitoring",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "In order to make use of the exemptions set out in Articles 10 to 18, payment service providers shall record and monitor the following data for each type of payment transactions, with a breakdown for both remote and non-remote payment transactions, at least on a quarterly basis",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#135",
+   "source": "EU-RTS-SCA",
+   "section": "Article 4 Authentication code",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "a secure procedure shall be established allowing the payer to regain use of the blocked electronic payment instruments",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#136",
+   "source": "EU-RTS-SCA",
+   "section": "Article 27 Destruction, deactivation and revocation",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the deactivation or revocation of information related to personalised security credentials stored in the payment service provider's systems and databases",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#137",
+   "source": "EU-RTS-SCA",
+   "section": "Article 18 Transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "The assessment made by a payment service provider shall combine all those risk-based factors into a risk scoring for each individual transaction",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#138",
+   "source": "EU-RTS-SCA",
+   "section": "Article 2 General authentication requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that the transaction monitoring mechanisms take into account, at a minimum, each of the following risk-based factors:",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#139",
+   "source": "EU-RTS-SCA",
+   "section": "Article 10 Payment account information",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "more than 90 days have elapsed since the last time the payment service user accessed online the information specified in paragraph 1(b) and strong customer authentication was applied",
+   "verb": "shall not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#140",
+   "source": "EU-RTS-SCA",
+   "section": "Article 10 Payment account information",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "payment service providers shall not be exempted from the application of strong customer authentication",
+   "verb": "shall not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#141",
+   "source": "EU-RTS-SCA",
+   "section": "Article 10 Payment account information",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#142",
+   "source": "EU-RTS-SCA",
+   "section": "Article 13 Trusted beneficiaries",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall apply strong customer authentication where a payer creates or amends a list of trusted beneficiaries",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#143",
+   "source": "EU-RTS-SCA",
+   "section": "Article 14 Recurring transactions",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall apply strong customer authentication when a payer creates, amends, or initiates for the first time, a series of recurring transactions",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#144",
+   "source": "EU-RTS-SCA",
+   "section": "Article 17 Secure corporate payment processes and protocols",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, in respect of legal persons initiating electronic payment transactions through the use of dedicated payment processes or protocols that are only made available to payers who are not consumers",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#145",
+   "source": "EU-RTS-SCA",
+   "section": "Article 23 Creation and transmission of credentials",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure that the creation of personalised security credentials is performed in a secure environment.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#146",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "secure encryption is applied between the communicating parties throughout the respective communication session",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#147",
+   "source": "EU-RTS-SCA",
+   "section": "Article 22 General requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the processing and routing of personalised security credentials and of the authentication codes generated in accordance with Chapter II take place in secure environments",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#148",
+   "source": "EU-RTS-SCA",
+   "section": "Article 28 Requirements for identification",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall ensure secure identification when communicating between the payer's device and the payee's acceptance devices",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#149",
+   "source": "EU-RTS-SCA",
+   "section": "Article 27 Destruction, deactivation and revocation",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the secure re-use of a device or software is established, documented and implemented before making it available to another payment services user",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#150",
+   "source": "EU-RTS-SCA",
+   "section": "Article 2 General authentication requirements",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall have transaction monitoring mechanisms in place that enable them to detect unauthorised or fraudulent payment transactions",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#151",
+   "source": "EU-RTS-SCA",
+   "section": "Article 25 Delivery of credentials, authentication devices and software",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "mechanisms that allow the payment service provider to verify the authenticity of the authentication software delivered to the payment services user by means of the internet",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#95",
+   "source": "EU-RTS-SCA",
+   "section": "Article 34 Certificates",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "For the purpose of identification, as referred to in Article 30(1)(a), payment service providers shall rely on qualified certificates for electronic seals",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#96",
+   "source": "EU-RTS-SCA",
+   "section": "Article 14 Recurring transactions",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall apply strong customer authentication when a payer creates, amends, or initiates for the first time, a series of recurring transactions with the same amount and with the same payee.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#97",
+   "source": "EU-RTS-SCA",
+   "section": "Article 13 Trusted beneficiaries",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall apply strong customer authentication where a payer creates or amends a list of trusted beneficiaries through the payer's account servicing payment service provider.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#98",
+   "source": "EU-RTS-SCA",
+   "section": "Article 18 Transaction risk analysis",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication where the payer initiates a remote electronic payment transaction identified by the payment service provider as posing a low level of risk",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#99",
+   "source": "EU-RTS-SCA",
+   "section": "Article 14 Recurring transactions",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment service providers shall be allowed not to apply strong customer authentication, subject to compliance with the general authentication requirements, for the initiation of all subsequent payment transactions included in the series of payment transactions referred to in paragraph 1.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#109",
+   "source": "PSD2",
+   "section": "Article 72 Evidence on authentication and execution of payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the accounts and not affected by a technical breakdown",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#110",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Member States shall ensure that a payment service provider applies strong customer authentication where the payer:",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#111",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Paragraphs 2 and 3 shall also apply where payments are initiated through a payment initiation service provider.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#112",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "payment service providers apply strong customer authentication that includes elements which dynamically link the transaction to a specific amount and a specific payee.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#113",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service provider shall unblock the payment instrument or replace it with a new payment instrument once the reasons for blocking no longer exist.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#114",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payment service provider authenticates itself towards the account servicing payment service provider before each confirmation request",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#115",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service provider shall bear the risk of sending a payment instrument or any personalised security credentials relating to it to the payment service user.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#116",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "make sure that the personalised security credentials are not accessible to parties other than the payment service user that is entitled to use the payment instrument",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#117",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payment service provider shall inform the payer of the blocking of the payment instrument and the reasons for it in an agreed manner",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#118",
+   "source": "PSD2",
+   "section": "Article 68 Limits of the use of the payment instrument and of the access to payment accounts by payment service providers",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "If agreed in the framework contract, the payment service provider may reserve the right to block the payment instrument for objectively justified reasons",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#119",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "except where the payer’s payment service provider has reasonable grounds for suspecting fraud and communicates those grounds to the relevant national authority in writing.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#120",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "refrain from sending an unsolicited payment instrument, except where a payment instrument already given to the payment service user is to be replaced;",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#121",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "provide the payment service user with an option to make a notification pursuant to point (b) of Article 69(1) free of charge",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#122",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer shall not be liable for the financial consequences resulting from use of that payment instrument, except where the payer has acted fraudulently.",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#123",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "prevent all use of the payment instrument once notification pursuant to point (b) of Article 69(1) has been made.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#124",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "payment service providers have in place adequate security measures to protect the confidentiality and integrity of payment service users’ personalised security credentials.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#125",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "ensure that appropriate means are available at all times to enable the payment service user to make a notification",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#126",
+   "source": "PSD2",
+   "section": "Article 70 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "on request, the payment service provider shall provide the payment service user with the means to prove, for 18 months after notification, that the payment service user made such a notification;",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#127",
+   "source": "PSD2",
+   "section": "Article 72 Evidence on authentication and execution of payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "shall provide supporting evidence to prove fraud or gross negligence on part of the payment service user.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#128",
+   "source": "PSD2",
+   "section": "Article 72 Evidence on authentication and execution of payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the use of a payment instrument recorded by the payment service provider, including the payment initiation service provider as appropriate, shall in itself not necessarily be sufficient to prove",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#129",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer’s payment service provider refunds the payer the amount of the unauthorised payment transaction immediately, and in any event no later than by the end of the following business day, after noting or being notified of the transaction",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#130",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payer’s payment service provider refunds the payer the amount of the unauthorised payment transaction immediately, and in any event no later than by the end of the following business day",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#131",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where applicable, the payer’s payment service provider shall restore the debited payment account to the state in which it would have been had the unauthorised payment transaction not taken place.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#132",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "initiates an electronic payment transaction;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#133",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "accesses its payment account online;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#134",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "carries out any action through a remote channel which may imply a risk of payment fraud or other abuses.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#100",
+   "source": "UK-PSRS2017",
+   "section": "reg 98 Management of operational and security risks",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Each payment service provider must provide to the FCA an updated and comprehensive assessment of the operational and security risks",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#101",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment service provider must apply strong customer authentication where a payment service user— (a) accesses its payment account online, whether directly or through an account information service provider;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#102",
+   "source": "UK-PSRS2017",
+   "section": "Reg 68 Confirmation of availability of funds",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "complies, for each request, with the authentication and secure communication requirements",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#103",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payment service provider bears the risk of sending to the payment service user a payment instrument or any personalised security credentials relating to it.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#104",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(a) ensure that the personalised security credentials are not accessible to persons other than the payment service user to whom the payment instrument has been issued;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#105",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service provider must apply strong customer authentication that includes elements which dynamically link the transaction to a specific amount and a specific payee.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#106",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "provide the payment service user with an option to make a notification under regulation 72(1)(b) free of charge",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#107",
+   "source": "UK-PSRS2017",
+   "section": "reg 98 Management of operational and security risks",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service provider must establish and maintain effective incident management procedures, including for the detection and classification of major operational and security incidents.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#108",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "must, in the manner agreed between the payment service provider and the payer and before carrying out any measures to stop the use of the payment instrument— (a) inform the payer that it intends to stop the use of the payment instrument;",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#109",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "it must do so immediately after.",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#110",
+   "source": "UK-PSRS2017",
+   "section": "reg 99 Incident reporting",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service provider must, without undue delay, inform its payment service users of the incident and of all measures that they can take to mitigate the adverse effects of the incident.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#111",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(c) ensure that appropriate means are available at all times to enable the payment service user to notify the payment service provider",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#112",
+   "source": "UK-PSRS2017",
+   "section": "Reg 71 Limits on use of payment instruments and access",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "would compromise reasonable security measures or is otherwise unlawful.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#113",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payment service provider which makes a request under paragraph (2) must not— (a) store any confirmation received under paragraph (4);",
+   "verb": "must not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#114",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(b) not send an unsolicited payment instrument, except where a payment instrument already issued to a payment service user is to be replaced;",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#115",
+   "source": "UK-PSRS2017",
+   "section": "Reg 82 Refusal of payment orders",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "must be given or made available in an agreed manner and at the earliest opportunity",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#116",
+   "source": "UK-PSRS2017",
+   "section": "reg 99 Incident reporting",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service provider must, without undue delay, notify the FCA.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#117",
+   "source": "UK-PSRS2017",
+   "section": "reg 82 Refusal of payment orders",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "it must notify the payment service user of— (a) the refusal;",
+   "verb": "must",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#118",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(f) prevent any use of the payment instrument once notification has been made under regulation 72(1)(b).",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#119",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment service provider must maintain adequate security measures to protect the confidentiality and integrity of payment service users' personalised security credentials.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#120",
+   "source": "UK-PSRS2017",
+   "section": "reg 75 Evidence on authentication and execution of payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the payment service provider's accounts and not affected by a technical breakdown",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#121",
+   "source": "UK-PSRS2017",
+   "section": "reg 75 Evidence on authentication and execution of payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment service provider must provide supporting evidence to the payer.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#122",
+   "source": "UK-PSRS2017",
+   "section": "reg 73 Obligations of the payment service provider in relation to payment instruments",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "on request, provide the payment service user at any time during a period of 18 months after the alleged date of notification under regulation 72(1)(b) with the means to prove that such notification to the payment service provider was made;",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#123",
+   "source": "UK-PSRS2017",
+   "section": "reg 76 Payment service provider's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "no later than the end of the business day following the day on which it becomes aware of the unauthorised transaction.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#124",
+   "source": "UK-PSRS2017",
+   "section": "reg 76 Payment service provider's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "where an executed payment transaction was not authorised in accordance with regulation 67 (consent and withdrawal of consent), the payment service provider must— (a) refund the amount of the unauthorised payment transaction to the payer;",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#125",
+   "source": "UK-PSRS2017",
+   "section": "reg 68 Confirmation of availability of funds for card-based payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment initiation service provider must, on the request of the account servicing payment service provider, compensate the account servicing payment service provider immediately",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#126",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payment service provider must allow the use of the payment instrument or replace it with a new payment instrument as soon as practicable after the reasons for stopping its use cease to exist.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#127",
+   "source": "UK-PSRS2017",
+   "section": "reg 98 Management of operational and security risks",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Each payment service provider must establish a framework with appropriate mitigation measures and control mechanisms to manage the operational and security risks, relating to the payment services it provides.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#128",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(b) initiates an electronic payment transaction;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#129",
+   "source": "UK-PSRS2017",
+   "section": "reg 100 Authentication",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "carries out any action through a remote channel which may imply a risk of payment fraud or other abuses.",
+   "verb": "must",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "EU-RTS-SCA",
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "IN-AA",
+ "title": "ReBIT Account Aggregator consent artefact",
+ "issuer": "ReBIT",
+ "version": "NBFC-AA API Specification core",
+ "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountOpenBankingApac",
+   "label": "account [Open banking APAC]",
+   "url": "../concept/AccountOpenBankingApac.json",
+   "records": [
+    "IN-AA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "../concept/AccountSemanticWeb.json",
+   "records": [
+    "IN-AA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn15e5a5fe16",
+   "label": "Consent artefact",
+   "url": "../concept/Cn15e5a5fe16.json",
+   "records": [
+    "IN-AA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3c8226e4da",
+   "label": "Account linkage",
+   "url": "../concept/Cn3c8226e4da.json",
+   "records": [
+    "IN-AA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5a5caf21aa",
+   "label": "FIP",
+   "url": "../concept/Cn5a5caf21aa.json",
+   "records": [
+    "IN-AA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncfcd35194c",
+   "label": "AA client",
+   "url": "../concept/Cncfcd35194c.json",
+   "records": [
+    "IN-AA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndc2b2e274c",
+   "label": "Account aggregator",
+   "url": "../concept/Cndc2b2e274c.json",
+   "records": [
+    "IN-AA#1",
+    "IN-AA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Customer",
+   "label": "Customer",
+   "url": "../concept/Customer.json",
+   "records": [
+    "IN-AA#23",
+    "IN-AA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SessionId",
+   "label": "Session ID",
+   "url": "../concept/SessionId.json",
+   "records": [
+    "IN-AA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOpenBankingApac",
+   "label": "Token",
+   "url": "../concept/TokenOpenBankingApac.json",
+   "records": [
+    "IN-AA#12",
+    "IN-AA-C08#311"
+   ]
+  }
+ ]
+}

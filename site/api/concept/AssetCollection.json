@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+ "localName": "AssetCollection",
+ "label": "Asset collection",
+ "definition": "A role of a policy rule asset that is a collection of individual resources",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+   "label": "Asset",
+   "url": "AssetPolicyEngines.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__constraint",
+    "label": "has refinement constraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__logicalconstraint",
+    "label": "has refinement logicalconstraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+    "targetLabel": "Logical constraint",
+    "targetUrl": "LogicalConstraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/partOf",
+    "label": "part of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+    "fromLabel": "Asset",
+    "fromUrl": "AssetPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/partOf",
+    "label": "part of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "fromLabel": "Rule party",
+    "fromUrl": "PartyPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#7",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#7",
+   "source": "ODRL22",
+   "section": "term: asset collection",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "An Asset that is collection of individual resources"
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

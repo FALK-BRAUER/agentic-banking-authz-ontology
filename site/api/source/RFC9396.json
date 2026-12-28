@@ -1,0 +1,222 @@
+{
+ "id": "RFC9396",
+ "title": "OAuth 2.0 Rich Authorization Requests",
+ "issuer": "IETF",
+ "version": "RFC 9396",
+ "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC9396#1",
+    "RFC9396#34"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "RFC9396#32"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+   "label": "Token response",
+   "url": "../concept/AccessTokenResponse.json",
+   "records": [
+    "RFC9396#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+   "label": "Authorization details",
+   "url": "../concept/AuthorizationDetail.json",
+   "records": [
+    "RFC9396#2",
+    "RFC9396#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+   "label": "Authorization details object",
+   "url": "../concept/AuthorizationDetailsObject.json",
+   "records": [
+    "RFC9396#3",
+    "RFC9396#48",
+    "RFC9396#49",
+    "RFC9396#50",
+    "RFC9396-SPEC#173"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+   "label": "Authorization details type",
+   "url": "../concept/AuthorizationDetailsType.json",
+   "records": [
+    "RFC9396#4",
+    "RFC9396#51",
+    "RFC9396#52"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "RFC9396#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC9396#42",
+    "RFC9396#43",
+    "RFC9396#44",
+    "RFC9396#45",
+    "RFC9396#46",
+    "RFC9396#53",
+    "RFC9396#54",
+    "RFC9396#55",
+    "RFC9396#56",
+    "RFC9396#57",
+    "RFC9396#58",
+    "RFC9396#59",
+    "RFC9396#60",
+    "RFC9396#61",
+    "RFC9396#62",
+    "RFC9396#63",
+    "RFC9396#64",
+    "RFC9396#65",
+    "RFC9396#66",
+    "RFC9396#67",
+    "RFC9396#68",
+    "RFC9396#69",
+    "RFC9396#70",
+    "RFC9396#71",
+    "RFC9396#72",
+    "RFC9396#73",
+    "RFC9396#74"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "RFC9396#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "RFC9396#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC9396#6",
+    "RFC9396#75",
+    "RFC9396#76",
+    "RFC9396#77",
+    "RFC9396#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+   "label": "End user",
+   "url": "../concept/EndUserOauth.json",
+   "records": [
+    "RFC9396#107"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Grant",
+   "label": "Grant",
+   "url": "../concept/Grant.json",
+   "records": [
+    "RFC9396#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "RFC9396#86",
+    "RFC9396#87",
+    "RFC9396#88",
+    "RFC9396#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "RFC9396#27",
+    "RFC9396#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+   "label": "JWT",
+   "url": "../concept/Jwt.json",
+   "records": [
+    "RFC9396#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationAuthorizationDetail",
+   "label": "Payment initiation authorization details",
+   "url": "../concept/PaymentInitiationAuthorizationDetail.json",
+   "records": [
+    "RFC9396#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "../concept/ResourceOwner.json",
+   "records": [
+    "RFC9396#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC9396#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenResponse",
+   "label": "token response",
+   "url": "../concept/TokenResponse.json",
+   "records": [
+    "RFC9396#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+   "label": "user [OAuth]",
+   "url": "../concept/UserOauth.json",
+   "records": [
+    "RFC9396#107"
+   ]
+  }
+ ]
+}

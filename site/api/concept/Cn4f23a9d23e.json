@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f23a9d23e",
+ "localName": "Cn4f23a9d23e",
+ "label": "Provisional node identifier",
+ "definition": "An identifier, internal to the GLEIS, that is used for reporting parent entities which do not yet have an LEI",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#6",
+   "source": "GLEIF-L2",
+   "section": "term: Provisional Node Identifier",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "LEI to (GLEIS-internal) Provisional Node Identifier (PNI) for reporting parent entities which do not yet have an LEI."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

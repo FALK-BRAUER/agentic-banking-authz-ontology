@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5066aca19b",
+ "localName": "Cn5066aca19b",
+ "label": "Data owner",
+ "definition": "A party role whose holder is concerned with risk and appropriate access to data",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#13",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: data owner",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Data owners are concerned with risk and appropriate access to data."
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

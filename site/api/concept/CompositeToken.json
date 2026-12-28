@@ -1,0 +1,414 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+ "localName": "CompositeToken",
+ "label": "Composite token",
+ "definition": "A security token that is composed of information about multiple subjects, such as a user and the actor acting for it",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+   "label": "Security token",
+   "url": "SecurityToken.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acceptedBy",
+    "label": "acceptedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/access_rights_are_union_of_approved_objects__authorizationdetailsobject",
+    "label": "access rights are union of approved objects",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associated_with__resourceowner",
+    "label": "associated with resourceowner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/audience_restricted_to__resourceserver",
+    "label": "audience restricted to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to_resource__mcpserver",
+    "label": "bound to resource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "targetLabel": "MCP server",
+    "targetUrl": "McpServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/containsOrReferences",
+    "label": "containsOrReferences",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+    "targetLabel": "authentication event [OAuth]",
+    "targetUrl": "AuthenticationEventOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about_subject_and_actor__authorizationserver",
+    "label": "contains information about subject and actor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/correspondsTo",
+    "label": "correspondsTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "targetLabel": "Refresh token",
+    "targetUrl": "RefreshToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "targetLabel": "Resource server",
+    "targetUrl": "ResourceServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/GrantManagementApi",
+    "targetLabel": "Grant Management API",
+    "targetUrl": "GrantManagementApi.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationDetails",
+    "label": "hasAuthorizationDetails",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assigned__authorizationdetailsobject",
+    "label": "has assigned",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_attached__authorizationdetailsobject",
+    "label": "has attached",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiesDelegator",
+    "label": "identifiesDelegator",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "targetLabel": "user [OAuth]",
+    "targetUrl": "UserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__publickey",
+    "label": "is bound to publickey",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_based_on__grant",
+    "label": "issued based on grant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "targetLabel": "Authorisation evaluation",
+    "targetUrl": "AuthorizationPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restricted_to_audience__protectedresource",
+    "label": "restricted to audience",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues__compositetoken",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr",
+   "label": "acr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/act",
+   "label": "act",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience_claim",
+   "label": "audience_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/azp",
+   "label": "azp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_audience",
+   "label": "claim_audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_expiration",
+   "label": "claim_expiration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_issuer",
+   "label": "claim_issuer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/claim_scope",
+   "label": "claim_scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cnf",
+   "label": "cnf",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cnf_jkt",
+   "label": "cnf_jkt",
+   "datatype": null,
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lifetime",
+   "label": "lifetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_and_duration",
+   "label": "scope_and_duration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_grant_management_query",
+   "label": "scope_grant_management_query",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_grant_management_revoke",
+   "label": "scope_grant_management_revoke",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#5",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#5",
+   "source": "RFC8693",
+   "section": "term: composite token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "Such a token is sometimes referred to as a composite token because it is composed of information about multiple subjects."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

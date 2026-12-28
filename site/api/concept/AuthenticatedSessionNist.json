@@ -1,0 +1,156 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+ "localName": "AuthenticatedSessionNist",
+ "label": "Protected session",
+ "definition": "A session in which messages between two participants are encrypted and integrity-protected with shared session keys",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Session",
+   "label": "Session",
+   "url": "Session.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/beginsWith",
+    "label": "begins with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+    "targetLabel": "Authentication event",
+    "targetUrl": "AuthenticationEventNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundBy",
+    "label": "boundBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SessionSecret",
+    "targetLabel": "Session secret",
+    "targetUrl": "SessionSecret.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inheritsAssuranceOf",
+    "label": "inheritsAssuranceOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+    "targetLabel": "Authentication event",
+    "targetUrl": "AuthenticationEventNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/with__subscriber",
+    "label": "with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+    "targetLabel": "Subscriber",
+    "targetUrl": "Subscriber.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes",
+    "label": "establishes",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#18",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The establishment of an authenticated session between a person and a system."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Login",
+    "fromLabel": "Login",
+    "fromUrl": "Login.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/opensSession",
+    "label": "opensSession",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+    "fromLabel": "relying party [NIST]",
+    "fromUrl": "RelyingPartyNist.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inactivity_timeout",
+   "label": "inactivity_timeout",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/overall_timeout",
+   "label": "overall_timeout",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/session_secret",
+   "label": "session_secret",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#6",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#20",
+   "source": "NIST-800-63-4",
+   "section": "term: protected session",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "A session in which messages between two participants are encrypted and integrity is protected using a set of shared secrets called “session keys.”"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#6",
+   "source": "NIST-800-63-4",
+   "section": "term: authenticated session",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "See protected session."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

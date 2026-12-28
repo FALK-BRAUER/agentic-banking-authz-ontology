@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb594325cd6",
+ "localName": "Cnb594325cd6",
+ "label": "act claim",
+ "definition": "A record that is a token claim naming the acting party, nestable to express a chain of delegation",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationChainAiGovernance",
+    "targetLabel": "delegation chain [AI governance]",
+    "targetUrl": "DelegationChainAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#712",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "A chain of delegation can be expressed by nesting one \"act\" claim within another."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationChainOauth",
+    "targetLabel": "Delegation chain",
+    "targetUrl": "DelegationChainOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#22",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "A chain of delegation can be expressed by nesting one \"act\" claim within another."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationOauth",
+    "targetLabel": "Delegation (token exchange)",
+    "targetUrl": "DelegationOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693-C08#679",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "The \"act\" (actor) claim provides a means within a JWT to express that delegation has occurred and identify the acting party"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8693#22",
+   "source": "RFC8693",
+   "section": "term: act claim",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A chain of delegation can be expressed by nesting one \"act\" claim within another."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn047e7fc70a",
+ "localName": "Cn047e7fc70a",
+ "label": "Date",
+ "definition": "A date on which a contract, relationship or policy comes into force",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-CONTRACTS-C08#817",
+      "source": "FIBO-CONTRACTS",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Agreements/Contracts.rdf",
+      "quote": "indicates the date a contract, relationship, or policy comes into force"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#29",
+   "source": "FIBO",
+   "section": "term: date",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "indicates the date a contract, relationship, or policy comes into force"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

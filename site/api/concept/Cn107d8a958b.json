@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn107d8a958b",
+ "localName": "Cn107d8a958b",
+ "label": "Operation",
+ "definition": "An event in which a function is executed at the request of a subject upon an object",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#14",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "An operation is the execution of a function at the request of a subject upon an object."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#14",
+   "source": "NIST-800-162",
+   "section": "term: operation",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "An operation is the execution of a function at the request of a subject upon an object."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Reauthentication",
+ "localName": "Reauthentication",
+ "label": "Reauthentication",
+ "definition": "An event that confirms the subscriber's continued presence and intent to be authenticated during an extended usage session",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Session",
+    "targetLabel": "Session",
+    "targetUrl": "Session.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#21",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The process of confirming the subscriber's continued presence and intent to be authenticated during an extended usage session."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#21",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#21",
+   "source": "NIST-800-63-4",
+   "section": "term: reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The process of confirming the subscriber's continued presence and intent to be authenticated during an extended usage session."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

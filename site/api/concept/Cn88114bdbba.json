@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn88114bdbba",
+ "localName": "Cn88114bdbba",
+ "label": "Store",
+ "definition": "An OpenFGA entity that is used to organize authorization check data",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+    "targetLabel": "Relationship tuple",
+    "targetUrl": "Cn435613fa4b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#63",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Each store contains one or more versions of an [authorization model](#what-is-an-authorization-model) and can contain various [relationship tuples](#what-is-a-relationship-tuple)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cna7092545eb",
+    "targetLabel": "Authorization model",
+    "targetUrl": "Cna7092545eb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#63",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Each store contains one or more versions of an [authorization model](#what-is-an-authorization-model)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#16",
+   "source": "OPENFGA",
+   "section": "term: store",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **store** is an OpenFGA entity used to organize authorization check data."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

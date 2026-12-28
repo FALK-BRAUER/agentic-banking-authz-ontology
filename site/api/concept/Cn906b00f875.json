@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn906b00f875",
+ "localName": "Cn906b00f875",
+ "label": "Trust zone",
+ "definition": "A zone to which agents are assigned and between which strict inter-zone communication rules apply (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#21",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: trust zone",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Assign Trust Zones with strict inter-zone communication rules"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

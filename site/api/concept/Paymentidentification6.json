@@ -1,0 +1,101 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Paymentidentification6",
+ "localName": "Paymentidentification6",
+ "label": "Payment identification",
+ "definition": "A message block that provides further means of referencing a payment transaction",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Uuidv4identifier",
+    "targetLabel": "UUIDv4 identifier",
+    "targetUrl": "Uuidv4identifier.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#901",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "name=\"PaymentIdentification6\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"InstrId\" type=\"Max35Text\"/> <xs:element name=\"EndToEndId\" type=\"Max35Text\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"UETR\" type=\"UUIDv4Identifier\""
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#272",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"CreditTransferTransaction76\"> <xs:sequence> <xs:element name=\"PmtId\" type=\"PaymentIdentification6\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+    "fromLabel": "Credit transfer transaction information",
+    "fromUrl": "Credittransfertransactioninformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/endtoendidentification",
+   "label": "endtoendidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/instructionidentification",
+   "label": "instructionidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uetr",
+   "label": "uetr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#22",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#22",
+   "source": "ISO20022-PAY",
+   "section": "term: PaymentIdentification6",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Provides further means of referencing a payment transaction."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

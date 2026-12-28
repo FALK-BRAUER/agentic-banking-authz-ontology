@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OperationThreshold",
+ "localName": "OperationThreshold",
+ "label": "operation threshold",
+ "definition": "Threshold related to a bank account operation.",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM:461",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

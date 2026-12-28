@@ -1,0 +1,589 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+ "localName": "PaymentInitiationServiceProvider",
+ "label": "PISP",
+ "definition": "A third party provider role whose holder accesses an ASPSP's interface to provide a payment initiation service",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "PaymentServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#7",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP accessing the XS2A interface of an ASPSP while executing a payment initiation service (PIS)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compensates",
+    "label": "compensates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "targetLabel": "Qualified certificate",
+    "targetUrl": "QualifiedCertificate.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatesOrderAt",
+    "label": "initiates order at",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+    "targetLabel": "Transaction monitoring mechanism",
+    "targetUrl": "TransactionMonitoringMechanism.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+    "targetLabel": "PIS",
+    "targetUrl": "PaymentInitiationService.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#15",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "“payment initiation service provider” means a payment service provider which provides payment initiation services;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reliesOnAuthenticationOf",
+    "label": "reliesOnAuthenticationOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+    "targetLabel": "Payment-order consent",
+    "targetUrl": "PaymentOrderConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-SPEC#177",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The PISP connects to the ASPSP that services the PSU's payment account and creates a new **payment-order consent** resource."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthenticationExemption",
+    "targetLabel": "SCA exemption",
+    "targetUrl": "StrongCustomerAuthenticationExemption.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-C08#738",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "This field allows a PISP to request specific SCA Exemption for a Payment Initiation."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/transactsWith",
+    "label": "transactsWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenVia",
+    "label": "given via",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+    "fromLabel": "Payment consent",
+    "fromUrl": "ConsentUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#6",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "These resources indicate the *consent* that the PISP claims it has been given by the PSU. At this stage, the consent is not yet authorised as the ASPSP has not yet verified this claim with the PSU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+    "fromLabel": "Payment-order consent",
+    "fromUrl": "PaymentOrderConsent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds_role__paymentinitiationserviceprovider",
+    "label": "holds role",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identification_to_aspsp",
+   "label": "identification_to_aspsp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#15",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#191",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: payment initiation service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The PISP might filter them, if not all authentication methods can be technically supported."
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#15",
+   "source": "PSD2",
+   "section": "term: payment initiation service provider",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment initiation service provider’ means a payment service provider pursuing business activities as referred to in point (7) of Annex I"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#7",
+   "source": "BERLIN-OPRULES",
+   "section": "term: payment initiation service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "PISP: Payment Initiation Service Provider – TPP accessing the XS2A interface of an ASPSP while executing a payment initiation service (PIS) according to article 66 of [PSD2]."
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#15",
+   "source": "UK-PSRS2017",
+   "section": "term: payment initiation service provider",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment initiation service provider” means a payment service provider which provides payment initiation services;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#43",
+   "source": "UK-OB-PIS",
+   "section": "term: payment initiation service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A PISP may request a CompletionDateTime for the payment-order authorisation to be complete. If a value is not provided, an ASPSP will interpret the CompletionDateTime as unbounded."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#4",
+   "source": "UK-OB-VRP",
+   "section": "term: payment initiation service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The PISP must call the end-point with the appropriate scope that they have been assigned."
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#92",
+   "source": "EU-RTS-SCA",
+   "section": "term: payment initiation service provider",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "a payment initiation service provider or an account information service provider shall be able to instruct the account servicing payment service provider to start the authentication based on the conse"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#191",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.1.1 Account Information Consent Flow",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The PISP might filter them, if not all authentication methods can be technically supported.",
+   "verb": "might",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#92",
+   "source": "EU-RTS-SCA",
+   "section": "Article 30 General obligations for access interfaces",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "a payment initiation service provider or an account information service provider shall be able to instruct the account servicing payment service provider to start the authentication based on the consent of the payment service user",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#93",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Payment initiation service providers shall provide account servicing payment service providers with the same information as requested from the payment service user",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#94",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "shall contain unambiguous references to each of the following items:",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#100",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not use, access or store any data for purposes other than for the provision of the payment initiation service as explicitly requested by the payer;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#101",
+   "source": "PSD2",
+   "section": "Article 72 Evidence on authentication and execution of payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the burden shall be on the payment initiation service provider to prove that within its sphere of competence, the payment transaction was authenticated, accurately recorded",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#102",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "If the payment initiation service provider is liable for the unauthorised payment transaction, it shall immediately compensate the account servicing payment service provider at its request for the losses incurred or sums paid as a result of the refund to the payer",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#103",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "ensure that the personalised security credentials of the payment service user are not, with the exception of the user and the issuer of the personalised security credentials, accessible to other parties",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#104",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not hold at any time the payer’s funds in connection with the provision of the payment initiation service;",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#105",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not store sensitive payment data of the payment service user;",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#106",
+   "source": "PSD2",
+   "section": "Article 73 Payment service provider’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the burden shall be on the payment initiation service provider to prove that, within its sphere of competence, the payment transaction was authenticated, accurately recorded and not affected by a technical",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#107",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not request from the payment service user any data other than those necessary to provide the payment initiation service;",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#108",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "is only provided to the payee and only with the payment service user’s explicit consent;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#98",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "every time a payment is initiated, identify itself towards the account servicing payment service provider of the payer",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#99",
+   "source": "PSD2",
+   "section": "Article 66 Rules on access to payment account in the case of payment initiation services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not modify the amount, the payee or any other feature of the transaction.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#43",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A PISP may request a CompletionDateTime for the payment-order authorisation to be complete. If a value is not provided, an ASPSP will interpret the CompletionDateTime as unbounded.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#44",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A PISP may request an AuthorisationType for the payment-order (i.e., Single, Multiple or Any). If a value is not provided, an ASPSP will interpret the AuthorisationType as 'Any'.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#45",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Consent Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The PISP must begin a payment-order request by creating a payment-order consent resource through a POST operation.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#46",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments / POST /domestic-payments",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The PISP must ensure that the Initiation and Risk sections of the domestic-payment match the corresponding Initiation and Risk sections of the domestic-payment-consent resource.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#77",
+   "source": "UK-OB-VRP",
+   "section": "Overview",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The PISP must call the end-point with the appropriate scope that they have been assigned.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#78",
+   "source": "UK-OB-VRP",
+   "section": "POST /domestic-vrp-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "This means the same Remittance Information **MUST** be provided by the PISP in the Initiation and Instruction section of each VRP Payment.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#86",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "each time it initiates a payment order, identify itself to the account servicing payment service provider and communicate with the account servicing payment service provider, the payer and the payee in a secure way",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#87",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(c) ensure that any other information about a payer is not provided to any person except a payee, and is provided to the payee only with the payer's explicit consent;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#88",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(h) not change the amount, the payee or any other feature of a transaction notified to it by the payer.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#89",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment initiation service provider must— (a) not hold a payer's funds in connection with the provision of the payment initiation service at any time;",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#90",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(e) not store sensitive payment data of the payment service user;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#91",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(b) ensure that a payer's personalised security credentials are— (i) not accessible to other parties, with the exception of the issuer of the credentials;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#92",
+   "source": "UK-PSRS2017",
+   "section": "reg 75 Evidence on authentication and execution of payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "it is for the payment initiation service provider to prove that, within its sphere of competence, the payment transaction was authenticated, accurately recorded and not affected by a technical breakdown or other deficiency linked to the payment initiation service.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#93",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(g) not use, access or store any information for any purpose except for the provision of a payment initiation service explicitly requested by a payer;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#94",
+   "source": "UK-PSRS2017",
+   "section": "reg 69 Access to payment accounts for payment initiation services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(f) not request any information from a payer except information required to provide the payment initiation service;",
+   "verb": "required to",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "EU-RTS-SCA",
+  "PSD2",
+  "UK-OB-PIS",
+  "UK-OB-VRP",
+  "UK-PSRS2017"
+ ]
+}

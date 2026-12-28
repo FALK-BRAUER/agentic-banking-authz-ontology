@@ -1,0 +1,131 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+ "localName": "RevocationRequestOpenBankingApac",
+ "label": "Arrangement revocation request",
+ "definition": "A record that a client sends to revoke a CDR sharing arrangement, identified by its cdr_arrangement_id",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+    "targetLabel": "CDR Arrangement ID",
+    "targetUrl": "Cnf39ed5950f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3878",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- *cdr_arrangement_id*: The ID of the arrangement that the client wants to revoke."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3897",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Consent revocation **MUST** also revoke associated refresh and/or access tokens."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApac",
+    "targetLabel": "Consent (CDR)",
+    "targetUrl": "ConsentOpenBankingApac.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3895",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Data Recipient Software Products **MUST** revoke consent by calling the CDR Arrangement Revocation endpoint with a valid CDR Arrangement ID."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "targetLabel": "Refresh token",
+    "targetUrl": "RefreshToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3897",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- Consent revocation **MUST** also revoke associated refresh and/or access tokens."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cdr_arrangement_id",
+   "label": "cdr_arrangement_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cdr_arrangement_jwt",
+   "label": "cdr_arrangement_jwt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDR#18",
+   "source": "AU-CDR",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/"
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#18",
+   "source": "AU-CDR",
+   "section": "term: revocation request",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "*cdr_arrangement_id*: The ID of the arrangement that the client wants to revoke."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

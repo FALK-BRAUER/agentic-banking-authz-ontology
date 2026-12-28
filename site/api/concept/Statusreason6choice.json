@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Statusreason6choice",
+ "localName": "Statusreason6choice",
+ "label": "Status reason choice",
+ "definition": "Definition: Reason for the status, as published in an external reason code list.",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2347",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"StatusReasonInformation14\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"Orgtr\" type=\"PartyIdentification272\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"Rsn\" type=\"StatusReason6Choice\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Statusreasoninformation",
+    "fromLabel": "Status reason information",
+    "fromUrl": "Statusreasoninformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/code",
+   "label": "code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/proprietary",
+   "label": "proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#104",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

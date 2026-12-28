@@ -1,0 +1,265 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+ "localName": "AuthorizationDetailsObject",
+ "label": "Authorization details object",
+ "definition": "A record that specifies the authorization requirements for one type of resource",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationAuthorizationDetail",
+   "label": "Payment initiation authorization details",
+   "url": "PaymentInitiationAuthorizationDetail.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+    "targetLabel": "Authorization details type",
+    "targetUrl": "AuthorizationDetailsType.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396-SPEC#173",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/access_rights_are_union_of_approved_objects__authorizationdetailsobject",
+    "label": "access rights are union of approved objects",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/access_rights_are_union_of_approved_objects__authorizationdetailsobject",
+    "label": "access rights are union of approved objects",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes_less_than_requested__authorizationdetailsobject",
+    "label": "authorizes less than requested",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserOauth",
+    "fromLabel": "user [OAuth]",
+    "fromUrl": "UserOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__authorizationdetailsobject",
+    "label": "contains",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "fromLabel": "Authorization details",
+    "fromUrl": "AuthorizationDetail.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/determinesAllowableContents",
+    "label": "determinesAllowableContents",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+    "fromLabel": "Authorization details type",
+    "fromUrl": "AuthorizationDetailsType.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assigned__authorizationdetailsobject",
+    "label": "has assigned",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_assigned__authorizationdetailsobject",
+    "label": "has assigned",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_attached__authorizationdetailsobject",
+    "label": "has attached",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_attached__authorizationdetailsobject",
+    "label": "has attached",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#2",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The request parameter authorization_details contains, in JSON notation, an array of objects."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "fromLabel": "Authorization details",
+    "fromUrl": "AuthorizationDetail.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/action",
+   "label": "action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/datatype",
+   "label": "datatype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/location",
+   "label": "location",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/privilege",
+   "label": "privilege",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#3",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#2",
+   "source": "OAUTH-GM",
+   "section": "term: authorization object",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#3",
+   "source": "RFC9396",
+   "section": "term: authorization details object",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "Each JSON object contains the data to specify the authorization requirements for a certain type of resource."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#48",
+   "source": "RFC9396",
+   "section": "2 Request Parameter \"authorization_details\"",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "This field is REQUIRED.",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#49",
+   "source": "RFC9396",
+   "section": "2.2 Common Data Fields",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "When different common data fields are used in combination, the permissions the client requests are the product of all the values.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#50",
+   "source": "RFC9396",
+   "section": "2.2 Common Data Fields",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The object represents a request for all actions values listed within the object to be used at all locations values listed within the object for all datatypes values listed within the object.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OAUTH-GM",
+  "RFC9396"
+ ]
+}

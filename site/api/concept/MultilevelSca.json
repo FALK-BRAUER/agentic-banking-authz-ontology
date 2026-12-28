@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MultilevelSca",
+ "localName": "MultilevelSca",
+ "label": "Multilevel SCA",
+ "definition": "A requirement that a payment is authorised by several users, each with SCA, for example under a four-eyes principle",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment order",
+    "targetUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#9",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The multilevel SCA Approach supports the authorisation of a payment by several users"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#161",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The related payment initiation cannot yet be executed since a multilevel SCA is mandated."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPsd2AndOpenBankingEu",
+    "fromLabel": "Transaction authorisation",
+    "fromUrl": "AuthorizationPsd2AndOpenBankingEu.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#9",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#9",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: multilevel sca",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The multilevel SCA Approach supports the authorisation of a payment by several users, e.g. in a 4 eyes principle authorisation."
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

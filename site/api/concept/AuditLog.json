@@ -1,0 +1,184 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuditLog",
+ "localName": "AuditLog",
+ "label": "Decision audit log",
+ "definition": null,
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnb53fc1cc91",
+    "targetLabel": "Governance envelope",
+    "targetUrl": "Cnb53fc1cc91.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08R#255",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08#249",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnd8c4d0fefe",
+    "targetLabel": "Disposition",
+    "targetUrl": "Cnd8c4d0fefe.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#4",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "targetLabel": "Mandate (agent)",
+    "targetUrl": "MandateAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08R#255",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agent_instance",
+   "label": "agent_instance",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/log_entry_element",
+   "label": "log_entry_element",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/who_authorized_an_action",
+   "label": "who_authorized_an_action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-SAFR#4",
+   "source": "MAS-SAFR",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#4",
+   "source": "MAS-SAFR",
+   "section": "term: audit log",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-SAFR#37",
+   "source": "MAS-SAFR",
+   "section": "The SAFR Framework / The Audit Log",
+   "url": "https://www.mas.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#75",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.11 Closing the Auditability Gap",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Today, an API call made by an agent on a user's behalf is often logged indistinguishably from an action taken directly by the user",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#44",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 4. Operations and maintenance, 4.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR",
+  "OIDF-AGENTIC-IAM",
+  "SG-CSA-AGENTIC"
+ ]
+}

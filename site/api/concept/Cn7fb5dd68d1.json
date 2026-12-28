@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7fb5dd68d1",
+ "localName": "Cn7fb5dd68d1",
+ "label": "Activity log source",
+ "definition": "A system role that aggregates asset logs, network traffic, resource access actions and other events for a zero trust policy engine",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Log",
+    "targetLabel": "Log",
+    "targetUrl": "Log.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#6",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Network and system activity logs: This enterprise system aggregates asset logs, network traffic, resource access actions, and other events"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#6",
+   "source": "NIST-800-207",
+   "section": "term: network and system activity log",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Network and system activity logs: This enterprise system aggregates asset logs, network traffic, resource access actions, and other events"
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

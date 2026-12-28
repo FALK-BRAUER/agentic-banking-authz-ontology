@@ -1,0 +1,141 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+ "localName": "ThirdParty",
+ "label": "Third party",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CoveredEntity",
+    "targetLabel": "Covered entity",
+    "targetUrl": "CoveredEntity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NYDFS-500#13",
+      "source": "NYDFS-500",
+      "section": null,
+      "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/submitsReportsOnBehalfOf",
+    "label": "submits reports on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "targetLabel": "Financial entity",
+    "targetUrl": "FinancialEntity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "fromLabel": "Bank",
+    "fromUrl": "BankOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgencyAiGovernance",
+    "fromLabel": "Agency",
+    "fromUrl": "AgencyAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/outsourcesTo",
+    "label": "outsourcesTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+    "fromLabel": "Financial entity",
+    "fromUrl": "FinancialEntity.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name_contact_details_identification_code",
+   "label": "name_contact_details_identification_code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-TRM#57",
+   "source": "MAS-TRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#57",
+   "source": "MAS-TRM",
+   "section": "term: third party",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#7",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: third party",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the third-party that will submit the major ICT-related incident notifications or reports for them"
+  },
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#16",
+   "source": "BCBS-OPRES",
+   "section": "term: third party",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should manage their dependencies on relationships, including those of, but not limited to, third parties or intragroup entities, for the delivery of critical operations."
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#57",
+   "source": "MAS-TRM",
+   "section": "6.4 Application Programming Interface Development",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES",
+  "EU-DORA-INC-ITS",
+  "MAS-TRM"
+ ]
+}

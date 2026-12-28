@@ -1,0 +1,256 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+ "localName": "Timestamptoken",
+ "label": "Time-stamp token",
+ "definition": "A CMS ContentInfo that encapsulates a signed data content type and indicates that a datum existed at a particular point in time",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/encapsulates",
+    "label": "encapsulates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Tstinfo",
+    "targetLabel": "Time-stamp token info",
+    "targetUrl": "Tstinfo.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Messageimprint",
+    "targetLabel": "Message imprint",
+    "targetUrl": "Messageimprint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161-C08#1115",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "The value of messageImprint field within TimeStampToken shall be a hash"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Tstinfo",
+    "targetLabel": "Time-stamp token info",
+    "targetUrl": "Tstinfo.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#11",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "The eContent SHALL be the DER-encoded value of TSTInfo."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/keptBy",
+    "label": "keptBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EvidenceRecordingAuthority",
+    "targetLabel": "Evidence recording authority",
+    "targetUrl": "EvidenceRecordingAuthority.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TimestamptokenState",
+    "targetLabel": "TimestamptokenState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/producedUnder",
+    "label": "producedUnder",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TsaPolicy",
+    "targetLabel": "tsa policy",
+    "targetUrl": "TsaPolicy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#9",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "The TSA is a TTP that creates time-stamp tokens in order to indicate that a datum existed at a particular point in time."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Tsa",
+    "fromLabel": "TSA",
+    "fromUrl": "Tsa.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestampresp",
+    "fromLabel": "Time-stamp response",
+    "fromUrl": "Timestampresp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#109",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "time-stamp tokens could also be kept with an Evidence Recording Authority to maintain this trust."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EvidenceRecordingAuthority",
+    "fromLabel": "Evidence recording authority",
+    "fromUrl": "EvidenceRecordingAuthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#6",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "requests a time-stamp token by sending a request (which is or includes a TimeStampReq, as defined below)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestampreq",
+    "fromLabel": "Time-stamp request",
+    "fromUrl": "Timestampreq.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Tsa",
+    "fromLabel": "TSA",
+    "fromUrl": "Tsa.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#8",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#8",
+   "source": "RFC3161",
+   "section": "term: TimeStampToken",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "A TimeStampToken is as follows.  It is defined as a ContentInfo ([CMS]) and SHALL encapsulate a signed data content type."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#67",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The eContent SHALL be the DER-encoded value of TSTInfo.",
+   "verb": "SHALL",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#68",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The certificate identifier (ESSCertID) of the TSA certificate MUST be included as a signerInfo attribute inside a SigningCertificate attribute.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#69",
+   "source": "RFC3161",
+   "section": "4 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "When the reasonCode extension relative to the revoked certificate from the TSA is not present in the CRL entry extensions, then all the tokens that have been signed with the corresponding key SHALL be considered as invalid.",
+   "verb": "SHALL",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#70",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The time-stamp token MUST NOT contain any signatures other than the signature of the TSA.",
+   "verb": "MUST NOT",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#71",
+   "source": "RFC3161",
+   "section": "4 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "any token signed by the TSA SHOULD be time-stamped again (if authentic copies of old CRLs are available) or notarized (if they aren't) at a later date to renew the trust that exists in the TSA's signature.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#72",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "A TimeStampToken is as follows.  It is defined as a ContentInfo ([CMS]) and SHALL encapsulate a signed data content type.",
+   "verb": "SHALL",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

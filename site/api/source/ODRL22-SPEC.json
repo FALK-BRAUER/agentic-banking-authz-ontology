@@ -1,0 +1,20 @@
+{
+ "id": "ODRL22-SPEC",
+ "title": "spec text for ODRL22",
+ "issuer": "W3C",
+ "version": "W3C Recommendation",
+ "url": "https://www.w3.org/TR/odrl-model/",
+ "licence": "W3C Software and Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Source title and URI given; changes stated.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn97040f9807",
+   "label": "Set",
+   "url": "../concept/Cn97040f9807.json",
+   "records": [
+    "ODRL22-SPEC-C08#191"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4badf70d7c",
+ "localName": "Cn4badf70d7c",
+ "label": "Customer asset",
+ "definition": "A real-world asset of a customer, such as a bank account or financial data, to which an AI system may have access (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#87",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "access to real-world customer assets like bank accounts or financial data"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "fromLabel": "AI system",
+    "fromUrl": "AiSystemAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#87",
+   "source": "RBI-FREE-AI",
+   "section": "term: customer asset",
+   "url": "https://www.rbi.org.in/",
+   "quote": "access to real-world customer assets like bank accounts or financial data"
+  }
+ ],
+ "sources": [
+  "RBI-FREE-AI"
+ ]
+}

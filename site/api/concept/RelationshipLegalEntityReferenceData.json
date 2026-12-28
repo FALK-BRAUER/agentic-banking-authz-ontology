@@ -1,0 +1,147 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceData",
+ "localName": "RelationshipLegalEntityReferenceData",
+ "label": "Relationship (LEI)",
+ "definition": "A record that identifies two related legal entities and their relationship",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPeriod",
+    "targetLabel": "Relationship period",
+    "targetUrl": "RelationshipPeriod.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3114",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "<xs:element name=\"RelationshipPeriods\" type=\"rr:RelationshipPeriodsType\" minOccurs=\"0\"> <xs:annotation> <xs:documentation>A collection of paired beginning and end dates relating to: the relationship itself"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceDataState",
+    "targetLabel": "RelationshipLegalEntityReferenceDataState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suppliedBy",
+    "label": "supplied by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipRecord",
+    "fromLabel": "relationship record",
+    "fromUrl": "RelationshipRecord.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/endnode",
+   "label": "endnode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nodeidtype",
+   "label": "nodeidtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshipperiod",
+   "label": "relationshipperiod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshipqualifier",
+   "label": "relationshipqualifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshipquantifier",
+   "label": "relationshipquantifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshipstatus",
+   "label": "relationshipstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshiptype",
+   "label": "relationshiptype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startnode",
+   "label": "startnode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#8",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#8",
+   "source": "GLEIF-L2",
+   "section": "term: Relationship",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The Relationship container element identifies the two related entities and their relationship."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

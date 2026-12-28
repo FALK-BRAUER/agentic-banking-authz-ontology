@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06772efde7",
+ "localName": "Cn06772efde7",
+ "label": "Extension",
+ "definition": "A mechanism with which agents provide additional functionality or data beyond the core A2A specification",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1007",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Agents declare their supported extensions in the [`AgentCard`](#441-agentcard) using the `extensions` field"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#17",
+   "source": "A2A-SPEC",
+   "section": "term: extension",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Extension: A mechanism for agents to provide additional functionality or data beyond the core A2A specification."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

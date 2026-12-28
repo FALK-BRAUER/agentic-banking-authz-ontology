@@ -1,0 +1,836 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "localName": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "label": "Payment service user",
+ "definition": "A party role in which a natural or legal person makes use of a payment service as payer, payee, or both",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPayee",
+    "targetLabel": "payer payee",
+    "targetUrl": "PayerPayee.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/agreesTo",
+    "label": "agreesTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Obdomesticvrpcontrolparameter",
+    "targetLabel": "OB domestic VRP control parameter",
+    "targetUrl": "Obdomesticvrpcontrolparameter.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approves",
+    "label": "approves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticatesTo",
+    "label": "authenticates to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorises__vrpconsent",
+    "label": "authorises",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#13",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "an account held in the name of one or more payment service users"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetLabel": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_agree_derogations_with__paymentserviceprovider",
+    "label": "may agree derogations with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "targetLabel": "PSP",
+    "targetUrl": "PaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/notifies",
+    "label": "notifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "targetLabel": "PSP",
+    "targetUrl": "PaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtains_rectification_from_account_servicing_payment_service__accountservicingpaymentserviceprovider",
+    "label": "obtains rectification from account servicing payment service",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentService",
+    "targetLabel": "Payment service",
+    "targetUrl": "PaymentService.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PSA-C08#383",
+      "source": "SG-PSA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "quote": "“payment service user” means any person that uses a payment service in the capacity of a payer or a payee, or of both;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_payment_service_as__payerpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "uses payment service as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payer",
+    "targetUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#18",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP: Executes services defined by [PSD2] on behalf of a PSU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approvedBy",
+    "label": "approved by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentPsd2AndOpenBankingEu",
+    "fromLabel": "legal payment transaction",
+    "fromUrl": "PaymentPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "fromLabel": "Personalised security credentials",
+    "fromUrl": "PersonalizedSecurityCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#5",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Each transaction at the XS2A interface is subject to the consent of the PSU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "fromLabel": "Consent (XS2A)",
+    "fromUrl": "ConsentPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#1689",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "to be provided by the payment service user to identify unambiguously another payment service user and/or the payment account of that other payment service user for a payment transaction"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+    "fromLabel": "Unique identifier",
+    "fromUrl": "UniqueIdentifier.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatesAtRequestOf",
+    "label": "initiatesAtRequestOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+    "fromLabel": "PIS",
+    "fromUrl": "PaymentInitiationService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_associated_with__paymentserviceuserpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "is associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "fromLabel": "Authorisation sub-resource",
+    "fromUrl": "AuthorizationSubResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#1679",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘personalised security credentials’ means personalised features provided by the payment service provider to a payment service user for the purposes of authentication;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "fromLabel": "Personalised security credentials",
+    "fromUrl": "PersonalizedSecurityCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providedTo",
+    "label": "providedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+    "fromLabel": "Personalised security credentials",
+    "fromUrl": "PersonalizedSecurityCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/repeated_per_psu__paymentserviceuserpsd2andopenbankingeusingaporepaymentsukpayments",
+    "label": "repeated per psu",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "fromLabel": "Authorisation sub-resource",
+    "fromUrl": "AuthorizationSubResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/verifies",
+    "label": "verifies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "Authentication (PSD2)",
+    "fromUrl": "AuthenticationPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreed_disapplication_of_articles_62_64_72_74_76_77_80_and_89",
+   "label": "agreed_disapplication_of_articles_62_64_72_74_76_77_80_and_89",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agreed_notification_time_limits_different_from_article_71",
+   "label": "agreed_notification_time_limits_different_from_article_71",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#19",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#3",
+   "source": "EBA-ICT-GL",
+   "section": "term: payment service user",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "PSPs should provide PSUs with the option to receive alerts"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#161",
+   "source": "PSD2",
+   "section": "term: payer payee",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "making use of a payment service in the capacity of payer, payee, or both"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#14",
+   "source": "SG-PSA",
+   "section": "term: payment service user",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payment service user” means any person that uses a payment service in the capacity of a payer or a payee, or of both;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#19",
+   "source": "UK-PSRS2017",
+   "section": "term: payment service user",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment service user” means a person when making use of a payment service in the capacity of payer, payee, or both;"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#19",
+   "source": "PSD2",
+   "section": "term: payment service user",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment service user’ means a natural or legal person making use of a payment service in the capacity of payer, payee, or both"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#35",
+   "source": "BERLIN-MCM",
+   "section": "1.1 Background",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "a PSU can always have only one recurring consent agreed with a TPP within an ASPSP system",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#192",
+   "source": "BERLIN-NGPSD2",
+   "section": "6 Account Information Service",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This consent is then authorised by the PSU towards the ASPSP with the SCA as mandated by [EBA-RTS].",
+   "verb": "mandated",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#193",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.1.1 Account Information Consent Flow",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the PSU normally will need to authenticate himself with a first factor, before any account or SCA method details will be available to the PISP.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#194",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.17 Account Access",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This may be restricted in a PSU/ASPSP authorization dialogue.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#69",
+   "source": "BERLIN-OPRULES",
+   "section": "5.7 Multiple SCA of more than one PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For some accounts more than one PSU has to give its consent before accessing this account.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#70",
+   "source": "BERLIN-OPRULES",
+   "section": "4 Use cases supported for the core services",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If a transaction based on a use case requires direct involvement of a PSU, strong customer authentication of the PSU may be necessary.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#71",
+   "source": "BERLIN-OPRULES",
+   "section": "5.7 Multiple SCA of more than one PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In this case SCA has to be executed by more than one PSU as part of a \"Payment initiation\" or \"Establish account information consent\" transaction.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#72",
+   "source": "BERLIN-OPRULES",
+   "section": "4 Use cases supported for the core services",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In this case the PSU has to give consent by other means prior to the transaction.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#73",
+   "source": "BERLIN-OPRULES",
+   "section": "6.8 Revocation/cancellation of payment initiations",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "It is also possible that the PSU changes parameters of the recurring payment such as frequency and validity or terminates the recurring payment finally by directly accessing the ASPSP.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#74",
+   "source": "BERLIN-OPRULES",
+   "section": "6.2 Consent of the PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The consent will be authorised by the PSU towards the ASPSP by performing a SCA procedure.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#75",
+   "source": "BERLIN-OPRULES",
+   "section": "4.12 Use case: Grouping transactions to signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The PSU has to initiate this transaction at the PSU – TPP interface.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#76",
+   "source": "BERLIN-OPRULES",
+   "section": "6.8 Revocation/cancellation of payment initiations",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A future dated payment initiated by a TPP at the XS2A interface can also be cancelled before execution by the PSU by directly accessing the ASPSP.",
+   "verb": "can",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#77",
+   "source": "BERLIN-OPRULES",
+   "section": "6.12 Signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For the revocation/cancellation of the individual transaction section 6.8 holds.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#78",
+   "source": "BERLIN-OPRULES",
+   "section": "6.8 Revocation/cancellation of payment initiations",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Nevertheless, this framework allows the revocation of all future dated payments by the PSU directly between PSU and ASPSP.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#135",
+   "source": "PSD2",
+   "section": "Article 61(1) Scope",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service user and the payment service provider may also agree on time limits that are different from those laid down in Article 71.",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#136",
+   "source": "PSD2",
+   "section": "Article 38(1) Scope",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The parties may agree that it shall not apply in whole or in part when the payment service user is not a consumer.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#137",
+   "source": "PSD2",
+   "section": "Article 61(1) Scope",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where the payment service user is not a consumer, the payment service user and the payment service provider may agree that Article 62(1), Article 64(3), and Articles 72, 74, 76, 77, 80 and 89 do not apply in whole or in part.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#138",
+   "source": "PSD2",
+   "section": "Article 69 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payment service user shall, in particular, as soon as in receipt of a payment instrument, take all reasonable steps to keep its personalised security credentials safe.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#139",
+   "source": "PSD2",
+   "section": "Article 80 Irrevocability of a payment order",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "After the time limits laid down in paragraphs 1 to 4, the payment order may be revoked only if agreed between the payment service user and the relevant payment service providers.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#140",
+   "source": "PSD2",
+   "section": "Article 69 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "notify the payment service provider, or the entity specified by the latter, without undue delay on becoming aware of the loss, theft, misappropriation or unauthorised use of the payment instrument.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#141",
+   "source": "PSD2",
+   "section": "Article 71 Notification and rectification of unauthorised or incorrectly executed payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service user shall obtain rectification of an unauthorised or incorrectly executed payment transaction from the payment service provider only if the payment service user notifies the payment service provider without undue delay",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#142",
+   "source": "PSD2",
+   "section": "Article 71 Notification and rectification of unauthorised or incorrectly executed payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service user shall obtain rectification of an unauthorised or incorrectly executed payment transaction from the payment service provider only if the payment service user notifies the payment service provider without undue delay on becoming aware of any such transaction",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#143",
+   "source": "PSD2",
+   "section": "Article 71 Notification and rectification of unauthorised or incorrectly executed payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service user shall obtain rectification of an unauthorised or incorrectly executed payment transaction from the payment service provider only if the payment service user notifies",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#144",
+   "source": "PSD2",
+   "section": "Article 71 Notification and rectification of unauthorised or incorrectly executed payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where a payment initiation service provider is involved, the payment service user shall obtain rectification from the account servicing payment service provider pursuant to paragraph 1 of this Article",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#145",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Member States shall ensure that a payment service user has the right to make use of services enabling access to account information",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#146",
+   "source": "PSD2",
+   "section": "Article 69 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "use the payment instrument in accordance with the terms governing the issue and use of the payment instrument, which must be objective, non-discriminatory and proportionate;",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#147",
+   "source": "PSD2",
+   "section": "Article 69 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "The payment service user entitled to use a payment instrument shall:",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#47",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Consent Revocation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "A PSU cannot revoke a payment-order consent once it has been authorized.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#48",
+   "source": "UK-OB-PIS",
+   "section": "Payment Initiation API Profile / Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "In a multiple authorisation context, the same consent authorisation steps are followed for the first PSU to authorise or stage the payment-order consent.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#38",
+   "source": "UK-OB-RW",
+   "section": "Account Access Consent Status",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The PSU **must** authenticate with the ASPSP and authorise the account-access-consent for the account-access-consent to be successfully setup.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#130",
+   "source": "UK-PSRS2017",
+   "section": "63(5)(b) Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Where the payment service user is not a consumer, a micro-enterprise or a charity, the payment service user and the payment service provider may agree that— […] a different time period applies for the purposes of regulation 74(1) (notification of unauthorised or incorrectly executed payment transactions).",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#131",
+   "source": "UK-PSRS2017",
+   "section": "Regulation 63(5)(a) — Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "94 (liability for charges and interest)",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#132",
+   "source": "UK-PSRS2017",
+   "section": "Regulation 63(5)(a) — Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "92 (defective execution of payee-initiated transactions)",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#133",
+   "source": "UK-PSRS2017",
+   "section": "Regulation 63(5)(a) — Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "91 (defective execution of payer-initiated transactions)",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#134",
+   "source": "UK-PSRS2017",
+   "section": "Regulation 63(5)(a) — Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "94A (liability for charges and interest as a consequence of delay under regulation 86(2B))",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#135",
+   "source": "UK-PSRS2017",
+   "section": "Regulation 63(5)(a) — Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "86(2A) to (2D) (payment transactions to a payment account)",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#136",
+   "source": "UK-PSRS2017",
+   "section": "40(7) Application of Part 6",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "If the payment service user is not a consumer, a micro-enterprise or a charity, the parties to a contract for payment services may agree that any or all of the provisions of this Part do not apply.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#137",
+   "source": "UK-PSRS2017",
+   "section": "63(5) Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Where the payment service user is not a consumer, a micro-enterprise or a charity, the payment service user and the payment service provider may agree that— […] any or all of regulations 66(1) (charges), 67(3) and (4) (withdrawal of consent), 75 (evidence on authentication and execution)",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#138",
+   "source": "UK-PSRS2017",
+   "section": "reg 72 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payment service user must take all reasonable steps to keep safe personalised security credentials relating to a payment instrument or an account information service.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#139",
+   "source": "UK-PSRS2017",
+   "section": "reg 72 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "notify the payment service provider in the agreed manner and without undue delay on becoming aware of the loss, theft, misappropriation or unauthorised use of the payment instrument.",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#140",
+   "source": "UK-PSRS2017",
+   "section": "reg 74 Notification and rectification of unauthorised or incorrectly executed payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "only if it notifies the payment service provider without undue delay, and in any event no later than 13 months after the debit date, on becoming aware of any unauthorised or incorrectly executed payment transaction.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#141",
+   "source": "UK-PSRS2017",
+   "section": "63(5)(a) Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "Where the payment service user is not a consumer, a micro-enterprise or a charity, the payment service user and the payment service provider may agree that— […] 77 (payer or payee's liability for unauthorised transactions), 79 (refunds for direct debits), 80 (requests for direct debit refunds), 83 (revocation of a payment order)",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#142",
+   "source": "UK-PSRS2017",
+   "section": "reg 72 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "applies only in relation to terms and conditions that are objective, non- discriminatory and proportionate.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#143",
+   "source": "UK-PSRS2017",
+   "section": "reg 72 Obligations of the payment service user in relation to payment instruments and personalised security credentials",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment service user to whom a payment instrument has been issued must— (a) use the payment instrument in accordance with the terms and conditions governing its issue and use; and",
+   "verb": "must",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "EBA-ICT-GL",
+  "PSD2",
+  "SG-PSA",
+  "UK-OB-PIS",
+  "UK-OB-RW",
+  "UK-PSRS2017"
+ ]
+}

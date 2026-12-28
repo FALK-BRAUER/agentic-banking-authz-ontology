@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3c8226e4da",
+ "localName": "Cn3c8226e4da",
+ "label": "Account linkage",
+ "definition": "An authority relationship that links a customer's account to the customer's profile with an account aggregator",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA#5",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IN-AA#6",
+      "source": "IN-AA",
+      "section": null,
+      "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn15e5a5fe16",
+    "fromLabel": "Consent artefact",
+    "fromUrl": "Cn15e5a5fe16.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IN-AA#5",
+   "source": "IN-AA",
+   "section": "term: account linkage",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

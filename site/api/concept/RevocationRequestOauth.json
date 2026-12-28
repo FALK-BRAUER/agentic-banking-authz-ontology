@@ -1,0 +1,137 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOauth",
+ "localName": "RevocationRequestOauth",
+ "label": "Revocation request",
+ "definition": "A record that a client sends to the revocation endpoint to revoke a token issued to it, after the authorization server validates the client's credentials",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invalidates",
+    "label": "invalidates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "targetLabel": "OAuth token",
+    "targetUrl": "TokenOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009-C08#259",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "targetLabel": "OAuth token",
+    "targetUrl": "TokenOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009#11",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+      "quote": "verifies whether the token was issued to the client making the revocation request."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn4e35e4067c",
+    "targetLabel": "Revocation endpoint",
+    "targetUrl": "Cn4e35e4067c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009#13",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+      "quote": "The client requests the revocation of a particular token by making an HTTP POST request to the token revocation endpoint URL."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token",
+   "label": "token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_type_hint",
+   "label": "token_type_hint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC7009#11",
+   "source": "RFC7009",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#11",
+   "source": "RFC7009",
+   "section": "term: revocation request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The authorization server first validates the client credentials (in case of a confidential client) and then verifies whether the token was issued to the client making the revocation request."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#50",
+   "source": "RFC7009",
+   "section": "2.1 Revocation Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": "REQUIRED",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "RFC7009"
+ ]
+}

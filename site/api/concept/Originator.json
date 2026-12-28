@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Originator",
+ "localName": "Originator",
+ "label": "Originator",
+ "definition": "A party role that is held by the party by whom, or on whose behalf, an electronic communication is sent or generated, excluding an intermediary",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sendsOrGenerates",
+    "label": "sendsOrGenerates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+    "targetLabel": "Electronic communication",
+    "targetUrl": "ElectronicCommunication.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#82",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "the party who sent it on behalf of the originator"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyWhoSentItOnBehalfOfTheOriginator",
+    "fromLabel": "Party who sent it on behalf of the originator",
+    "fromUrl": "PartyWhoSentItOnBehalfOfTheOriginator.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_intended_by_originator_to_receive__originator",
+    "label": "is intended by originator to receive",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+    "fromLabel": "Addressee",
+    "fromUrl": "Addressee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/originatedBy",
+    "label": "originatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+    "fromLabel": "Electronic communication",
+    "fromUrl": "ElectronicCommunication.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sendsOnBehalfOf",
+    "label": "sendsOnBehalfOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyWhoSentItOnBehalfOfTheOriginator",
+    "fromLabel": "Party who sent it on behalf of the originator",
+    "fromUrl": "PartyWhoSentItOnBehalfOfTheOriginator.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#11",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#11",
+   "source": "SG-ETA",
+   "section": "term: Originator",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“originator”, in relation to an electronic communication, means a party by whom, or on whose behalf, the electronic communication has been sent or generated prior to storage"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

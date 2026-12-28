@@ -1,0 +1,209 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Log",
+ "localName": "Log",
+ "label": "Log",
+ "definition": "A record that is produced by automatic recording of events over the lifetime of a system and serves evaluation, debugging and forensic purposes",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+   "label": "Audit log",
+   "url": "Cna2d0d7ad0e.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#8",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "automatic recording of events (logs) over the lifetime of the system"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#6",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Network and system activity logs: This enterprise system aggregates asset logs, network traffic, resource access actions, and other events"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn7fb5dd68d1",
+    "fromLabel": "Activity log source",
+    "fromUrl": "Cn7fb5dd68d1.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#10",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne96638992b",
+    "fromLabel": "Logging and monitoring",
+    "fromUrl": "Cne96638992b.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/matched_input_data",
+   "label": "matched_input_data",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/period_of_use",
+   "label": "period_of_use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reference_database",
+   "label": "reference_database",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/retention_period",
+   "label": "retention_period",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/verifying_natural_person",
+   "label": "verifying_natural_person",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#8",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#113",
+   "source": "MAS-AIRM",
+   "section": "term: log",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#10",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: log",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#8",
+   "source": "EU-AIA",
+   "section": "term: log",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "automatic recording of events (logs) over the lifetime of the system"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#44",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.2.2 Setting up logging and observability",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#45",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.4 Continuously monitor and re-test",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#46",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.3 Run tests and analyse logs",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#113",
+   "source": "MAS-AIRM",
+   "section": "5.9(d) Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#114",
+   "source": "MAS-AIRM",
+   "section": "5.23(d) Post-Deployment Monitoring and Review",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#115",
+   "source": "MAS-AIRM",
+   "section": "5.23(d) Post-Deployment Monitoring and Review",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-AIA",
+  "IMDA-AGENTIC-TESTKIT",
+  "MAS-AIRM"
+ ]
+}

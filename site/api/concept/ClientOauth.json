@@ -1,0 +1,2642 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+ "localName": "ClientOauth",
+ "label": "Client",
+ "definition": null,
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+   "label": "Confidential client",
+   "url": "ConfidentialClient.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicClient",
+   "label": "Public client",
+   "url": "PublicClient.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "targetLabel": "End user",
+    "targetUrl": "EndUserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#7",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An application making protected resource requests on behalf of the resource owner and with its authorization."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/choosesKey",
+    "label": "choosesKey",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrivateKey",
+    "targetLabel": "Private key",
+    "targetUrl": "PrivateKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/chooses__publickey",
+    "label": "chooses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/clientOf",
+    "label": "client of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "targetLabel": "Resource AS",
+    "targetUrl": "ResourceAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderOauth",
+    "targetLabel": "identity provider [OAuth]",
+    "targetUrl": "IdentityProviderOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAdministrativeAuthorityOver",
+    "label": "hasAdministrativeAuthorityOver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientNotificationEndpoint",
+    "targetLabel": "Client notification endpoint",
+    "targetUrl": "ClientNotificationEndpoint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRelyingPartyRelationshipWith",
+    "label": "hasRelyingPartyRelationshipWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+    "targetLabel": "IdP authorization server",
+    "targetUrl": "IdpAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "targetLabel": "Grant",
+    "targetUrl": "Grant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds_sender_constraining_keys__cryptographickey",
+    "label": "holds sender constraining keys",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+    "targetLabel": "Key",
+    "targetUrl": "CryptographicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inspects",
+    "label": "inspects",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "targetLabel": "ID token",
+    "targetUrl": "IdToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtains",
+    "label": "obtains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+    "targetLabel": "Credential",
+    "targetUrl": "CredentialOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#4",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "The agent software itself must be authenticated as a trusted client."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientSoftware",
+    "targetLabel": "Client software",
+    "targetUrl": "ClientSoftware.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#11",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "Software implementing an OAuth 2.0 client."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredWith",
+    "label": "registered with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "targetLabel": "Resource AS",
+    "targetUrl": "ResourceAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registered_with__authorizationserver",
+    "label": "registered with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers_with__authorizationserver",
+    "label": "registers with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers_with__serveroauth",
+    "label": "registers with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServerOauth",
+    "targetLabel": "Server (DPoP)",
+    "targetUrl": "ServerOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsTokenFrom",
+    "label": "requests token from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#6",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "the authorization details that a client wants the AS to assign to an access token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_for_sender_constraining_key_rotation_without_loss_of_gr__refreshtoken",
+    "label": "uses for sender constraining key rotation without loss of gr",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "targetLabel": "Refresh token",
+    "targetUrl": "RefreshToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#10",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "An _MCP client_ acts as an [OAuth 2.1 client]"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG-C08#377",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn9e5cf4b580",
+    "fromLabel": "Tenant",
+    "fromUrl": "Cn9e5cf4b580.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientSecret",
+    "fromLabel": "Client secret",
+    "fromUrl": "ClientSecret.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__clientoauth",
+    "label": "bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#7",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAccessTo",
+    "label": "grants access to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#9",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "If the resource owner grants the client the requested access,"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "fromLabel": "Resource owner",
+    "fromUrl": "ResourceOwner.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+    "fromLabel": "JWT",
+    "fromUrl": "Jwt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_bound_to__clientoauth",
+    "label": "is bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+    "fromLabel": "Initial access token",
+    "fromUrl": "InitialAccessToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "fromLabel": "OAuth token",
+    "fromUrl": "TokenOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuesTo",
+    "label": "issues to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/modifiedBy",
+    "label": "modifiedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Grant",
+    "fromLabel": "Grant",
+    "fromUrl": "Grant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers",
+    "label": "registers",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#8",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "OAuth 2.0 endpoint through which a client can be registered at an authorization server."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationEndpoint",
+    "fromLabel": "Registration endpoint",
+    "fromUrl": "ClientRegistrationEndpoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientCredentialsGrant",
+    "fromLabel": "Client credentials grant",
+    "fromUrl": "ClientCredentialsGrant.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#19",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes a Token Exchange [RFC8693] request to the IdP Authorization Server's Token Endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+    "fromLabel": "Token exchange request",
+    "fromUrl": "TokenExchangeRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "fromLabel": "DPoP proof",
+    "fromUrl": "DpopProof.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_authentication_request_signing_alg",
+   "label": "backchannel_authentication_request_signing_alg",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_identifier",
+   "label": "client_identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_profile",
+   "label": "client_profile",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_secret",
+   "label": "client_secret",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_type",
+   "label": "client_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwk",
+   "label": "jwk",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jwks_uri",
+   "label": "jwks_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policy_uri",
+   "label": "policy_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sector_identifier_uri",
+   "label": "sector_identifier_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subject_type",
+   "label": "subject_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_method",
+   "label": "token_endpoint_auth_method",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CIBA#8",
+   "source": "CIBA",
+   "section": null,
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#8",
+   "source": "RFC9470",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "A client receiving a challenge from the resource server carrying the insufficient_user_authentication error code SHOULD parse the WWW- Authenticate header for acr_values and max_age and use them, if p"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#9",
+   "source": "OIDC-CORE",
+   "section": "term: client",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#7",
+   "source": "RFC6749",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "An application making protected resource requests on behalf of the resource owner and with its authorization."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#8",
+   "source": "RFC8707",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "This specification uses the terms \"access token\", \"refresh token\", \"authorization server\", \"resource server\", \"authorization endpoint\", \"authorization request\", \"authorization response\", \"token endpoi"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#4",
+   "source": "RFC7009",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The OAuth 2.0 core specification [RFC6749] defines several ways for a client to obtain refresh and access tokens."
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#5",
+   "source": "OAUTH-GM",
+   "section": "term: client",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#8",
+   "source": "FAPI2-SEC",
+   "section": "term: client",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#4",
+   "source": "RFC8693",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "The entity that makes the request to exchange tokens is considered the client in the context of the token exchange interaction."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#4",
+   "source": "ID-JAG",
+   "section": "term: client",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Client The application that wants to obtain an OAuth 2.0 access token on behalf of a signed-in user to an external/3rd party application's API (Resource Server below)."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#7",
+   "source": "RFC9449",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "A DPoP proof is a JWT [RFC7519] that is signed (using JSON Web Signature (JWS) [RFC7515]) with a private key chosen by the client (see below)."
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#8",
+   "source": "CIBA",
+   "section": "term: client",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#2",
+   "source": "RFC7591",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "This operation registers a client with the authorization server."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#6",
+   "source": "RFC9396",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization_details token request parameter can be used to specify the authorization details that a client wants the AS to assign to an access token."
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#114",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: client",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "allowing any client to register with a server and obtain credentials."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#207",
+   "source": "MCP-AUTHZ",
+   "section": "term: oauth 2 1 client",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "An _MCP client_ acts as an [OAuth 2.1 client]"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#5",
+   "source": "RFC9728",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "This specification uses the terms \"access token\", \"authorization code\", \"authorization server\", \"client\", \"client authentication\", \"client identifier\", \"protected resource\", and \"resource server\" defi"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#100",
+   "source": "CIBA",
+   "section": "3 Overview",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#101",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#102",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#103",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#104",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#105",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#106",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#107",
+   "source": "CIBA",
+   "section": "7.1.1 Signed Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#108",
+   "source": "CIBA",
+   "section": "11 Token Error Response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#109",
+   "source": "CIBA",
+   "section": "10.2 Ping Callback",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#110",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#111",
+   "source": "CIBA",
+   "section": "11 Token Error Response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#112",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#113",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#114",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#115",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#116",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#117",
+   "source": "CIBA",
+   "section": "10.2 Ping Callback",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#118",
+   "source": "CIBA",
+   "section": "7.1.2 User Code",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "required",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#119",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#120",
+   "source": "CIBA",
+   "section": "7.4 Authentication Request Acknowledgment Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#121",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#122",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#123",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#124",
+   "source": "CIBA",
+   "section": "11 Token Error Response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#125",
+   "source": "CIBA",
+   "section": "7.3 Successful Authentication Request Acknowledgement",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#126",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#127",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#128",
+   "source": "CIBA",
+   "section": "7.4 Authentication Request Acknowledgment Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#129",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#130",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#131",
+   "source": "CIBA",
+   "section": "7.3 Successful Authentication Request Acknowledgement",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#92",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#93",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#94",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#95",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#96",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#97",
+   "source": "CIBA",
+   "section": "7.4 Authentication Request Acknowledgment Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#98",
+   "source": "CIBA",
+   "section": "7.1.2 User Code",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#99",
+   "source": "CIBA",
+   "section": "10.2 Ping Callback",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#100",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#101",
+   "source": "FAPI2-SEC",
+   "section": "5.2.3 Requirements for endpoints used by web browsers",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#102",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#103",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#104",
+   "source": "FAPI2-SEC",
+   "section": "6.3 Injection of stolen access tokens",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#105",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#106",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#107",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#108",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#109",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#110",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#111",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#112",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#113",
+   "source": "FAPI2-SEC",
+   "section": "5.2.2.1 MTLS ecosystems",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#114",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#115",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#116",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#92",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#93",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#94",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#95",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#96",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#97",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#98",
+   "source": "FAPI2-SEC",
+   "section": "6.3 Injection of stolen access tokens",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#99",
+   "source": "FAPI2-SEC",
+   "section": "5.3.3.2 Authorization code flow",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#100",
+   "source": "ID-JAG",
+   "section": "4.4.4 Refresh Token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When the access token has expired, clients MAY re-submit the original Identity Assertion JWT Authorization Grant to obtain a new Access Token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#101",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD store them in a separate protection domain from the client credentials, for example by keeping client authentication keys in a hardware security module or key management service so that both cannot be exfiltrated together.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#102",
+   "source": "ID-JAG",
+   "section": "9.1 Client Authentication",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Clients that cannot authenticate to the IdP Authorization Server SHOULD use the existing authorization code grant and redirect the user to the Resource Authorization Server with an OAuth 2.0 Authorization Request where the user can interactively consent to the access delegation.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#103",
+   "source": "ID-JAG",
+   "section": "4.4.4 Refresh Token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the ID Token is expired, the Client MAY use the Refresh Token obtained from the IdP during SSO to obtain a new ID Token which it can exchange for a new ID-JAG.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#104",
+   "source": "ID-JAG",
+   "section": "9.5 Authorization Server Metadata Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "MUST validate that the issuer value in the metadata document is identical to the Authorization Server issuer identifier used to construct the metadata retrieval URL, as required by Section 3.3 of [RFC8414].",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#105",
+   "source": "ID-JAG",
+   "section": "9.6 Protected Resource Metadata Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Clients that discover the Resource Authorization Server for a protected resource via Protected Resource Metadata [RFC9728] MUST validate that metadata as required by Section 3.3 of [RFC9728]",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#80",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD scope stored subject tokens to the individual user session or task they were obtained for, rather than pooling them in a shared cache that any part of the client can read.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#81",
+   "source": "ID-JAG",
+   "section": "8 Client Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "the client SHOULD include the following value in the authorization_grant_profiles_supported property: urn:ietf:params:oauth:grant-profile:id-jag",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#82",
+   "source": "ID-JAG",
+   "section": "8 Client Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "MUST also include both urn:ietf:params:oauth:grant-type:token-exchange and urn:ietf:params:oauth:grant-type:jwt-bearer in its grant_types",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#83",
+   "source": "ID-JAG",
+   "section": "4.4 Access Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The Client authenticates with its credentials as registered with the Resource Authorization Server.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#84",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD NOT cache an Identity Assertion beyond its expiration.",
+   "verb": "SHOULD NOT",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#85",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "Deployments SHOULD NOT rely on client authentication alone to mitigate the theft of subject tokens.",
+   "verb": "SHOULD NOT",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#86",
+   "source": "ID-JAG",
+   "section": "9.11 Sender Constraining Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When an ID-JAG contains a cnf claim, proof of possession of the corresponding private key or X.509 certificate MUST be demonstrated when using the ID-JAG at the Resource Authorization Server.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#87",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD discard them as soon as they are no longer needed",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#88",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD NOT write them to application logs, error reports, telemetry, traces, or crash dumps",
+   "verb": "SHOULD NOT",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#89",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD NOT include them in HTTP request URIs where they may be recorded by intermediaries.",
+   "verb": "SHOULD NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#90",
+   "source": "ID-JAG",
+   "section": "4.3 Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "A Client that discovered the Resource Authorization Server using Protected Resource Metadata [RFC9728] MUST include the resource value from that metadata unchanged (Section 9.6).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#91",
+   "source": "ID-JAG",
+   "section": "9.11.1.1 DPoP Key Binding During Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "When a client requests an ID-JAG from the IdP Authorization Server via Token Exchange, the client MAY include a DPoP proof in the request.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#92",
+   "source": "ID-JAG",
+   "section": "9.11.1.1 DPoP Key Binding During Token Exchange",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The client SHOULD inspect the ID-JAG to determine if a cnf claim is present and whether it represents the same key as the DPoP proof.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#93",
+   "source": "ID-JAG",
+   "section": "9.3 Step-Up Authentication",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The Client would need to redirect the user back to the IdP to obtain a new assertion that meets the requirements and retry the token exchange.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#94",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD prefer requesting a new ID-JAG when needed over caching issued ID-JAGs and access tokens, since the ID-JAG and any resulting access tokens are themselves credentials subject to the same handling requirements.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#95",
+   "source": "ID-JAG",
+   "section": "9.2 Storage of Subject Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "SHOULD protect them at rest with at least the same protections applied to the client's own credentials",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#96",
+   "source": "ID-JAG",
+   "section": "4.4.4 Refresh Token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the Client is unable to obtain a new Identity Assertion with a Refresh Token then it SHOULD re- authenticate the user by redirecting to the IdP.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#97",
+   "source": "ID-JAG",
+   "section": "8 Client Metadata",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "This parameter MAY be registered via OAuth 2.0 Dynamic Client Registration [RFC7591] or published in a Client ID Metadata Document [I-D.ietf-oauth-client-id-metadata-document].",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#98",
+   "source": "ID-JAG",
+   "section": "9.5 Authorization Server Metadata Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the values are not identical, the client MUST NOT use the metadata.",
+   "verb": "MUST NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "ID-JAG#99",
+   "source": "ID-JAG",
+   "section": "4.4.4 Refresh Token",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "If the ID-JAG has expired, or the Resource Authorization Server rejects a re-submitted ID-JAG with an invalid_grant error, the Client SHOULD request a new ID-JAG from the IdP Authorization Server using",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#63",
+   "source": "OAUTH-GM",
+   "section": "5.2 Authorization Request",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#64",
+   "source": "OAUTH-GM",
+   "section": "2 Overview",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#65",
+   "source": "OAUTH-GM",
+   "section": "6 Grant Management API",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#66",
+   "source": "OAUTH-GM",
+   "section": "6.1 API authorization",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#67",
+   "source": "OAUTH-GM",
+   "section": "6.4 Query Status of a Grant",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#68",
+   "source": "OAUTH-GM",
+   "section": "7.1 Authorization server's metadata",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": "required",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#69",
+   "source": "OAUTH-GM",
+   "section": "3.4 Update the details of a grant",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#70",
+   "source": "OAUTH-GM",
+   "section": "3.3 Replace the details of a grant",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#71",
+   "source": "OAUTH-GM",
+   "section": "5.2 Authorization Request",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OAUTH-GM#72",
+   "source": "OAUTH-GM",
+   "section": "5.2 Authorization Request",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#77",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#78",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#79",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#80",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#81",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#82",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#83",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#84",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#85",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#86",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#87",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#88",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#89",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#90",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#100",
+   "source": "RFC6749",
+   "section": "2.3.1 Client Password",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MAY omit the parameter if the client secret is an empty string.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#101",
+   "source": "RFC6749",
+   "section": "4.4.2 Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "grant_type REQUIRED. Value MUST be set to \"client_credentials\".",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#102",
+   "source": "RFC6749",
+   "section": "6 Refreshing an Access Token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "grant_type REQUIRED. Value MUST be set to \"refresh_token\".",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#103",
+   "source": "RFC6749",
+   "section": "2.3.1 Client Password",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Clients in possession of a client password MAY use the HTTP Basic authentication scheme as defined in [RFC2617] to authenticate with the authorization server.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#85",
+   "source": "RFC6749",
+   "section": "6 Refreshing an Access Token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "If the client type is confidential or the client was issued client credentials (or assigned other authentication requirements), the client MUST authenticate with the authorization server as described in Section 3.2.1.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#86",
+   "source": "RFC6749",
+   "section": "6 Refreshing an Access Token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The authorization server MAY issue a new refresh token, in which case the client MUST discard the old refresh token and replace it with the new refresh token.",
+   "verb": "MUST",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#87",
+   "source": "RFC6749",
+   "section": "4.4 Client Credentials Grant",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client credentials grant type MUST only be used by confidential clients.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#88",
+   "source": "RFC6749",
+   "section": "4.4.2 Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MUST authenticate with the authorization server as described in Section 3.2.1.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#89",
+   "source": "RFC6749",
+   "section": "5.1 Successful Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MUST ignore unrecognized value names in the response.",
+   "verb": "MUST",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#90",
+   "source": "RFC6749",
+   "section": "7.1 Access Token Types",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MUST NOT use an access token if it does not understand the token type.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#91",
+   "source": "RFC6749",
+   "section": "2.3 Client Authentication",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MUST NOT use more than one authentication method in each request.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#92",
+   "source": "RFC6749",
+   "section": "2.1 Client Types",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "If the authorization server does not provide support for such clients or does not provide guidance with regard to their registration, the client SHOULD register each component as a separate client.",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#93",
+   "source": "RFC6749",
+   "section": "10.3 Access Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client SHOULD request access tokens with the minimal scope necessary.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#94",
+   "source": "RFC6749",
+   "section": "1.3.3 Resource Owner Password Credentials",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The credentials should only be used when there is a high degree of trust between the resource owner and the client",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#95",
+   "source": "RFC6749",
+   "section": "6 Refreshing an Access Token",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The requested scope MUST NOT include any scope not originally granted by the resource owner, and if omitted is treated as equal to the scope originally granted by the resource owner.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#96",
+   "source": "RFC6749",
+   "section": "10.1 Client Authentication",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Web application clients MUST ensure confidentiality of client passwords and other client credentials.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#97",
+   "source": "RFC6749",
+   "section": "4.4.2 Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client MUST authenticate with the authorization server as described in Section 3.2.1.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#98",
+   "source": "RFC6749",
+   "section": "2.3.1 Client Password",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The parameters can only be transmitted in the request-body and MUST NOT be included in the request URI.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#99",
+   "source": "RFC6749",
+   "section": "2.3.1 Client Password",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Including the client credentials in the request-body using the two parameters is NOT RECOMMENDED and SHOULD be limited to clients unable to directly utilize the HTTP Basic authentication scheme (or other password-based HTTP authentication schemes).",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#36",
+   "source": "RFC7009",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "According to this specification, a client's request must contain a valid client_id, in the case of a public client, or valid client credentials, in the case of a confidential client.",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#37",
+   "source": "RFC7009",
+   "section": "2.1 Revocation Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "Implementations should minimize that window, and clients must not try to use the token after receipt of an HTTP 200 response from the server.",
+   "verb": "must not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#38",
+   "source": "RFC7009",
+   "section": "2 Token Revocation",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "Clients MUST verify that the URL is an HTTPS URL.",
+   "verb": "MUST",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#39",
+   "source": "RFC7009",
+   "section": "2.2.1 Error Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#40",
+   "source": "RFC7009",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": "MUST",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#41",
+   "source": "RFC7009",
+   "section": "2.1 Revocation Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#42",
+   "source": "RFC7009",
+   "section": "2.2 Revocation Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#43",
+   "source": "RFC7009",
+   "section": "2.1 Revocation Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#44",
+   "source": "RFC7009",
+   "section": "2 Token Revocation",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#45",
+   "source": "RFC7009",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7009#46",
+   "source": "RFC7009",
+   "section": "2.1 Revocation Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "verb": "MAY",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#81",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "As required by Section 2 of OAuth 2.0 [RFC6749], clients using flows with redirection MUST register their redirection URI values.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#82",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "When using TLS, the client MUST perform a TLS/SSL server certificate check, per RFC 6125 [RFC6125].",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#83",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MAY be internationalized, as described in Section 2.2.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#84",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MAY be internationalized, as described in Section 2.2.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#85",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MAY be internationalized, as described in Section 2.2.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#86",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MAY be internationalized, as described in Section 2.2.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#87",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MAY be internationalized, as described in Section 2.2.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#88",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "If the authorization endpoint is used by the grant type, the value of this parameter MUST be the same as the value of the \"response_type\" parameter passed to the authorization endpoint defined in the grant type definition.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#89",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "Clients MAY use both the direct JSON object and the JWT-encoded software statement to present client metadata to the authorization server as part of the registration request.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#90",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST point to a valid web page.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#91",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST be a JSON object containing a valid JWK Set.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#92",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST point to a valid JWK Set document.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#93",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST point to a valid image file.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#94",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST point to a valid web page.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#95",
+   "source": "RFC7591",
+   "section": "2 Client Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The value of this field MUST point to a valid web page.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#96",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "Public clients MAY register with an authorization server using this protocol, if the authorization server's policy allows them.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#97",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "registered redirection URI values MUST be one of: […] A non-HTTP application-specific URL that is available only to the client application",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#98",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "registered redirection URI values MUST be one of: […] A web site hosted on the local machine using an HTTP URI",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#99",
+   "source": "RFC7591",
+   "section": "5 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "registered redirection URI values MUST be one of: […] A remote web site protected by TLS",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#69",
+   "source": "RFC8693",
+   "section": "2.1.1 Relationship between Resource, Audience, and Scope",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "clients should exercise discretion in the breadth of the access requested, particularly the number of target services.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#38",
+   "source": "RFC8707",
+   "section": "3 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "verb": "responsibility",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#39",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#40",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#41",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#75",
+   "source": "RFC9396",
+   "section": "12 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "If the integrity of the authorization_details is a concern, clients MUST protect authorization_details against tampering and swapping.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#76",
+   "source": "RFC9396",
+   "section": "7.1 Enriched Authorization Details in Token Response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The client needs to be aware upfront of the possibility |  that a certain authorization details object can be enriched.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#77",
+   "source": "RFC9396",
+   "section": "10 Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "Clients MAY indicate the authorization details types they will use when requesting authorization with the client registration metadata parameter authorization_details_types, which is a JSON array.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#78",
+   "source": "RFC9396",
+   "section": "2.2 Common Data Fields",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "If the client wishes to have finer control over its access, it can send multiple objects.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#63",
+   "source": "RFC9449",
+   "section": "7 Protected Resource Access",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Requests to DPoP-protected resources MUST include both a DPoP proof as per Section 4 and the access token as described in Section 7.1.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#64",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "If the access token response contains a different token_type value than DPoP, the access token protection provided by DPoP is not given. The client MUST discard the response in this case if this protection is deemed important for the security of the application;",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#65",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To request an access token that is bound to a public key using DPoP, the client MUST provide a valid DPoP proof JWT in a DPoP header when making an access token request to the authorization server's token endpoint.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#66",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The client MUST discard the response in this case if this protection is deemed important for the security of the application; otherwise, the client may continue as in a regular OAuth interaction.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#67",
+   "source": "RFC9449",
+   "section": "7 Protected Resource Access",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Requests to DPoP-protected resources MUST include both a DPoP proof as per Section 4 and the access token as described in Section 7.1.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#68",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To request an access token that is bound to a public key using DPoP, the client MUST provide a valid DPoP proof JWT in a DPoP header when making an access token request to the authorization server's token endpoint.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#69",
+   "source": "RFC9449",
+   "section": "8 Authorization Server-Provided Nonce",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Upon receiving the nonce, the client is expected to retry its token request using a DPoP proof including the supplied nonce value in the nonce claim of the DPoP proof.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#70",
+   "source": "RFC9449",
+   "section": "7.3 Client Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "It is RECOMMENDED that clients generate a unique DPoP proof, even when retrying idempotent requests in response to HTTP errors generally understood as transient.",
+   "verb": "RECOMMENDED",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#71",
+   "source": "RFC9449",
+   "section": "10 Authorization Code Binding to a DPoP Key",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Note that the dpop_jkt authorization request parameter MAY also be used in combination with Proof Key for Code Exchange (PKCE) [RFC7636], which is recommended by [SECURITY-TOPICS] as a countermeasure to authorization code injection.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#72",
+   "source": "RFC9449",
+   "section": "8.2 Providing a New Nonce Value",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The client is expected to use the existing supplied nonce in DPoP proofs until the server supplies a new nonce value.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#73",
+   "source": "RFC9449",
+   "section": "8.2 Providing a New Nonce Value",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The client MUST use the new nonce value supplied for the next token request and for all subsequent token requests until the authorization server supplies a new nonce.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#74",
+   "source": "RFC9449",
+   "section": "9 Resource Server-Provided Nonce",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "a nonce issued by any of them should be used only at the issuing server.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#35",
+   "source": "RFC9470",
+   "section": "2 Protocol Overview",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "a client must not attempt to inspect the content of the access token to determine the associated authentication information or other details",
+   "verb": "must not",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9470#36",
+   "source": "RFC9470",
+   "section": "4 Authorization Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "A client receiving a challenge from the resource server carrying the insufficient_user_authentication error code SHOULD parse the WWW- Authenticate header for acr_values and max_age and use them, if present, in constructing an authorization request.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#41",
+   "source": "RFC9728",
+   "section": "7.4 Audience-Restricted Access Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If a client expects to interact with multiple resource servers, the client SHOULD request audience-restricted access tokens using [RFC8707]",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#42",
+   "source": "RFC9728",
+   "section": "5.2 Changes to Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "If the client receives such a WWW-Authenticate response, it SHOULD retrieve the updated protected resource metadata and use the new metadata values obtained, after validating them as described in Section 3.3.",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#43",
+   "source": "RFC9728",
+   "section": "7.3 Impersonation Attacks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "MUST ensure that the resource identifier URL it is using as the prefix for the metadata request exactly matches the value of the resource metadata parameter in the protected resource metadata document received by the client, as described in Section 3.3.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#44",
+   "source": "RFC9728",
+   "section": "7.2 Scopes",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The client SHOULD still follow OAuth best practices and request tokens with as limited a scope as possible for the given operation, as described in Section 2.3 of \"Best Current Practice for OAuth 2.0 Security\" [RFC9700].",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#45",
+   "source": "RFC9728",
+   "section": "7.3 Impersonation Attacks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "TLS certificate checking MUST be performed by the client as described in [RFC9525] when making a protected resource metadata request.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#46",
+   "source": "RFC9728",
+   "section": "2.2 Signed Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Consumers of the metadata MAY ignore the signed metadata if they do not support this feature.",
+   "verb": "MAY",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "FAPI2-SEC",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "OAUTH-GM",
+  "OIDC-CORE",
+  "OIDF-AGENTIC-IAM",
+  "RFC6749",
+  "RFC7009",
+  "RFC7591",
+  "RFC8693",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470",
+  "RFC9728"
+ ]
+}

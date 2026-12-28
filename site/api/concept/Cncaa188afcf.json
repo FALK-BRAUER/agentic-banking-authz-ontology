@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncaa188afcf",
+ "localName": "Cncaa188afcf",
+ "label": "Policy engine (PE)",
+ "definition": "A system role that is responsible for the ultimate decision to grant access to a resource for a given subject in a zero trust architecture",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn852e85ae25",
+    "targetLabel": "Trust algorithm",
+    "targetUrl": "Cn852e85ae25.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#14",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "The trust algorithm (TA) is the process used by the policy engine to ultimately grant or deny access to a resource."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#9",
+   "source": "NIST-800-207",
+   "section": "term: policy engine",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Policy engine (PE): This component is responsible for the ultimate decision to grant access to a resource for a given subject."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Relation",
+ "localName": "Relation",
+ "label": "Relation",
+ "definition": "A constraint that is a named relation, defined in a type definition, for a possible relationship between an object and a user",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "targetLabel": "Relationship",
+    "targetUrl": "RelationshipPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#12",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "is a string defined in the type definition of an authorization model."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbc53634698",
+    "fromLabel": "Type definition",
+    "fromUrl": "Cnbc53634698.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/realizes",
+    "label": "realizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#15",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relationship tuple** is a base tuple/triplet consisting of a user, relation, and object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+    "fromLabel": "Relationship tuple",
+    "fromUrl": "Cn435613fa4b.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/realizes",
+    "label": "realizes",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#14",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relationship** is the realization of a relation between a user and an object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "fromLabel": "Relationship",
+    "fromUrl": "RelationshipPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPENFGA#12",
+   "source": "OPENFGA",
+   "section": null,
+   "url": "https://openfga.dev/docs/concepts"
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#12",
+   "source": "OPENFGA",
+   "section": "term: Relation",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "is a string defined in the type definition of an authorization model. Relations define a possible relationship between an object (of the same type as the type definition) and a user in the system."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

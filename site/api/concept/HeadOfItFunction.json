@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HeadOfItFunction",
+ "localName": "HeadOfItFunction",
+ "label": "Head of IT Function",
+ "definition": "A person role whose holder is a sufficiently senior, technically competent and experienced official in IT related aspects appointed by a regulated entity",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/firstLineOfDefenceFor",
+    "label": "firstLineOfDefenceFor",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ItControlsAndItRisk",
+    "targetLabel": "it controls and it risk",
+    "targetUrl": "ItControlsAndItRisk.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R9#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "the Head of IT Function shall ensure effective assessment, evaluation and management of IT controls and IT risk"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn2534529de9",
+    "fromLabel": "IT risk",
+    "fromUrl": "Cn2534529de9.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#13",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#13",
+   "source": "RBI-ITGRCA",
+   "section": "term: Head of IT Function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall appoint a sufficiently senior level, technically competent and experienced official in IT related aspects as Head of IT Function"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#67",
+   "source": "RBI-ITGRCA",
+   "section": "8 Head of IT Function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "As a first line of defence, the Head of IT Function shall ensure effective assessment, evaluation and management of IT controls and IT risk, including the implementation of robust internal controls",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#68",
+   "source": "RBI-ITGRCA",
+   "section": "8 Head of IT Function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Head of IT Function shall, inter alia, be responsible for the following: […] Ensuring that the execution of IT projects/ initiatives is aligned with the RE’s IT Policy and IT Strategy;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#69",
+   "source": "RBI-ITGRCA",
+   "section": "8 Head of IT Function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Head of IT Function shall, inter alia, be responsible for the following: […] Ensuring that there is an effective organisational structure to support IT functions in the RE;",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

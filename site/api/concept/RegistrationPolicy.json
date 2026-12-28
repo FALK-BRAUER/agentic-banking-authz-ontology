@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationPolicy",
+ "localName": "RegistrationPolicy",
+ "label": "Registration policy",
+ "definition": "A precondition that a transparency service enforces before registering a signed statement, based on the header and metadata of its COSE envelope",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "targetLabel": "Registration",
+    "targetUrl": "RegistrationTransparencyAndTimeStamping.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "targetLabel": "Transparency service",
+    "targetUrl": "TransparencyService.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+    "fromLabel": "Transparency service",
+    "fromUrl": "TransparencyService.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#9",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#9",
+   "source": "IETF-SCITT",
+   "section": "term: Registration Policy",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Registration Policy: the precondition enforced by the TS before registering a Signed Statement, based on information in the non- opaque header and metadata contained in its COSE Envelope."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#66",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Registration Policies and trust anchors MUST be made Transparent and available to all Relying Parties of the TS by Registering them as Signed Statements on the VDS.",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

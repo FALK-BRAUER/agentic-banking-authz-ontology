@@ -1,0 +1,160 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FinalReport",
+ "localName": "FinalReport",
+ "label": "Final report",
+ "definition": "A major ICT-related incident report that is the final report among the submission types initial notification, intermediate report and final report",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MajorIncidentReport",
+   "label": "Major incident report",
+   "url": "MajorIncidentReport.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about__ictrelatedincident",
+    "label": "contains information about ictrelatedincident",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncident",
+    "targetLabel": "ICT-related incident",
+    "targetUrl": "IctRelatedIncident.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/costs_losses_and_financial_recovery",
+   "label": "costs_losses_and_financial_recovery",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/date_and_time_resolved_and_root_causes_addressed",
+   "label": "date_and_time_resolved_and_root_causes_addressed",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/detailed_root_cause_classification",
+   "label": "detailed_root_cause_classification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/financial_recovery",
+   "label": "financial_recovery",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/gross_direct_and_indirect_costs_and_loss",
+   "label": "gross_direct_and_indirect_costs_and_loss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/high_level_root_cause_classification",
+   "label": "high_level_root_cause_classification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/information_for_resolution_authority",
+   "label": "information_for_resolution_authority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/recurring_non_major_incident",
+   "label": "recurring_non_major_incident",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resolution_summary",
+   "label": "resolution_summary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resolved_at",
+   "label": "resolved_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/root_cause_addressed_at",
+   "label": "root_cause_addressed_at",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/root_cause_information",
+   "label": "root_cause_information",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#2",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#2",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: final report",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Content of the final report"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#3",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: final report",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "the type of submission (initial notification, intermediate report, or final report);"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-DORA-INC-RTS#112",
+   "source": "EU-DORA-INC-RTS",
+   "section": "Article 4 Specific information to be provided in final reports",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "Final reports as referred to in Article 19(4), point (c), of Regulation (EU) 2022/2554 shall contain all of the following specific information:",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS",
+  "EU-DORA-INC-RTS"
+ ]
+}

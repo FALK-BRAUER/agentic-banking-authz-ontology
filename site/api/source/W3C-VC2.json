@@ -1,0 +1,195 @@
+{
+ "id": "W3C-VC2",
+ "title": "Verifiable Credentials Data Model 2.0",
+ "issuer": "W3C",
+ "version": "2.0 W3C Recommendation",
+ "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+ "licence": "W3C Software and Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Source title and URI given; changes stated.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimOauth",
+   "label": "Claim",
+   "url": "../concept/ClaimOauth.json",
+   "records": [
+    "W3C-VC2#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimSemanticWeb",
+   "label": "claim [Semantic web]",
+   "url": "../concept/ClaimSemanticWeb.json",
+   "records": [
+    "W3C-VC2#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn42c8b4aa77",
+   "label": "Verifiable presentation",
+   "url": "../concept/Cn42c8b4aa77.json",
+   "records": [
+    "W3C-VC2#15",
+    "W3C-VC2#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn443b882f70",
+   "label": "Holder",
+   "url": "../concept/Cn443b882f70.json",
+   "records": [
+    "W3C-VC2#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bed19f258",
+   "label": "Issuer",
+   "url": "../concept/Cn7bed19f258.json",
+   "records": [
+    "W3C-VC2#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8763539eeb",
+   "label": "Credential subject",
+   "url": "../concept/Cn8763539eeb.json",
+   "records": [
+    "W3C-VC2#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8877b919f6",
+   "label": "Presentation",
+   "url": "../concept/Cn8877b919f6.json",
+   "records": [
+    "W3C-VC2#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn90ccfbfe3f",
+   "label": "Evidence object",
+   "url": "../concept/Cn90ccfbfe3f.json",
+   "records": [
+    "W3C-VC2#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn92a87a8dd6",
+   "label": "Credential repository",
+   "url": "../concept/Cn92a87a8dd6.json",
+   "records": [
+    "W3C-VC2#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98806dab8b",
+   "label": "Validation",
+   "url": "../concept/Cn98806dab8b.json",
+   "records": [
+    "W3C-VC2#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn997a57e7c8",
+   "label": "Credential status object",
+   "url": "../concept/Cn997a57e7c8.json",
+   "records": [
+    "W3C-VC2#4",
+    "W3C-VC2-C08#2876"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna1566ad9ee",
+   "label": "Verifiable data registry",
+   "url": "../concept/Cna1566ad9ee.json",
+   "records": [
+    "W3C-VC2#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna32589c039",
+   "label": "Terms of use policy",
+   "url": "../concept/Cna32589c039.json",
+   "records": [
+    "W3C-VC2#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnefb668da99",
+   "label": "Verification",
+   "url": "../concept/Cnefb668da99.json",
+   "records": [
+    "W3C-VC2#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialSemanticWeb",
+   "label": "Credential",
+   "url": "../concept/CredentialSemanticWeb.json",
+   "records": [
+    "W3C-VC2#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "W3C-VC2#61",
+    "W3C-VC2#62"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "W3C-VC2#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+   "label": "Verifiable credential",
+   "url": "../concept/VerifiableCredential.json",
+   "records": [
+    "W3C-VC2#13",
+    "W3C-VC2#6",
+    "W3C-VC2#67",
+    "W3C-VC2#68",
+    "W3C-VC2#69",
+    "W3C-VC2#70",
+    "W3C-VC2#71",
+    "W3C-VC2#72",
+    "W3C-VC2#73",
+    "W3C-VC2#74",
+    "W3C-VC2#75",
+    "W3C-VC2#76",
+    "W3C-VC2#77",
+    "W3C-VC2#78",
+    "W3C-VC2#79",
+    "W3C-VC2#80",
+    "W3C-VC2#81",
+    "W3C-VC2#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+   "label": "Verifier",
+   "url": "../concept/VerifierSemanticWeb.json",
+   "records": [
+    "W3C-VC2#100",
+    "W3C-VC2#101",
+    "W3C-VC2#102",
+    "W3C-VC2#103",
+    "W3C-VC2#104",
+    "W3C-VC2#105",
+    "W3C-VC2#106",
+    "W3C-VC2#107",
+    "W3C-VC2#108",
+    "W3C-VC2#17",
+    "W3C-VC2#99",
+    "W3C-VC2-C08#5307"
+   ]
+  }
+ ]
+}

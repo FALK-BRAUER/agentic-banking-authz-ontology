@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOauth",
+ "localName": "ApplicationOauth",
+ "label": "application [OAuth]",
+ "definition": "The term \"application\", as used below (and as used in [RFC8414]), encompasses all the components used to accomplish the task for the use case.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9728#2",
+   "source": "RFC9728",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt"
+  }
+ ],
+ "sources": [
+  "RFC9728"
+ ]
+}

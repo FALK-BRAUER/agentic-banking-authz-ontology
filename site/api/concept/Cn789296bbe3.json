@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn789296bbe3",
+ "localName": "Cn789296bbe3",
+ "label": "Entitlements data",
+ "definition": "A record that holds entitlements data loaded asynchronously into a policy engine's data store",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "targetLabel": "Entitlement",
+    "targetUrl": "Entitlement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA#3",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "Entitlements data pulled asynchronously and located under `data.entitlements`."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPA#3",
+   "source": "OPA",
+   "section": "term: Entitlements data",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "Entitlements data pulled asynchronously and located under `data.entitlements`."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

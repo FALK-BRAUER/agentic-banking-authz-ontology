@@ -1,0 +1,74 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Startnode",
+ "localName": "Startnode",
+ "label": "Start node",
+ "definition": "An identifier that designates the entity at the start node of an LEI relationship (our wording: the quote is shared with the end node; start is from the term)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "targetLabel": "Legal entity",
+    "targetUrl": "LegalEntitySemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3098",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI or ISO 17442-compatible ID for the entity at the \"start\" of a directional relationship."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nodeid",
+   "label": "nodeid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nodeidtype",
+   "label": "nodeidtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#85",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#85",
+   "source": "GLEIF-L2",
+   "section": "term: StartNode",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The identifier for the entity designated by this node."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

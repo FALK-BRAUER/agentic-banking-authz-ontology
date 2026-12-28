@@ -1,0 +1,116 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Registry",
+ "localName": "Registry",
+ "label": "Registry",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attests",
+    "label": "attests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1a9dc1ae54",
+    "targetLabel": "Registry entry",
+    "targetUrl": "Cn1a9dc1ae54.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#14",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-SAFR#13",
+   "source": "MAS-SAFR",
+   "section": null,
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#17",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: registry",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Use registries or marketplaces that provide digital attestation of agent identity, provenance, and descriptor integrity."
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#13",
+   "source": "MAS-SAFR",
+   "section": "term: registry",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#149",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Secure directories with access controls and verified reputations, validate identity and intent end-to-end, and monitor for anomalous routing flows.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#150",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Use registries or marketplaces that provide digital attestation of agent identity, provenance, and descriptor integrity.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#151",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI04 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "use curated registries and block untrusted sources.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#152",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Leverage the PKI trusted root certificate registries to enable robust agent verification and attestation of critical attributes.",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR",
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

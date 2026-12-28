@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPayment",
+ "localName": "DomesticPayment",
+ "label": "Domestic payment",
+ "definition": "A payment order that the payment initiation provider creates at the bank for a domestic payment",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdFrom",
+    "label": "created from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DomesticPaymentConsent",
+    "targetLabel": "Domestic payment consent",
+    "targetUrl": "DomesticPaymentConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DomesticPaymentState",
+    "targetLabel": "DomesticPaymentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returnedOn",
+    "label": "returnedOn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+    "fromLabel": "Multi-authorisation",
+    "fromUrl": "Multiauthorisation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#39",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#39",
+   "source": "UK-OB-PIS",
+   "section": "term: domestic payment",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-PIS#39",
+   "source": "UK-OB-PIS",
+   "section": "Domestic Payments > State Model > Multiple Authorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationAiGovernance",
+ "localName": "AuthorizationAiGovernance",
+ "label": "authorization [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/escalation_path",
+   "label": "escalation_path",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/time_or_session_bound",
+   "label": "time_or_session_bound",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#19",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#31",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions / Agent identity",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#32",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

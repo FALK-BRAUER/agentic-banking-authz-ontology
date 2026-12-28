@@ -1,0 +1,81 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Exchangeratetype1code",
+ "localName": "Exchangeratetype1code",
+ "label": "Exchange rate type code",
+ "definition": "A code that gives the type of exchange rate applied, for example the rate agreed between the parties (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#445",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"ExchangeRate1\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"UnitCcy\" type=\"ActiveOrHistoricCurrencyCode\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"XchgRate\" type=\"BaseOneRate\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"RateTp\" type=\"ExchangeRateType1Code\"/>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Exchangerateinformation",
+    "fromLabel": "Exchange rate information",
+    "fromUrl": "Exchangerateinformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/agrd",
+   "label": "agrd",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sale",
+   "label": "sale",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/spot",
+   "label": "spot",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#45",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#45",
+   "source": "ISO20022-PAY",
+   "section": "term: ExchangeRateType1Code",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Exchange rate applied is the rate agreed between the parties."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

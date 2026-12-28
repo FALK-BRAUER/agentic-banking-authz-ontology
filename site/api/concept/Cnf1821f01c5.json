@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf1821f01c5",
+ "localName": "Cnf1821f01c5",
+ "label": "Account access consent request payload",
+ "definition": "A message record that carries the content of an account access consent request",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW-C08#168",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBReadConsentResponse1 object contains the same information as the OBReadConsent1, but with additional fields"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3dd4df46a6",
+    "fromLabel": "Account access consent response payload",
+    "fromUrl": "Cn3dd4df46a6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#6",
+   "source": "UK-OB-RW",
+   "section": "term: OBReadConsent1",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The OBReadConsent1 object will be used for the call to:"
+  }
+ ],
+ "sources": [
+  "UK-OB-RW"
+ ]
+}

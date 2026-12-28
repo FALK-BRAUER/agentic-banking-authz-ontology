@@ -1,0 +1,95 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna2d0d7ad0e",
+ "localName": "Cna2d0d7ad0e",
+ "label": "Audit log",
+ "definition": "A record that is immutable or tamper-evident and captures agent actions, tool invocations and communications, including who authorised an action and which agent instance performed it",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Log",
+   "label": "Log",
+   "url": "Log.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7853e77520",
+    "targetLabel": "Agent instance",
+    "targetUrl": "Cn7853e77520.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM-C08#600",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "This enables the PEP to generate enriched audit logs that unambiguously record not only who authorized an action but also which specific agent instance performed it."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#5",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "This enables the PEP to generate enriched audit logs"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#5",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: audit log",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Maintain comprehensive, immutable and signed audit logs of all agent actions, tool calls, and inter-agent communication to review for stealth infiltration or unapproved delegation."
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#5",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: audit log",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "This enables the PEP to generate enriched audit logs that unambiguously record not only who authorized an action but also which specific agent instance performed it."
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#4",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: audit log",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AGENTIC-TOP10",
+  "SG-CSA-AGENTIC"
+ ]
+}

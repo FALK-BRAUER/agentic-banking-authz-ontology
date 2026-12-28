@@ -1,0 +1,165 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+ "localName": "AuthorizationRequestPolicyEngines",
+ "label": "Authorization request (policy engine)",
+ "definition": "A record in which an application asks a policy engine whether a principal can take an action on a resource in a context",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+    "targetLabel": "Requester",
+    "targetUrl": "PrincipalPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Context",
+    "targetLabel": "Context",
+    "targetUrl": "Context.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#6",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ApplicationPolicyEngines",
+    "fromLabel": "Protected application",
+    "fromUrl": "ApplicationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/makesRequest",
+    "label": "makesRequest",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+    "fromLabel": "Requester",
+    "fromUrl": "PrincipalPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/action",
+   "label": "action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/context",
+   "label": "context",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/principal",
+   "label": "principal",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#5",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#5",
+   "source": "CEDAR",
+   "section": "term: authorization request",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "An authorization request is a request by an application for an authorization decision, asking the question “*Can this principal take this action on this resource in this context?*”."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna1566ad9ee",
+ "localName": "Cna1566ad9ee",
+ "label": "Verifiable data registry",
+ "definition": "A role that a system performs by mediating the creation and verification of identifiers, verification material and other relevant data",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2-C08#5307",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Other identifiers use verifiable data registries where such metadata is automatically published for use by [verifiers](#dfn-verifier)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#14",
+   "source": "W3C-VC2",
+   "section": "term: verifiable data registry",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "A role a system might perform by mediating the creation and [verification](#dfn-verify) of identifiers, [verification material](#dfn-verification-material), and other relevant data, such as [verifiabl"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

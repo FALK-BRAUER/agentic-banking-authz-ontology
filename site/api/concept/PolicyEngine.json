@@ -1,0 +1,201 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+ "localName": "PolicyEngine",
+ "label": "Policy engine",
+ "definition": "A software component that evaluates policies against requests at runtime, centrally or co-located with a service, so that access decisions are never made by the AI model itself",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06b826a829",
+   "label": "OPA",
+   "url": "Cn06b826a829.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207-C08#811",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "The policy engine makes and logs the decision (as approved, or denied)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnda9e0ec4ac",
+    "targetLabel": "Threat intelligence feed",
+    "targetUrl": "Cnda9e0ec4ac.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#13",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "Threat intelligence feed(s): This provides information from internal or external sources that help the policy engine make access decisions."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/externalizesDecisionsTo",
+    "label": "externalizes decisions to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareService",
+    "fromLabel": "Software service",
+    "fromUrl": "SoftwareService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207-C08#794",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "the policy decision point (PDP) is broken down into two logical components: the policy engine and policy administrator"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reliesOnDecisionOf",
+    "label": "reliesOnDecisionOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrator",
+    "fromLabel": "Policy administrator (PA)",
+    "fromUrl": "PolicyAdministrator.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AISVS#68",
+   "source": "OWASP-AISVS",
+   "section": null,
+   "url": "https://github.com/OWASP/AISVS"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#16",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: policy engine",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Re-verify each privileged step with a centralized policy engine that checks external data"
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#13",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: policy-evaluation engine",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#68",
+   "source": "OWASP-AISVS",
+   "section": "term: policy engine",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that all access control decisions are enforced by application logic or a policy engine, never by the AI model itself."
+  },
+  {
+   "kind": "term",
+   "record": "OPA#7",
+   "source": "OPA",
+   "section": "term: policy engine",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "OPA is a lightweight general-purpose policy engine that can be co-located with your service."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#53",
+   "source": "NIST-800-207",
+   "section": "3 Logical Components of Zero Trust Architecture",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The policy engine makes and logs the decision (as approved, or denied), and the policy administrator executes the decision.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#54",
+   "source": "NIST-800-207",
+   "section": "3 Logical Components of Zero Trust Architecture",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The PE uses enterprise policy as well as input from external sources (e.g., CDM systems, threat intelligence services described below) as input to a trust algorithm",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#55",
+   "source": "NIST-800-207",
+   "section": "3.3.1 Trust Algorithm Variations",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "This also means that the PE must be informed of user behavior by the PA (and PEPs) that subjects interact with when communicating.",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#56",
+   "source": "NIST-800-207",
+   "section": "3.3.1 Trust Algorithm Variations",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "This means the PE must maintain some state information on all subjects and applications",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#68",
+   "source": "OWASP-AISVS",
+   "section": "C9.5 Agent Authorization, Delegation, and Continuous Enforcement",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that all access control decisions are enforced by application logic or a policy engine, never by the AI model itself.",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "NIST-800-207",
+  "OPA",
+  "OWASP-AGENTIC-TOP10",
+  "OWASP-AISVS",
+  "SG-CSA-AGENTIC"
+ ]
+}

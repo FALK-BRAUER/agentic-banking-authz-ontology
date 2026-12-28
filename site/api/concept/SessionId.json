@@ -1,0 +1,49 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SessionId",
+ "localName": "SessionId",
+ "label": "Session ID",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses__sessionid",
+    "label": "uses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "fromLabel": "Customer",
+    "fromUrl": "Customer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IN-AA#11",
+   "source": "IN-AA",
+   "section": null,
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "IN-AA#11",
+   "source": "IN-AA",
+   "section": "term: session id",
+   "url": "https://specifications.rebit.org.in/NBFC-AA%20API%20Specification_Core_Final_08Nov.pdf"
+  }
+ ],
+ "sources": [
+  "IN-AA"
+ ]
+}

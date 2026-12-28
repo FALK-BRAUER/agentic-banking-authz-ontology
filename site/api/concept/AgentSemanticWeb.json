@@ -1,0 +1,314 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+ "localName": "AgentSemanticWeb",
+ "label": "Agent (provenance)",
+ "definition": "An entity that bears some form of responsibility for an activity, the existence of an entity or another agent's activity",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c24532543",
+   "label": "Running software",
+   "url": "Cn7c24532543.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "Person.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+   "label": "Software agent",
+   "url": "SoftwareAgent.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/disjoint_with__rolesemanticweb",
+    "label": "disjoint with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+    "targetLabel": "Organisational role",
+    "targetUrl": "RoleSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/headOf",
+    "label": "headOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds__post",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "targetLabel": "Post",
+    "targetUrl": "Post.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/memberOf",
+    "label": "member of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/qualifiedDelegation",
+    "label": "qualifiedDelegation",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+    "targetLabel": "Delegation",
+    "targetUrl": "DelegationAiGovernanceSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsto__post",
+    "label": "reportsto",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "targetLabel": "Post",
+    "targetUrl": "Post.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attributedTo",
+    "label": "attributedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldby__agentsemanticweb",
+    "label": "heldby",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "fromLabel": "Post",
+    "fromUrl": "Post.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgencyAiGovernance",
+    "fromLabel": "Agency",
+    "fromUrl": "AgencyAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+    "fromLabel": "Relationship actor",
+    "fromUrl": "ActorSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Agentrole",
+    "fromLabel": "Agent role",
+    "fromUrl": "Agentrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "fromLabel": "Party role",
+    "fromUrl": "Partyrole.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+    "fromLabel": "Responsible party",
+    "fromUrl": "Responsibleparty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Post",
+    "fromLabel": "Post",
+    "fromUrl": "Post.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasAssociatedWith",
+    "label": "wasAssociatedWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "fromLabel": "Activity",
+    "fromUrl": "Activity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "W3C-ORG#22",
+   "source": "W3C-ORG",
+   "section": null,
+   "url": "https://www.w3.org/ns/org.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-ORG#22",
+   "source": "W3C-ORG",
+   "section": "term: agent",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Indicates that a person is the leader or formal head of the Organization. This will normally mean that they are the root of the `org:reportsTo` (acyclic) graph, though an organization may have more th"
+  },
+  {
+   "kind": "term",
+   "record": "PROV-O#2",
+   "source": "PROV-O",
+   "section": "term: agent",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "An agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity."
+  }
+ ],
+ "sources": [
+  "PROV-O",
+  "W3C-ORG"
+ ]
+}

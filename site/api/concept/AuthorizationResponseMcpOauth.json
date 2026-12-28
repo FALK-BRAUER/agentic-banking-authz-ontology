@@ -1,0 +1,152 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+ "localName": "AuthorizationResponseMcpOauth",
+ "label": "Authorization response",
+ "definition": "A record that the authorization server returns to the client from the authorization endpoint, carrying a code with issuer or an error",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+    "targetLabel": "Authorization code",
+    "targetUrl": "AuthorizationCodeOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08#859",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "an authorization code contained in an authorization response"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+    "targetLabel": "Authorization request",
+    "targetUrl": "AuthorizationRequestMcpOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE-C08#789",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08#198",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP authorization servers **SHOULD** include the `iss` parameter in authorization responses"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error",
+   "label": "error",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error_description",
+   "label": "error_description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error_uri",
+   "label": "error_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9470#19",
+   "source": "RFC9470",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#4",
+   "source": "MCP-AUTHZ",
+   "section": "term: authorization response",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "On receiving the authorization response, MCP clients **MUST** apply the validation"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#21",
+   "source": "RFC8707",
+   "section": "term: authorization response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "the error code \"invalid_target\" as the value of the \"error\" parameter"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#19",
+   "source": "RFC9470",
+   "section": "term: authorization response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "otherwise, the authorization request fails and returns an unmet_authentication_requirements error as defined in [OIDCUAR]."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#6",
+   "source": "FAPI2-SEC",
+   "section": "term: authorization response",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "MCP-AUTHZ",
+  "RFC8707",
+  "RFC9470"
+ ]
+}

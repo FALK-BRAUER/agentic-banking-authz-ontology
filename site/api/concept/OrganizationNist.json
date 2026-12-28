@@ -1,0 +1,614 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationNist",
+ "localName": "OrganizationNist",
+ "label": "organization [NIST]",
+ "definition": "Mechanisms are in place to inventory AI systems […] and are resourced according to organizational risk priorities.",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPartner",
+    "label": "hasPartner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partner",
+    "targetLabel": "partner",
+    "targetUrl": "Partner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-AIRMF#29",
+   "source": "NIST-AIRMF",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#41",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Align account management processes with personnel termination and transfer processes.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#42",
+   "source": "NIST-800-53",
+   "section": "AC-6(1) Least Privilege | Authorize Access to Security Functions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Authorize access for [Assignment: organization-defined individuals or roles] to: […] [Assignment: organization-defined security functions (deployed in hardware, software, and firmware)]; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#43",
+   "source": "NIST-800-53",
+   "section": "AC-6(1) Least Privilege | Authorize Access to Security Functions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Authorize access for [Assignment: organization-defined individuals or roles] to: […] [Assignment: organization-defined security-relevant information].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#44",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Authorize access to the system based on: […] [Assignment: organization-defined attributes (as required)];",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#45",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Authorize access to the system based on: […] A valid access authorization;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#46",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Authorize access to the system based on: […] Intended system usage; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#47",
+   "source": "NIST-800-53",
+   "section": "AC-5 Separation of Duties",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Define system access authorizations to support separation of duties.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#48",
+   "source": "NIST-800-53",
+   "section": "PS-6 Access Agreements",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Develop and document access agreements for organizational systems;",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#49",
+   "source": "NIST-800-53",
+   "section": "AC-6 Least Privilege",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users) that are necessary to accomplish assigned organizational tasks.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#50",
+   "source": "NIST-800-53",
+   "section": "AC-2(11) Account Management | Usage Conditions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce [Assignment: organization-defined circumstances and/or usage conditions] for [Assignment: organization-defined system accounts].",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#51",
+   "source": "NIST-800-53",
+   "section": "AC-2(7) Account Management | Privileged User Accounts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Establish and administer privileged user accounts in accordance with [Selection: a role- based access scheme; an attribute-based access scheme];",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#52",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group; and",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#53",
+   "source": "NIST-800-53",
+   "section": "AC-5 Separation of Duties",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Identify and document [Assignment: organization-defined duties of individuals requiring",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#54",
+   "source": "NIST-800-53",
+   "section": "AC-2(6) Account Management | Dynamic Privilege Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Implement [Assignment: organization-defined dynamic privilege management capabilities].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#55",
+   "source": "NIST-800-53",
+   "section": "PS-5 Personnel Transfer",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Initiate [Assignment: organization-defined transfer or reassignment actions] within [Assignment: organization-defined time period following the formal transfer action];",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#56",
+   "source": "NIST-800-53",
+   "section": "IA-4 Identifier Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Manage system identifiers by: […] Assigning the identifier to the intended individual, group, role, service, or device; and",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#57",
+   "source": "NIST-800-53",
+   "section": "IA-4 Identifier Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Manage system identifiers by: […] Preventing reuse of identifiers for [Assignment: organization-defined time period].",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#58",
+   "source": "NIST-800-53",
+   "section": "IA-4 Identifier Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Manage system identifiers by: […] Selecting an identifier that identifies an individual, group, role, service, or device;",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#59",
+   "source": "NIST-800-53",
+   "section": "PS-5 Personnel Transfer",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Modify access authorization as needed to correspond with any changes in operational need due to reassignment or transfer; and",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#60",
+   "source": "NIST-800-53",
+   "section": "AC-2(7) Account Management | Privileged User Accounts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Monitor changes to roles or attributes; and",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#61",
+   "source": "NIST-800-53",
+   "section": "AC-2(7) Account Management | Privileged User Accounts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Monitor privileged role or attribute assignments;",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#62",
+   "source": "NIST-800-53",
+   "section": "PS-5 Personnel Transfer",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Notify [Assignment: organization-defined personnel or roles] within [Assignment: organization-defined time period].",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#63",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Notify account managers and [Assignment: organization-defined personnel or roles] within: […] [Assignment: organization-defined time period] when accounts are no longer required;",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#64",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Notify account managers and [Assignment: organization-defined personnel or roles] within: […] [Assignment: organization-defined time period] when system usage or need-to-know changes for an individual;",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#65",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Notify account managers and [Assignment: organization-defined personnel or roles] within: […] [Assignment: organization-defined time period] when users are terminated or transferred; and",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#66",
+   "source": "NIST-800-53",
+   "section": "AC-2(9) Account Management | Restrictions on Use of Shared and Group Accounts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Only permit the use of shared and group accounts that meet [Assignment: organization- defined conditions for establishing shared and group accounts].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#67",
+   "source": "NIST-800-53",
+   "section": "AC-6(7) Least Privilege | Review of User Privileges",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Reassign or remove privileges, if necessary, to correctly reflect organizational mission and business needs.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#68",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#69",
+   "source": "NIST-800-53",
+   "section": "AC-6(2) Least Privilege | Non-privileged Access for Nonsecurity Functions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Require that users of system accounts (or roles) with access to [Assignment: organization- defined security functions or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#70",
+   "source": "NIST-800-53",
+   "section": "AC-6(7) Least Privilege | Review of User Privileges",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Review [Assignment: organization-defined frequency] the privileges assigned to [Assignment: organization-defined roles or classes of users]",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#71",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Review accounts for compliance with account management requirements [Assignment: organization-defined frequency];",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#72",
+   "source": "NIST-800-53",
+   "section": "PS-5 Personnel Transfer",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Review and confirm ongoing operational need for current logical and physical access authorizations to systems and facilities when individuals are reassigned or transferred to other positions within the organization;",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#73",
+   "source": "NIST-800-53",
+   "section": "PS-6 Access Agreements",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Review and update the access agreements [Assignment: organization-defined frequency]; and",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#74",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Specify: […] Access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account;",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#75",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Specify: […] Authorized users of the system;",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#76",
+   "source": "NIST-800-53",
+   "section": "AC-2 Account Management",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Specify: […] Group and role membership; and",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#77",
+   "source": "NIST-800-53",
+   "section": "PS-4 Personnel Termination",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Upon termination of individual employment: […] Terminate or revoke any authenticators and credentials associated with the individual;",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#78",
+   "source": "NIST-800-53",
+   "section": "PS-4 Personnel Termination",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Upon termination of individual employment: […] Disable system access within [Assignment: organization-defined time period];",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#79",
+   "source": "NIST-800-53",
+   "section": "PS-6 Access Agreements",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Verify that individuals requiring access to organizational information and systems: […] Re-sign access agreements to maintain access to organizational systems when access agreements have been updated or [Assignment: organization-defined frequency].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#80",
+   "source": "NIST-800-53",
+   "section": "PS-6 Access Agreements",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Verify that individuals requiring access to organizational information and systems: […] Sign appropriate access agreements prior to being granted access; and",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#52",
+   "source": "NIST-800-63-4",
+   "section": "3.8 Artificial Intelligence and Machine Learning in Identity Systems",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "All uses of AI/ML SHALL be documented and communicated to organizations that rely on these systems.",
+   "verb": "SHALL",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#53",
+   "source": "NIST-800-63-4",
+   "section": "3.8 Artificial Intelligence and Machine Learning in Identity Systems",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "All organizations that use AI/ML SHALL provide information to any entities that use their technology on the methods and techniques used for training their models, a description of the data sets used in training, information on the frequency of model updates, and the results of all testing",
+   "verb": "SHALL",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#54",
+   "source": "NIST-800-63-4",
+   "section": "3.3.3.2 Selecting Initial AAL",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Organizations should consider the legal, regulatory, or policy requirements that govern online services when making decisions regarding the application of authentication assurance levels and authentication mechanisms.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#55",
+   "source": "NIST-800-63-4",
+   "section": "3.3.3.2 Selecting Initial AAL",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The organization SHALL document whether authentication is needed for their online service and, if it is, SHALL select an initial AAL for each user group based on the effective impact level determination from Sec. 3.2.4.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#56",
+   "source": "NIST-800-63-4",
+   "section": "3.8 Artificial Intelligence and Machine Learning in Identity Systems",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "All organizations that use AI/ML systems or rely on services that use these systems SHOULD implement the NIST AI Risk Management Framework ([NISTAIRMF]) to evaluate the risks that may be introduced by such systems.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#57",
+   "source": "NIST-800-63-4",
+   "section": "3.3.3.2 Selecting Initial AAL",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "If the online service requires authentication to be implemented, an initial AAL is selected through a simple mapping process: • Low impact: AAL1 • Moderate impact: AAL2 • High impact: AAL3",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#58",
+   "source": "NIST-800-63-4",
+   "section": "3.3.3.2 Selecting Initial AAL",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The initial selection assumes that higher potential impacts of failures in the authentication process should be mitigated by higher assurance processes.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#59",
+   "source": "NIST-800-63-4",
+   "section": "2.4 Federation and Assertions",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The organization needs the ability to centrally manage account life cycles, including account revocation and the binding of new authenticators.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#29",
+   "source": "NIST-AIRMF",
+   "section": "5.1 Govern",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Mechanisms are in place to inventory AI systems […] and are resourced according to organizational risk priorities.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#30",
+   "source": "NIST-AIRMF",
+   "section": "5.2 Map",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Processes for human oversight are defined, assessed,",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#31",
+   "source": "NIST-AIRMF",
+   "section": "GOVERN 6.1 Third-party risk",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Policies and procedures are in place that address",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#32",
+   "source": "NIST-AIRMF",
+   "section": "MANAGE 2.4 Supersede, disengage, deactivate",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Mechanisms are in place and applied, and respon-",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#33",
+   "source": "NIST-AIRMF",
+   "section": "GOVERN 6.2 Third-party contingency",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Contingency processes are in place to handle",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#34",
+   "source": "NIST-AIRMF",
+   "section": "GOVERN 1.7 Decommissioning",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Processes and procedures are in place for decom-",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#35",
+   "source": "NIST-AIRMF",
+   "section": "GOVERN 2.1 Roles and responsibilities",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Roles and responsibilities and lines of communi-",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#36",
+   "source": "NIST-AIRMF",
+   "section": "MANAGE 4.1 Post-deployment monitoring",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Post-deployment AI system monitoring plans",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#37",
+   "source": "NIST-AIRMF",
+   "section": "GOVERN 2.2 Training",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "The organization’s personnel and partners receive",
+   "verb": null,
+   "stage": null
+  }
+ ],
+ "sources": [
+  "NIST-800-53",
+  "NIST-800-63-4",
+  "NIST-AIRMF"
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+ "localName": "AuthorizationCodeOauth",
+ "label": "Authorization code",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+   "label": "Authorization grant",
+   "url": "AuthorizationGrant.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+    "targetLabel": "Public key",
+    "targetUrl": "PublicKey.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#4",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization code is obtained by using an authorization server as an intermediary between the client and resource owner."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauthState",
+    "targetLabel": "AuthorizationCodeOauthState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "AuthorizationGrant.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "Cn0c313ffdad.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#3",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "an intermediate representation of the authorization grant (the authorization code)"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08#859",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "an authorization code contained in an authorization response"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+    "fromLabel": "Authorization response",
+    "fromUrl": "AuthorizationResponseMcpOauth.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lifetime",
+   "label": "lifetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FAPI2-SEC#3",
+   "source": "FAPI2-SEC",
+   "section": null,
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#4",
+   "source": "RFC6749",
+   "section": "term: authorization code",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The authorization code is obtained by using an authorization server as an intermediary between the client and resource owner."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#4",
+   "source": "RFC9449",
+   "section": "term: authorization code",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Binding the authorization code issued to the client's proof-of- possession key can enable end-to-end binding of the entire authorization flow."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#2",
+   "source": "MCP-AUTHZ",
+   "section": "term: authorization code",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "before transmitting the authorization code to any token endpoint:"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#3",
+   "source": "RFC8707",
+   "section": "term: authorization code",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "In the code flow (Section 4.1 of OAuth 2.0 [RFC6749]) where an intermediate representation of the authorization grant (the authorization code) is returned from the authorization endpoint"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#3",
+   "source": "FAPI2-SEC",
+   "section": "term: authorization code",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "MCP-AUTHZ",
+  "RFC6749",
+  "RFC8707",
+  "RFC9449"
+ ]
+}

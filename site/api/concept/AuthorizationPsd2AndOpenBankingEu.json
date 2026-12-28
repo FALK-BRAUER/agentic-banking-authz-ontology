@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPsd2AndOpenBankingEu",
+ "localName": "AuthorizationPsd2AndOpenBankingEu",
+ "label": "Transaction authorisation",
+ "definition": "An event in which a payment service user authorises a transaction at the bank interface, possibly by several users before execution",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MultilevelSca",
+    "targetLabel": "Multilevel SCA",
+    "targetUrl": "MultilevelSca.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#161",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The related payment initiation cannot yet be executed since a multilevel SCA is mandated."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#161",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#161",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: authorization",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The related payment initiation cannot yet be executed since a multilevel SCA is mandated."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#161",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The related payment initiation cannot yet be executed since a multilevel SCA is mandated.",
+   "verb": "mandated",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

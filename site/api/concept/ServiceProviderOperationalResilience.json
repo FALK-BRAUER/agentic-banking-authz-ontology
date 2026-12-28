@@ -1,0 +1,245 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+ "localName": "ServiceProviderOperationalResilience",
+ "label": "Service provider",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assessedBy",
+    "label": "assessed by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "targetLabel": "Bank",
+    "targetUrl": "BankOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/liableFor",
+    "label": "liable for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+    "targetLabel": "Sub-contractor",
+    "targetUrl": "SubContractor.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/notifies",
+    "label": "notifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "targetLabel": "Bank",
+    "targetUrl": "BankOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/NotificationOfSubContractorEngagement",
+    "targetLabel": "Sub-contractor engagement notification",
+    "targetUrl": "NotificationOfSubContractorEngagement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08R#714",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses__subcontractor",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+    "targetLabel": "Sub-contractor",
+    "targetUrl": "SubContractor.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "fromLabel": "Bank",
+    "fromUrl": "BankOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#15",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+    "fromLabel": "Sub-contractor",
+    "fromUrl": "SubContractor.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DueDiligence",
+    "fromLabel": "Due diligence",
+    "fromUrl": "DueDiligence.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessRight",
+    "fromLabel": "access right",
+    "fromUrl": "AccessRight.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ability_to_meet_obligations_under_outsourcing_arrangement",
+   "label": "ability_to_meet_obligations_under_outsourcing_arrangement",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/business_reputation",
+   "label": "business_reputation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/capability_to_employ_high_standard_of_care",
+   "label": "capability_to_employ_high_standard_of_care",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/physical_and_it_security_control",
+   "label": "physical_and_it_security_control",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-OUTSOURCING#13",
+   "source": "MAS-OUTSOURCING",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#13",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: service provider",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#72",
+   "source": "PRA-SS2-21",
+   "section": "term: service provider",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#10",
+   "source": "MAS-TRM",
+   "section": "term: service provider",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#142",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#143",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5.4 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "expects",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#55",
+   "source": "MAS-TRM",
+   "section": "9.1 User Access Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS2-21#72",
+   "source": "PRA-SS2-21",
+   "section": "9.9 Sub-outsourcing",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS2-21#73",
+   "source": "PRA-SS2-21",
+   "section": "9.3 Sub-outsourcing",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS2-21#74",
+   "source": "PRA-SS2-21",
+   "section": "9.9 Sub-outsourcing",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING",
+  "MAS-TRM",
+  "PRA-SS2-21"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8b592851eb",
+ "localName": "Cn8b592851eb",
+ "label": "Regulator's agent",
+ "definition": "A party role that is appointed by a regulator to act on its behalf, for example to access information",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#1",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: agent",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-OUTSOURCING"
+ ]
+}

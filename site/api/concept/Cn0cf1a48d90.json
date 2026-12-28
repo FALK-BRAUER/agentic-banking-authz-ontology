@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0cf1a48d90",
+ "localName": "Cn0cf1a48d90",
+ "label": "Agent identity check",
+ "definition": "A system role that binds each proposed action to a recognised, registered agent and verifies it against the agent's registry entry before any other evaluation",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cndb709d7212",
+    "targetLabel": "Agent identity registry",
+    "targetUrl": "Cndb709d7212.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#2",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#2",
+   "source": "MAS-SAFR",
+   "section": "term: agent identity",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

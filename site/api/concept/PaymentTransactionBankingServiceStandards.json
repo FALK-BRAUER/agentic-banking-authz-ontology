@@ -1,0 +1,95 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionBankingServiceStandards",
+ "localName": "PaymentTransactionBankingServiceStandards",
+ "label": "payment transaction [Banking service standards]",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionBankingServiceStandardsState",
+    "targetLabel": "PaymentTransactionBankingServiceStandardsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/status",
+    "label": "status",
+    "target": "http://www.w3.org/2001/XMLSchema#string",
+    "targetLabel": "string",
+    "targetUrl": null,
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/moneytransfertransactionsourceaccount",
+   "label": "moneytransfertransactionsourceaccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/moneytransfertransactiontargetaccount",
+   "label": "moneytransfertransactiontargetaccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/moneytransferusedmethod",
+   "label": "moneytransferusedmethod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymenttransactioninitiator_involvement_initiator",
+   "label": "paymenttransactioninitiator_involvement_initiator",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymenttransactionstatus",
+   "label": "paymenttransactionstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymenttransactionusedmechanism",
+   "label": "paymenttransactionusedmechanism",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#109",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

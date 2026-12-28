@@ -1,0 +1,486 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OpenidProvider",
+ "localName": "OpenidProvider",
+ "label": "OpenID provider",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "AuthorizationServer.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TokenErrorResponse",
+    "targetLabel": "Token error response",
+    "targetUrl": "TokenErrorResponse.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#21",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#15",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+    "fromLabel": "Relying party",
+    "fromUrl": "RelyingPartyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#12",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+    "fromLabel": "ID token",
+    "fromUrl": "IdToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#4",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8e77384b0a",
+    "fromLabel": "CIBA authentication request",
+    "fromUrl": "Cn8e77384b0a.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_authentication_endpoint",
+   "label": "backchannel_authentication_endpoint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/backchannel_authentication_request_signing_alg_values_supported",
+   "label": "backchannel_authentication_request_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_types_supported",
+   "label": "grant_types_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_methods_supported",
+   "label": "token_endpoint_auth_methods_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_endpoint_auth_signing_alg_values_supported",
+   "label": "token_endpoint_auth_signing_alg_values_supported",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CIBA#13",
+   "source": "CIBA",
+   "section": null,
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#14",
+   "source": "OIDC-CORE",
+   "section": "term: openid provider",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#13",
+   "source": "CIBA",
+   "section": "term: openid provider",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#138",
+   "source": "CIBA",
+   "section": "10 Getting the Authentication Result",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#139",
+   "source": "CIBA",
+   "section": "8 OpenID Provider Obtains End-User Consent/Authorization",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#140",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#141",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#142",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#143",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#144",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#145",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#146",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#147",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#148",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#149",
+   "source": "CIBA",
+   "section": "5 Poll, Ping, and Push Modes",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#150",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#151",
+   "source": "CIBA",
+   "section": "4 Registration and Discovery Metadata",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#152",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#153",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#154",
+   "source": "CIBA",
+   "section": "7.3 Successful Authentication Request Acknowledgement",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#155",
+   "source": "CIBA",
+   "section": "10.2 Ping Callback",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#156",
+   "source": "CIBA",
+   "section": "10.3.1 Successful Token Delivery",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#157",
+   "source": "CIBA",
+   "section": "5 Poll, Ping, and Push Modes",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#158",
+   "source": "CIBA",
+   "section": "10.1.1 Successful Token Response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#159",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#160",
+   "source": "CIBA",
+   "section": "11 Token Error Response",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#161",
+   "source": "CIBA",
+   "section": "10.1 Token Request Using CIBA Grant Type",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#162",
+   "source": "CIBA",
+   "section": "7.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#163",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#164",
+   "source": "CIBA",
+   "section": "7.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "CIBA#165",
+   "source": "CIBA",
+   "section": "14 Security Considerations",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#109",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#110",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#111",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#112",
+   "source": "OIDC-CORE",
+   "section": "3.1.2.2 Authentication Request Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#113",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#114",
+   "source": "OIDC-CORE",
+   "section": "3.1.2.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#115",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#116",
+   "source": "OIDC-CORE",
+   "section": "15.1 Mandatory to Implement Features for All OpenID Providers",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "OIDC-CORE"
+ ]
+}

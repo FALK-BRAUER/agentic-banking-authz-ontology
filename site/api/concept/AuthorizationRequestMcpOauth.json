@@ -1,0 +1,309 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+ "localName": "AuthorizationRequestMcpOauth",
+ "label": "Authorization request",
+ "definition": "A record that a client sends to the authorization endpoint to ask the resource owner's authorization, with parameters such as scope, resource, authorization details and acr values",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+   "label": "Authentication request",
+   "url": "AuthenticationRequest.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#5",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used in an authorization request to the authorization endpoint, it indicates the identity of the protected resource(s) to which access is being requested."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+    "targetLabel": "Resource identifier",
+    "targetUrl": "ResourceIdentifier.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#5",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used in an authorization request to the authorization endpoint, it indicates the identity of the protected resource(s) to which access is being requested."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauthState",
+    "targetLabel": "AuthorizationRequestMcpOauthState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/derivesAuthenticationFrom",
+    "label": "derivesAuthenticationFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE-C08#789",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+    "fromLabel": "Authorization response",
+    "fromUrl": "AuthorizationResponseMcpOauth.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr_value",
+   "label": "acr_value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/client_id",
+   "label": "client_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop_jkt",
+   "label": "dpop_jkt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_id",
+   "label": "grant_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_management_action",
+   "label": "grant_management_action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/max_age",
+   "label": "max_age",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/request_uri",
+   "label": "request_uri",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/response_type",
+   "label": "response_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/state",
+   "label": "state",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9470#5",
+   "source": "RFC9470",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#3",
+   "source": "MCP-AUTHZ",
+   "section": "term: authorization request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** be included in both authorization requests and token requests."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#5",
+   "source": "FAPI2-SEC",
+   "section": "term: authorization request",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#21",
+   "source": "RFC9396",
+   "section": "term: authorization request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "This specification introduces a new parameter authorization_details that allows clients to specify their fine-grained authorization requirements using the expressiveness of JSON [RFC8259] data structu"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#5",
+   "source": "RFC9470",
+   "section": "term: authorization request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The acr_values and max_age authorization request parameters are both OPTIONAL parameters defined in Section 3.1.2.1. of [OIDC]."
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#3",
+   "source": "OAUTH-GM",
+   "section": "term: authorization request",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#5",
+   "source": "RFC9449",
+   "section": "term: authorization request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "This specification defines the dpop_jkt authorization request parameter for this purpose."
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#10",
+   "source": "AU-CDR",
+   "section": "term: authorization request",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "this scope **MUST** be present on each authentication request."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#5",
+   "source": "RFC8707",
+   "section": "term: authorization request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "When the \"resource\" parameter is used in an authorization request to the authorization endpoint, it indicates the identity of the protected resource(s) to which access is being requested."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#26",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "It SHOULD NOT include a query component, but it is recognized that there are cases that make a query component a useful and necessary part of the resource parameter, such as when one or more query parameters are used to scope requests to an application.",
+   "verb": "SHOULD NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#27",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Its value MUST be an absolute URI, as specified by Section 4.3 of [RFC3986].",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#28",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Multiple \"resource\" parameters MAY be used to indicate that the requested token is intended to be used at multiple resources.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8707#29",
+   "source": "RFC8707",
+   "section": "2 Resource Parameter",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "The URI MUST NOT include a fragment component.",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "FAPI2-SEC",
+  "MCP-AUTHZ",
+  "OAUTH-GM",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470"
+ ]
+}

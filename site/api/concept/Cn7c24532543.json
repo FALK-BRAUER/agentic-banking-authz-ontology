@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c24532543",
+ "localName": "Cn7c24532543",
+ "label": "Running software",
+ "definition": "A software agent that is running software bearing responsibility for an activity",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+   "label": "Agent (provenance)",
+   "url": "AgentSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PROV-O#11",
+   "source": "PROV-O",
+   "section": "term: software agent",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "A software agent is running software."
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

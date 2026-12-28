@@ -1,0 +1,277 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+ "localName": "Prohibition",
+ "label": "Prohibition",
+ "definition": "A constraint that is a rule stating the inability to perform an action over an asset",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+   "label": "Rule",
+   "url": "Rule.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates_target__targetpolicyengines",
+    "label": "evaluates target",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+    "targetLabel": "Target",
+    "targetUrl": "TargetPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VirtualDocument",
+    "targetLabel": "Virtual document",
+    "targetUrl": "VirtualDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "targetLabel": "Rule party",
+    "targetUrl": "PartyPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "targetLabel": "Rule party",
+    "targetUrl": "PartyPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+    "targetLabel": "Condition",
+    "targetUrl": "ConditionPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasConstraint",
+    "label": "has constraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRemedy",
+    "label": "hasRemedy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "targetLabel": "Duty",
+    "targetUrl": "Duty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+    "targetLabel": "Logical constraint",
+    "targetUrl": "LogicalConstraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "targetLabel": "Rule",
+    "targetUrl": "Rule.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+    "targetLabel": "Asset",
+    "targetUrl": "AssetPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/prohibits",
+    "label": "prohibits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/prohibits",
+    "label": "prohibits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/prohibits",
+    "label": "prohibits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/prohibits",
+    "label": "prohibits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/prohibits",
+    "label": "prohibits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/adviceexpression",
+   "label": "adviceexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/condition",
+   "label": "condition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/effect",
+   "label": "effect",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/obligationexpression",
+   "label": "obligationexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ruleid",
+   "label": "ruleid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/target",
+   "label": "target",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uid",
+   "label": "uid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#18",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#18",
+   "source": "ODRL22",
+   "section": "term: Prohibition",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "The inability to perform an Action over an Asset."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

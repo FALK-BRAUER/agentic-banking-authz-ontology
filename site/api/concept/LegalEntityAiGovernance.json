@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntityAiGovernance",
+ "localName": "LegalEntityAiGovernance",
+ "label": "legal entity [AI governance]",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+    "targetLabel": "ai agent [AI governance]",
+    "targetUrl": "AiAgentAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#50",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#50",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Knowledge and intention",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

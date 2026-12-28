@@ -1,0 +1,351 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+ "localName": "PaymentAccount",
+ "label": "Payment account",
+ "definition": "A record that is an account held in the name of one or more payment service users and used for the execution of payment transactions",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+   "label": "Account",
+   "url": "AccountSemanticWeb.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MulticurrencyAccount",
+   "label": "multicurrency account",
+   "url": "MulticurrencyAccount.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedAccount",
+   "label": "Protected account",
+   "url": "ProtectedAccount.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldBy",
+    "label": "held by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Person",
+    "targetLabel": "Natural person",
+    "targetUrl": "Person.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccountState",
+    "targetLabel": "PaymentAccountState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#11",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "after being authenticated for accessing its payment account online"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionPsd2AndOpenBankingEu",
+    "fromLabel": "Authenticated session",
+    "fromUrl": "AuthenticatedSessionPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/allowsOrdersFrom",
+    "label": "allowsOrdersFrom",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payer",
+    "fromUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#2",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn991d4ccf5d",
+    "fromLabel": "Account agreement",
+    "fromUrl": "Cn991d4ccf5d.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#1",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "an online service to provide consolidated information on one or more payment accounts held by the payment service user"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+    "fromLabel": "AIS",
+    "fromUrl": "AccountInformationService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#14",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "a service to initiate a payment order at the request of the payment service user with respect to a payment account held at another payment service provider;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationService",
+    "fromLabel": "PIS",
+    "fromUrl": "PaymentInitiationService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#6",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘credit transfer’ means a payment service for crediting a payee’s payment account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+    "fromLabel": "Credit transfer",
+    "fromUrl": "CreditTransfer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+    "fromLabel": "Payment order initiation transaction",
+    "fromUrl": "PaymentOrderInitiationTransaction.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#7",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘direct debit’ means a payment service for debiting a payer’s payment account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+    "fromLabel": "Direct debit",
+    "fromUrl": "DirectDebit.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#3",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+    "fromLabel": "Account holder (EUPG)",
+    "fromUrl": "AccountHolderSingaporePayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#13",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "an account held in the name of one or more payment service users"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#3",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "a payment service provider providing and maintaining a payment account for a payer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesInformationOn",
+    "label": "providesInformationOn",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+    "fromLabel": "AIS",
+    "fromUrl": "AccountInformationService.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/credit_value_date_of_refund_no_later_than_debit_date",
+   "label": "credit_value_date_of_refund_no_later_than_debit_date",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/held_in_name_or_unique_identifier_of_person",
+   "label": "held_in_name_or_unique_identifier_of_person",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/held_in_names_or_unique_identifiers_of_two_or_more_person",
+   "label": "held_in_names_or_unique_identifiers_of_two_or_more_person",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/holder",
+   "label": "holder",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/includes_bank_account_debit_card_credit_card_charge_card",
+   "label": "includes_bank_account_debit_card_credit_card_charge_card",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#13",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#10",
+   "source": "SG-PSA",
+   "section": "term: payment account",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "is held in the name, or associated with the unique identifier, of any person, and is used by that person for the initiation of a payment order or the execution of a payment transaction, or both"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#13",
+   "source": "UK-PSRS2017",
+   "section": "term: payment account",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment account” means an account held in the name of one or more payment service users which is used for the execution of payment transactions;"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#13",
+   "source": "PSD2",
+   "section": "term: payment account",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment account’ means an account held in the name of one or more payment service users which is used for the execution of payment transactions"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#96",
+   "source": "PSD2",
+   "section": "Article 65 Confirmation on the availability of funds",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "the payment account of the payer is accessible online at the time of the request;",
+   "verb": "shall",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

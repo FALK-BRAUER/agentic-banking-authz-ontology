@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3dd4df46a6",
+ "localName": "Cn3dd4df46a6",
+ "label": "Account access consent response payload",
+ "definition": "A message record that carries the account servicer's response about an account access consent",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW-C08#182",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| ConsentId | 1..1 | OBReadConsentResponse1/Data/ConsentId | Unique identification as assigned to identify the account access consent resource."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf1821f01c5",
+    "targetLabel": "Account access consent request payload",
+    "targetUrl": "Cnf1821f01c5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW-C08#168",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBReadConsentResponse1 object contains the same information as the OBReadConsent1, but with additional fields"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#7",
+   "source": "UK-OB-RW",
+   "section": "term: OBReadConsentResponse1",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The OBReadConsentResponse1 object will be used for the call to:"
+  }
+ ],
+ "sources": [
+  "UK-OB-RW"
+ ]
+}

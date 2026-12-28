@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Activeorhistoriccurrencycode",
+ "localName": "Activeorhistoriccurrencycode",
+ "label": "Currency code",
+ "definition": "A code that a maintenance agency allocates to a currency under the international identification scheme of ISO 4217",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#1",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Definition: A number of monetary units specified in an active or a historic currency where the unit of currency is explicit and compliant with ISO 4217."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Activeorhistoriccurrencyandamount",
+    "fromLabel": "Currency and amount",
+    "fromUrl": "Activeorhistoriccurrencyandamount.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#2",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#2",
+   "source": "ISO20022-PAY",
+   "section": "term: ActiveOrHistoricCurrencyCode",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "A code allocated to a currency by a Maintenance Agency under an international identification         scheme, as described in the latest edition of the international standard ISO 4217 \"Codes for the"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#121",
+   "source": "ISO20022-PAY",
+   "section": "6.2.3.2",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Valid active or historic            currency codes are registered with the ISO 4217 Maintenance Agency, consist of three (3)            contiguous letters, and may be or not be withdrawn on the day the message containing the Currency            is exchanged.",
+   "verb": "may",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

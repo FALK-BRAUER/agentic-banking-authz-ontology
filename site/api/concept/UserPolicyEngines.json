@@ -1,0 +1,141 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+ "localName": "UserPolicyEngines",
+ "label": "Relationship user",
+ "definition": "A system role in which an entity of a relationship-based authorisation model can be related to an object",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/can_be_related_to__object",
+    "label": "can be related to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "targetLabel": "object",
+    "targetUrl": "Object.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+    "targetLabel": "Authorization details type",
+    "targetUrl": "AuthorizationDetailsType.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Type",
+    "targetLabel": "Type",
+    "targetUrl": "Type.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#7",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **directly related user type** is an array specified in the type definition to indicate which types of users can be directly related to that relation."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna87001d4ec",
+    "fromLabel": "Directly related user type",
+    "fromUrl": "Cna87001d4ec.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returns all objects of a given type that a user has a specified relationship with."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn06771238fd",
+    "fromLabel": "List objects request",
+    "fromUrl": "Cn06771238fd.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasUser",
+    "label": "hasUser",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "fromLabel": "Relationship",
+    "fromUrl": "RelationshipPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relation",
+   "label": "relation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPENFGA#20",
+   "source": "OPENFGA",
+   "section": null,
+   "url": "https://openfga.dev/docs/concepts"
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#20",
+   "source": "OPENFGA",
+   "section": "term: user",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **user** is an entity in the system that can be related to an object."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

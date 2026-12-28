@@ -1,0 +1,494 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+ "localName": "Action",
+ "label": "Action",
+ "definition": "An event type that is an operation a subject attempts on a resource and that policies allow, prohibit or make mandatory",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn01aa1a0a97",
+   "label": "Irreversible action",
+   "url": "Cn01aa1a0a97.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnde3ed646ca",
+   "label": "High-risk AI operation",
+   "url": "Cnde3ed646ca.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UnauthorisedAction",
+   "label": "Unauthorised action",
+   "url": "UnauthorisedAction.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__constraint",
+    "label": "has refinement constraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inGroup",
+    "label": "in group",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ActionGroup",
+    "targetLabel": "Action group",
+    "targetUrl": "ActionGroup.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operatesOn",
+    "label": "operatesOn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "targetLabel": "Resource",
+    "targetUrl": "ResourcePolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#4",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/refinedBy",
+    "label": "refinedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#9",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A boolean expression that refines the semantics of an Action"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "fromLabel": "Constraint",
+    "fromUrl": "Constraint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#7",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/HumanApproval",
+    "fromLabel": "Human approval",
+    "fromUrl": "HumanApproval.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#32",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of decision requests, identified by definitions for resource, subject and action that a rule, policy, or policy set is intended to evaluate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+    "fromLabel": "Target",
+    "fromUrl": "TargetPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attempts",
+    "label": "attempts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+    "fromLabel": "Subject",
+    "fromUrl": "SubjectNistPolicyEnginesSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#5",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "asking the question “*Can this principal take this action on this resource in this context?*”."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "fromLabel": "Authorization request (policy engine)",
+    "fromUrl": "AuthorizationRequestPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#70",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Your actions and the *shape* of other entities are defined in the [schema](../schema/schema.html) for your application."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+    "fromLabel": "Schema",
+    "fromUrl": "Cne0c3d827fe.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#55",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "You can also group actions, where an action like `viewPhoto` can be classified as a member of the `readOnly` actions collection."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActionGroup",
+    "fromLabel": "Action group",
+    "fromUrl": "ActionGroup.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#9",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb53fc1cc91",
+    "fromLabel": "Governance envelope",
+    "fromUrl": "Cnb53fc1cc91.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-SCHEMA-C08#28",
+      "source": "CEDAR-SCHEMA",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/schema/schema.html",
+      "quote": "A namespace declaration identifies and defines a scope for all entity types, actions, and common types defined within it."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnc874519865",
+    "fromLabel": "Namespace",
+    "fromUrl": "Cnc874519865.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#1",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "which principals are allowed to perform which *actions*"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+    "fromLabel": "Requester",
+    "fromUrl": "PrincipalPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08#249",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuditLog",
+    "fromLabel": "Decision audit log",
+    "fromUrl": "AuditLog.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviews",
+    "label": "reviews",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#22",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+    "fromLabel": "Human oversight",
+    "fromUrl": "HumanOversight.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/parent_entity",
+   "label": "parent_entity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/property",
+   "label": "property",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#1",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#1",
+   "source": "XACML3",
+   "section": "term: action",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "An operation on a resource"
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#4",
+   "source": "AUTHZEN",
+   "section": "term: action",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#1",
+   "source": "ODRL22",
+   "section": "term: action",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "Actions may be allowed by Permissions, disallowed by Prohibitions, or made mandatory by Duties."
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#1",
+   "source": "CEDAR",
+   "section": "term: action",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "which principals are allowed to perform which *actions*, on which *resources*, and in a specific *context*."
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#75",
+   "source": "AUTHZEN",
+   "section": "5.3 Action",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#45",
+   "source": "CEDAR",
+   "section": "Entity",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "A schema also cannot define any attributes or tags for an action entity, though it may define parent entities (action groups), which must also have type `Action`.",
+   "verb": "must",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "CEDAR",
+  "ODRL22",
+  "XACML3"
+ ]
+}

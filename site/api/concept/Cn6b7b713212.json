@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6b7b713212",
+ "localName": "Cn6b7b713212",
+ "label": "FX e-trading platform",
+ "definition": "A system that allows market participants to execute trades",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE-C08#4222",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Prime Client uses an FX E-Trading Platform to execute FX trades"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnad129ff59e",
+    "fromLabel": "Prime brokerage client",
+    "fromUrl": "Cnad129ff59e.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#6",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: FX E-Trading Platform",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "FX E-Trading Platform: Any system that allows Market Participants to execute trades"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServerOauth",
+ "localName": "ServerOauth",
+ "label": "Server (DPoP)",
+ "definition": "A system role in which an authorization server or resource server receives a DPoP proof and must validate it",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "targetLabel": "DPoP proof",
+    "targetUrl": "DpopProof.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9449#16",
+      "source": "RFC9449",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+      "quote": "To validate a DPoP proof, the receiving server MUST ensure the following:"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers_with__serveroauth",
+    "label": "registers with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9449#16",
+   "source": "RFC9449",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#16",
+   "source": "RFC9449",
+   "section": "term: server",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following:"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#110",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "servers MUST only accept DPoP proofs for a limited time after their creation (preferably only for a relatively brief period on the order of seconds or minutes).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#111",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To accommodate for clock offsets, the server MAY accept DPoP proofs that carry an iat time in the reasonably near future (on the order of seconds or minutes).",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#112",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To accommodate for clock offsets, the server MAY accept DPoP proofs that carry an iat time in the reasonably near future (on the order of seconds or minutes).",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#113",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To limit this, servers MUST only accept DPoP proofs for a limited time after their creation (preferably only for a relatively brief period on the order of seconds or minutes).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#114",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 5.   The alg JOSE Header Parameter indicates a registered asymmetric digital signature algorithm [IANA.JOSE.ALGS], is not none, is supported by the application, and is acceptable per local policy.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#115",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "11.  The creation time of the JWT, as determined by either the iat claim or a server managed timestamp via the nonce claim, is within an acceptable window (see Section 11.1).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#116",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "3.   All required claims per Section 4.2 are contained in the JWT.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#117",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 11.  The creation time of the JWT, as determined by either the iat claim or a server managed timestamp via the nonce claim, is within an acceptable window (see Section 11.1).",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#118",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 4.   The typ JOSE Header Parameter has the value dpop+jwt.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#119",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 7.   The jwk JOSE Header Parameter does not contain a private key.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#120",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 1.   There is not more than one DPoP HTTP request header field.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#121",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Because clock skews between servers and clients may be large, servers MAY limit DPoP proof lifetimes by using server-provided nonce values containing the time at the server rather than comparing the client-supplied iat time to the time at the server.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#122",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Because clock skews between servers and clients may be large, servers MAY limit DPoP proof lifetimes by using server-provided nonce values containing the time at the server rather than comparing the client-supplied iat time to the time at the server.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#123",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "a server that is tracking jti values should reject DPoP proof JWTs with unnecessarily large jti values or store only a hash thereof.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#124",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "12.  If presented to a protected resource in conjunction with an access token, *  ensure that the value of the ath claim equals the hash of that access token, and",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#125",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "8.   The htm claim matches the HTTP method of the current request.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#126",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To validate a DPoP proof, the receiving server MUST ensure the following: […] 8.   The htm claim matches the HTTP method of the current request.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#127",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#128",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#129",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#130",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#131",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#132",
+   "source": "RFC9449",
+   "section": "11.3 DPoP Nonce Downgrade",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#133",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#134",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#135",
+   "source": "RFC9449",
+   "section": "11.1 DPoP Proof Replay",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#136",
+   "source": "RFC9449",
+   "section": "4.3 Checking DPoP Proofs",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "RFC9449"
+ ]
+}

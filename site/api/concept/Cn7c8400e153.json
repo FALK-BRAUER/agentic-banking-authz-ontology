@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c8400e153",
+ "localName": "Cn7c8400e153",
+ "label": "Respective function",
+ "definition": "A function role whose holder is the appropriate function within a bank's three lines of defence",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES-C08#197",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "fromLabel": "Bank",
+    "fromUrl": "BankOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#13",
+   "source": "BCBS-OPRES",
+   "section": "term: respective function",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "The term respective functions used in this document explicitly refers to the appropriate function(s) within the bank’s three lines of defence"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

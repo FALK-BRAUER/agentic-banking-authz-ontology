@@ -1,0 +1,28 @@
+{
+ "id": "READER-MICA",
+ "title": "Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA), EUR-Lex HTML text",
+ "issuer": "EU",
+ "version": null,
+ "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustodyArrangement",
+   "label": "custody arrangement",
+   "url": "../concept/CustodyArrangement.json",
+   "records": [
+    "READER-MICA-C08#235"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIssuer",
+   "label": "token issuer",
+   "url": "../concept/TokenIssuer.json",
+   "records": [
+    "READER-MICA-C08#2379"
+   ]
+  }
+ ]
+}

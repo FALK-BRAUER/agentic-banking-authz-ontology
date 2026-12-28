@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20139b02ce",
+ "localName": "Cn20139b02ce",
+ "label": "basketID",
+ "definition": "An identifier that the TPP gets as the result of the grouping transaction that creates a signing basket (our wording from usage)",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "targetLabel": "Signing basket",
+    "targetUrl": "SigningBasket.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#4",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "As result of the grouping transaction the TPP gets a basketID."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#4",
+   "source": "BERLIN-OPRULES",
+   "section": "term: basketID",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "As result of the grouping transaction the TPP gets a basketID."
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

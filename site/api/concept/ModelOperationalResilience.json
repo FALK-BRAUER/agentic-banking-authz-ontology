@@ -1,0 +1,110 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ModelOperationalResilience",
+ "localName": "ModelOperationalResilience",
+ "label": "model [Operational resilience]",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS1-23-C08#1317",
+      "source": "PRA-SS1-23",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn511a4623ab",
+    "fromLabel": "Exception",
+    "fromUrl": "Cn511a4623ab.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#12",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SystemAiGovernance",
+    "fromLabel": "System",
+    "fromUrl": "SystemAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/complexity_rating",
+   "label": "complexity_rating",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/materiality_rating",
+   "label": "materiality_rating",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PRA-SS1-23#7",
+   "source": "PRA-SS1-23",
+   "section": null,
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#32",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.3 Policies and procedures",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#33",
+   "source": "PRA-SS1-23",
+   "section": "Principle 5.2 Restrictions on model use",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#34",
+   "source": "PRA-SS1-23",
+   "section": "Principle 5.2 Restrictions on model use",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23"
+ ]
+}

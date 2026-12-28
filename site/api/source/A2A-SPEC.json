@@ -1,0 +1,384 @@
+{
+ "id": "A2A-SPEC",
+ "title": "Agent2Agent (A2A) Protocol Specification incl. a2a.proto (Agent Card)",
+ "issuer": "Linux Foundation (A2A Project)",
+ "version": "A2A 1.0.0 (repository tag v1.0.1): specification.md + spec a2a.proto",
+ "url": "https://a2a-protocol.org/latest/specification/",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "A2A Project (Linux Foundation); Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/A2aServer",
+   "label": "a2a server",
+   "url": "../concept/A2aServer.json",
+   "records": [
+    "A2A-SPEC#122",
+    "A2A-SPEC#123",
+    "A2A-SPEC#124",
+    "A2A-SPEC#125",
+    "A2A-SPEC#126",
+    "A2A-SPEC#127",
+    "A2A-SPEC#128",
+    "A2A-SPEC#129",
+    "A2A-SPEC#130",
+    "A2A-SPEC#131",
+    "A2A-SPEC#132",
+    "A2A-SPEC#133",
+    "A2A-SPEC#134",
+    "A2A-SPEC#135",
+    "A2A-SPEC#136",
+    "A2A-SPEC#137",
+    "A2A-SPEC#138",
+    "A2A-SPEC#139",
+    "A2A-SPEC#140",
+    "A2A-SPEC#141",
+    "A2A-SPEC#142",
+    "A2A-SPEC#143",
+    "A2A-SPEC#144",
+    "A2A-SPEC#145",
+    "A2A-SPEC#146",
+    "A2A-SPEC#147",
+    "A2A-SPEC#148",
+    "A2A-SPEC#149",
+    "A2A-SPEC#150",
+    "A2A-SPEC#151",
+    "A2A-SPEC#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAgentProtocols",
+   "label": "A2A remote agent",
+   "url": "../concept/AgentAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#152",
+    "A2A-SPEC#153",
+    "A2A-SPEC#154",
+    "A2A-SPEC#155",
+    "A2A-SPEC#156",
+    "A2A-SPEC#157",
+    "A2A-SPEC#158",
+    "A2A-SPEC#159",
+    "A2A-SPEC#160",
+    "A2A-SPEC#161",
+    "A2A-SPEC#162",
+    "A2A-SPEC#163",
+    "A2A-SPEC#164",
+    "A2A-SPEC#165",
+    "A2A-SPEC#166",
+    "A2A-SPEC#167",
+    "A2A-SPEC#168",
+    "A2A-SPEC#169",
+    "A2A-SPEC#170",
+    "A2A-SPEC-C08#144"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "A2A-SPEC#152"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCapability",
+   "label": "Agent capabilities",
+   "url": "../concept/AgentCapability.json",
+   "records": [
+    "A2A-SPEC#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+   "label": "Agent card",
+   "url": "../concept/AgentCardAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#171",
+    "A2A-SPEC#172",
+    "A2A-SPEC#173",
+    "A2A-SPEC#174",
+    "A2A-SPEC#175",
+    "A2A-SPEC#183",
+    "A2A-SPEC#184",
+    "A2A-SPEC#185",
+    "A2A-SPEC#186",
+    "A2A-SPEC#187",
+    "A2A-SPEC#188",
+    "A2A-SPEC#189",
+    "A2A-SPEC#4",
+    "A2A-SPEC-C08#1007"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardSignature",
+   "label": "Agent card signature",
+   "url": "../concept/AgentCardSignature.json",
+   "records": [
+    "A2A-SPEC#178",
+    "A2A-SPEC#179",
+    "A2A-SPEC#180",
+    "A2A-SPEC#181",
+    "A2A-SPEC#190",
+    "A2A-SPEC#191",
+    "A2A-SPEC#192",
+    "A2A-SPEC#193",
+    "A2A-SPEC#194",
+    "A2A-SPEC#195",
+    "A2A-SPEC#196",
+    "A2A-SPEC#197",
+    "A2A-SPEC#198",
+    "A2A-SPEC#199",
+    "A2A-SPEC#200",
+    "A2A-SPEC#201",
+    "A2A-SPEC#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentExtension",
+   "label": "Agent extension",
+   "url": "../concept/AgentExtension.json",
+   "records": [
+    "A2A-SPEC#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentInterface",
+   "label": "Agent interface",
+   "url": "../concept/AgentInterface.json",
+   "records": [
+    "A2A-SPEC#182",
+    "A2A-SPEC#202",
+    "A2A-SPEC#203",
+    "A2A-SPEC#204",
+    "A2A-SPEC#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentProvider",
+   "label": "Agent provider",
+   "url": "../concept/AgentProvider.json",
+   "records": [
+    "A2A-SPEC#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSkill",
+   "label": "Agent skill",
+   "url": "../concept/AgentSkill.json",
+   "records": [
+    "A2A-SPEC#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApiKeySecurityScheme",
+   "label": "API key security scheme",
+   "url": "../concept/ApiKeySecurityScheme.json",
+   "records": [
+    "A2A-SPEC#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientAgentProtocols",
+   "label": "A2A client",
+   "url": "../concept/ClientAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#1",
+    "A2A-SPEC#206",
+    "A2A-SPEC#207",
+    "A2A-SPEC#208",
+    "A2A-SPEC#209",
+    "A2A-SPEC#210",
+    "A2A-SPEC#211",
+    "A2A-SPEC#212",
+    "A2A-SPEC#213",
+    "A2A-SPEC#214",
+    "A2A-SPEC#215",
+    "A2A-SPEC#216",
+    "A2A-SPEC#217",
+    "A2A-SPEC#218",
+    "A2A-SPEC#219",
+    "A2A-SPEC#220",
+    "A2A-SPEC#221",
+    "A2A-SPEC#222",
+    "A2A-SPEC#223",
+    "A2A-SPEC#224",
+    "A2A-SPEC#225",
+    "A2A-SPEC#76",
+    "A2A-SPEC-C08#1979"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06772efde7",
+   "label": "Extension",
+   "url": "../concept/Cn06772efde7.json",
+   "records": [
+    "A2A-SPEC#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0b120b580f",
+   "label": "A2A OAuth flows configuration",
+   "url": "../concept/Cn0b120b580f.json",
+   "records": [
+    "A2A-SPEC#21",
+    "A2A-SPEC-C08#4184",
+    "A2A-SPEC-C08#4185"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2676728235",
+   "label": "Agent registry",
+   "url": "../concept/Cn2676728235.json",
+   "records": [
+    "A2A-SPEC#10",
+    "A2A-SPEC-C08#1979"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8f7f1d85a3",
+   "label": "A2A device code flow configuration",
+   "url": "../concept/Cn8f7f1d85a3.json",
+   "records": [
+    "A2A-SPEC#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc73bae49c9",
+   "label": "A2A client credentials flow configuration",
+   "url": "../concept/Cnc73bae49c9.json",
+   "records": [
+    "A2A-SPEC#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf6dbd44f3c",
+   "label": "A2A authorization code flow configuration",
+   "url": "../concept/Cnf6dbd44f3c.json",
+   "records": [
+    "A2A-SPEC#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialAgentProtocols",
+   "label": "credential [Agent protocols]",
+   "url": "../concept/CredentialAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#15",
+    "A2A-SPEC#227",
+    "A2A-SPEC#228",
+    "A2A-SPEC#229",
+    "A2A-SPEC#230"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+   "label": "Credential",
+   "url": "../concept/CredentialOauth.json",
+   "records": [
+    "A2A-SPEC#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+   "label": "Key",
+   "url": "../concept/CryptographicKey.json",
+   "records": [
+    "A2A-SPEC#267"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HttpAuthSecurityScheme",
+   "label": "HTTP auth security scheme",
+   "url": "../concept/HttpAuthSecurityScheme.json",
+   "records": [
+    "A2A-SPEC#18",
+    "A2A-SPEC#232"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "A2A-SPEC#233"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KeyAgentProtocols",
+   "label": "key [Agent protocols]",
+   "url": "../concept/KeyAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#267"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MutualTlsSecurityScheme",
+   "label": "Mutual TLS security scheme",
+   "url": "../concept/MutualTlsSecurityScheme.json",
+   "records": [
+    "A2A-SPEC#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth2SecurityScheme",
+   "label": "OAuth2 security scheme",
+   "url": "../concept/Oauth2SecurityScheme.json",
+   "records": [
+    "A2A-SPEC#20",
+    "A2A-SPEC#236",
+    "A2A-SPEC-C08#4160"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OpenidConnectSecurityScheme",
+   "label": "OpenID Connect security scheme",
+   "url": "../concept/OpenidConnectSecurityScheme.json",
+   "records": [
+    "A2A-SPEC#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityRequirement",
+   "label": "Security requirement",
+   "url": "../concept/SecurityRequirement.json",
+   "records": [
+    "A2A-SPEC#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+   "label": "Security scheme",
+   "url": "../concept/SecurityScheme.json",
+   "records": [
+    "A2A-SPEC#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerAgentProtocols",
+   "label": "A2A server",
+   "url": "../concept/ServerAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#238",
+    "A2A-SPEC#239"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TaskAgentProtocols",
+   "label": "Task",
+   "url": "../concept/TaskAgentProtocols.json",
+   "records": [
+    "A2A-SPEC#25",
+    "A2A-SPEC-C08#229"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TaskArtifact",
+   "label": "task artifact",
+   "url": "../concept/TaskArtifact.json",
+   "records": [
+    "A2A-SPEC · https://a2a-protocol.org/latest/specification/"
+   ]
+  }
+ ]
+}

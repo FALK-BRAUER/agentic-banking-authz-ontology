@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn78a74e7361",
+ "localName": "Cn78a74e7361",
+ "label": "Audit Committee of the Board",
+ "definition": "A board committee role whose holder exercises oversight of the information systems audit of a regulated entity",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviews",
+    "label": "reviews",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8ce25c369b",
+    "targetLabel": "IS audit",
+    "targetUrl": "Cn8ce25c369b.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#166",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "The Audit Committee of the Board (ACB) shall be responsible for exercising oversight of IS Audit of the RE."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#1",
+   "source": "RBI-ITGRCA",
+   "section": "term: audit committee of the board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The Audit Committee of the Board (ACB) shall be responsible for exercising oversight of IS Audit of the RE."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

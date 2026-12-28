@@ -1,0 +1,183 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+ "localName": "AssetPolicyEngines",
+ "label": "Asset",
+ "definition": "A role of a resource or collection of resources that is the subject of a policy rule",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+   "label": "Asset collection",
+   "url": "AssetCollection.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/partOf",
+    "label": "part of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+    "targetLabel": "Asset collection",
+    "targetUrl": "AssetCollection.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgreementPolicyEngines",
+    "fromLabel": "Agreement",
+    "fromUrl": "AgreementPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#12",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that proposes a Rule over an Asset from an assigner."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3997353e9f",
+    "fromLabel": "Offer",
+    "fromUrl": "Cn3997353e9f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uid",
+   "label": "uid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#4",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#4",
+   "source": "ODRL22",
+   "section": "term: asset",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "A resource or a collection of resources that are the subject of a Rule."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd0e6422d2c",
+ "localName": "Cnd0e6422d2c",
+ "label": "Distributor",
+ "definition": "A party role in which a natural or legal person in the supply chain, other than the provider or the importer, makes an AI system available on the Union market",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-AIA#4",
+   "source": "EU-AIA",
+   "section": "term: distributor",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘distributor’ means a natural or legal person in the supply chain, other than the provider or the importer, that makes an AI system available on the Union market"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

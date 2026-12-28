@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OperatorWorkloadIdentity",
+ "localName": "OperatorWorkloadIdentity",
+ "label": "Operator (workload identity)",
+ "definition": "A party role that runs a workload identity deployment and decides which assertions it includes in identities",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#71",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#71",
+   "source": "SPIFFE",
+   "section": "term: operator",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "operators should err on the side of caution and only include assertions in which there is a very high degree of confidence in the safety of the assertion in question."
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#71",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1 SVID Assertions · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "operators should err on the side of caution and only include assertions in which there is a very high degree of confidence in the safety of the assertion in question.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#72",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.1 Temporal Accuracy · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "If the volatility of the assertion in question is not clear, operators should err on the side of caution and exclude it from the SVID.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#73",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 SVID Components · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "operators should exercise caution when using this information as input to a security decision, particularly if the SVID being validated belongs to a different trust domain.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#74",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.4 Veracity · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Operators should carefully consider, on a case by case basis, whether or not a given foreign authority should be considered trustworthy in the context of a specific assertion.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#75",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4.1.3 Interpretation · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The operator should, however, limit processing of that data to only the trust domains with which the meaning has been agreed",
+   "verb": "should",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

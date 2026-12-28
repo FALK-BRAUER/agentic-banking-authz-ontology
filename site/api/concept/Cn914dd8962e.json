@@ -1,0 +1,167 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+ "localName": "Cn914dd8962e",
+ "label": "Data holder",
+ "definition": "A system role whose holder authenticates a customer in an authorisation process started by a data recipient and issues an authorisation for the data",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Customer",
+    "targetLabel": "Customer",
+    "targetUrl": "Customer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#3",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The Data Holder (DH) is a system entity that authenticates a Customer"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn462feb9848",
+    "targetLabel": "Software product",
+    "targetUrl": "Cn462feb9848.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08R#2228",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient Software Product (DRSP) is a system entity that is authorised by a Data Holder to access consumer resources (APIs)."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "representing a consent arrangement between a Data Recipient Software Product and Data Holder for a given consumer."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+    "fromLabel": "CDR Arrangement ID",
+    "fromUrl": "Cnf39ed5950f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3218",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The Data Holder **MUST** generate the *sub* value as a Pairwise Pseudonymous Identifier (PPID)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfe360b529b",
+    "fromLabel": "PPID",
+    "fromUrl": "Cnfe360b529b.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#4",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient (DR) is a system entity that is accredited to collect CDR data from Data Holders"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3423c3a1ba",
+    "fromLabel": "Data recipient",
+    "fromUrl": "Cn3423c3a1ba.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesDataVia",
+    "label": "provides data via",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#7",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "designated to provide CDR data but does so via a standard Data Holder acting as a gateway."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnba6aa8b2f7",
+    "fromLabel": "Secondary data holder",
+    "fromUrl": "Cnba6aa8b2f7.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3724",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "This example demonstrates how an ADR may send a staged authorisation request (using PAR) in the back-channel to the Data Holder."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestOpenBankingApac",
+    "fromLabel": "authorization request [Open banking APAC]",
+    "fromUrl": "AuthorizationRequestOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#3",
+   "source": "AU-CDR",
+   "section": "term: data holder",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The Data Holder (DH) is a system entity that authenticates a Customer (resource owner or user), as part of an authorisation process initiated by a Data Recipient, and issues an authorisation for that"
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

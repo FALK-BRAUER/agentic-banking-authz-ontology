@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractualElement",
+ "localName": "ContractualElement",
+ "label": "Contractual element",
+ "definition": "An element, such as an arrangement, provision, requirement, rule, specification or standard, that forms an integral part of an agreement",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2cba6aefa8",
+   "label": "Contractual commitment",
+   "url": "Cn2cba6aefa8.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn80227b2060",
+   "label": "Termination provision",
+   "url": "Cn80227b2060.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ee81632c9",
+   "label": "Condition precedent",
+   "url": "Cn8ee81632c9.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb6fa1711b",
+   "label": "Non-binding term",
+   "url": "Cndb6fa1711b.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasContractualElement",
+    "label": "hasContractualElement",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgreementBankingServiceStandardsSemanticWeb",
+    "fromLabel": "Agreement",
+    "fromUrl": "AgreementBankingServiceStandardsSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#35",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "indicates something that is a component of an agreement"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgreementBankingServiceStandardsSemanticWeb",
+    "fromLabel": "Agreement",
+    "fromUrl": "AgreementBankingServiceStandardsSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#14",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#14",
+   "source": "FIBO",
+   "section": "term: contractual element",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "element, such as an arrangement, provision, requirement, rule, specification, and standard that forms an integral part of an agreement"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

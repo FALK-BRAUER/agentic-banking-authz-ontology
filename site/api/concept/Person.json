@@ -1,0 +1,165 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+ "localName": "Person",
+ "label": "Natural person",
+ "definition": "A party that is a human being",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+   "label": "Agent (provenance)",
+   "url": "AgentSemanticWeb.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3e31e2c4c4",
+   "label": "Identity subject",
+   "url": "Cn3e31e2c4c4.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PDPA#64",
+      "source": "SG-PDPA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "quote": "by any person validly acting on that individual’s behalf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PersonValidlyActingOnThatIndividualSBehalf",
+    "fromLabel": "Person acting for an individual",
+    "fromUrl": "PersonValidlyActingOnThatIndividualSBehalf.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldBy",
+    "label": "held by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "fromLabel": "Payment account",
+    "fromUrl": "PaymentAccount.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#16",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "a method (electronic or otherwise) used to identify a person and to indicate the intention of that person in respect of the information contained in a record"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignatureSingaporePayments",
+    "fromLabel": "Signature",
+    "fromUrl": "SignatureSingaporePayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#5",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘consumer’ means a natural person who, in payment service contracts covered by this Directive, is acting for purposes other than his or her trade, business or profession;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsumerPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "Consumer",
+    "fromUrl": "ConsumerPsd2AndOpenBankingEuUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749-C08#298",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "When the resource owner is a person, it is referred to as an end-user."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "fromLabel": "End user",
+    "fromUrl": "EndUserOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PROV-O#8",
+   "source": "PROV-O",
+   "section": null,
+   "url": "https://www.w3.org/ns/prov-o.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "PROV-O#8",
+   "source": "PROV-O",
+   "section": "term: person",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "Person agents are people."
+  },
+  {
+   "kind": "term",
+   "record": "SG-PDPA#31",
+   "source": "SG-PDPA",
+   "section": "term: individual",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+   "quote": "On giving reasonable notice to the organisation, an individual may at any time withdraw any consent given, or deemed to have been given under this Act"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#46",
+   "source": "EU-AIA",
+   "section": "term: natural person",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "to decide, in any particular situation, not to use the high-risk AI system or to otherwise disregard, override or reverse the output of the high-risk AI system;"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#10",
+   "source": "SG-ETA",
+   "section": "term: natural person",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "A contract formed by the interaction of an automated message system and a natural person,"
+  }
+ ],
+ "sources": [
+  "EU-AIA",
+  "PROV-O",
+  "SG-ETA",
+  "SG-PDPA"
+ ]
+}

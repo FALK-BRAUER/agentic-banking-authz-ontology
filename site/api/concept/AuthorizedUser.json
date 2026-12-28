@@ -1,0 +1,49 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizedUser",
+ "localName": "AuthorizedUser",
+ "label": "Authorised user",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedToUse",
+    "label": "authorizedToUse",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NYDFS-500#2",
+   "source": "NYDFS-500",
+   "section": null,
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  },
+  {
+   "kind": "term",
+   "record": "NYDFS-500#2",
+   "source": "NYDFS-500",
+   "section": "term: authorized user",
+   "url": "https://www.dfs.ny.gov/industry_guidance/regulations/final_adoptions_fs/rf_fs_2amend23NYCRR500_text_20231101_alt"
+  }
+ ],
+ "sources": [
+  "NYDFS-500"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "ISO20022-BM",
+ "title": "ISO 20022 business model (business components, payments)",
+ "issuer": "ISO 20022 RA",
+ "version": null,
+ "url": "https://www.iso20022.org/",
+ "licence": "ISO 20022 RA terms of use",
+ "policy": "quote",
+ "attribution": "Source: ISO 20022 Registration Authority (iso20022.org). This repository is not the official ISO 20022 site.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountResponsiblePartyRole",
+   "label": "account responsible party role",
+   "url": "../concept/AccountResponsiblePartyRole.json",
+   "records": [
+    "ISO20022-BM:14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorisedAccountModifier",
+   "label": "authorised account modifier",
+   "url": "../concept/AuthorisedAccountModifier.json",
+   "records": [
+    "ISO20022-BM · https://www.iso20022.org/"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperation",
+   "label": "bank operation",
+   "url": "../concept/BankOperation.json",
+   "records": [
+    "ISO20022-BM:66"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CashAccountMandate",
+   "label": "Cash account mandate",
+   "url": "../concept/CashAccountMandate.json",
+   "records": [
+    "ISO20022-BM · https://www.iso20022.org/",
+    "ISO20022-BM#3294"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+   "label": "Mandate",
+   "url": "../concept/Cn1f08fa77d9.json",
+   "records": [
+    "ISO20022-BM#3280"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+   "label": "Credit transfer mandate",
+   "url": "../concept/Cn4963677d9e.json",
+   "records": [
+    "ISO20022-BM#5263",
+    "ISO20022-BM-C08#202"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DebitAuthorisation",
+   "label": "debit authorisation",
+   "url": "../concept/DebitAuthorisation.json",
+   "records": [
+    "ISO20022-BM:216"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OperationThreshold",
+   "label": "operation threshold",
+   "url": "../concept/OperationThreshold.json",
+   "records": [
+    "ISO20022-BM:461"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInvestigationCase",
+   "label": "payment investigation case",
+   "url": "../concept/PaymentInvestigationCase.json",
+   "records": [
+    "ISO20022-BM:486"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PowerOfAttorney",
+   "label": "Power of attorney",
+   "url": "../concept/PowerOfAttorney.json",
+   "records": [
+    "ISO20022-BM · https://www.iso20022.org/",
+    "ISO20022-BM#4765"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureCondition",
+   "label": "signature condition",
+   "url": "../concept/SignatureCondition.json",
+   "records": [
+    "ISO20022-BM · https://www.iso20022.org/"
+   ]
+  }
+ ]
+}

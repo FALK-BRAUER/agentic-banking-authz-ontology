@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPsd2AndOpenBankingEu",
+ "localName": "AuthorizationRequestPsd2AndOpenBankingEu",
+ "label": "Start authorisation request",
+ "definition": "A record in which a third party provider asks the bank to start the authorisation of a transaction by the payment service user, possibly with an OAuth bearer token",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#2776",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This request is used to create an authorisation sub-resource after the submitting of payment initiations or consent data or grouping a signing basket."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "targetLabel": "TPP",
+    "targetUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#3187",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The Payment Initiation Request is followed by an explicit request of the TPP to start the authorisation."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization",
+   "label": "authorization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psu_corporate_id",
+   "label": "psu_corporate_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#15",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#15",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: authorization request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Bearer Token. Is contained only, if an OAuth2 based authentication was performed in a pre-step"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

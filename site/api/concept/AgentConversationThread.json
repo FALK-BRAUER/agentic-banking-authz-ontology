@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentConversationThread",
+ "localName": "AgentConversationThread",
+ "label": "agent conversation thread",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-FDY-CLASSIC-THREADS-C08#75",
+      "source": "MS-FDY-CLASSIC-THREADS",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/concepts/threads-runs-messages"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Threads",
+   "source": "MS-FDY-CLASSIC-THREADS",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/concepts/threads-runs-messages"
+  }
+ ],
+ "sources": [
+  "MS-FDY-CLASSIC-THREADS"
+ ]
+}

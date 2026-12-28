@@ -1,0 +1,11 @@
+{
+ "id": "SKOS",
+ "title": "method vocabulary (A4)",
+ "issuer": "W3C",
+ "version": "W3C Recommendation",
+ "url": "https://www.w3.org/2009/08/skos-reference/skos.rdf",
+ "licence": "W3C Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Excerpts unmodified; link to the original specification.",
+ "concepts": []
+}

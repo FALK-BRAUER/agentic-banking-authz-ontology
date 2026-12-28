@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9a66f3b83a",
+ "localName": "Cn9a66f3b83a",
+ "label": "SCA approach",
+ "definition": "A constraint that fixes which of four approaches an ASPSP uses for strong customer authentication within a transaction at the XS2A interface",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+    "targetLabel": "SCA",
+    "targetUrl": "StrongCustomerAuthentication.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#15",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The specification of the Joint Initiative distinguishes the following four approaches to SCA as part of a transaction at the XS2A interface of an ASPSP:"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#15",
+   "source": "BERLIN-OPRULES",
+   "section": "term: sca approach",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The specification of the Joint Initiative distinguishes the following four approaches to SCA as part of a transaction at the XS2A interface of an ASPSP:"
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

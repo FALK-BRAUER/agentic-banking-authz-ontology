@@ -1,0 +1,195 @@
+{
+ "id": "RFC9728",
+ "title": "OAuth 2.0 Protected Resource Metadata",
+ "issuer": "IETF",
+ "version": "RFC 9728",
+ "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC9728#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOauth",
+   "label": "application [OAuth]",
+   "url": "../concept/ApplicationOauth.json",
+   "records": [
+    "RFC9728#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+   "label": "Application",
+   "url": "../concept/ApplicationOperationalResilience.json",
+   "records": [
+    "RFC9728#2",
+    "RFC9728#34",
+    "RFC9728#35",
+    "RFC9728#36",
+    "RFC9728#37",
+    "RFC9728#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC9728#3",
+    "RFC9728#39",
+    "RFC9728#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "RFC9728#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC9728#41",
+    "RFC9728#42",
+    "RFC9728#43",
+    "RFC9728#44",
+    "RFC9728#45",
+    "RFC9728#46",
+    "RFC9728#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc657072f24",
+   "label": "JWK set",
+   "url": "../concept/Cnc657072f24.json",
+   "records": [
+    "RFC9728#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CryptographicKey",
+   "label": "Key",
+   "url": "../concept/CryptographicKey.json",
+   "records": [
+    "RFC9728#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "RFC9728#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "RFC9728#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KeyOauth",
+   "label": "key [OAuth]",
+   "url": "../concept/KeyOauth.json",
+   "records": [
+    "RFC9728#48"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "../concept/ProtectedResource.json",
+   "records": [
+    "RFC9728#55",
+    "RFC9728#56",
+    "RFC9728#57",
+    "RFC9728#58",
+    "RFC9728#59",
+    "RFC9728#60",
+    "RFC9728#61",
+    "RFC9728#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+   "label": "Protected resource metadata",
+   "url": "../concept/ProtectedResourceMetadata.json",
+   "records": [
+    "RFC9728#10",
+    "RFC9728#62",
+    "RFC9728#63",
+    "RFC9728#64",
+    "RFC9728#65",
+    "RFC9728#66",
+    "RFC9728#67",
+    "RFC9728#68",
+    "RFC9728#69",
+    "RFC9728#70",
+    "RFC9728#71",
+    "RFC9728#72",
+    "RFC9728#73"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+   "label": "Resource identifier",
+   "url": "../concept/ResourceIdentifier.json",
+   "records": [
+    "RFC9728#11",
+    "RFC9728#74",
+    "RFC9728#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC9728#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+   "label": "Signed metadata",
+   "url": "../concept/SignedMetadata.json",
+   "records": [
+    "RFC9728#13",
+    "RFC9728#76",
+    "RFC9728#77",
+    "RFC9728#78",
+    "RFC9728#79",
+    "RFC9728#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+   "label": "WWW-Authenticate challenge",
+   "url": "../concept/WwwAuthenticateChallenge.json",
+   "records": [
+    "RFC9728#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateHeader",
+   "label": "WWW-Authenticate",
+   "url": "../concept/WwwAuthenticateHeader.json",
+   "records": [
+    "RFC9728#14"
+   ]
+  }
+ ]
+}

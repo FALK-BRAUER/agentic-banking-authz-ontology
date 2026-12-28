@@ -1,0 +1,106 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePsd2AndOpenBankingEu",
+ "localName": "ResourcePsd2AndOpenBankingEu",
+ "label": "Transaction resource",
+ "definition": "A record that the bank generates at the first request to represent one transaction at the access interface, valid for a limited time",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1f985396a6",
+    "targetLabel": "Transaction (XS2A)",
+    "targetUrl": "Cn1f985396a6.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#2607",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "During the first request/response interaction, the ASPSP generates a new resource representing this transaction."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#3",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "to each transaction to be authorised an authorisation sub-resource is associated."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "fromLabel": "Authorisation sub-resource",
+    "fromUrl": "AuthorizationSubResource.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#13",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "the ASPSP generates a new resource representing this transaction."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-OPRULES#13",
+   "source": "BERLIN-OPRULES",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#13",
+   "source": "BERLIN-OPRULES",
+   "section": "term: resource",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "During the first request/response interaction, the ASPSP generates a new resource representing this transaction."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#127",
+   "source": "BERLIN-OPRULES",
+   "section": "term: transaction resource",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The default validity time of this resource is 30 minutes."
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

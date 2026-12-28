@@ -1,0 +1,87 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentifier",
+ "localName": "PartyRoleIdentifier",
+ "label": "Party role identifier",
+ "definition": "An identifier that uniquely identifies a party based on a specific role it plays in some context",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+    "targetLabel": "Party role",
+    "targetUrl": "Partyrole.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#19",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "capable of uniquely identifying a party based on a specific role that they play in some context"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyRoleIdentificationScheme",
+    "targetLabel": "Party role identification scheme",
+    "targetUrl": "PartyRoleIdentificationScheme.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ROLES#2",
+      "source": "FIBO-ROLES",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+      "quote": "system for allocating identifiers to roles that parties play"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#19",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#19",
+   "source": "FIBO",
+   "section": "term: party role identifier",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "sequence of characters, capable of uniquely identifying a party based on a specific role that they play in some context"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ROLES#3",
+   "source": "FIBO-ROLES",
+   "section": "term: party role identifier",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf",
+   "quote": "sequence of characters, capable of uniquely identifying a party based on a specific role that they play in some context"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ROLES"
+ ]
+}

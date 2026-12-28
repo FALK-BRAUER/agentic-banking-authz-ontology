@@ -1,0 +1,138 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+ "localName": "AuthorizationDetailsType",
+ "label": "Authorization details type",
+ "definition": "A record that is the type value of an authorization details object, whose meaning and allowed fields the authorization server controls",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/determinesAllowableContents",
+    "label": "determinesAllowableContents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "targetLabel": "Authorization details object",
+    "targetUrl": "AuthorizationDetailsObject.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/interpretedBy",
+    "label": "interpreted by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#4",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The AS controls the interpretation of the value of the type parameter"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/controlsInterpretationOf",
+    "label": "controlsInterpretationOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396-SPEC#173",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+    "fromLabel": "Authorization details object",
+    "fromUrl": "AuthorizationDetailsObject.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Object",
+    "fromLabel": "object",
+    "fromUrl": "Object.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "fromLabel": "Relationship user",
+    "fromUrl": "UserPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#4",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#4",
+   "source": "RFC9396",
+   "section": "term: Authorization details type",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The AS controls the interpretation of the value of the type parameter as well as the object fields that the type parameter allows."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#51",
+   "source": "RFC9396",
+   "section": "2 Request Parameter \"authorization_details\"",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The value of the type field determines the allowable contents of the object that contains it.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#52",
+   "source": "RFC9396",
+   "section": "2 Request Parameter \"authorization_details\"",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "type:  An identifier for the authorization details type as a string. The value of the type field determines the allowable contents of the object that contains it.  The value is unique for the described API in the context of the AS.  This field is REQUIRED.",
+   "verb": "REQUIRED",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "RFC9396"
+ ]
+}

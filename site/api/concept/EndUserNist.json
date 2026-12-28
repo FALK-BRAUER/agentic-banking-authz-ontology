@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserNist",
+ "localName": "EndUserNist",
+ "label": "AI system end user",
+ "definition": "A party role in which individuals or groups use an AI system for specific purposes",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-AIRMF#7",
+      "source": "NIST-AIRMF",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "quote": "End users of an AI system"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-AIRMF#7",
+   "source": "NIST-AIRMF",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#7",
+   "source": "NIST-AIRMF",
+   "section": "term: end user",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "End users of an AI system are the individuals or groups that use the system for specific purposes."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#4",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: end user",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "NIST-AIRMF"
+ ]
+}

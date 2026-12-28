@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn509b15510d",
+ "localName": "Cn509b15510d",
+ "label": "Decision deferral",
+ "definition": "A software mechanism by which an AI system defers a decision to a human, as one way to facilitate human oversight",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/supports",
+    "label": "supports",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+    "targetLabel": "Human oversight",
+    "targetUrl": "HumanOversight.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-RTF#4",
+      "source": "MAS-AIRM-RTF",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#4",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: decision-deferral mechanism",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM-RTF"
+ ]
+}

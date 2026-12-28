@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31237ccda2",
+ "localName": "Cn31237ccda2",
+ "label": "Authentication request acknowledgement",
+ "definition": "A response record in which the OpenID Provider indicates that a backchannel authentication request has been accepted and will be processed",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8e77384b0a",
+    "targetLabel": "CIBA authentication request",
+    "targetUrl": "Cn8e77384b0a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#5",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#5",
+   "source": "CIBA",
+   "section": "term: authentication request acknowledgement",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

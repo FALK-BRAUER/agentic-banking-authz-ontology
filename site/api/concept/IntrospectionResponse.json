@@ -1,0 +1,203 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+ "localName": "IntrospectionResponse",
+ "label": "Introspection response",
+ "definition": "A record in which the authorization server tells a resource server whether a token is active and returns its claims, such as audience, expiry, act, cnf, acr and authorization details",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OAUTH-GM#9",
+      "source": "OAUTH-GM",
+      "section": null,
+      "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+    "targetLabel": "Authentication event",
+    "targetUrl": "AuthenticationEventNist.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#10",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "The following two top-level introspection response members are defined to convey information about the user- authentication event"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#27",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The authorization_details member MUST contain the same structure defined in Section 2"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr",
+   "label": "acr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/auth_time",
+   "label": "auth_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorization_detail",
+   "label": "authorization_detail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#27",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#24",
+   "source": "RFC8707",
+   "section": "term: token introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Audience restrictions can be communicated in JSON Web Tokens [RFC7519] with the \"aud\" claim and the top-level member of the same name provides the audience restriction information in a Token Introspec"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#38",
+   "source": "RFC9449",
+   "section": "term: token introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The hash is conveyed using the same cnf content with jkt member structure as the JWK Thumbprint confirmation method, described in Section 6.1, as a top-level member of the introspection response JSON."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#57",
+   "source": "RFC8693",
+   "section": "term: token introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "When included as a top-level member of an OAuth token introspection response, \"act\" has the same semantics and format as the claim of the same name."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#10",
+   "source": "RFC9470",
+   "section": "term: introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "The following two top-level introspection response members are defined to convey information about the user- authentication event that the authentication server performed during the course of obtainin"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#27",
+   "source": "RFC9396",
+   "section": "term: introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization_details member MUST contain the same structure defined in Section 2, potentially filtered and extended for the RS making the introspection request."
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#22",
+   "source": "AU-CDR",
+   "section": "term: token introspection response",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The expiration value is provided in the *exp* field in the response."
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#9",
+   "source": "OAUTH-GM",
+   "section": "term: introspection response",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#10",
+   "source": "RFC8693",
+   "section": "term: oauth 2 0 token introspection response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "this section defines claims to express such semantics specifically for JWTs and in an OAuth 2.0 Token Introspection [RFC7662] response."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9396#91",
+   "source": "RFC9396",
+   "section": "9.2 Token Introspection",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization_details member MUST contain the same structure defined in Section 2, potentially filtered and extended for the RS making the introspection request.",
+   "verb": "MUST",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "OAUTH-GM",
+  "RFC8693",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449",
+  "RFC9470"
+ ]
+}

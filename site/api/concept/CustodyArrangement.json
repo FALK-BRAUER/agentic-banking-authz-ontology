@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CustodyArrangement",
+ "localName": "CustodyArrangement",
+ "label": "custody arrangement",
+ "definition": "the safekeeping or controlling, on behalf of clients, of crypto-assets or of the means of access to such crypto-assets",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ReserveAssets",
+    "targetLabel": "reserve assets",
+    "targetUrl": "ReserveAssets.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "READER-MICA-C08#235",
+      "source": "READER-MICA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114",
+      "quote": "on the custody arrangements for the reserve assets"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+   "source": "MiCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+  }
+ ],
+ "sources": [
+  "MiCA"
+ ]
+}

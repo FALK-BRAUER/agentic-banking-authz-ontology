@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolExecutionError",
+ "localName": "ToolExecutionError",
+ "label": "Tool execution error",
+ "definition": "An error outcome of a tool call that contains actionable feedback language models can use to self-correct",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LanguageModel",
+    "targetLabel": "Language model",
+    "targetUrl": "LanguageModel.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08#790",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Clients **SHOULD** provide tool execution errors to language models"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#12",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#12",
+   "source": "MCP-TOOLS",
+   "section": "term: tool execution error",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Tool Execution Errors contain actionable feedback that language models can use to self-correct"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

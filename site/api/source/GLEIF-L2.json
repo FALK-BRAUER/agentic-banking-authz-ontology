@@ -1,0 +1,178 @@
+{
+ "id": "GLEIF-L2",
+ "title": "GLEIF LEI-CDF 3.1 (Level 1) and RR-CDF 2.1 (Level 2) format documentation and schemas",
+ "issuer": "GLEIF",
+ "version": "LEI-CDF 3.1 and RR-CDF 2.1 (documentation last updated 2021-03-04; XSD 2021-03-04)",
+ "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+ "licence": "CC0 1.0 (GLEIF data)",
+ "policy": "quote",
+ "attribution": "Source: GLEIF (gleif.org).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f23a9d23e",
+   "label": "Provisional node identifier",
+   "url": "../concept/Cn4f23a9d23e.json",
+   "records": [
+    "GLEIF-L2#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Endnode",
+   "label": "End node",
+   "url": "../concept/Endnode.json",
+   "records": [
+    "GLEIF-L2#12",
+    "GLEIF-L2#89",
+    "GLEIF-L2#90",
+    "GLEIF-L2-C08#3104"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+   "label": "LEI entity data",
+   "url": "../concept/EntityLegalEntityReferenceData.json",
+   "records": [
+    "GLEIF-L2#1",
+    "GLEIF-L2#91",
+    "GLEIF-L2#92"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+   "label": "legal entity [Legal entity reference data]",
+   "url": "../concept/LegalEntityLegalEntityReferenceData.json",
+   "records": [
+    "GLEIF-L2#93"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+   "label": "Legal entity",
+   "url": "../concept/LegalEntitySemanticWeb.json",
+   "records": [
+    "GLEIF-L2#93"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Legalform",
+   "label": "Legal form",
+   "url": "../concept/Legalform.json",
+   "records": [
+    "GLEIF-L2#37",
+    "GLEIF-L2#94",
+    "GLEIF-L2-C08#1095"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Lei",
+   "label": "LEI",
+   "url": "../concept/Lei.json",
+   "records": [
+    "GLEIF-L2#117",
+    "GLEIF-L2#2",
+    "GLEIF-L2#95",
+    "GLEIF-L2#96",
+    "GLEIF-L2#97"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LeiDataRecord",
+   "label": "LEI data record",
+   "url": "../concept/LeiDataRecord.json",
+   "records": [
+    "GLEIF-L2#2",
+    "GLEIF-L2#3",
+    "GLEIF-L2#98"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Lou",
+   "label": "LOU",
+   "url": "../concept/Lou.json",
+   "records": [
+    "GLEIF-L2#117",
+    "GLEIF-L2#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceData",
+   "label": "Registration",
+   "url": "../concept/RegistrationLegalEntityReferenceData.json",
+   "records": [
+    "GLEIF-L2#105",
+    "GLEIF-L2#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Registrationauthority",
+   "label": "Registration authority",
+   "url": "../concept/Registrationauthority.json",
+   "records": [
+    "GLEIF-L2#106",
+    "GLEIF-L2#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceData",
+   "label": "Relationship (LEI)",
+   "url": "../concept/RelationshipLegalEntityReferenceData.json",
+   "records": [
+    "GLEIF-L2#8",
+    "GLEIF-L2-C08#3114"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPeriod",
+   "label": "Relationship period",
+   "url": "../concept/RelationshipPeriod.json",
+   "records": [
+    "GLEIF-L2#62"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipRecord",
+   "label": "relationship record",
+   "url": "../concept/RelationshipRecord.json",
+   "records": [
+    "GLEIF-L2#107",
+    "GLEIF-L2#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipRegistration",
+   "label": "Relationship registration",
+   "url": "../concept/RelationshipRegistration.json",
+   "records": [
+    "GLEIF-L2#70"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Startnode",
+   "label": "Start node",
+   "url": "../concept/Startnode.json",
+   "records": [
+    "GLEIF-L2#85",
+    "GLEIF-L2-C08#3098"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SuccessorEntity",
+   "label": "Successor entity",
+   "url": "../concept/SuccessorEntity.json",
+   "records": [
+    "GLEIF-L2#116"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Validationauthority",
+   "label": "Validation authority",
+   "url": "../concept/Validationauthority.json",
+   "records": [
+    "GLEIF-L2#108",
+    "GLEIF-L2#87",
+    "GLEIF-L2-C08#1202",
+    "GLEIF-L2-C08#1419"
+   ]
+  }
+ ]
+}

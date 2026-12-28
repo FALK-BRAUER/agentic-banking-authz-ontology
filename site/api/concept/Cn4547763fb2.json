@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4547763fb2",
+ "localName": "Cn4547763fb2",
+ "label": "Environment condition",
+ "definition": "A constraint that states the operational or situational context in which access requests occur",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-162#9",
+   "source": "NIST-800-162",
+   "section": "term: Environment condition",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Environment conditions: operational or situational context in which access requests occur."
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

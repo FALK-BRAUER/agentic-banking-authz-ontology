@@ -1,0 +1,42 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ItControlsAndItRisk",
+ "localName": "ItControlsAndItRisk",
+ "label": "it controls and it risk",
+ "definition": "As a first line of defence, the Head of IT Function shall ensure effective assessment, evaluation and management of IT controls and IT risk",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/firstLineOfDefenceFor",
+    "label": "firstLineOfDefenceFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/HeadOfItFunction",
+    "fromLabel": "Head of IT Function",
+    "fromUrl": "HeadOfItFunction.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#172",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

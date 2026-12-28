@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne96bd7a505",
+ "localName": "Cne96bd7a505",
+ "label": "Critical information asset",
+ "definition": "An information asset that a bank identifies as critical, together with the infrastructure on which it depends (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+   "label": "Information asset",
+   "url": "InformationAsset.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#3",
+   "source": "BCBS-OPRES",
+   "section": "term: critical information asset",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should identify their critical information assets and the infrastructure upon which they depend."
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

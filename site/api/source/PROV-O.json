@@ -1,0 +1,110 @@
+{
+ "id": "PROV-O",
+ "title": "W3C PROV-O",
+ "issuer": "W3C",
+ "version": "Recommendation version 2013-04-30",
+ "url": "https://www.w3.org/ns/prov-o.ttl",
+ "licence": "W3C Document License",
+ "policy": "quote",
+ "attribution": "Copyright © World Wide Web Consortium. Excerpts unmodified; link to the original specification.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Activity",
+   "label": "Activity",
+   "url": "../concept/Activity.json",
+   "records": [
+    "PROV-O#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+   "label": "Agent (provenance)",
+   "url": "../concept/AgentSemanticWeb.json",
+   "records": [
+    "PROV-O#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3dab33a4ad",
+   "label": "Activity role",
+   "url": "../concept/Cn3dab33a4ad.json",
+   "records": [
+    "PROV-O#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7c24532543",
+   "label": "Running software",
+   "url": "../concept/Cn7c24532543.json",
+   "records": [
+    "PROV-O#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn96a6b81c61",
+   "label": "Association",
+   "url": "../concept/Cn96a6b81c61.json",
+   "records": [
+    "PROV-O#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna5c80621be",
+   "label": "Invalidation",
+   "url": "../concept/Cna5c80621be.json",
+   "records": [
+    "PROV-O#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb56ac6fd32",
+   "label": "Plan",
+   "url": "../concept/Cnb56ac6fd32.json",
+   "records": [
+    "PROV-O#9",
+    "PROV-O-C08#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+   "label": "Delegation",
+   "url": "../concept/DelegationAiGovernanceSemanticWeb.json",
+   "records": [
+    "PROV-O#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+   "label": "entity [Semantic web]",
+   "url": "../concept/EntitySemanticWeb.json",
+   "records": [
+    "PROV-O#17",
+    "PROV-O#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "PROV-O#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "../concept/Person.json",
+   "records": [
+    "PROV-O#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+   "label": "Organisational role",
+   "url": "../concept/RoleSemanticWeb.json",
+   "records": [
+    "PROV-O#10"
+   ]
+  }
+ ]
+}

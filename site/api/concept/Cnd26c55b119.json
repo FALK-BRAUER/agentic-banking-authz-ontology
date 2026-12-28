@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd26c55b119",
+ "localName": "Cnd26c55b119",
+ "label": "De-militarized zone",
+ "definition": "A perimeter network segment that lies logically between internal and external networks",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationSystem",
+    "targetLabel": "Information system",
+    "targetUrl": "InformationSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R12#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "information systems and/ or those in the De-Militarized Zone (DMZ)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#12",
+   "source": "RBI-ITGRCA",
+   "section": "term: de-militarized zone",
+   "url": "https://www.rbi.org.in/",
+   "quote": "is a perimeter network segment that is logically between internal and external networks."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

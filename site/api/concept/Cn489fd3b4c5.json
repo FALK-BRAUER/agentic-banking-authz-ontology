@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn489fd3b4c5",
+ "localName": "Cn489fd3b4c5",
+ "label": "Audit information",
+ "definition": "An information set produced by audit logging that is to be protected from unauthorized access, modification and deletion (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+    "targetLabel": "Audit record",
+    "targetUrl": "Cne3d6541222.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#5743",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Audit information includes all information needed to successfully audit system activity, such as audit records"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#6",
+   "source": "NIST-800-53",
+   "section": "term: audit information",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion; and"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

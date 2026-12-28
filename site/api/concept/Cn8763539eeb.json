@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8763539eeb",
+ "localName": "Cn8763539eeb",
+ "label": "Credential subject",
+ "definition": "An entity role whose holder is the thing about which claims in a credential are made",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#10",
+   "source": "W3C-VC2",
+   "section": "term: subject",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "A thing about which [claims](#dfn-claims) are made."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

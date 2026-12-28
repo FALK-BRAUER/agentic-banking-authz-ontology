@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth20TokenResponse",
+ "localName": "Oauth20TokenResponse",
+ "label": "oauth 2 0 token response",
+ "definition": "The Resource Authorization Server responds with an OAuth 2.0 Token Response",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#12",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  }
+ ],
+ "sources": [
+  "MCP-EXT-EMA"
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+ "localName": "IdToken",
+ "label": "ID token",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "IdentityAssertion.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+   "label": "Security token",
+   "url": "SecurityToken.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+    "targetLabel": "authentication event [OAuth]",
+    "targetUrl": "AuthenticationEventOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#12",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSubject",
+    "label": "has subject",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "targetLabel": "End user",
+    "targetUrl": "EndUserOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClaimOauth",
+    "targetLabel": "Claim",
+    "targetUrl": "ClaimOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDC-CORE#12",
+      "source": "OIDC-CORE",
+      "section": null,
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OpenidProvider",
+    "targetLabel": "OpenID provider",
+    "targetUrl": "OpenidProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#12",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedAs",
+    "label": "used as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "targetLabel": "Subject token",
+    "targetUrl": "SubjectToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA#6",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn5fd52c7f24",
+    "fromLabel": "Authentication result",
+    "fromUrl": "Cn5fd52c7f24.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inspects",
+    "label": "inspects",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inspects",
+    "label": "inspects",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+    "fromLabel": "Relying party",
+    "fromUrl": "RelyingPartyOauth.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr",
+   "label": "acr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/acr_value_0",
+   "label": "acr_value_0",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amr",
+   "label": "amr",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/at_hash",
+   "label": "at_hash",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience",
+   "label": "audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/auth_req_id",
+   "label": "auth_req_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/auth_time",
+   "label": "auth_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/azp",
+   "label": "azp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exp",
+   "label": "exp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iat",
+   "label": "iat",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/iss",
+   "label": "iss",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nonce",
+   "label": "nonce",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/rt_hash",
+   "label": "rt_hash",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDC-CORE#12",
+   "source": "OIDC-CORE",
+   "section": null,
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#12",
+   "source": "OIDC-CORE",
+   "section": "term: id token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "AU-CDR#13",
+   "source": "AU-CDR",
+   "section": "term: id token",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "*acr*: Authentication Context Class Reference. **MUST** contain a valid [ordinal LoA value](#ordinal-loa)."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8176#3",
+   "source": "RFC8176",
+   "section": "term: id token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "if the identity provider supplies an \"amr\" claim in the ID Token resulting from a successful authentication"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#12",
+   "source": "CIBA",
+   "section": "term: id token",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#9",
+   "source": "RFC9470",
+   "section": "term: id token",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "if a request includes the max_age parameter, the authorization server MUST include the auth_time claim in the issued ID Token."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#7",
+   "source": "RFC8693",
+   "section": "term: id token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "urn:ietf:params:oauth:token-type:id_token Indicates that the token is an ID Token as defined in Section 2 of [OpenID.Core]."
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#100",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#101",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#102",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#103",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#104",
+   "source": "OIDC-CORE",
+   "section": "3.1.3.7 ID Token Validation",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#105",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#106",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#107",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#91",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#92",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#93",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#94",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST NOT",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#95",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#96",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#97",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#98",
+   "source": "OIDC-CORE",
+   "section": "2 ID Token",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDC-CORE#99",
+   "source": "OIDC-CORE",
+   "section": "3.1.2.1 Authentication Request",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8176#35",
+   "source": "RFC8176",
+   "section": "1 Introduction",
+   "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+   "quote": "OPTIONAL. Authentication Methods References.",
+   "verb": "OPTIONAL",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "AU-CDR",
+  "CIBA",
+  "OIDC-CORE",
+  "RFC8176",
+  "RFC8693",
+  "RFC9470"
+ ]
+}

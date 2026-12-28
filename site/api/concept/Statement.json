@@ -1,0 +1,124 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Statement",
+ "localName": "Statement",
+ "label": "Statement",
+ "definition": "A record that is any serializable information about an artifact",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+   "label": "Signed statement",
+   "url": "SignedStatement.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Artifact",
+    "targetLabel": "Artifact",
+    "targetUrl": "Artifact.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#12",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement: any serializable information about an Artifact."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "fromLabel": "Receipt",
+    "fromUrl": "Receipt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "fromLabel": "Signed statement",
+    "fromUrl": "SignedStatement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subject_claim",
+   "label": "subject_claim",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#12",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#12",
+   "source": "IETF-SCITT",
+   "section": "term: statement",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Statement: any serializable information about an Artifact."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#90",
+   "source": "IETF-SCITT",
+   "section": "6.2 Signing Large or Sensitive Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "In these cases, a Statement can be made over the hash of a payload rather than the full payload bytes.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#91",
+   "source": "IETF-SCITT",
+   "section": "3 Terminology",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "To help interpret Statements, they must be tagged with a relevant media type (as specified in [RFC6838]).",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#92",
+   "source": "IETF-SCITT",
+   "section": "3 Terminology",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The Statement is considered opaque to TS and MAY be encrypted.",
+   "verb": "MAY",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

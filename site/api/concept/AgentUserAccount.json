@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentUserAccount",
+ "localName": "AgentUserAccount",
+ "label": "agent user account",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-AGENT-USERS-C08#63",
+      "source": "MS-AID-AGENT-USERS",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-users"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "fromLabel": "Agent identity",
+    "fromUrl": "AgentIdentityAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "The agent's user account",
+   "source": "MS-AID-AGENT-USERS",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-users"
+  }
+ ],
+ "sources": [
+  "MS-AID-AGENT-USERS"
+ ]
+}

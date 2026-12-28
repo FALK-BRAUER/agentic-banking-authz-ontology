@@ -1,0 +1,153 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RequestPolicyEngines",
+ "localName": "RequestPolicyEngines",
+ "label": "Request (XACML)",
+ "definition": "A record that is the XACML canonical form of a decision request and contains one or more Attributes elements",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+    "targetLabel": "Attribute",
+    "targetUrl": "Attribute.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#78",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "\\<Attributes\\> \\[One to Many\\]"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+    "targetLabel": "Decision request",
+    "targetUrl": "Cn2e746f7962.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#8",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that converts decision requests in the native request format to the XACML canonical form"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#32",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of decision requests, identified by definitions for resource, subject and action that a rule, policy, or policy set is intended to evaluate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+    "fromLabel": "Target",
+    "fromUrl": "TargetPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/converts",
+    "label": "converts",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#8",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that converts decision requests in the native request format to the XACML canonical form"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndab680a53e",
+    "fromLabel": "Context handler",
+    "fromUrl": "Cndab680a53e.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/attribute",
+   "label": "attribute",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/combineddecision",
+   "label": "combineddecision",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/multirequest",
+   "label": "multirequest",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requestdefault",
+   "label": "requestdefault",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/returnpolicyidlist",
+   "label": "returnpolicyidlist",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "XACML3#78",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#78",
+   "source": "XACML3",
+   "section": "term: request",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "\\<Attributes\\> \\[One to Many\\]"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

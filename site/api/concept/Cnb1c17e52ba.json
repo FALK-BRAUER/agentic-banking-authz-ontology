@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb1c17e52ba",
+ "localName": "Cnb1c17e52ba",
+ "label": "Subject resolution",
+ "definition": "A process in which the resource authorization server determines which local subject represents the end-user identified by the ID-JAG",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#17",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The process by which the Resource Authorization Server determines which local subject represents the End-User identified by the ID-JAG."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "fromLabel": "Resource AS",
+    "fromUrl": "ResourceAuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ID-JAG#17",
+   "source": "ID-JAG",
+   "section": "term: subject resolution",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The process by which the Resource Authorization Server determines which local subject represents the End-User identified by the ID-JAG."
+  }
+ ],
+ "sources": [
+  "ID-JAG"
+ ]
+}

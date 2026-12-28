@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3d39e5231b",
+ "localName": "Cn3d39e5231b",
+ "label": "Envelope",
+ "definition": "A metadata record that the issuer creates to produce a signed statement",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#5",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Envelope: metadata, created by the Issuer to produce a Signed Statement."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "fromLabel": "Issuer",
+    "fromUrl": "Issuer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#5",
+   "source": "IETF-SCITT",
+   "section": "term: envelope",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Envelope: metadata, created by the Issuer to produce a Signed Statement."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

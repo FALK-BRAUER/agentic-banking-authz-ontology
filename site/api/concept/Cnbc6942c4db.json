@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbc6942c4db",
+ "localName": "Cnbc6942c4db",
+ "label": "Shared account",
+ "definition": "An identity that is a system account used by a group rather than one user",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountNist",
+   "label": "System account",
+   "url": "AccountNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#20",
+   "source": "NIST-800-53",
+   "section": "term: shared account",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Only permit the use of shared and group accounts that meet [Assignment: organization- defined conditions for establishing shared and group accounts]."
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

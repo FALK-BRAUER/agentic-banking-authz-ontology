@@ -1,0 +1,120 @@
+{
+ "id": "EU-DORA-INC-RTS",
+ "title": "Delegated Regulation (EU) 2025/301 RTS on content and time limits of major ICT-related incident reports",
+ "issuer": "EU",
+ "version": "Commission Delegated Regulation (EU) 2025/301 of 23 October 2024, OJ L 20.2.2025",
+ "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn36c1d6ccb4",
+   "label": "Submitting entity",
+   "url": "../concept/Cn36c1d6ccb4.json",
+   "records": [
+    "EU-DORA-INC-RTS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+   "label": "Competent authority",
+   "url": "../concept/CompetentAuthority.json",
+   "records": [
+    "EU-DORA-INC-RTS#1",
+    "EU-DORA-INC-RTS#108",
+    "EU-DORA-INC-RTS#109",
+    "EU-DORA-INC-RTS#110"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinalReport",
+   "label": "Final report",
+   "url": "../concept/FinalReport.json",
+   "records": [
+    "EU-DORA-INC-RTS#112",
+    "EU-DORA-INC-RTS#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialEntity",
+   "label": "Financial entity",
+   "url": "../concept/FinancialEntity.json",
+   "records": [
+    "EU-DORA-INC-RTS#113",
+    "EU-DORA-INC-RTS#114",
+    "EU-DORA-INC-RTS#115",
+    "EU-DORA-INC-RTS#116",
+    "EU-DORA-INC-RTS#117",
+    "EU-DORA-INC-RTS#118",
+    "EU-DORA-INC-RTS#119",
+    "EU-DORA-INC-RTS#120",
+    "EU-DORA-INC-RTS#121",
+    "EU-DORA-INC-RTS#122",
+    "EU-DORA-INC-RTS#123",
+    "EU-DORA-INC-RTS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncident",
+   "label": "ICT-related incident",
+   "url": "../concept/IctRelatedIncident.json",
+   "records": [
+    "EU-DORA-INC-RTS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InitialNotification",
+   "label": "Initial notification",
+   "url": "../concept/InitialNotification.json",
+   "records": [
+    "EU-DORA-INC-RTS#124",
+    "EU-DORA-INC-RTS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntermediateReport",
+   "label": "Intermediate report",
+   "url": "../concept/IntermediateReport.json",
+   "records": [
+    "EU-DORA-INC-RTS#125",
+    "EU-DORA-INC-RTS#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MajorIncidentReport",
+   "label": "Major incident report",
+   "url": "../concept/MajorIncidentReport.json",
+   "records": [
+    "EU-DORA-INC-RTS#6",
+    "EU-DORA-INC-RTS#85"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ParentUndertaking",
+   "label": "Parent undertaking",
+   "url": "../concept/ParentUndertaking.json",
+   "records": [
+    "EU-DORA-INC-RTS#128"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignificantCyberThreat",
+   "label": "Significant cyber threat",
+   "url": "../concept/SignificantCyberThreat.json",
+   "records": [
+    "EU-DORA-INC-RTS#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VoluntaryNotification",
+   "label": "Voluntary notification",
+   "url": "../concept/VoluntaryNotification.json",
+   "records": [
+    "EU-DORA-INC-RTS#10",
+    "EU-DORA-INC-RTS#9",
+    "EU-DORA-INC-RTS#92"
+   ]
+  }
+ ]
+}

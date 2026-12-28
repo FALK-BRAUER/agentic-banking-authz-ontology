@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDecision",
+ "localName": "AuthorizationDecision",
+ "label": "authorization decision",
+ "definition": "The result of evaluating applicable policy, returned by the PDP to the PEP.",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#2",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "then renders and enforces a decision based on the logic provided in the policy."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn548c525efa",
+    "fromLabel": "Access control mechanism",
+    "fromUrl": "Cn548c525efa.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/renders__authorizationdecision",
+    "label": "renders",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "XACML3#5",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

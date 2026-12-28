@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EvidenceRecordingAuthority",
+ "localName": "EvidenceRecordingAuthority",
+ "label": "Evidence recording authority",
+ "definition": "A system role that keeps time-stamp tokens to maintain trust in them (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "targetLabel": "Time-stamp token",
+    "targetUrl": "Timestamptoken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#109",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "time-stamp tokens could also be kept with an Evidence Recording Authority to maintain this trust."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/keptBy",
+    "label": "keptBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "fromLabel": "Time-stamp token",
+    "fromUrl": "Timestamptoken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#109",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#109",
+   "source": "RFC3161",
+   "section": "term: evidence recording authority",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "time-stamp tokens could also be kept with an Evidence Recording Authority to maintain this trust."
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

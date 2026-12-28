@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserConsent",
+ "localName": "UserConsent",
+ "label": "user consent",
+ "definition": "MCP proxy servers using static client IDs **MUST** obtain user consent for each [dynamically registered client]",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "targetLabel": "client [MCP]",
+    "targetUrl": "ClientMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ-C08R#924",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP proxy servers using static client IDs **MUST** obtain user consent for each [dynamically registered client]"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM-C08#464",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "URL mode elicitation provides a secure conduit for obtaining explicit user consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UrlElicitation",
+    "fromLabel": "URL elicitation",
+    "fromUrl": "UrlElicitation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#21",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn49a7be6004",
+ "localName": "Cn49a7be6004",
+ "label": "Intragroup entity",
+ "definition": "A party role of an entity within the same group that a bank relies on for the delivery of critical operations",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#10",
+   "source": "BCBS-OPRES",
+   "section": "term: Intragroup entity",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "third parties or intragroup entities, for the delivery of critical operations."
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

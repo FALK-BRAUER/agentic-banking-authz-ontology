@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionAiGovernance",
+ "localName": "PermissionAiGovernance",
+ "label": "permission [AI governance]",
+ "definition": "Bind permissions to subject, resource, purpose, and duration.",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PermissionAiGovernanceState",
+    "targetLabel": "PermissionAiGovernanceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IntentOauth",
+    "targetLabel": "Intent",
+    "targetUrl": "IntentOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#91",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "The system translates this into a bundle of specific, least-privilege permissions"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/binding_subject_resource_purpose_duration",
+   "label": "binding_subject_resource_purpose_duration",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/purpose",
+   "label": "purpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/subject",
+   "label": "subject",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#14",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#143",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Include automated revocation on idle or anomaly.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#144",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Prevent privilege inheritance across agents unless the original intent is re-validated.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#145",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Require re-authentication on context switch.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#146",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Bind permissions to subject, resource, purpose, and duration.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationIso20022",
+ "localName": "AuthorizationIso20022",
+ "label": "Authorisation (ISO 20022)",
+ "definition": "A record in a payment message that carries the user identification or key which shows the initiating party may issue the transaction on behalf of another party",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "targetLabel": "Initiating party",
+    "targetUrl": "InitiatingParty.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#36356",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Provides the details on the user identification or any user key that allows to check if the initiating party is allowed to issue the transaction."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#85",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#4",
+   "source": "ISO20022-PAY",
+   "section": "term: authorisation1choice",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Provides the details on the user identification or any user key that allows to check if the initiating party is allowed to issue the transaction."
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#85",
+   "source": "ISO20022-MANDATE",
+   "section": "term: authorization",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The authorisation element can typically be used in relay scenarios, payment initiations, payment returns or payment reversals that are initiated on behalf of a party different from the initiating part"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#123",
+   "source": "ISO20022-PAY",
+   "section": "term: authorization",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The authorisation element can typically be used in relay scenarios, payment initiations, payment returns or payment reversals that are initiated on behalf of a party different from the initiating part"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-MANDATE#85",
+   "source": "ISO20022-MANDATE",
+   "section": "2.4.1.3 GroupHeader Authorisation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The authorisation element can typically be used in relay scenarios, payment initiations, payment returns or payment reversals that are initiated on behalf of a party different from the initiating party.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#123",
+   "source": "ISO20022-PAY",
+   "section": "2.4.1.3 Authorisation <Authstn>",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The authorisation element can typically be used in relay scenarios, payment initiations, payment returns or payment reversals that are initiated on behalf of a party different from the initiating party.",
+   "verb": "can",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE",
+  "ISO20022-PAY"
+ ]
+}

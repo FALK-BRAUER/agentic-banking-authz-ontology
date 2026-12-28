@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1caa3ab38d",
+ "localName": "Cn1caa3ab38d",
+ "label": "Balance",
+ "definition": "A record that states an amount of money available or owed",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO-ACCOUNTS#7",
+      "source": "FIBO-ACCOUNTS",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+      "quote": "account that represents an identified, named collection of balances and cumulative totals"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAccount",
+    "fromLabel": "Customer account",
+    "fromUrl": "CustomerAccount.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#7",
+   "source": "FIBO",
+   "section": "term: balance",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "amount of money available or owed"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

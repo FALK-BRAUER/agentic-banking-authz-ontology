@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn716fde2f16",
+ "localName": "Cn716fde2f16",
+ "label": "Master agreement",
+ "definition": "A contract between named parties that outlines terms and conditions designed to apply to a number of accounts, transactions or other activities between them",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "ContractSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#17",
+   "source": "FIBO",
+   "section": "term: master agreement",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "contract between named parties that outlines the terms and conditions designed to apply to a number of accounts, transactions, or other activities between the parties"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

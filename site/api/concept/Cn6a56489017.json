@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a56489017",
+ "localName": "Cn6a56489017",
+ "label": "Active authentication event",
+ "definition": "An authentication event that entails a user interacting with the authorization server in response to an authentication prompt",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+   "label": "Authentication event",
+   "url": "AuthenticationEventNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC9470#2",
+   "source": "RFC9470",
+   "section": "term: active authentication event",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "An active authentication event entails a user interacting with the authorization server in response to an authentication prompt."
+  }
+ ],
+ "sources": [
+  "RFC9470"
+ ]
+}

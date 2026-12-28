@@ -1,0 +1,130 @@
+{
+ "id": "OPA",
+ "title": "Open Policy Agent: philosophy and policy language",
+ "issuer": "OPA (CNCF)",
+ "version": "docs as retrieved",
+ "url": "https://www.openpolicyagent.org/docs/philosophy",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "Project documentation; Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+   "label": "Authorisation evaluation",
+   "url": "../concept/AuthorizationPolicyEngines.json",
+   "records": [
+    "OPA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BaseDocument",
+   "label": "Base document",
+   "url": "../concept/BaseDocument.json",
+   "records": [
+    "OPA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06b826a829",
+   "label": "OPA",
+   "url": "../concept/Cn06b826a829.json",
+   "records": [
+    "OPA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn789296bbe3",
+   "label": "Entitlements data",
+   "url": "../concept/Cn789296bbe3.json",
+   "records": [
+    "OPA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd7e2d69c70",
+   "label": "Query",
+   "url": "../concept/Cnd7e2d69c70.json",
+   "records": [
+    "OPA#8",
+    "OPA-C08#51",
+    "OPA-C08R2#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne742684e5c",
+   "label": "Authorisation policy",
+   "url": "../concept/Cne742684e5c.json",
+   "records": [
+    "OPA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InputPolicyEngines",
+   "label": "Input",
+   "url": "../concept/InputPolicyEngines.json",
+   "records": [
+    "OPA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "OPA#11",
+    "OPA#16",
+    "OPA#6",
+    "OPA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "OPA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "../concept/PolicyEngine.json",
+   "records": [
+    "OPA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rego",
+   "label": "Rego",
+   "url": "../concept/Rego.json",
+   "records": [
+    "OPA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+   "label": "Rule",
+   "url": "../concept/Rule.json",
+   "records": [
+    "OPA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SoftwareService",
+   "label": "Software service",
+   "url": "../concept/SoftwareService.json",
+   "records": [
+    "OPA#11",
+    "OPA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VirtualDocument",
+   "label": "Virtual document",
+   "url": "../concept/VirtualDocument.json",
+   "records": [
+    "OPA#12"
+   ]
+  }
+ ]
+}

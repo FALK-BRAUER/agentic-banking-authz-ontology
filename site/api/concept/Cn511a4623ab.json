@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn511a4623ab",
+ "localName": "Cn511a4623ab",
+ "label": "Exception",
+ "definition": "An event in which a model is used without approval or validation for usage, or outside its intended purpose",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ModelOperationalResilience",
+    "targetLabel": "model [Operational resilience]",
+    "targetUrl": "ModelOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS1-23-C08#1317",
+      "source": "PRA-SS1-23",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#1",
+   "source": "PRA-SS1-23",
+   "section": "term: exception",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23"
+ ]
+}

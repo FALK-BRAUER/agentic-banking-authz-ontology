@@ -1,0 +1,113 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonSingaporePayments",
+ "localName": "NaturalPersonSingaporePayments",
+ "label": "natural person [Singapore payments]",
+ "definition": "A contract formed by the interaction of an automated message system and a natural person,",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/interacts_to_form_a_contract_with__naturalpersonsingaporepayments",
+    "label": "interacts to form a contract with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+    "fromLabel": "Automated message system",
+    "fromUrl": "AutomatedMessageSystem.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#10",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#54",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "has not used or received any material benefit or value from the goods or services (if any) received from the other party",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#55",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "notifies the other party of the error as soon as possible after having learned of the error and indicates that he or she made an error in the electronic communication",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#56",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "that person, or the party on whose behalf that person was acting, has the right to withdraw the portion of the electronic communication in which the input error was made",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#57",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "Where a natural person makes an input error in an electronic communication exchanged with the automated message system of another party and the automated message system does not provide the person with an opportunity to correct the error",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#58",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "Subsection (1) does not apply unless the person, or the party on whose behalf that person was acting — […] has not used or received any material benefit or value from the goods or services (if any) received from the other party.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#59",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "Subsection (1) does not apply unless the person, or the party on whose behalf that person was acting — […] notifies the other party of the error as soon as possible after having learned of the error and indicates that he or she made an error in the electronic communication",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

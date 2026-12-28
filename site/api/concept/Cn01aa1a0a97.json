@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn01aa1a0a97",
+ "localName": "Cn01aa1a0a97",
+ "label": "Irreversible action",
+ "definition": "An agent action whose effect cannot be undone, such as permanently deleting data, sending communications or making payments",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "Action.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#9",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: irreversible action",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeOperationalResilience",
+ "localName": "ChangeOperationalResilience",
+ "label": "Change",
+ "definition": "An event in which the existing operational environment of a financial institution changes, which may influence existing security measures or require additional ones",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+    "targetLabel": "Financial institution",
+    "targetUrl": "FinancialInstitution.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL-C08#1130",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "Financial institutions should determine whether changes in the existing operational environment influence the existing security measures"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviews",
+    "label": "reviews",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-TRM-C08R#997",
+      "source": "MAS-TRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnc6aa5468ce",
+    "fromLabel": "Change advisory board",
+    "fromUrl": "Cnc6aa5468ce.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#22",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#22",
+   "source": "EBA-ICT-GL",
+   "section": "term: change",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should determine whether changes in the existing operational environment influence the existing security measures or require the adoption of additional measures"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#22",
+   "source": "EBA-ICT-GL",
+   "section": "3.6.3 ICT change management",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Financial institutions should determine whether changes in the existing operational environment influence the existing security measures or require the adoption of additional measures",
+   "verb": "should",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL"
+ ]
+}

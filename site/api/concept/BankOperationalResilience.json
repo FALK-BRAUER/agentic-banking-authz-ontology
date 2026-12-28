@@ -1,0 +1,1003 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+ "localName": "BankOperationalResilience",
+ "label": "Bank",
+ "definition": "An organisation that is a bank subject to prudential rules on ICT policy, critical systems, outsourcing and third-party service providers (our wording from usage; the sources address banks without defining the term)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approves",
+    "label": "approves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubContracting",
+    "targetLabel": "Sub-contracting",
+    "targetUrl": "SubContracting.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#167",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "targetLabel": "Service provider",
+    "targetUrl": "ServiceProviderOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdParty",
+    "targetLabel": "Third party",
+    "targetUrl": "ThirdParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7c8400e153",
+    "targetLabel": "Respective function",
+    "targetUrl": "Cn7c8400e153.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES-C08#197",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn559f1138f9",
+    "targetLabel": "ICT policy",
+    "targetUrl": "Cn559f1138f9.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES#5",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+      "quote": "Banks should have a documented ICT policy, including cyber security"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#19",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Notice",
+    "fromLabel": "Notice",
+    "fromUrl": "Notice.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/approvedBy",
+    "label": "approved by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubContracting",
+    "fromLabel": "Sub-contracting",
+    "fromUrl": "SubContracting.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assessedBy",
+    "label": "assessed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING-C08#812",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna6316f9a56",
+    "fromLabel": "Outsourcing management group",
+    "fromUrl": "Cna6316f9a56.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+    "fromLabel": "Critical system",
+    "fromUrl": "CriticalSystem.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "fromLabel": "Customer information",
+    "fromUrl": "CustomerInformation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/notifies",
+    "label": "notifies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+    "fromLabel": "Service provider",
+    "fromUrl": "ServiceProviderOperationalResilience.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-OUTSOURCING#6",
+      "source": "MAS-OUTSOURCING",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+    "fromLabel": "MAS",
+    "fromUrl": "MasOperationalResilience.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BCBS-OPRES#24",
+   "source": "BCBS-OPRES",
+   "section": null,
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#2",
+   "source": "MAS-N644",
+   "section": "term: bank",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#3",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: bank",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#24",
+   "source": "BCBS-OPRES",
+   "section": "term: bank",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should have a documented ICT policy, including cyber security, which stipulates governance and oversight requirements, risk ownership and accountability, ICT security measures (eg access control"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-OAPI#5",
+   "source": "HKMA-OAPI",
+   "section": "term: bank",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#24",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7 Information and communication technology including cyber security",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should have a documented ICT policy, including cyber security, which stipulates governance and oversight requirements, risk ownership and accountability, ICT security measures (eg access controls, critical information asset protection, identity management),",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#25",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7 Information and communication technology including cyber security",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should identify their critical information assets and the infrastructure upon which they depend.",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#26",
+   "source": "BCBS-OPRES",
+   "section": "Principle 5 Third-party dependency management",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should perform a risk assessment and due diligence before entering into arrangements including those of, but not limited to, third parties or intragroup entities,",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#27",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1 Governance",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should utilise their existing governance structure",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#28",
+   "source": "BCBS-OPRES",
+   "section": "Principle 5 Third-party dependency management",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Prior to the bank entering into such an arrangement, the bank should verify whether the third party, including, if relevant, the intragroup entity to these arrangements, has at least equivalent level of operational resilience",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#29",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7: ICT including cyber security",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should ensure resilient ICT including cyber security that is subject to protection, detection, response and recovery programmes that are regularly tested",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#30",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7: ICT including cyber security, para 38",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should regularly evaluate the threat profile of their critical information assets, test for vulnerabilities and ensure their resilience to ICT-related risks.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#31",
+   "source": "BCBS-OPRES",
+   "section": "Definitions, para 13 (respective functions)",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "how these three lines of defence are implemented may vary.",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#32",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7: ICT including cyber security, para 38",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should develop plans and implement controls to maintain the integrity of critical information in the event of a cyber event",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#33",
+   "source": "BCBS-OPRES",
+   "section": "Principle 5: Third-party dependency management",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Banks should manage their dependencies on relationships, including those of, but not limited to, third parties or intragroup entities, for the delivery of critical operations.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#34",
+   "source": "BCBS-OPRES",
+   "section": "Principle 4: Mapping interconnections and interdependencies",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "Once a bank has identified its critical operations, the bank should map the internal and external interconnections and interdependencies that are necessary for the delivery of critical operations",
+   "verb": "should",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#35",
+   "source": "BCBS-OPRES",
+   "section": "Principle 4: Mapping interconnections and interdependencies, para 30",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "The approach and level of granularity of mapping should be sufficient for banks to identify vulnerabilities",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#36",
+   "source": "BCBS-OPRES",
+   "section": "Principle 7: ICT including cyber security, para 38",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#21",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#22",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#23",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#24",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#25",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#26",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#27",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#28",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#29",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management, paragraph 8",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#30",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#100",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.7 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#101",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.7",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#102",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.1 Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#103",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.2 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#104",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.5 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#45",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#46",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#47",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#48",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#49",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#50",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#51",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#52",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5.4 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#53",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.2 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#54",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#55",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#56",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.1 Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#57",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.2(b) Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#58",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.11.2 Outsourcing within a Group",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#59",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.1 Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#60",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.1 Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#61",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.1 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#62",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.7 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#63",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.11.2 Outsourcing within a Group",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#64",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#65",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#66",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.2 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#67",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.4 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#68",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.2 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#69",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.3 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#70",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.3 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#71",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.2 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#72",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.3 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#73",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5.3 3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#74",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.2 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#75",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.1 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#76",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.2 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#77",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.2(b) Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should not",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#78",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.2 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#79",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.2 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#80",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.10.2(a) Outsourcing outside Singapore",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#81",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.7",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#82",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6.2 3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#83",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.1.1 Responsibilities of the Board and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#84",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.6 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#85",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#86",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.8.2 3.8 Monitoring and control of outsourcing arrangements",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#87",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.3 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#88",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.3 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#89",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.6.1 3.6 Confidentiality and Security",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#90",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.8 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#91",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.4 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#92",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#93",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.6 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#94",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.2 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#95",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.4.2 3.4 Outsourcing agreement",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#96",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#97",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.5 Use of sub-contractor(s)",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#98",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.3.1 3.3 Assessment of service providers",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-OUTSOURCING#99",
+   "source": "MAS-OUTSOURCING",
+   "section": "3.9.3 3.9 Audit and inspection",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES",
+  "HKMA-OAPI",
+  "MAS-N644",
+  "MAS-OUTSOURCING"
+ ]
+}

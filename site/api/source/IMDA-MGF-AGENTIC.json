@@ -1,0 +1,253 @@
+{
+ "id": "IMDA-MGF-AGENTIC",
+ "title": "IMDA Model AI Governance Framework for Agentic AI",
+ "issuer": "IMDA",
+ "version": "v1.5 (updated 2026-06-05)",
+ "url": "https://www.imda.gov.sg/",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControl",
+   "label": "Access control",
+   "url": "../concept/AccessControl.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#1",
+    "IMDA-MGF-AGENTIC#23"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#2",
+    "IMDA-MGF-AGENTIC#26",
+    "IMDA-MGF-AGENTIC-C08#375"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#28",
+    "IMDA-MGF-AGENTIC#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentMemory",
+   "label": "agent memory",
+   "url": "../concept/AgentMemory.json",
+   "records": [
+    "IMDA-MGF-AGENTIC · https://www.imda.gov.sg/"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+   "label": "ai agent [AI governance]",
+   "url": "../concept/AiAgentAiGovernance.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationAiGovernance",
+   "label": "authorization [AI governance]",
+   "url": "../concept/AuthorizationAiGovernance.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#19",
+    "IMDA-MGF-AGENTIC#31",
+    "IMDA-MGF-AGENTIC#32"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+   "label": "Authorisation",
+   "url": "../concept/AuthorizationSemanticWeb.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn01aa1a0a97",
+   "label": "Irreversible action",
+   "url": "../concept/Cn01aa1a0a97.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3c71f98514",
+   "label": "SOP",
+   "url": "../concept/Cn3c71f98514.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#13",
+    "IMDA-MGF-AGENTIC-C08#904"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4febca7147",
+   "label": "Protocol",
+   "url": "../concept/Cn4febca7147.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9cec736ecc",
+   "label": "Agent sprawl",
+   "url": "../concept/Cn9cec736ecc.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#4",
+    "IMDA-MGF-AGENTIC-C08#523"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne96638992b",
+   "label": "Logging and monitoring",
+   "url": "../concept/Cne96638992b.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfcc588d21c",
+   "label": "Human overseer",
+   "url": "../concept/Cnfcc588d21c.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Control",
+   "label": "Control",
+   "url": "../concept/Control.json",
+   "records": [
+    "IMDA-MGF-AGENTIC-C08#255"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+   "label": "Delegation",
+   "url": "../concept/DelegationAiGovernanceSemanticWeb.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#36"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+   "label": "Deployer",
+   "url": "../concept/Deployer.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+   "label": "Guardrail",
+   "url": "../concept/Guardrail.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanApproval",
+   "label": "Human approval",
+   "url": "../concept/HumanApproval.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#39",
+    "IMDA-MGF-AGENTIC#40",
+    "IMDA-MGF-AGENTIC#41",
+    "IMDA-MGF-AGENTIC#7",
+    "IMDA-MGF-AGENTIC-C08#375"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+   "label": "Human oversight",
+   "url": "../concept/HumanOversight.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#22",
+    "IMDA-MGF-AGENTIC#43"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanUser",
+   "label": "Human principal",
+   "url": "../concept/HumanUser.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#44",
+    "IMDA-MGF-AGENTIC#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#11",
+    "IMDA-MGF-AGENTIC#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationAiGovernance",
+   "label": "organization [AI governance]",
+   "url": "../concept/OrganizationAiGovernance.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#55",
+    "IMDA-MGF-AGENTIC#56",
+    "IMDA-MGF-AGENTIC#57",
+    "IMDA-MGF-AGENTIC#58",
+    "IMDA-MGF-AGENTIC#59",
+    "IMDA-MGF-AGENTIC#60",
+    "IMDA-MGF-AGENTIC#61",
+    "IMDA-MGF-AGENTIC#62",
+    "IMDA-MGF-AGENTIC#63",
+    "IMDA-MGF-AGENTIC#64",
+    "IMDA-MGF-AGENTIC#65",
+    "IMDA-MGF-AGENTIC#66",
+    "IMDA-MGF-AGENTIC#67",
+    "IMDA-MGF-AGENTIC#68",
+    "IMDA-MGF-AGENTIC#69",
+    "IMDA-MGF-AGENTIC#70",
+    "IMDA-MGF-AGENTIC-C08#1115"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemProvider",
+   "label": "System provider",
+   "url": "../concept/SystemProvider.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#81"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+   "label": "Tool",
+   "url": "../concept/ToolAiGovernance.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#14",
+    "IMDA-MGF-AGENTIC#74",
+    "IMDA-MGF-AGENTIC#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UnauthorisedAction",
+   "label": "Unauthorised action",
+   "url": "../concept/UnauthorisedAction.json",
+   "records": [
+    "IMDA-MGF-AGENTIC#15"
+   ]
+  }
+ ]
+}

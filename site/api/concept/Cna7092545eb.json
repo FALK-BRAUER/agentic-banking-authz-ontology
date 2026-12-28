@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna7092545eb",
+ "localName": "Cna7092545eb",
+ "label": "Authorization model",
+ "definition": "A constraint that combines one or more type definitions to define the permission model of a system",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnbc53634698",
+    "targetLabel": "Type definition",
+    "targetUrl": "Cnbc53634698.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#1",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "An **authorization model** combines one or more type definitions."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#63",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Each store contains one or more versions of an [authorization model](#what-is-an-authorization-model)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn88114bdbba",
+    "fromLabel": "Store",
+    "fromUrl": "Cn88114bdbba.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#1",
+   "source": "OPENFGA",
+   "section": "term: authorization model",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "An **authorization model** combines one or more type definitions. This is used to define the permission model of a system."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

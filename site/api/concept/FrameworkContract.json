@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FrameworkContract",
+ "localName": "FrameworkContract",
+ "label": "Framework contract",
+ "definition": "A payment service contract record that governs the future execution of individual and successive payment transactions",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#8",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "governs the future execution of individual and successive payment transactions"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#8",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#9",
+   "source": "UK-PSRS2017",
+   "section": "term: framework contract",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“framework contract” means a contract for payment services which governs the future execution of individual and successive payment transactions"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#8",
+   "source": "PSD2",
+   "section": "term: framework contract",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘framework contract’ means a payment service contract which governs the future execution of individual and successive payment transactions"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#77",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A framework contract may provide for the payment service provider to have the right to stop the use of a payment instrument on reasonable grounds relating to—",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

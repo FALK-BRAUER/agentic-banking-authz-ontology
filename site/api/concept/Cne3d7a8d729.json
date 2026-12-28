@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3d7a8d729",
+ "localName": "Cne3d7a8d729",
+ "label": "Circuit breaker",
+ "definition": "A software control that freezes propagation across agents automatically when anomalous behaviour is detected",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/halts",
+    "label": "halts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08#385",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#7",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: circuit breaker",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

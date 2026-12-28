@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0ac76f430f",
+ "localName": "Cn0ac76f430f",
+ "label": "Implied relationship",
+ "definition": "An authority relationship between a user and an object that is computed through the user's relationship to another object related to it",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+   "label": "Relationship",
+   "url": "RelationshipPolicyEngines.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#8",
+   "source": "OPENFGA",
+   "section": "term: implied (or computed) relationship",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "An **implied (or computed) relationship** (R) exists between user X and object Y if user X is related to an object Z that is in a direct or implied relationship with object Y"
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

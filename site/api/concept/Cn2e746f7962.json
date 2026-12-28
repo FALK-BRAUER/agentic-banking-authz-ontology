@@ -1,0 +1,135 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+ "localName": "Cn2e746f7962",
+ "label": "Decision request",
+ "definition": "A record by which an enforcement point asks a decision point to render an authorization decision",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "targetLabel": "Policy decision",
+    "targetUrl": "Decision.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#10",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The request by a PEP to a PDP to render an authorization decision"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#2",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "When a principal attempts to do something in an application, the application generates an authorization request."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ApplicationPolicyEngines",
+    "fromLabel": "Protected application",
+    "fromUrl": "ApplicationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN-C08#1607",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8bbf435fbc",
+    "fromLabel": "Request identifier",
+    "fromUrl": "Cn8bbf435fbc.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#2",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndade205eb9",
+    "fromLabel": "Access evaluations request",
+    "fromUrl": "Cndade205eb9.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#8",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that converts decision requests in the native request format to the XACML canonical form"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RequestPolicyEngines",
+    "fromLabel": "Request (XACML)",
+    "fromUrl": "RequestPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#10",
+   "source": "XACML3",
+   "section": "term: Decision request",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The request by a PEP to a PDP to render an authorization decision"
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#1",
+   "source": "AUTHZEN",
+   "section": "term: Access Evaluation request",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "XACML3"
+ ]
+}

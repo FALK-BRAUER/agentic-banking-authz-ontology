@@ -1,0 +1,40 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd8ff041e83",
+ "localName": "Cnd8ff041e83",
+ "label": "Out-of-band authentication",
+ "definition": "An identity authentication that uses a channel separate from the one the user logs in on (our wording; the source gives the term only)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+    "targetLabel": "End user",
+    "targetUrl": "EndUserOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CIBA-C08#274",
+      "source": "CIBA",
+      "section": null,
+      "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [],
+ "sources": []
+}

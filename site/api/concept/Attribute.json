@@ -1,0 +1,231 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+ "localName": "Attribute",
+ "label": "Attribute",
+ "definition": "A record that is a name-value characteristic of a subject, resource, action or environment referenced in access rules",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn191abb8573",
+   "label": "Named attribute",
+   "url": "Cn191abb8573.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+   "label": "Subject attribute",
+   "url": "SubjectAttribute.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#10",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "Metaattributes: Information about attributes necessary to implement MP and DP processing within an ACM."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn5d17108b26",
+    "fromLabel": "Metaattribute",
+    "fromUrl": "Cn5d17108b26.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#1",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "subject requests to perform operations on objects are granted or denied based on assigned attributes of the subject"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0f75bc232f",
+    "fromLabel": "ABAC",
+    "fromUrl": "Cn0f75bc232f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAttribute",
+    "label": "hasAttribute",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+    "fromLabel": "Subject",
+    "fromUrl": "SubjectNistPolicyEnginesSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#6",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "An APS provides a listing of the attributes that will be used throughout the enterprise, and may identify authoritative attribute sources for the enterprise."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbeaac12b1a",
+    "fromLabel": "APS",
+    "fromUrl": "Cnbeaac12b1a.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#78",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "\\<Attributes\\> \\[One to Many\\]"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RequestPolicyEngines",
+    "fromLabel": "Request (XACML)",
+    "fromUrl": "RequestPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/multiple_per_attribute_type__attribute",
+    "label": "multiple per attribute type",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+    "fromLabel": "Attribute authority",
+    "fromUrl": "AttributeAuthority.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#22",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that acts as a source of attribute values"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn37f355fb33",
+    "fromLabel": "PIP",
+    "fromUrl": "Cn37f355fb33.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/attributeid",
+   "label": "attributeid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/attributevalue",
+   "label": "attributevalue",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/includeinresult",
+   "label": "includeinresult",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/issuer",
+   "label": "issuer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name_value_pair",
+   "label": "name_value_pair",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-162#4",
+   "source": "NIST-800-162",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#4",
+   "source": "XACML3",
+   "section": "term: Attribute",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Characteristic of a subject, resource, action or environment that may be referenced in a predicate or target"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#4",
+   "source": "NIST-800-162",
+   "section": "term: Attribute",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Attributes are characteristics of the subject, object, or environment conditions. Attributes contain information given by a name-value pair."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#33",
+   "source": "NIST-800-162",
+   "section": "2.4.2 Attribute Management in Enterprise ABAC",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Attributes need to be named, defined, given a set of allowable values, assigned a schema, and associated to subjects and objects.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#34",
+   "source": "NIST-800-162",
+   "section": "2.3 Basic ABAC Concepts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "attributes and their values may then be modified throughout the lifecycle of subjects, objects, and attributes.",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "NIST-800-162",
+  "XACML3"
+ ]
+}

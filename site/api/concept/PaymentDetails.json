@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentDetails",
+ "localName": "PaymentDetails",
+ "label": "payment details",
+ "definition": "the Details of the underlying payment transaction",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Externalpaymenttransactionstatus1code",
+    "targetLabel": "Payment transaction status code",
+    "targetUrl": "Externalpaymenttransactionstatus1code.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-C08#2278",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The domestic-payment - payment-details must have one of the following `ExternalPaymentTransactionStatus1Code` code-set enumerations"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS · https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

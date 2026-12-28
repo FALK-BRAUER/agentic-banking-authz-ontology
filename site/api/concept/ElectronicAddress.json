@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicAddress",
+ "localName": "ElectronicAddress",
+ "label": "Electronic address",
+ "definition": "An address designated by the addressee at which an electronic communication becomes capable of being retrieved (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/nominatesForReceipt",
+    "label": "nominatesForReceipt",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+    "fromLabel": "Addressee",
+    "fromUrl": "Addressee.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#68",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#68",
+   "source": "SG-ETA",
+   "section": "term: electronic address",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "The time of receipt of an electronic communication is the time when the electronic communication becomes capable of being retrieved by the addressee at an electronic address designated by the addresse"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

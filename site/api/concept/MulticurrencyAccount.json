@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MulticurrencyAccount",
+ "localName": "MulticurrencyAccount",
+ "label": "multicurrency account",
+ "definition": "A multicurrency account is an account which is a collection of different sub-",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "PaymentAccount.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2 · https://www.berlin-group.org/nextgenpsd2-downloads",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

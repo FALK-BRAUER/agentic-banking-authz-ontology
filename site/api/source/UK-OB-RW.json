@@ -1,0 +1,105 @@
+{
+ "id": "UK-OB-RW",
+ "title": "UK Open Banking Account Access Consents",
+ "issuer": "OBIE",
+ "version": "v4.0",
+ "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+ "licence": "MIT (Open Banking Limited Open Licence)",
+ "policy": "quote",
+ "attribution": "Copyright 2023 Open Banking Limited; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "UK-OB-RW#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+   "label": "Account access consent",
+   "url": "../concept/AccountAccessConsent.json",
+   "records": [
+    "UK-OB-RW#2",
+    "UK-OB-RW#29",
+    "UK-OB-RW#30",
+    "UK-OB-RW#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "../concept/AccountInformationServiceProvider.json",
+   "records": [
+    "UK-OB-RW#2",
+    "UK-OB-RW#32",
+    "UK-OB-RW#33",
+    "UK-OB-RW#34",
+    "UK-OB-RW#35",
+    "UK-OB-RW#36",
+    "UK-OB-RW#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "UK-OB-RW#37",
+    "UK-OB-RW#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3dd4df46a6",
+   "label": "Account access consent response payload",
+   "url": "../concept/Cn3dd4df46a6.json",
+   "records": [
+    "UK-OB-RW#7",
+    "UK-OB-RW-C08#168",
+    "UK-OB-RW-C08#182"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "UK-OB-RW#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna0ba3d6d1c",
+   "label": "Account Access Consents API",
+   "url": "../concept/Cna0ba3d6d1c.json",
+   "records": [
+    "UK-OB-RW#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf1821f01c5",
+   "label": "Account access consent request payload",
+   "url": "../concept/Cnf1821f01c5.json",
+   "records": [
+    "UK-OB-RW#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "UK-OB-RW#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "../concept/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "UK-OB-RW#39",
+    "UK-OB-RW#9"
+   ]
+  }
+ ]
+}

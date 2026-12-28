@@ -1,0 +1,64 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Obdomesticvrpcontrolparameter",
+ "localName": "Obdomesticvrpcontrolparameter",
+ "label": "OB domestic VRP control parameter",
+ "definition": "A number of monetary units specified in an active currency where the unit of currency is explicit and compliant with ISO 4217.",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/agreesTo",
+    "label": "agreesTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount",
+   "label": "amount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/currency",
+   "label": "currency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/supplementarydata",
+   "label": "supplementarydata",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-VRP#33",
+   "source": "UK-OB-VRP",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/"
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf08e885a8c",
+ "localName": "Cnf08e885a8c",
+ "label": "AI deployment actor",
+ "definition": "An AI actor role whose holders are responsible for contextual decisions on how the AI system is used, to assure its deployment into production",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "Cn1fc8a5bb6b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#3",
+   "source": "NIST-AIRMF",
+   "section": "term: AI Deployment actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "AI Deployment actors are responsible for contextual decisions relating to how the AI system is used to assure deployment of the system into production."
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

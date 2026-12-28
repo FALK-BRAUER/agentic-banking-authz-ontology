@@ -1,0 +1,53 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPolicyEngines",
+ "localName": "AuthenticationPolicyEngines",
+ "label": "authentication [Policy engines]",
+ "definition": "Authorization is preceded by *authentication*.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/precedes",
+    "label": "precedes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "targetLabel": "Authorisation evaluation",
+    "targetUrl": "AuthorizationPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usesResultsOf",
+    "label": "usesResultsOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#57",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

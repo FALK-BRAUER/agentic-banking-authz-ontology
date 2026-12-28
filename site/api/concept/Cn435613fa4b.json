@@ -1,0 +1,140 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+ "localName": "Cn435613fa4b",
+ "label": "Relationship tuple",
+ "definition": "A record that is a base triplet of user, relation and object",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f72b8ea8f",
+   "label": "Contextual tuple",
+   "url": "Cn0f72b8ea8f.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1643bdc1d1",
+   "label": "Conditional relationship tuple",
+   "url": "Cn1643bdc1d1.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cndd17b82c17",
+    "targetLabel": "Type-bound public access",
+    "targetUrl": "Cndd17b82c17.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#335",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "type bound public access (represented by `<type>:*`) is a special OpenFGA syntax meaning “every object of \\[type\\]” when invoked as a user within a relationship tuple"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/realizes",
+    "label": "realizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Relation",
+    "targetLabel": "Relation",
+    "targetUrl": "Relation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#15",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **relationship tuple** is a base tuple/triplet consisting of a user, relation, and object."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn586399d2bc",
+    "targetLabel": "Direct relationship",
+    "targetUrl": "Cn586399d2bc.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#6",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **direct relationship** (R) between user X and object Y means the relationship tuple (user=X, relation=R, object=Y) exists"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "targetLabel": "Relationship",
+    "targetUrl": "RelationshipPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#4",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "is a [relationship tuple](#what-is-a-relationship-tuple) that represents a [relationship](#what-is-a-relationship)"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#63",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Each store contains one or more versions of an [authorization model](#what-is-an-authorization-model) and can contain various [relationship tuples](#what-is-a-relationship-tuple)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn88114bdbba",
+    "fromLabel": "Store",
+    "fromUrl": "Cn88114bdbba.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#15",
+   "source": "OPENFGA",
+   "section": "term: Relationship tuple",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **relationship tuple** is a base tuple/triplet consisting of a user, relation, and object."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

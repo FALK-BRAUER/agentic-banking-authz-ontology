@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0c5345f5db",
+ "localName": "Cn0c5345f5db",
+ "label": "IS audit function",
+ "definition": "A function role whose holder, separate or within the internal audit function, has the professional skills to perform information systems audit (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R4#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall have a separate IS Audit function"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+    "fromLabel": "Regulated entity",
+    "fromUrl": "RegulatedEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#18",
+   "source": "RBI-ITGRCA",
+   "section": "term: IS Audit function",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall have a separate IS Audit function or resources who possess required professional skills and competence within the Internal Audit function."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

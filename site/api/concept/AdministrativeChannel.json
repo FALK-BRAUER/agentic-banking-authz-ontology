@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AdministrativeChannel",
+ "localName": "AdministrativeChannel",
+ "label": "Administrative channel",
+ "definition": "A channel outside the protocol through which pre-registered client credentials are typically established (our wording from usage)",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishedVia",
+    "label": "establishedVia",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+    "fromLabel": "Client credentials",
+    "fromUrl": "ClientCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishedVia",
+    "label": "establishedVia",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientSecret",
+    "fromLabel": "Client secret",
+    "fromUrl": "ClientSecret.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenVia",
+    "label": "given via",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-CC#5",
+      "source": "MCP-EXT-CC",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "This flow requires pre-registered client credentials, which are typically established out-of-band through administrative channels."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+    "fromLabel": "Client credentials",
+    "fromUrl": "ClientCredential.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-CC#34",
+   "source": "MCP-EXT-CC",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#34",
+   "source": "MCP-EXT-CC",
+   "section": "term: administrative channel",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "typically established out-of-band through administrative channels."
+  }
+ ],
+ "sources": [
+  "MCP-EXT-CC"
+ ]
+}

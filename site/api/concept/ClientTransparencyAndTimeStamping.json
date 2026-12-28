@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientTransparencyAndTimeStamping",
+ "localName": "ClientTransparencyAndTimeStamping",
+ "label": "SCITT client",
+ "definition": "A system role in which a client registers a signed statement with a transparency service and receives a receipt",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/acts_on_behalf_of__resourceowner",
+    "label": "acts on behalf of resourceowner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "targetLabel": "Transparent statement",
+    "targetUrl": "TransparentStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registersOnBehalfOf",
+    "label": "registersOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#4",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#4",
+   "source": "IETF-SCITT",
+   "section": "term: client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The Client (which is not necessarily the Issuer) that registers a Signed Statement and receives a Receipt can produce a Transparent Statement by adding the Receipt to the unprotected header of the Sig"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#46",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A Client authenticates with the TS before registering Signed Statements on behalf of one or more Issuers.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#47",
+   "source": "IETF-SCITT",
+   "section": "7 Transparent Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Client applications MAY register Signed Statements on behalf of one or more Issuers.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#48",
+   "source": "IETF-SCITT",
+   "section": "7 Transparent Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Client applications MAY request Receipts regardless of the identity of the Issuer of the associated Signed Statement.",
+   "verb": "MAY",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

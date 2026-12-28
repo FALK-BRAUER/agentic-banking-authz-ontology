@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4febca7147",
+ "localName": "Cn4febca7147",
+ "label": "Protocol",
+ "definition": "A standardised way in which agents communicate with tools and other agents",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM-C08#202",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "They can interact via APIs as well as specialized agent communication protocols"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#12",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: protocol",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationAuthorizationDetail",
+ "localName": "PaymentInitiationAuthorizationDetail",
+ "label": "Payment initiation authorization details",
+ "definition": "A record that is an authorization details object representing an authorization request for a credit transfer",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+   "label": "Authorization details",
+   "url": "AuthorizationDetail.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+   "label": "Authorization details object",
+   "url": "AuthorizationDetailsObject.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount",
+   "label": "amount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditor",
+   "label": "creditor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/currency",
+   "label": "currency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9396#8",
+   "source": "RFC9396",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#8",
+   "source": "RFC9396",
+   "section": "term: Payment initiation authorization details",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "an authorization request for a credit transfer (designated as \"payment initiation\" in several open banking initiatives) can be represented using a JSON object"
+  }
+ ],
+ "sources": [
+  "RFC9396"
+ ]
+}

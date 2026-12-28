@@ -1,0 +1,183 @@
+{
+ "id": "RFC9470",
+ "title": "RFC 9470 OAuth 2.0 Step Up Authentication Challenge Protocol",
+ "issuer": "IETF",
+ "version": "RFC 9470",
+ "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "RFC9470#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+   "label": "Authentication context class",
+   "url": "../concept/AuthenticationContextClass.json",
+   "records": [
+    "RFC9470#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+   "label": "Authentication event",
+   "url": "../concept/AuthenticationEventNist.json",
+   "records": [
+    "RFC9470#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventOauth",
+   "label": "authentication event [OAuth]",
+   "url": "../concept/AuthenticationEventOauth.json",
+   "records": [
+    "RFC9470#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequirementsChallenge",
+   "label": "Step-up challenge",
+   "url": "../concept/AuthenticationRequirementsChallenge.json",
+   "records": [
+    "RFC9470#13",
+    "RFC9470#26",
+    "RFC9470#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "RFC9470#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+   "label": "Authorization response",
+   "url": "../concept/AuthorizationResponseMcpOauth.json",
+   "records": [
+    "RFC9470#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "RFC9470#27",
+    "RFC9470#28",
+    "RFC9470#29",
+    "RFC9470#30",
+    "RFC9470#31",
+    "RFC9470#32",
+    "RFC9470#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "RFC9470#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Challenge",
+   "label": "challenge",
+   "url": "../concept/Challenge.json",
+   "records": [
+    "RFC9470#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "RFC9470#35",
+    "RFC9470#36",
+    "RFC9470#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a56489017",
+   "label": "Active authentication event",
+   "url": "../concept/Cn6a56489017.json",
+   "records": [
+    "RFC9470#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn78c05595f2",
+   "label": "Authentication level",
+   "url": "../concept/Cn78c05595f2.json",
+   "records": [
+    "RFC9470#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "RFC9470#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "RFC9470#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAccessToken",
+   "label": "JWT access token",
+   "url": "../concept/JwtAccessToken.json",
+   "records": [
+    "RFC9470#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+   "label": "Protected resource",
+   "url": "../concept/ProtectedResource.json",
+   "records": [
+    "RFC9470#11",
+    "RFC9470#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "RFC9470#12",
+    "RFC9470#39",
+    "RFC9470#40",
+    "RFC9470#41",
+    "RFC9470#42",
+    "RFC9470#43",
+    "RFC9470#44",
+    "RFC9470#45",
+    "RFC9470-C08R#169"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateHeader",
+   "label": "WWW-Authenticate",
+   "url": "../concept/WwwAuthenticateHeader.json",
+   "records": [
+    "RFC9470#8"
+   ]
+  }
+ ]
+}

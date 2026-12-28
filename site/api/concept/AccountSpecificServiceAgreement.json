@@ -1,0 +1,68 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountSpecificServiceAgreement",
+ "localName": "AccountSpecificServiceAgreement",
+ "label": "Account-specific service agreement",
+ "definition": "A service agreement record that applies to one account where a client holds several accounts with differing terms",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#5",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "service-agreement that is account-specific"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#5",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO-ACCOUNTS#6",
+   "source": "FIBO-ACCOUNTS",
+   "section": "term: account-specific service agreement",
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FBC/ProductsAndServices/ClientsAndAccounts.rdf",
+   "quote": "service-agreement that is account-specific, applicable in cases where a client might hold multiple accounts with differing terms and conditions"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#5",
+   "source": "FIBO",
+   "section": "term: account-specific service agreement",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "service-agreement that is account-specific, applicable in cases where a client might hold multiple accounts with differing terms and conditions"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "FIBO-ACCOUNTS"
+ ]
+}

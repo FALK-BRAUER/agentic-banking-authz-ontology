@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn90ccfbfe3f",
+ "localName": "Cn90ccfbfe3f",
+ "label": "Evidence object",
+ "definition": "A record that an issuer includes in a verifiable credential to give the verifier additional supporting information",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#6",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Evidence can be included by an [issuer](#dfn-issuers) to provide the [verifier](#dfn-verifier) with additional supporting information in a [verifiable credential](#dfn-verifiable-credential)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "fromLabel": "Verifiable credential",
+    "fromUrl": "VerifiableCredential.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#6",
+   "source": "W3C-VC2",
+   "section": "term: evidence object",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Evidence can be included by an [issuer](#dfn-issuers) to provide the [verifier](#dfn-verifier) with additional supporting information in a [verifiable credential](#dfn-verifiable-credential)."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

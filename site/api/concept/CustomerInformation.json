@@ -1,0 +1,116 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+ "localName": "CustomerInformation",
+ "label": "Customer information",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "targetLabel": "Bank",
+    "targetUrl": "BankOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#47",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#128",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna4fe54265d",
+    "fromLabel": "IT control",
+    "fromUrl": "Cna4fe54265d.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compromises",
+    "label": "compromises",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItSecurityIncident",
+    "fromLabel": "IT security incident",
+    "fromUrl": "ItSecurityIncident.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compromises",
+    "label": "compromises",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+    "fromLabel": "Relevant incident",
+    "fromUrl": "RelevantIncident.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/processes",
+    "label": "processes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+    "fromLabel": "Sub-contractor",
+    "fromUrl": "SubContractor.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#4",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#4",
+   "source": "MAS-N644",
+   "section": "term: customer information",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

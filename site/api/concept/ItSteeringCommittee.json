@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+ "localName": "ItSteeringCommittee",
+ "label": "IT Steering Committee",
+ "definition": "A committee that a regulated entity establishes with representation at senior management level from IT and business functions",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assists",
+    "label": "assists",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+    "targetLabel": "IT Strategy Committee",
+    "targetUrl": "ItStrategyCommittee.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasRepresentationFrom",
+    "label": "hasRepresentationFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "targetLabel": "Senior management",
+    "targetUrl": "SeniorManagement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "targetLabel": "Senior management",
+    "targetUrl": "SeniorManagement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "REs shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes__itsteeringcommittee",
+    "label": "establishes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegulatedEntity",
+    "fromLabel": "Regulated entity",
+    "fromUrl": "RegulatedEntity.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#22",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#22",
+   "source": "RBI-ITGRCA",
+   "section": "term: IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions."
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#80",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The IT Steering Committee shall meet at least on a quarterly basis.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#81",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The responsibilities of IT Steering Committee, inter alia, shall be to: […] Update ITSC and CEO periodically on the activities of IT Steering Committee.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#82",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The responsibilities of IT Steering Committee, inter alia, shall be to: […] Assist the ITSC in strategic IT planning, oversight of IT performance, and aligning IT activities with business needs;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#83",
+   "source": "RBI-ITGRCA",
+   "section": "7 Senior Management and IT Steering Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The responsibilities of IT Steering Committee, inter alia, shall be to: […] Ensure implementation of a robust IT architecture meeting statutory and regulatory compliance;",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

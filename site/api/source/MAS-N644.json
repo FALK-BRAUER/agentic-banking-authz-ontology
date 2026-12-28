@@ -1,0 +1,118 @@
+{
+ "id": "MAS-N644",
+ "title": "MAS Notice FSM-N05 on Technology Risk Management (banks)",
+ "issuer": "MAS",
+ "version": "Notice FSM-N05 Technology Risk Management (issue date 09 May 2024; replaces Notice 644, cancelled 10 May 2024)",
+ "url": "https://www.mas.gov.sg/regulation/notices",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authority",
+   "label": "Authority",
+   "url": "../concept/Authority.json",
+   "records": [
+    "MAS-N644#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+   "label": "Bank",
+   "url": "../concept/BankOperationalResilience.json",
+   "records": [
+    "MAS-N644#2",
+    "MAS-N644#21",
+    "MAS-N644#22",
+    "MAS-N644#23",
+    "MAS-N644#24",
+    "MAS-N644#25",
+    "MAS-N644#26",
+    "MAS-N644#27",
+    "MAS-N644#28",
+    "MAS-N644#29",
+    "MAS-N644#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna4fe54265d",
+   "label": "IT control",
+   "url": "../concept/Cna4fe54265d.json",
+   "records": [
+    "MAS-N644#5",
+    "MAS-N644-C08#128"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CriticalSystem",
+   "label": "Critical system",
+   "url": "../concept/CriticalSystem.json",
+   "records": [
+    "MAS-N644#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+   "label": "Customer information",
+   "url": "../concept/CustomerInformation.json",
+   "records": [
+    "MAS-N644#4",
+    "MAS-N644-C08#47"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ItSecurityIncident",
+   "label": "IT security incident",
+   "url": "../concept/ItSecurityIncident.json",
+   "records": [
+    "MAS-N644#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Notice",
+   "label": "Notice",
+   "url": "../concept/Notice.json",
+   "records": [
+    "MAS-N644#31",
+    "MAS-N644#7",
+    "MAS-N644-C08#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+   "label": "Relevant incident",
+   "url": "../concept/RelevantIncident.json",
+   "records": [
+    "MAS-N644#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RootCauseAndImpactAnalysisReport",
+   "label": "Root cause and impact analysis report",
+   "url": "../concept/RootCauseAndImpactAnalysisReport.json",
+   "records": [
+    "MAS-N644#32",
+    "MAS-N644#33",
+    "MAS-N644#34",
+    "MAS-N644#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemMalfunction",
+   "label": "System malfunction",
+   "url": "../concept/SystemMalfunction.json",
+   "records": [
+    "MAS-N644#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemOperationalResilience",
+   "label": "System",
+   "url": "../concept/SystemOperationalResilience.json",
+   "records": [
+    "MAS-N644#10",
+    "MAS-N644#35"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "CIBA",
+ "title": "OpenID CIBA Core",
+ "issuer": "OpenID Foundation",
+ "version": "Core 1.0",
+ "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "CIBA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "CIBA#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+   "label": "Authentication request",
+   "url": "../concept/AuthenticationRequest.json",
+   "records": [
+    "CIBA#84",
+    "CIBA#85",
+    "CIBA#86",
+    "CIBA#87",
+    "CIBA#88",
+    "CIBA#89",
+    "CIBA#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "CIBA#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientNotificationEndpoint",
+   "label": "Client notification endpoint",
+   "url": "../concept/ClientNotificationEndpoint.json",
+   "records": [
+    "CIBA#132",
+    "CIBA#133",
+    "CIBA#134",
+    "CIBA#135",
+    "CIBA#136",
+    "CIBA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "CIBA#100",
+    "CIBA#101",
+    "CIBA#102",
+    "CIBA#103",
+    "CIBA#104",
+    "CIBA#105",
+    "CIBA#106",
+    "CIBA#107",
+    "CIBA#108",
+    "CIBA#109",
+    "CIBA#110",
+    "CIBA#111",
+    "CIBA#112",
+    "CIBA#113",
+    "CIBA#114",
+    "CIBA#115",
+    "CIBA#116",
+    "CIBA#117",
+    "CIBA#118",
+    "CIBA#119",
+    "CIBA#120",
+    "CIBA#121",
+    "CIBA#122",
+    "CIBA#123",
+    "CIBA#124",
+    "CIBA#125",
+    "CIBA#126",
+    "CIBA#127",
+    "CIBA#128",
+    "CIBA#129",
+    "CIBA#130",
+    "CIBA#131",
+    "CIBA#8",
+    "CIBA#92",
+    "CIBA#93",
+    "CIBA#94",
+    "CIBA#95",
+    "CIBA#96",
+    "CIBA#97",
+    "CIBA#98",
+    "CIBA#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn17a58836d9",
+   "label": "Authentication device",
+   "url": "../concept/Cn17a58836d9.json",
+   "records": [
+    "CIBA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn22bf5a85b6",
+   "label": "Authentication error response",
+   "url": "../concept/Cn22bf5a85b6.json",
+   "records": [
+    "CIBA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2318a505ba",
+   "label": "Token endpoint",
+   "url": "../concept/Cn2318a505ba.json",
+   "records": [
+    "CIBA#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31237ccda2",
+   "label": "Authentication request acknowledgement",
+   "url": "../concept/Cn31237ccda2.json",
+   "records": [
+    "CIBA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn32f4ce41b1",
+   "label": "Signed authentication request",
+   "url": "../concept/Cn32f4ce41b1.json",
+   "records": [
+    "CIBA#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5fd52c7f24",
+   "label": "Authentication result",
+   "url": "../concept/Cn5fd52c7f24.json",
+   "records": [
+    "CIBA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7e1a68d13a",
+   "label": "Consumption device",
+   "url": "../concept/Cn7e1a68d13a.json",
+   "records": [
+    "CIBA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8e77384b0a",
+   "label": "CIBA authentication request",
+   "url": "../concept/Cn8e77384b0a.json",
+   "records": [
+    "CIBA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9b59415839",
+   "label": "CIBA",
+   "url": "../concept/Cn9b59415839.json",
+   "records": [
+    "CIBA#2",
+    "CIBA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb2179847ef",
+   "label": "User code",
+   "url": "../concept/Cnb2179847ef.json",
+   "records": [
+    "CIBA#23",
+    "CIBA-C08#308"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd4cfa88812",
+   "label": "Push callback",
+   "url": "../concept/Cnd4cfa88812.json",
+   "records": [
+    "CIBA#16",
+    "CIBA-C08#664"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd8ff041e83",
+   "label": "Out-of-band authentication",
+   "url": "../concept/Cnd8ff041e83.json",
+   "records": [
+    "CIBA-C08#274"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfcb2c4d9fb",
+   "label": "Ping callback",
+   "url": "../concept/Cnfcb2c4d9fb.json",
+   "records": [
+    "CIBA#15",
+    "CIBA-C08#623"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfe360b529b",
+   "label": "PPID",
+   "url": "../concept/Cnfe360b529b.json",
+   "records": [
+    "CIBA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserOauth",
+   "label": "End user",
+   "url": "../concept/EndUserOauth.json",
+   "records": [
+    "CIBA#11",
+    "CIBA-C08#19",
+    "CIBA-C08R#430"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "CIBA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OpenidProvider",
+   "label": "OpenID provider",
+   "url": "../concept/OpenidProvider.json",
+   "records": [
+    "CIBA#13",
+    "CIBA#138",
+    "CIBA#139",
+    "CIBA#140",
+    "CIBA#141",
+    "CIBA#142",
+    "CIBA#143",
+    "CIBA#144",
+    "CIBA#145",
+    "CIBA#146",
+    "CIBA#147",
+    "CIBA#148",
+    "CIBA#149",
+    "CIBA#150",
+    "CIBA#151",
+    "CIBA#152",
+    "CIBA#153",
+    "CIBA#154",
+    "CIBA#155",
+    "CIBA#156",
+    "CIBA#157",
+    "CIBA#158",
+    "CIBA#159",
+    "CIBA#160",
+    "CIBA#161",
+    "CIBA#162",
+    "CIBA#163",
+    "CIBA#164",
+    "CIBA#165",
+    "CIBA#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "CIBA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyOauth.json",
+   "records": [
+    "CIBA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenErrorResponse",
+   "label": "Token error response",
+   "url": "../concept/TokenErrorResponse.json",
+   "records": [
+    "CIBA#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenRequest",
+   "label": "token request",
+   "url": "../concept/TokenRequest.json",
+   "records": [
+    "CIBA#171"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf8407e61d0",
+ "localName": "Cnf8407e61d0",
+ "label": "Check request",
+ "definition": "A record that is a call to the check endpoint returning whether a user has a certain relationship with an object",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "targetLabel": "Relationship",
+    "targetUrl": "RelationshipPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#2",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "returning whether the user has a certain relationship with an object."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0f72b8ea8f",
+    "targetLabel": "Contextual tuple",
+    "targetUrl": "Cn0f72b8ea8f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#51",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "Contextual tuples are tuples that can be added to a Check request, a ListObjects request, a ListUsers request, or an Expand request."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#2",
+   "source": "OPENFGA",
+   "section": "term: Check request",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **check request** is a call to the OpenFGA check endpoint, returning whether the user has a certain relationship with an object."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

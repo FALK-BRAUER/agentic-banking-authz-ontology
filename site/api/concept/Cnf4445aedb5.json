@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf4445aedb5",
+ "localName": "Cnf4445aedb5",
+ "label": "Specified security procedure provider",
+ "definition": "A party role whose holder is involved in the provision of a specified security procedure",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnaa9b91fe95",
+    "targetLabel": "Specified security procedure",
+    "targetUrl": "Cnaa9b91fe95.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#18",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "“specified security procedure provider” means a person involved in the provision of a specified security procedure"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-ETA#18",
+   "source": "SG-ETA",
+   "section": "term: specified security procedure provider",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“specified security procedure provider” means a person involved in the provision of a specified security procedure"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

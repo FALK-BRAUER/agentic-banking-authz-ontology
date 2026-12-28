@@ -1,0 +1,99 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsumerAiGovernance",
+ "localName": "ConsumerAiGovernance",
+ "label": "Consumer (AI interaction)",
+ "definition": "A person role that interacts with AI systems of a regulated entity and must be informed of it and offered a human alternative",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-FREE-AI#46",
+      "source": "RBI-FREE-AI",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Consumers must be explicitly informed whenever they are interacting with AI systems"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-FREE-AI#46",
+   "source": "RBI-FREE-AI",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#46",
+   "source": "RBI-FREE-AI",
+   "section": "term: consumer",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Consumers must be explicitly informed whenever they are interacting with AI systems and should always have the option to switch to human representatives when they want."
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#46",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.54 Consumer protection",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Consumers must be explicitly informed whenever they are interacting with AI systems and should always have the option to switch to human representatives when they want.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#47",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.49 Autonomous AI systems",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Consumers should be made to fully understand the consequences before being allowed to use such tools.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#48",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.55",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Consumers should be able to escalate any AI-related issues to human representatives through easily accessible and effective processes.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#49",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.54",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Consumers must have effective means of grievance redressal with regard to their interactions with AI or decisions made by AI.",
+   "verb": "must",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "RBI-FREE-AI"
+ ]
+}

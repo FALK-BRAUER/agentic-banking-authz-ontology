@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cneeeb4af417",
+ "localName": "Cneeeb4af417",
+ "label": "Security procedure",
+ "definition": "A procedure that serves a security purpose named in the Electronic Transactions Act (our wording; the quote stops before the purposes)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa9b91fe95",
+   "label": "Specified security procedure",
+   "url": "Cnaa9b91fe95.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-ETA#15",
+   "source": "SG-ETA",
+   "section": "term: security procedure",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“security procedure” means a procedure for the purpose of"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

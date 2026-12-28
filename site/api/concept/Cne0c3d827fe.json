@@ -1,0 +1,109 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+ "localName": "Cne0c3d827fe",
+ "label": "Schema",
+ "definition": "A declaration that states the structure of the entity types supported by an application and the actions it may provide in authorization requests",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn19957dbd2f",
+    "targetLabel": "Cedar policy",
+    "targetUrl": "Cn19957dbd2f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#137",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Cedar can use the schema to validate your authorization policies."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#70",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Your actions and the *shape* of other entities are defined in the [schema](../schema/schema.html) for your application."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ActionGroup",
+    "targetLabel": "Action group",
+    "targetUrl": "ActionGroup.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#83",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "A schema also cannot define any attributes or tags for an action entity, though it may define parent entities (action groups)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnc874519865",
+    "targetLabel": "Namespace",
+    "targetUrl": "Cnc874519865.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-SCHEMA-C08#36",
+      "source": "CEDAR-SCHEMA",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/schema/schema.html",
+      "quote": "If you change a declared namespace in your schema"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#17",
+   "source": "CEDAR",
+   "section": "term: schema",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "A schema is a declaration of the structure of the entity types supported by your application, and the actions your application may provide in authorization requests."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

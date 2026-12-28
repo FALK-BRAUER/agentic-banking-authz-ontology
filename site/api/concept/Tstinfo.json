@@ -1,0 +1,211 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Tstinfo",
+ "localName": "Tstinfo",
+ "label": "Time-stamp token info",
+ "definition": "A record whose DER-encoded value is the eContent of a time-stamp token (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accuracy",
+    "label": "accuracy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Accuracy",
+    "targetLabel": "Accuracy",
+    "targetUrl": "Accuracy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/encapsulates",
+    "label": "encapsulates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "fromLabel": "Time-stamp token",
+    "fromUrl": "Timestamptoken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#11",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "The eContent SHALL be the DER-encoded value of TSTInfo."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "fromLabel": "Time-stamp token",
+    "fromUrl": "Timestamptoken.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/extensions",
+   "label": "extensions",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/gentime",
+   "label": "gentime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/messageimprint",
+   "label": "messageimprint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nonce",
+   "label": "nonce",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ordering",
+   "label": "ordering",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ordering_false",
+   "label": "ordering_false",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policy",
+   "label": "policy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/serialnumber",
+   "label": "serialnumber",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tsa",
+   "label": "tsa",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#11",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#11",
+   "source": "RFC3161",
+   "section": "term: TSTInfo",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The eContent SHALL be the DER-encoded value of TSTInfo."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#100",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "GeneralizedTime values MUST include seconds.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#101",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "If a similar field was present in the TimeStampReq, then it MUST have the same value, otherwise an error (unacceptedPolicy) MUST be returned.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#102",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "It should be noticed that the property MUST be preserved even after a possible interruption (e.g., crash) of the service.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#103",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "It MUST be unique for each TimeStampToken issued by a given TSA (i.e., the TSA name and serial number identify a unique TimeStampToken).",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#104",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "the actual identification of the entity that signed the response will always occur through the use of the certificate identifier (ESSCertID Attribute) inside a SigningCertificate attribute which is part of the signerInfo",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#99",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "However, when there is no need to have a precision better than the second, then GeneralizedTime with a precision limited to one second SHOULD be used (as in [RFC 2459]).",
+   "verb": "SHOULD",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

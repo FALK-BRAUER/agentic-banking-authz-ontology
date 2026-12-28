@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8f479a64a0",
+ "localName": "Cn8f479a64a0",
+ "label": "Client information response",
+ "definition": "A response record that returns the client identifier and, for a confidential client, the client secret",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientIdentifier",
+    "targetLabel": "Client ID",
+    "targetUrl": "ClientIdentifier.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#5",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "The response contains the client identifier"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#5",
+   "source": "RFC7591",
+   "section": "term: client information response",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The response contains the client identifier as well as the client secret, if the client is a confidential client."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

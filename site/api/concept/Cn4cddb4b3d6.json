@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cddb4b3d6",
+ "localName": "Cn4cddb4b3d6",
+ "label": "SAML 2.0 assertion",
+ "definition": "A SAML assertion that follows OASIS SAML core 2.0 and is base64url-encoded when exchanged as a token",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+   "label": "SAML assertion",
+   "url": "SamlAssertion.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8693#14",
+   "source": "RFC8693",
+   "section": "term: saml 2 0 assertion",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "urn:ietf:params:oauth:token-type:saml2 Indicates that the token is a base64url-encoded SAML 2.0 [OASIS.saml-core-2.0-os] assertion."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

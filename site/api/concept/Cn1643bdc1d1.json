@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1643bdc1d1",
+ "localName": "Cn1643bdc1d1",
+ "label": "Conditional relationship tuple",
+ "definition": "A record that is a relationship tuple whose relationship holds only if a condition evaluates to true",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+   "label": "Relationship tuple",
+   "url": "Cn435613fa4b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+    "targetLabel": "Condition",
+    "targetUrl": "ConditionPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#4",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "conditioned upon the evaluation of a [condition]"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#4",
+   "source": "OPENFGA",
+   "section": "term: conditional relationship tuple",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **conditional relationship tuple** is a [relationship tuple](#what-is-a-relationship-tuple) that represents a [relationship](#what-is-a-relationship) conditioned upon the evaluation of a [condition]"
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

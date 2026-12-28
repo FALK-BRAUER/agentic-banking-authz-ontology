@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Authority",
+ "localName": "Authority",
+ "label": "Authority",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdBy",
+    "label": "created by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+    "fromLabel": "Access control rule",
+    "fromUrl": "AccessControlRule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#9",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RootCauseAndImpactAnalysisReport",
+    "fromLabel": "Root cause and impact analysis report",
+    "fromUrl": "RootCauseAndImpactAnalysisReport.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#1",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#1",
+   "source": "MAS-N644",
+   "section": "term: Authority",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

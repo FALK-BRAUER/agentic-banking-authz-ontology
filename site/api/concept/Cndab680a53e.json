@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndab680a53e",
+ "localName": "Cndab680a53e",
+ "label": "Context handler",
+ "definition": "A system role that converts decision requests in the native request format to the XACML canonical form",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/converts",
+    "label": "converts",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RequestPolicyEngines",
+    "targetLabel": "Request (XACML)",
+    "targetUrl": "RequestPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#8",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that converts decision requests in the native request format to the XACML canonical form"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#8",
+   "source": "XACML3",
+   "section": "term: context handler",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The system entity that converts decision requests in the native request format to the XACML canonical form"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

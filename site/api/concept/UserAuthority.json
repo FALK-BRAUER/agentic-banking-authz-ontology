@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserAuthority",
+ "localName": "UserAuthority",
+ "label": "User authority",
+ "definition": "An authority relationship that is the user's authority from which an agent identity is distinct but not separable",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_linked_to__userauthority",
+    "label": "is linked to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityOauth",
+    "fromLabel": "agent identity [OAuth]",
+    "fromUrl": "AgentIdentityOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#109",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#109",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: user authority",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the agent’s identity is distinct but inseparable from the user’s authority."
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

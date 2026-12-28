@@ -1,0 +1,175 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationMcp",
+ "localName": "ImplementationMcp",
+ "label": "implementation [MCP]",
+ "definition": "implementations **SHOULD** accept uppercase scheme and host components for robustness and interoperability.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasClientInfo",
+    "label": "hasClientInfo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RequestMcp",
+    "fromLabel": "MCP request",
+    "fromUrl": "RequestMcp.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/websiteurl",
+   "label": "websiteurl",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#80",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#80",
+   "source": "MCP-AUTHZ",
+   "section": "index > Canonical Server URI",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "implementations **SHOULD** accept uppercase scheme and host components for robustness and interoperability.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#81",
+   "source": "MCP-AUTHZ",
+   "section": "index > Protocol Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Implementations using an HTTP-based transport **SHOULD** conform to this specification.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#82",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "This document outlines security requirements that implementers **MUST** consider when building MCP clients and servers.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#83",
+   "source": "MCP-AUTHZ",
+   "section": "index > Canonical Server URI",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "implementations **SHOULD** consistently use the form without the trailing slash for better interoperability unless the trailing slash is semantically significant for the specific resource.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#84",
+   "source": "MCP-AUTHZ",
+   "section": "client-registration > Implementation Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP implementations supporting Client ID Metadata Documents **MUST** follow the requirements specified in [OAuth Client ID Metadata Document](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-client-id-metadata-document-00).",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#85",
+   "source": "MCP-AUTHZ",
+   "section": "index > Authorization Server Discovery",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Implementations **MUST** follow the normative discovery requirements defined in [Authorization Server Discovery]",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#86",
+   "source": "MCP-AUTHZ",
+   "section": "index > Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Implementations of this specification **MUST** follow the normative security requirements in [Security Considerations]",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#87",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Authorization Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Additionally, implementors **MUST** follow OAuth 2.1 security best practices as outlined in",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#88",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Communication Security",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Implementations **MUST** follow [OAuth 2.1 Section 1.5 \"Communication Security\"](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-13#section-1.5).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#89",
+   "source": "MCP-AUTHZ",
+   "section": "index > Protocol Requirements",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "Implementations using alternative transports **MUST** follow established security best practices for their protocol.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-EXT-CC#28",
+   "source": "MCP-EXT-CC",
+   "section": "Extension Requirements",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Implementations **MUST** conform to all requirements specified in this   extension",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ",
+  "MCP-EXT-CC"
+ ]
+}

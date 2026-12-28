@@ -1,0 +1,120 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Timestampresp",
+ "localName": "Timestampresp",
+ "label": "Time-stamp response",
+ "definition": "A response that a TSA sends to the requesting entity",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "targetLabel": "Time-stamp token",
+    "targetUrl": "Timestamptoken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TimestamprespState",
+    "targetLabel": "TimestamprespState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/status",
+    "label": "status",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PKIStatus",
+    "targetLabel": "PKIStatus",
+    "targetUrl": null,
+    "min": 1,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#7",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#7",
+   "source": "RFC3161",
+   "section": "term: TimeStampResp",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "responds by sending a response (which is or includes a TimeStampResp, as defined below) to the requesting entity."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#62",
+   "source": "RFC3161",
+   "section": "4 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "any TimeStampResp that takes more than an acceptable period of time SHOULD be considered suspect.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#63",
+   "source": "RFC3161",
+   "section": "2.4.1 Request Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "If the certReq field is missing or if the certReq field is present and set to false then the certificates field from the SignedData structure MUST not be present in the response.",
+   "verb": "MUST not",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#64",
+   "source": "RFC3161",
+   "section": "2.4.1 Request Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "In such a case the same nonce value MUST be included in the response, otherwise the response shall be rejected.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#65",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "When status contains a value other than zero or one, a TimeStampToken MUST NOT be present.",
+   "verb": "MUST NOT",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#66",
+   "source": "RFC3161",
+   "section": "2.4.2 Response Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "When the status contains the value zero or one, a TimeStampToken MUST be present.",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

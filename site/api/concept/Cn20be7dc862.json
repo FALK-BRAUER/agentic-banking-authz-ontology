@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn20be7dc862",
+ "localName": "Cn20be7dc862",
+ "label": "Security operations centre",
+ "definition": "A party role whose holder is the security function that the CISO's Office manages and monitors for cyber security (our wording from usage)",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/manages",
+    "label": "manages",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#27",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "The CISO’s Office shall manage and monitor Security Operations Centre (SOC) and drive cyber security related projects."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+    "fromLabel": "CISO",
+    "fromUrl": "ChiefInformationSecurityOfficer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#27",
+   "source": "RBI-ITGRCA",
+   "section": "term: Security Operations Centre",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The CISO’s Office shall manage and monitor Security Operations Centre (SOC) and drive cyber security related projects."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

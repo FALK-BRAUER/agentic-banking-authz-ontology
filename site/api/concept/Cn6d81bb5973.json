@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6d81bb5973",
+ "localName": "Cn6d81bb5973",
+ "label": "TSP governance process",
+ "definition": "A process of a bank that covers activities such as due diligence, onboarding, control and monitoring of third-party service providers (our wording from usage; the quote is cut)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI-C08#387",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+    "fromLabel": "bank [Open banking APAC]",
+    "fromUrl": "BankOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "HKMA-OAPI#4",
+   "source": "HKMA-OAPI",
+   "section": "term: TSP governance process",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  }
+ ],
+ "sources": [
+  "HKMA-OAPI"
+ ]
+}

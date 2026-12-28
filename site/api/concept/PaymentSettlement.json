@@ -1,0 +1,111 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentSettlement",
+ "localName": "PaymentSettlement",
+ "label": "Payment settlement",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08R2#4340",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrchestration",
+    "fromLabel": "Payment orchestration",
+    "fromUrl": "PaymentOrchestration.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/settledThrough",
+    "label": "settledThrough",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentBankingServiceStandards",
+    "fromLabel": "payment [Banking service standards]",
+    "fromUrl": "PaymentBankingServiceStandards.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reversing_earmarked_fund",
+   "label": "reversing_earmarked_fund",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#24",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#24",
+   "source": "BIAN-SL",
+   "section": "term: payment settlement",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#214",
+   "source": "BIAN-SL",
+   "section": "06-PaymentSettlement-v14-portal / Payment Settlement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#215",
+   "source": "BIAN-SL",
+   "section": "06-PaymentSettlement-v14-portal / Payment Settlement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#216",
+   "source": "BIAN-SL",
+   "section": "06-PaymentSettlement-v14-portal / Payment Settlement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#217",
+   "source": "BIAN-SL",
+   "section": "06-PaymentSettlement-v14-portal / Payment Settlement",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

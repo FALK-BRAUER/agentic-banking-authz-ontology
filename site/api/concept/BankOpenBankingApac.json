@@ -1,0 +1,404 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/BankOpenBankingApac",
+ "localName": "BankOpenBankingApac",
+ "label": "bank [Open banking APAC]",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Tsp",
+    "targetLabel": "tsp",
+    "targetUrl": "Tsp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn6d81bb5973",
+    "targetLabel": "TSP governance process",
+    "targetUrl": "Cn6d81bb5973.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI-C08#387",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationOpenBankingApac",
+    "targetLabel": "registration [Open banking APAC]",
+    "targetUrl": "RegistrationOpenBankingApac.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI-C08#489",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredWith",
+    "label": "registered with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Tsp",
+    "fromLabel": "tsp",
+    "fromUrl": "Tsp.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-OAPI#5",
+   "source": "HKMA-OAPI",
+   "section": null,
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#10",
+   "source": "HKMA-OAPI",
+   "section": "46 Commercial contract",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#11",
+   "source": "HKMA-OAPI",
+   "section": "49 Publication of partnership",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#12",
+   "source": "HKMA-OAPI",
+   "section": "45 Ongoing monitoring of TSPs",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#13",
+   "source": "HKMA-OAPI",
+   "section": "B 7 Security",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#14",
+   "source": "HKMA-OAPI",
+   "section": "38 Common baseline",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#15",
+   "source": "HKMA-OAPI",
+   "section": "31.2.1 Onboarding check",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#16",
+   "source": "HKMA-OAPI",
+   "section": "31.3.3 Assessment",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#17",
+   "source": "HKMA-OAPI",
+   "section": "31.3.2 Assessment",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#18",
+   "source": "HKMA-OAPI",
+   "section": "12 Protection per API category",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#19",
+   "source": "HKMA-OAPI",
+   "section": "33 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#20",
+   "source": "HKMA-OAPI",
+   "section": "51 Liability",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#21",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 7 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#22",
+   "source": "HKMA-OAPI",
+   "section": "19 Phase statements",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#23",
+   "source": "HKMA-OAPI",
+   "section": "49 Publication of partnership",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#24",
+   "source": "HKMA-OAPI",
+   "section": "47 Commercial contract",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#25",
+   "source": "HKMA-OAPI",
+   "section": "B 9 Controls",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#26",
+   "source": "HKMA-OAPI",
+   "section": "A 1 Open API functions",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "expected to",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#27",
+   "source": "HKMA-OAPI",
+   "section": "31.1 TSP Governance (Phase II)",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#28",
+   "source": "HKMA-OAPI",
+   "section": "31.1 TSP Governance (Phase II)",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#29",
+   "source": "HKMA-OAPI",
+   "section": "B 7 Security",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#30",
+   "source": "HKMA-OAPI",
+   "section": "A 2 Open API functions",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "expected to",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#31",
+   "source": "HKMA-OAPI",
+   "section": "A 3 Open API functions",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#32",
+   "source": "HKMA-OAPI",
+   "section": "44.1 Streamlined assessment model",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#33",
+   "source": "HKMA-OAPI",
+   "section": "50 Liability",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#34",
+   "source": "HKMA-OAPI",
+   "section": "34 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#35",
+   "source": "HKMA-OAPI",
+   "section": "34.3.2 Consumer protection",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#36",
+   "source": "HKMA-OAPI",
+   "section": "33 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "expects",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#37",
+   "source": "HKMA-OAPI",
+   "section": "34.3 Consumer protection",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#38",
+   "source": "HKMA-OAPI",
+   "section": "48 Publication of partnership",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#39",
+   "source": "HKMA-OAPI",
+   "section": "A 1 Open API functions",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#5",
+   "source": "HKMA-OAPI",
+   "section": "31.3.1 TSP Governance",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#6",
+   "source": "HKMA-OAPI",
+   "section": "35 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#7",
+   "source": "HKMA-OAPI",
+   "section": "48 Publication of partnership",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#8",
+   "source": "HKMA-OAPI",
+   "section": "29 TSP Governance",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#9",
+   "source": "HKMA-OAPI",
+   "section": "35 Phase I Registration",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "HKMA-OAPI"
+ ]
+}

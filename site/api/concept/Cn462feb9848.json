@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn462feb9848",
+ "localName": "Cn462feb9848",
+ "label": "Software product",
+ "definition": "A system entity that a data holder has authorised to access consumer resources through APIs",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#2352",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "Data Holders and the CDR Register **MUST** authenticate Data Recipient Software Products"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnc941d4a3d5",
+    "fromLabel": "Register",
+    "fromUrl": "Cnc941d4a3d5.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08R#2228",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient Software Product (DRSP) is a system entity that is authorised by a Data Holder to access consumer resources (APIs)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "fromLabel": "Data holder",
+    "fromUrl": "Cn914dd8962e.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#2220",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "A Data Recipient (DR) is a system entity that is accredited to collect CDR data from Data Holders or other DRs through authorised Software Products."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3423c3a1ba",
+    "fromLabel": "Data recipient",
+    "fromUrl": "Cn3423c3a1ba.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#8",
+   "source": "AU-CDR",
+   "section": "term: Software Product",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "A Data Recipient Software Product (DRSP) is a system entity that is authorised by a Data Holder to access consumer resources (APIs)."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "MS-AID-BLUEPRINT",
+ "title": "Agent identity blueprints in Microsoft Entra Agent ID - Microsoft Entra Agent ID (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityTemplate",
+   "label": "agent identity template",
+   "url": "../concept/AgentIdentityTemplate.json",
+   "records": [
+    "Agent identity blueprints in Microsoft Entra Agent ID"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InheritablePermission",
+   "label": "inheritable permission",
+   "url": "../concept/InheritablePermission.json",
+   "records": [
+    "Inheritable permissions and required resource access"
+   ]
+  }
+ ]
+}

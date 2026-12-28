@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityTemplate",
+ "localName": "AgentIdentityTemplate",
+ "label": "agent identity template",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InheritablePermission",
+    "targetLabel": "inheritable permission",
+    "targetUrl": "InheritablePermission.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-AID-INHERITABLE-C08R#69",
+      "source": "MS-AID-INHERITABLE",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/concept-inheritable-permissions"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-ENTRA-AGENT-IDENTITIES-C08#69",
+      "source": "MS-ENTRA-AGENT-IDENTITIES",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-identities"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "fromLabel": "Agent identity",
+    "fromUrl": "AgentIdentityAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Agent identity blueprints in Microsoft Entra Agent ID",
+   "source": "MS-AID-BLUEPRINT",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint"
+  }
+ ],
+ "sources": [
+  "MS-AID-BLUEPRINT"
+ ]
+}

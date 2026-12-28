@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Artifact",
+ "localName": "Artifact",
+ "label": "Artifact",
+ "definition": "An item, physical or non-physical, that is moving along a supply chain",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#12",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Statement: any serializable information about an Artifact."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Statement",
+    "fromLabel": "Statement",
+    "fromUrl": "Statement.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#2",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#2",
+   "source": "IETF-SCITT",
+   "section": "term: artifact",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Artifact: a physical or non-physical item that is moving along a supply chain."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Servercapability",
+ "localName": "Servercapability",
+ "label": "Server capabilities",
+ "definition": "A record that lists the capabilities an MCP server may support",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CapabilityMcp",
+    "targetLabel": "MCP capability",
+    "targetUrl": "CapabilityMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#9",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Capabilities that a server may support."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#9",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Capabilities that a server may support."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/experimental",
+   "label": "experimental",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/extension",
+   "label": "extension",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/prompt",
+   "label": "prompt",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tool",
+   "label": "tool",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#9",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#9",
+   "source": "MCP-SCHEMA",
+   "section": "term: ServerCapabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Capabilities that a server may support."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

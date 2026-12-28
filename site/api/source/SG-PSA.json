@@ -1,0 +1,128 @@
+{
+ "id": "SG-PSA",
+ "title": "Payment Services Act 2019",
+ "issuer": "Singapore Statutes",
+ "version": "2020 Revised Edition, current SSO text (latest amending act seen: Act 5 of 2025)",
+ "url": "https://sso.agc.gov.sg/Act/PSA2019",
+ "licence": "Singapore Statutes Online terms cl 13",
+ "policy": "quote",
+ "attribution": "Subject to Singapore Government copyright, used with the permission of the Attorney-General's Chambers; check sso.agc.gov.sg for the latest version.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentOperationalResilienceSingaporePaymentsUkPayments",
+   "label": "Payment agent",
+   "url": "../concept/AgentOperationalResilienceSingaporePaymentsUkPayments.json",
+   "records": [
+    "SG-PSA#23",
+    "SG-PSA#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn372a0ffbea",
+   "label": "Exempt PSP",
+   "url": "../concept/Cn372a0ffbea.json",
+   "records": [
+    "SG-PSA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3fc1311c1e",
+   "label": "Licensee",
+   "url": "../concept/Cn3fc1311c1e.json",
+   "records": [
+    "SG-PSA#6",
+    "SG-PSA-C08#1440",
+    "SG-PSA-C08#1801"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8ef1e7ecd4",
+   "label": "Account issuance service",
+   "url": "../concept/Cn8ef1e7ecd4.json",
+   "records": [
+    "SG-PSA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne1f3b68093",
+   "label": "Domestic money transfer service",
+   "url": "../concept/Cne1f3b68093.json",
+   "records": [
+    "SG-PSA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Payee",
+   "label": "Payee",
+   "url": "../concept/Payee.json",
+   "records": [
+    "SG-PSA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "../concept/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "SG-PSA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+   "label": "Payment account",
+   "url": "../concept/PaymentAccount.json",
+   "records": [
+    "SG-PSA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "SG-PSA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentService",
+   "label": "Payment service",
+   "url": "../concept/PaymentService.json",
+   "records": [
+    "SG-PSA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "../concept/PaymentServiceProvider.json",
+   "records": [
+    "SG-PSA#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "SG-PSA#14",
+    "SG-PSA-C08#383"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "../concept/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "SG-PSA#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UniqueIdentifier",
+   "label": "Unique identifier",
+   "url": "../concept/UniqueIdentifier.json",
+   "records": [
+    "SG-PSA#16"
+   ]
+  }
+ ]
+}

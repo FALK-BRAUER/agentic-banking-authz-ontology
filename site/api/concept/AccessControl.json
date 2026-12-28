@@ -1,0 +1,64 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControl",
+ "localName": "AccessControl",
+ "label": "Access control",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#1",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#1",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: Access controls",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#39",
+   "source": "MAS-AIRM",
+   "section": "term: Access control",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#23",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3 Implement technical controls and processes",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#39",
+   "source": "MAS-AIRM",
+   "section": "5.23(d) Post-Deployment Monitoring and Review",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC",
+  "MAS-AIRM"
+ ]
+}

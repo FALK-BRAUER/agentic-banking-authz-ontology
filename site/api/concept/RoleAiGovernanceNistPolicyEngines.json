@@ -1,0 +1,241 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+ "localName": "RoleAiGovernanceNistPolicyEngines",
+ "label": "Role (access control)",
+ "definition": "A role that bundles responsibilities and permissions and is assigned to identities or users authorised to assume it",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdentityPolicyEngines",
+    "targetLabel": "Assigned identity",
+    "targetUrl": "IdentityPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "targetLabel": "Role (access control)",
+    "targetUrl": "RoleAiGovernanceNistPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes",
+    "label": "establishes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Entitlement",
+    "targetLabel": "Entitlement",
+    "targetUrl": "Entitlement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#14",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CredentialAiGovernance",
+    "fromLabel": "credential [AI governance]",
+    "fromUrl": "CredentialAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#10",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Each assigned identity acquires the permissions granted by the policies associated with the role."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IdentityPolicyEngines",
+    "fromLabel": "Assigned identity",
+    "fromUrl": "IdentityPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "fromLabel": "Role (access control)",
+    "fromUrl": "RoleAiGovernanceNistPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-RBAC-TSAPPS-C08#448",
+      "source": "NIST-RBAC-TSAPPS",
+      "section": null,
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916402",
+      "quote": "user-role review whereby it can be efciently determined which roles a given user belongs to and which users a given role is assigned to."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessReview",
+    "fromLabel": "access review",
+    "fromUrl": "AccessReview.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mayAssume",
+    "label": "mayAssume",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+    "fromLabel": "System user",
+    "fromUrl": "UserNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#17",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#14",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: Role",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#17",
+   "source": "NIST-800-53",
+   "section": "term: Role",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce a role-based access control policy over defined subjects and objects and control access based upon [Assignment: organization-defined roles and users authorized to assume such roles]."
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#16",
+   "source": "CEDAR",
+   "section": "term: role",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "These roles can then be assigned to one or more identities."
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#57",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 2. Development, 2.8",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#58",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 4. Operations and maintenance, 4.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#59",
+   "source": "SG-CSA-AGENTIC",
+   "section": "2.2.2 Roles & access control",
+   "url": "https://www.csa.gov.sg/",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CEDAR",
+  "NIST-800-53",
+  "SG-CSA-AGENTIC"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Inputrequiredresult",
+ "localName": "Inputrequiredresult",
+ "label": "Input required result",
+ "definition": "A result that a server sends to indicate that additional input is needed before a request, such as a tool call, can be completed",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+    "targetLabel": "tools/call request",
+    "targetUrl": "ToolCallRequest.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08R#176",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`](/specification/2026-07-28/basic/patterns/mrtr#inputrequiredresult) to indicate that additional input is needed before the tool call can be completed."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "targetLabel": "MCP server",
+    "targetUrl": "McpServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08#176",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`]"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inputrequest",
+   "label": "inputrequest",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requeststate",
+   "label": "requeststate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#5",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#5",
+   "source": "MCP-SCHEMA",
+   "section": "term: InputRequiredResult",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "An InputRequiredResult sent by the server to indicate that additional input is needed before the request can be completed."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#5",
+   "source": "MCP-TOOLS",
+   "section": "term: InputRequiredResult",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`](/specification/2026-07-28/basic/patterns/mrtr#inputrequiredresult) to indicate that additional input is needed before the tool c"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#72",
+   "source": "MCP-SCHEMA",
+   "section": "InputRequiredResult",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "At least one of `inputRequests` or `requestState` MUST be present.",
+   "verb": "MUST",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA",
+  "MCP-TOOLS"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2318a505ba",
+ "localName": "Cn2318a505ba",
+ "label": "Token endpoint",
+ "definition": "An endpoint of the authorization server at which a client exchanges a grant for tokens or retrieves an authentication result",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#11",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "To request a Txn-Token the workload invokes the OAuth 2.0 [RFC6749] token endpoint with the following parameters:"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn964f83228a",
+    "fromLabel": "Txn-Token request",
+    "fromUrl": "Cn964f83228a.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#16",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "the client makes a refresh request to the token endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cndf9fd4d91f",
+    "fromLabel": "Refresh request",
+    "fromUrl": "Cndf9fd4d91f.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CIBA#20",
+   "source": "CIBA",
+   "section": "term: token endpoint",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "CIBA"
+ ]
+}

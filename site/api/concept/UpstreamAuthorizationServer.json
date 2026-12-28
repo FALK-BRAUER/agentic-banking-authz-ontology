@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamAuthorizationServer",
+ "localName": "UpstreamAuthorizationServer",
+ "label": "Upstream AS",
+ "definition": "An authorization server role that issues the separate access token an MCP server uses at an upstream API",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#20",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+     },
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#215",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UpstreamAccessToken",
+    "fromLabel": "Upstream access token",
+    "fromUrl": "UpstreamAccessToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#215",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#215",
+   "source": "MCP-AUTHZ",
+   "section": "term: upstream authorization server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

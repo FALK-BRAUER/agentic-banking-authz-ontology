@@ -1,0 +1,175 @@
+{
+ "id": "IMDA-AGENTIC-TESTKIT",
+ "title": "IMDA Starter Kit for Testing Agentic Systems for Safety and Reliability",
+ "issuer": "IMDA",
+ "version": "Starter Kit for Testing Agentic Systems v1.0",
+ "url": "https://www.imda.gov.sg/",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#15",
+    "IMDA-AGENTIC-TESTKIT#34",
+    "IMDA-AGENTIC-TESTKIT#35",
+    "IMDA-AGENTIC-TESTKIT#36",
+    "IMDA-AGENTIC-TESTKIT-C08#628"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgenticSystem",
+   "label": "Agentic system",
+   "url": "../concept/AgenticSystem.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#2",
+    "IMDA-AGENTIC-TESTKIT#37",
+    "IMDA-AGENTIC-TESTKIT#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f4acab10d",
+   "label": "Blast radius",
+   "url": "../concept/Cn1f4acab10d.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4017a4e0dc",
+   "label": "Autonomy",
+   "url": "../concept/Cn4017a4e0dc.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7a10c86d0b",
+   "label": "Residual risk",
+   "url": "../concept/Cn7a10c86d0b.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnae00883d18",
+   "label": "Action space",
+   "url": "../concept/Cnae00883d18.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne50970e07b",
+   "label": "Risk owner",
+   "url": "../concept/Cne50970e07b.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf9938d9634",
+   "label": "Sandbox",
+   "url": "../concept/Cnf9938d9634.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#12",
+    "IMDA-AGENTIC-TESTKIT-C08#1057"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Control",
+   "label": "Control",
+   "url": "../concept/Control.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#39",
+    "IMDA-AGENTIC-TESTKIT#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanApproval",
+   "label": "Human approval",
+   "url": "../concept/HumanApproval.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#40",
+    "IMDA-AGENTIC-TESTKIT#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+   "label": "Human oversight",
+   "url": "../concept/HumanOversight.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#41",
+    "IMDA-AGENTIC-TESTKIT#42",
+    "IMDA-AGENTIC-TESTKIT#43",
+    "IMDA-AGENTIC-TESTKIT#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentitiesCredentialsAndPrivilege",
+   "label": "identities credentials and privilege",
+   "url": "../concept/IdentitiesCredentialsAndPrivilege.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#77"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAiGovernance",
+   "label": "identity [AI governance]",
+   "url": "../concept/IdentityAiGovernance.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Log",
+   "label": "Log",
+   "url": "../concept/Log.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#10",
+    "IMDA-AGENTIC-TESTKIT#44",
+    "IMDA-AGENTIC-TESTKIT#45",
+    "IMDA-AGENTIC-TESTKIT#46"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentAiGovernance",
+   "label": "risk assessment [AI governance]",
+   "url": "../concept/RiskAssessmentAiGovernance.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#50",
+    "IMDA-AGENTIC-TESTKIT#51",
+    "IMDA-AGENTIC-TESTKIT#52"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+   "label": "Tool",
+   "url": "../concept/ToolAiGovernance.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#1",
+    "IMDA-AGENTIC-TESTKIT#13",
+    "IMDA-AGENTIC-TESTKIT#74"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UnauthorisedAction",
+   "label": "Unauthorised action",
+   "url": "../concept/UnauthorisedAction.json",
+   "records": [
+    "IMDA-AGENTIC-TESTKIT#14"
+   ]
+  }
+ ]
+}

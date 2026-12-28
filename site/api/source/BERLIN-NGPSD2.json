@@ -1,0 +1,306 @@
+{
+ "id": "BERLIN-NGPSD2",
+ "title": "Berlin Group NextGenPSD2 framework: consent model",
+ "issuer": "Berlin Group",
+ "version": "Implementation Guidelines 1.3.16",
+ "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+ "licence": "CC BY-ND 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "The Berlin Group; CC BY-ND 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessibleAccount",
+   "label": "Accessible account",
+   "url": "../concept/AccessibleAccount.json",
+   "records": [
+    "BERLIN-NGPSD2#232"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+   "label": "Account access consent",
+   "url": "../concept/AccountAccessConsent.json",
+   "records": [
+    "BERLIN-NGPSD2#6",
+    "BERLIN-NGPSD2#7",
+    "BERLIN-NGPSD2-C08#7284"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "BERLIN-NGPSD2#101",
+    "BERLIN-NGPSD2#102",
+    "BERLIN-NGPSD2#103",
+    "BERLIN-NGPSD2#104",
+    "BERLIN-NGPSD2#105",
+    "BERLIN-NGPSD2#106",
+    "BERLIN-NGPSD2#107",
+    "BERLIN-NGPSD2#108",
+    "BERLIN-NGPSD2#109",
+    "BERLIN-NGPSD2#110",
+    "BERLIN-NGPSD2#111",
+    "BERLIN-NGPSD2#112",
+    "BERLIN-NGPSD2#113",
+    "BERLIN-NGPSD2#114",
+    "BERLIN-NGPSD2#115",
+    "BERLIN-NGPSD2#116",
+    "BERLIN-NGPSD2#117",
+    "BERLIN-NGPSD2#118",
+    "BERLIN-NGPSD2#119",
+    "BERLIN-NGPSD2#120",
+    "BERLIN-NGPSD2#121",
+    "BERLIN-NGPSD2#122",
+    "BERLIN-NGPSD2#123",
+    "BERLIN-NGPSD2#124",
+    "BERLIN-NGPSD2#125",
+    "BERLIN-NGPSD2#126",
+    "BERLIN-NGPSD2#127",
+    "BERLIN-NGPSD2#128",
+    "BERLIN-NGPSD2#129",
+    "BERLIN-NGPSD2#130",
+    "BERLIN-NGPSD2#131",
+    "BERLIN-NGPSD2#132",
+    "BERLIN-NGPSD2#133",
+    "BERLIN-NGPSD2#134",
+    "BERLIN-NGPSD2#135",
+    "BERLIN-NGPSD2#136",
+    "BERLIN-NGPSD2#137",
+    "BERLIN-NGPSD2#138",
+    "BERLIN-NGPSD2#139",
+    "BERLIN-NGPSD2#140",
+    "BERLIN-NGPSD2#141",
+    "BERLIN-NGPSD2#142",
+    "BERLIN-NGPSD2#143",
+    "BERLIN-NGPSD2#144",
+    "BERLIN-NGPSD2#145",
+    "BERLIN-NGPSD2#146",
+    "BERLIN-NGPSD2#147",
+    "BERLIN-NGPSD2#148",
+    "BERLIN-NGPSD2#149",
+    "BERLIN-NGPSD2#150",
+    "BERLIN-NGPSD2#151",
+    "BERLIN-NGPSD2#152",
+    "BERLIN-NGPSD2#153",
+    "BERLIN-NGPSD2#154",
+    "BERLIN-NGPSD2#155",
+    "BERLIN-NGPSD2#156",
+    "BERLIN-NGPSD2#157",
+    "BERLIN-NGPSD2#158",
+    "BERLIN-NGPSD2#159",
+    "BERLIN-NGPSD2#160",
+    "BERLIN-NGPSD2#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPsd2AndOpenBankingEu",
+   "label": "Transaction authorisation",
+   "url": "../concept/AuthorizationPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-NGPSD2#161"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPsd2AndOpenBankingEu",
+   "label": "Start authorisation request",
+   "url": "../concept/AuthorizationRequestPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-NGPSD2#15",
+    "BERLIN-NGPSD2-C08#3187"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePsd2AndOpenBankingEu",
+   "label": "Start authorisation response",
+   "url": "../concept/AuthorizationResponsePsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-NGPSD2#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+   "label": "Authorisation sub-resource",
+   "url": "../concept/AuthorizationSubResource.json",
+   "records": [
+    "BERLIN-NGPSD2#162",
+    "BERLIN-NGPSD2#3",
+    "BERLIN-NGPSD2-C08#1347"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BulkPayment",
+   "label": "Bulk payment",
+   "url": "../concept/BulkPayment.json",
+   "records": [
+    "BERLIN-NGPSD2#164",
+    "BERLIN-NGPSD2#165",
+    "BERLIN-NGPSD2#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0859a1ca8b",
+   "label": "Account access",
+   "url": "../concept/Cn0859a1ca8b.json",
+   "records": [
+    "BERLIN-NGPSD2#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "BERLIN-NGPSD2#192"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+   "label": "Consent (XS2A)",
+   "url": "../concept/ConsentPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-NGPSD2#166",
+    "BERLIN-NGPSD2#167",
+    "BERLIN-NGPSD2#168",
+    "BERLIN-NGPSD2#169",
+    "BERLIN-NGPSD2#170",
+    "BERLIN-NGPSD2#171",
+    "BERLIN-NGPSD2#172",
+    "BERLIN-NGPSD2#173",
+    "BERLIN-NGPSD2#174",
+    "BERLIN-NGPSD2#175",
+    "BERLIN-NGPSD2#176",
+    "BERLIN-NGPSD2#177",
+    "BERLIN-NGPSD2#232"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MulticurrencyAccount",
+   "label": "multicurrency account",
+   "url": "../concept/MulticurrencyAccount.json",
+   "records": [
+    "BERLIN-NGPSD2 · https://www.berlin-group.org/nextgenpsd2-downloads"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MultilevelSca",
+   "label": "Multilevel SCA",
+   "url": "../concept/MultilevelSca.json",
+   "records": [
+    "BERLIN-NGPSD2#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiation",
+   "label": "Payment initiation",
+   "url": "../concept/PaymentInitiation.json",
+   "records": [
+    "BERLIN-NGPSD2#187",
+    "BERLIN-NGPSD2#188",
+    "BERLIN-NGPSD2#189",
+    "BERLIN-NGPSD2#71"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "BERLIN-NGPSD2#191"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment order",
+   "url": "../concept/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BERLIN-NGPSD2#237"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentPsd2AndOpenBankingEu",
+   "label": "legal payment transaction",
+   "url": "../concept/PaymentPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-NGPSD2#237"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BERLIN-NGPSD2#192",
+    "BERLIN-NGPSD2#193",
+    "BERLIN-NGPSD2#194"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ReadAccountDataRequest",
+   "label": "Read account data request",
+   "url": "../concept/ReadAccountDataRequest.json",
+   "records": [
+    "BERLIN-NGPSD2#231"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+   "label": "Signing basket",
+   "url": "../concept/SigningBasket.json",
+   "records": [
+    "BERLIN-NGPSD2#10",
+    "BERLIN-NGPSD2#196",
+    "BERLIN-NGPSD2#197",
+    "BERLIN-NGPSD2#198",
+    "BERLIN-NGPSD2#199",
+    "BERLIN-NGPSD2#200",
+    "BERLIN-NGPSD2#201",
+    "BERLIN-NGPSD2#202",
+    "BERLIN-NGPSD2#203",
+    "BERLIN-NGPSD2#204",
+    "BERLIN-NGPSD2#205",
+    "BERLIN-NGPSD2#206",
+    "BERLIN-NGPSD2#207",
+    "BERLIN-NGPSD2-C08#1345"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasketRequest",
+   "label": "Signing basket request",
+   "url": "../concept/SigningBasketRequest.json",
+   "records": [
+    "BERLIN-NGPSD2#208",
+    "BERLIN-NGPSD2#209",
+    "BERLIN-NGPSD2#93"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "../concept/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "BERLIN-NGPSD2#210",
+    "BERLIN-NGPSD2#211",
+    "BERLIN-NGPSD2#212",
+    "BERLIN-NGPSD2#213",
+    "BERLIN-NGPSD2#214",
+    "BERLIN-NGPSD2#215",
+    "BERLIN-NGPSD2#216",
+    "BERLIN-NGPSD2#217",
+    "BERLIN-NGPSD2#218",
+    "BERLIN-NGPSD2#219",
+    "BERLIN-NGPSD2#220",
+    "BERLIN-NGPSD2#221",
+    "BERLIN-NGPSD2#222",
+    "BERLIN-NGPSD2#223",
+    "BERLIN-NGPSD2#224",
+    "BERLIN-NGPSD2#225",
+    "BERLIN-NGPSD2#226",
+    "BERLIN-NGPSD2#227",
+    "BERLIN-NGPSD2#228",
+    "BERLIN-NGPSD2-C08#933"
+   ]
+  }
+ ]
+}

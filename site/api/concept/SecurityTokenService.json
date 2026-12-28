@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityTokenService",
+ "localName": "SecurityTokenService",
+ "label": "STS",
+ "definition": "A system role that validates security tokens provided to it and issues new security tokens in response",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+    "targetLabel": "Security token",
+    "targetUrl": "SecurityToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+    "targetLabel": "Security token",
+    "targetUrl": "SecurityToken.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#3",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "enables clients to request and obtain security tokens from authorization servers acting in the role of an STS."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#16",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#16",
+   "source": "RFC8693",
+   "section": "term: security token service",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A Security Token Service (STS) is a service capable of validating security tokens provided to it and issuing new security tokens in response,"
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

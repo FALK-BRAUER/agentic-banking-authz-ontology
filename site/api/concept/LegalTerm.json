@@ -1,0 +1,75 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LegalTerm",
+ "localName": "LegalTerm",
+ "label": "Legal term",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/jurisdiction",
+    "label": "jurisdiction",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jurisdiction",
+    "targetLabel": "Jurisdiction",
+    "targetUrl": "Jurisdiction.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasLegalTerm",
+    "label": "hasLegalTerm",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+    "fromLabel": "Customer agreement",
+    "fromUrl": "CustomerAgreement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/applicablelawinterpretation",
+   "label": "applicablelawinterpretation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/applicablelawreference",
+   "label": "applicablelawreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#8",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#8",
+   "source": "BIAN-SL",
+   "section": "term: legal term",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

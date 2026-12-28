@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DebitAuthorisation",
+ "localName": "DebitAuthorisation",
+ "label": "debit authorisation",
+ "definition": "Permission given by an account owner to debit its account as the result of a cancelled payment",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM:216",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

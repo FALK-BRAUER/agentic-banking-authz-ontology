@@ -1,0 +1,102 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Assessor",
+ "localName": "Assessor",
+ "label": "Assessor",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assertedBy",
+    "label": "assertedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Attestation",
+    "fromLabel": "Attestation",
+    "fromUrl": "Attestation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assessedBy",
+    "label": "assessed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Declaration",
+    "fromLabel": "Declaration",
+    "fromUrl": "Declaration.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bom_ref",
+   "label": "bom_ref",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/organization",
+   "label": "organization",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/thirdparty",
+   "label": "thirdparty",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-OAPI#1",
+   "source": "HKMA-OAPI",
+   "section": null,
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-OAPI#1",
+   "source": "HKMA-OAPI",
+   "section": "term: assessor",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#350",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.14.1.1.1 BOM Reference",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Every bom-ref shall be unique within the BOM.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#351",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.14.1.1 Assessor",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The assessor who evaluates claims and determines conformance to requirements and confidence in that assessment.",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM",
+  "HKMA-OAPI"
+ ]
+}

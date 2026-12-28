@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0b120b580f",
+ "localName": "Cn0b120b580f",
+ "label": "A2A OAuth flows configuration",
+ "definition": "A configuration record in an A2A security scheme that defines the supported OAuth 2.0 flows",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8f7f1d85a3",
+    "targetLabel": "A2A device code flow configuration",
+    "targetUrl": "Cn8f7f1d85a3.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#4185",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "message OAuthFlows { oneof flow { // Configuration for the OAuth Authorization Code flow. AuthorizationCodeOAuthFlow authorization_code = 1; // Configuration for the OAuth Client Credentials flow. ClientCredentialsOAuthFlow client_credentials = 2; // Deprecated: Use Authorization Code + PKCE instead. ImplicitOAuthFlow implicit = 3 [deprecated = true]; // Deprecated: Use Authorization Code + PKCE or Device Code. PasswordOAuthFlow password = 4 [deprecated = true]; // Configuration for the OAuth Device Code flow. DeviceCodeOAuthFlow device_code = 5;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf6dbd44f3c",
+    "targetLabel": "A2A authorization code flow configuration",
+    "targetUrl": "Cnf6dbd44f3c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#4184",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "// Defines the configuration for the supported OAuth 2.0 flows. message OAuthFlows { oneof flow { // Configuration for the OAuth Authorization Code flow."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#4160",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "message OAuth2SecurityScheme { // An optional description for the security scheme. string description = 1; // An object containing configuration information for the supported OAuth 2.0 flows. OAuthFlows flows = 2 [(google.api.field_behavior) = REQUIRED];"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Oauth2SecurityScheme",
+    "fromLabel": "OAuth2 security scheme",
+    "fromUrl": "Oauth2SecurityScheme.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#21",
+   "source": "A2A-SPEC",
+   "section": "term: oauthflow",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines the configuration for the supported OAuth 2.0 flows."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

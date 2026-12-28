@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1b47f99677",
+ "localName": "Cn1b47f99677",
+ "label": "Stop loss order",
+ "definition": "A contingent order that triggers a buy or sell order (the quote is cut after 'for a specified')",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Order",
+   "label": "FX trading order",
+   "url": "Order.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#16",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Stop Loss Order",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Stop Loss Orders: A contingent order that triggers a buy or sell order for a specified"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

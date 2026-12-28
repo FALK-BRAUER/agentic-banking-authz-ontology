@@ -1,0 +1,108 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SigningBasketRequest",
+ "localName": "SigningBasketRequest",
+ "label": "Signing basket request",
+ "definition": "A record in which a third party provider asks the bank to create a signing basket of transactions",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "targetLabel": "Signing basket",
+    "targetUrl": "SigningBasket.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1793",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "Establish signing basket request message to group other payment, cancellation and/or \"establish account information consent\" transactions"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consent_id",
+   "label": "consent_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/consentid",
+   "label": "consentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentid",
+   "label": "paymentid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psu_corporate_id",
+   "label": "psu_corporate_id",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#93",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#93",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: signing basket request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This data element may be contained, if the signing basket transaction is part of a session, i.e. combined AIS/PIS service."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#208",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.1 Establish Signing Basket Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The body shall contain at least one entry.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#209",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.1 Establish Signing Basket Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Only used in a corporate context.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

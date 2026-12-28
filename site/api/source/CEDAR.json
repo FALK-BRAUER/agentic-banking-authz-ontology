@@ -1,0 +1,230 @@
+{
+ "id": "CEDAR",
+ "title": "Cedar policy language: terms and concepts + schema",
+ "issuer": "Cedar project",
+ "version": "docs as retrieved",
+ "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "Project documentation; Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "../concept/Action.json",
+   "records": [
+    "CEDAR#1",
+    "CEDAR#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActionGroup",
+   "label": "Action group",
+   "url": "../concept/ActionGroup.json",
+   "records": [
+    "CEDAR#55"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationPolicyEngines",
+   "label": "Protected application",
+   "url": "../concept/ApplicationPolicyEngines.json",
+   "records": [
+    "CEDAR#2",
+    "CEDAR#46",
+    "CEDAR#47",
+    "CEDAR#48",
+    "CEDAR#49"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+   "label": "Authentication",
+   "url": "../concept/AuthenticationNist.json",
+   "records": [
+    "CEDAR#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationPolicyEngines",
+   "label": "authentication [Policy engines]",
+   "url": "../concept/AuthenticationPolicyEngines.json",
+   "records": [
+    "CEDAR#57"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+   "label": "Authorisation evaluation",
+   "url": "../concept/AuthorizationPolicyEngines.json",
+   "records": [
+    "CEDAR#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+   "label": "Authorization request (policy engine)",
+   "url": "../concept/AuthorizationRequestPolicyEngines.json",
+   "records": [
+    "CEDAR#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePolicyEngines",
+   "label": "Authorization response (policy engine)",
+   "url": "../concept/AuthorizationResponsePolicyEngines.json",
+   "records": [
+    "CEDAR#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn18238f0573",
+   "label": "Entity UID",
+   "url": "../concept/Cn18238f0573.json",
+   "records": [
+    "CEDAR#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19957dbd2f",
+   "label": "Cedar policy",
+   "url": "../concept/Cn19957dbd2f.json",
+   "records": [
+    "CEDAR#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc86b1c68",
+   "label": "Policy template",
+   "url": "../concept/Cn1fc86b1c68.json",
+   "records": [
+    "CEDAR#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn64737285c6",
+   "label": "Static policy",
+   "url": "../concept/Cn64737285c6.json",
+   "records": [
+    "CEDAR#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb280d91579",
+   "label": "Template-linked policy",
+   "url": "../concept/Cnb280d91579.json",
+   "records": [
+    "CEDAR#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbdbeae84f0",
+   "label": "Cedar authorization engine",
+   "url": "../concept/Cnbdbeae84f0.json",
+   "records": [
+    "CEDAR#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc874519865",
+   "label": "Namespace",
+   "url": "../concept/Cnc874519865.json",
+   "records": [
+    "CEDAR#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+   "label": "Schema",
+   "url": "../concept/Cne0c3d827fe.json",
+   "records": [
+    "CEDAR#17",
+    "CEDAR-C08#137",
+    "CEDAR-C08#70",
+    "CEDAR-C08#83"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Context",
+   "label": "Context",
+   "url": "../concept/Context.json",
+   "records": [
+    "CEDAR#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+   "label": "Policy decision",
+   "url": "../concept/Decision.json",
+   "records": [
+    "CEDAR#76"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DeterminingPolicy",
+   "label": "Determining policy",
+   "url": "../concept/DeterminingPolicy.json",
+   "records": [
+    "CEDAR#58"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+   "label": "Cedar entity",
+   "url": "../concept/EntityPolicyEngines.json",
+   "records": [
+    "CEDAR#28",
+    "CEDAR#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/GroupPolicyEngines",
+   "label": "Group (Cedar)",
+   "url": "../concept/GroupPolicyEngines.json",
+   "records": [
+    "CEDAR#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityPolicyEngines",
+   "label": "Assigned identity",
+   "url": "../concept/IdentityPolicyEngines.json",
+   "records": [
+    "CEDAR#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "CEDAR#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+   "label": "Requester",
+   "url": "../concept/PrincipalPolicyEngines.json",
+   "records": [
+    "CEDAR#1",
+    "CEDAR#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "CEDAR#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+   "label": "Role (access control)",
+   "url": "../concept/RoleAiGovernanceNistPolicyEngines.json",
+   "records": [
+    "CEDAR#16"
+   ]
+  }
+ ]
+}

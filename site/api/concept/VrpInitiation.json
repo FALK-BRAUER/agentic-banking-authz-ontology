@@ -1,0 +1,84 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VrpInitiation",
+ "localName": "VrpInitiation",
+ "label": "VRP initiation",
+ "definition": "A record that initiates one payment under a variable recurring payment consent, naming the creditor account to be credited",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP-C08#263",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| **MaximumIndividualAmount** (1..1) | `ControlParameters. MaximumIndividualAmount` | Maximum amount that can be specified in a payment instruction under this VRP consent | ActiveOrHistoricCurrencyAndAmount |"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+    "fromLabel": "Control parameters",
+    "fromUrl": "ControlParameter.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasInitiation",
+    "label": "hasInitiation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "fromLabel": "VRP consent",
+    "fromUrl": "VrpConsent.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditoraccount",
+   "label": "creditoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtoraccount",
+   "label": "debtoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-VRP#57",
+   "source": "UK-OB-VRP",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#57",
+   "source": "UK-OB-VRP",
+   "section": "term: vrp initiation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Unambiguous identification of the account of the creditor to which a credit entry will be posted as a result of the payment transaction."
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+ "localName": "SecurityToken",
+ "label": "Security token",
+ "definition": "An identity artefact that is a set of information facilitating the sharing of identity and security information in heterogeneous environments or across security domains",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenNist",
+   "label": "access token [NIST]",
+   "url": "AccessTokenNist.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+   "label": "Composite token",
+   "url": "CompositeToken.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "IdToken.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "IdentityAssertion.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+   "label": "OAuth token",
+   "url": "TokenOauth.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_by__authorizationserver",
+    "label": "issued by authorizationserver",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#9",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "The value \"urn:ietf:params:oauth:token-type:jwt\", which is defined in Section 9 of [JWT], indicates that the token is a JWT."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn19456f26a5",
+    "fromLabel": "Token type identifier",
+    "fromUrl": "Cn19456f26a5.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issues",
+    "label": "issues",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityTokenService",
+    "fromLabel": "STS",
+    "fromUrl": "SecurityTokenService.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/subject_becomes_subject_of_issued_token__securitytoken",
+    "label": "subject becomes subject of issued token",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "fromLabel": "Subject token",
+    "fromUrl": "SubjectToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityTokenService",
+    "fromLabel": "STS",
+    "fromUrl": "SecurityTokenService.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#15",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#15",
+   "source": "RFC8693",
+   "section": "term: security token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A security token is a set of information that facilitates the sharing of identity and security information in heterogeneous environments or across security domains."
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

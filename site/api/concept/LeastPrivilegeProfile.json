@@ -1,0 +1,83 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LeastPrivilegeProfile",
+ "localName": "LeastPrivilegeProfile",
+ "label": "Least-privilege profile",
+ "definition": "A constraint that sets per tool the scopes, maximum rate and egress allowlists",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attachedTo",
+    "label": "attachedTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "targetLabel": "Tool",
+    "targetUrl": "ToolAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restrictedBy",
+    "label": "restrictedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "fromLabel": "Tool",
+    "fromUrl": "ToolAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/egress_allowlist",
+   "label": "egress_allowlist",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/maximum_rate",
+   "label": "maximum_rate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#10",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#10",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: least-privilege profile",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Define per-tool least-privilege profiles (scopes, maximum rate, and egress allowlists)"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

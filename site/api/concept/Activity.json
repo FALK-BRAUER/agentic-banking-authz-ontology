@@ -1,0 +1,179 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Activity",
+ "localName": "Activity",
+ "label": "Activity",
+ "definition": "An event that occurs over a period of time and acts upon or with entities, for example by consuming, processing, transforming, modifying, using or generating them",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeEvent",
+   "label": "Change event",
+   "url": "ChangeEvent.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/used",
+    "label": "used",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "targetLabel": "entity [Semantic web]",
+    "targetUrl": "EntitySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasAssociatedWith",
+    "label": "wasAssociatedWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasInformedBy",
+    "label": "wasInformedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O#6",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any gen"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna5c80621be",
+    "fromLabel": "Invalidation",
+    "fromUrl": "Cna5c80621be.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O-C08#89",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "the plan intended by the agent to achieve some goals in the context of this activity"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb56ac6fd32",
+    "fromLabel": "Plan",
+    "fromUrl": "Cnb56ac6fd32.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O#3",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "An activity association is an assignment of responsibility to an agent for an activity, indicating that the agent had a role in the activity. It further allows for a plan to be specified, which is the"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn96a6b81c61",
+    "fromLabel": "Association",
+    "fromUrl": "Cn96a6b81c61.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasGeneratedBy",
+    "label": "wasGeneratedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasInformedBy",
+    "label": "wasInformedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "fromLabel": "Activity",
+    "fromUrl": "Activity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasInvalidatedBy",
+    "label": "wasInvalidatedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntitySemanticWeb",
+    "fromLabel": "entity [Semantic web]",
+    "fromUrl": "EntitySemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/endedattime",
+   "label": "endedattime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startedattime",
+   "label": "startedattime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PROV-O#1",
+   "source": "PROV-O",
+   "section": null,
+   "url": "https://www.w3.org/ns/prov-o.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "PROV-O#1",
+   "source": "PROV-O",
+   "section": "term: activity",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "An activity is something that occurs over a period of time and acts upon or with entities; it may include consuming, processing, transforming, modifying, relocating, using, or generating entities."
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

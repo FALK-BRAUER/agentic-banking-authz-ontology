@@ -1,0 +1,109 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Exchangerateinformation",
+ "localName": "Exchangerateinformation",
+ "label": "Exchange rate information",
+ "definition": "A message block that contains the exchange rate elements of a transaction (our wording from usage)",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Exchangeratetype1code",
+    "targetLabel": "Exchange rate type code",
+    "targetUrl": "Exchangeratetype1code.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#445",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"ExchangeRate1\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"UnitCcy\" type=\"ActiveOrHistoricCurrencyCode\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"XchgRate\" type=\"BaseOneRate\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"RateTp\" type=\"ExchangeRateType1Code\"/>"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ForeignExchangeContract",
+    "targetLabel": "Foreign exchange contract",
+    "targetUrl": "ForeignExchangeContract.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasExchangeRateInfo",
+    "label": "hasExchangeRateInfo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+    "fromLabel": "Credit transfer transaction information",
+    "fromUrl": "Credittransfertransactioninformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/contractidentification",
+   "label": "contractidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exchangerate",
+   "label": "exchangerate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ratetype",
+   "label": "ratetype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/unitcurrency",
+   "label": "unitcurrency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#11",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#11",
+   "source": "ISO20022-PAY",
+   "section": "term: ExchangeRateInformation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "ExchangeRateInformation <XchgRateInf> contains the following ExchangeRate1 elements"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

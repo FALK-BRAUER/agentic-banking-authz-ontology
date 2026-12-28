@@ -1,0 +1,28 @@
+{
+ "id": "MS-AID-AGENT-USERS",
+ "title": "Learn about the agent's user account in Microsoft Entra Agent ID - Microsoft Entra Agent ID (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/agent-id/agent-users",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "MS-AID-AGENT-USERS-C08#63"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentUserAccount",
+   "label": "agent user account",
+   "url": "../concept/AgentUserAccount.json",
+   "records": [
+    "The agent's user account"
+   ]
+  }
+ ]
+}

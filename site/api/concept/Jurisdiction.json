@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Jurisdiction",
+ "localName": "Jurisdiction",
+ "label": "Jurisdiction",
+ "definition": "A jurisdiction that governs a contract, as agreed by all parties",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#40",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "indicates the jurisdiction governing the contract, as agreed by all parties"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/governedBy",
+    "label": "governed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/jurisdiction",
+    "label": "jurisdiction",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LegalTerm",
+    "fromLabel": "Legal term",
+    "fromUrl": "LegalTerm.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#40",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#40",
+   "source": "FIBO",
+   "section": "term: jurisdiction",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "indicates the jurisdiction governing the contract, as agreed by all parties"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

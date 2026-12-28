@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3f274248f2",
+ "localName": "Cn3f274248f2",
+ "label": "Software statement",
+ "definition": "A digitally signed or MACed JSON Web Token that asserts metadata values about the client software",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientSoftware",
+    "targetLabel": "Client software",
+    "targetUrl": "ClientSoftware.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#16",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "A digitally signed or MACed JSON Web Token (JWT) [RFC7519] that asserts metadata values about the client software."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnc941d4a3d5",
+    "targetLabel": "Register",
+    "targetUrl": "Cnc941d4a3d5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#4217",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "Register a client using a CDR Register issued Software Statement Assertion."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591-C08#1727",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "If the software statement is valid and signed by an acceptable authority (such as the software API publisher)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbc17dfe19c",
+    "fromLabel": "Software API publisher",
+    "fromUrl": "Cnbc17dfe19c.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC7591#16",
+   "source": "RFC7591",
+   "section": "term: software statement",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "A digitally signed or MACed JSON Web Token (JWT) [RFC7519] that asserts metadata values about the client software."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

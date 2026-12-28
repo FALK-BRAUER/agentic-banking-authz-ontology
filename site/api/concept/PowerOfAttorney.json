@@ -1,0 +1,64 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PowerOfAttorney",
+ "localName": "PowerOfAttorney",
+ "label": "Power of attorney",
+ "definition": "Document that transfers specific rights from a party to another party",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+   "label": "Mandate",
+   "url": "Cn1f08fa77d9.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#236",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartyBankingServiceStandards",
+    "fromLabel": "Representative",
+    "fromUrl": "PartyBankingServiceStandards.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM · https://www.iso20022.org/",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-BM#4765",
+   "source": "ISO20022-BM",
+   "section": "term: power of attorney",
+   "url": "https://www.iso20022.org/",
+   "quote": "Document that transfers specific rights from a party to another party."
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

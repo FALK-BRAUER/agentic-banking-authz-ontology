@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AiSystemNist",
+ "localName": "AiSystemNist",
+ "label": "ai system [NIST]",
+ "definition": "AI systems can autonomously make decisions, defer decision making to a human expert, or be used by a human decision maker as an additional opinion.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemNistState",
+    "targetLabel": "AiSystemNistState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/autonomous_decision_or_deferral_to_human_expert",
+   "label": "autonomous_decision_or_deferral_to_human_expert",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/decision_maker",
+   "label": "decision_maker",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-AIRMF#13",
+   "source": "NIST-AIRMF",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#23",
+   "source": "NIST-AIRMF",
+   "section": "Appendix C item 1 Human roles and responsibilities",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Other systems may specifically require human oversight.",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-AIRMF#24",
+   "source": "NIST-AIRMF",
+   "section": "3.4 Accountable and Transparent",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Transparency should consider human-AI interaction",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

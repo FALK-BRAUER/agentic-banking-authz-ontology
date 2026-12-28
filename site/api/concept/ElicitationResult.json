@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ElicitationResult",
+ "localName": "ElicitationResult",
+ "label": "Elicitation result",
+ "definition": "A record that holds the user action in response to an elicitation",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElicitationResultState",
+    "targetLabel": "ElicitationResultState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/action",
+   "label": "action",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/content",
+   "label": "content",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#3",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#3",
+   "source": "MCP-SCHEMA",
+   "section": "term: elicitation result",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "The user action in response to the elicitation."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

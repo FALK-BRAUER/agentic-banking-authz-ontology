@@ -1,0 +1,213 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+ "localName": "ProviderAiGovernance",
+ "label": "Provider",
+ "definition": "A party role in which a natural or legal person, public authority, agency or other body develops an AI system",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DistributorImporterDeployerOrOtherThirdParty",
+   "label": "Deemed provider",
+   "url": "DistributorImporterDeployerOrOtherThirdParty.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn39772b3fbb",
+    "targetLabel": "Authorised representative",
+    "targetUrl": "Cn39772b3fbb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#2",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "who has received and accepted a written mandate from a provider"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/buildsMeasuresInto",
+    "label": "buildsMeasuresInto",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HighRiskAiSystem",
+    "targetLabel": "High-risk AI system",
+    "targetUrl": "HighRiskAiSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PostMarketMonitoringSystem",
+    "targetLabel": "post market monitoring system",
+    "targetUrl": "PostMarketMonitoringSystem.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08R#3309",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "Providers shall establish and document a post-market monitoring system in a manner that is proportionate to the nature of the AI technologies and the risks of the high-risk AI system."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn30b31a5332",
+    "targetLabel": "Intended purpose",
+    "targetUrl": "Cn30b31a5332.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#7",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘intended purpose’ means the use for which an AI system is intended by the provider"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/placesOnMarket",
+    "label": "placesOnMarket",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiSystemAiGovernance",
+    "targetLabel": "AI system",
+    "targetUrl": "AiSystemAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA-C08#1021",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system or a general-purpose AI model or that has an AI system or a general-purpose AI model developed and places it on the market"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/implementsMeasuresOf",
+    "label": "implementsMeasuresOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+    "fromLabel": "Deployer",
+    "fromUrl": "Deployer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#10",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#10",
+   "source": "EU-AIA",
+   "section": "term: provider",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘provider’ means a natural or legal person, public authority, agency or other body that develops an AI system"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#50",
+   "source": "EU-AIA",
+   "section": "Art. 19 Automatically generated logs",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "Providers of high-risk AI systems shall keep the logs referred to in Article 12(1), automatically generated by their high-risk AI systems, to the extent such logs are under their control.",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#51",
+   "source": "EU-AIA",
+   "section": "Art. 50 Transparency obligations",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system,",
+   "verb": "shall",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#52",
+   "source": "EU-AIA",
+   "section": "Art. 50 Transparency obligations",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#53",
+   "source": "EU-AIA",
+   "section": "Art. 50(5) Transparency obligations",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "The information referred to in paragraphs 1 to 4 shall be provided to the natural persons concerned in a clear and distinguishable manner at the latest at the time of the first interaction or exposure.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#54",
+   "source": "EU-AIA",
+   "section": "Art. 19 Automatically generated logs (2)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "shall maintain the logs automatically generated by their high-risk AI systems as part of the documentation kept under the relevant financial services law",
+   "verb": "shall",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#55",
+   "source": "EU-AIA",
+   "section": "Art. 50(1) Transparency obligations",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "This obligation shall not apply to AI systems authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties",
+   "verb": "shall not",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

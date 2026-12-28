@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb56ac6fd32",
+ "localName": "Cnb56ac6fd32",
+ "label": "Plan",
+ "definition": "An entity that represents a set of actions or steps intended by one or more agents to achieve some goals",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O-C08#89",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "the plan intended by the agent to achieve some goals in the context of this activity"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PROV-O#9",
+   "source": "PROV-O",
+   "section": "term: plan",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "A plan is an entity that represents a set of actions or steps intended by one or more agents to achieve some goals."
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

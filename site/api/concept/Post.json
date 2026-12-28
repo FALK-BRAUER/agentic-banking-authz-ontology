@@ -1,0 +1,141 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Post",
+ "localName": "Post",
+ "label": "Post",
+ "definition": "A position within an organisation that exists independently of the person or persons filling it",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldby__agentsemanticweb",
+    "label": "heldby",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/postIn",
+    "label": "postIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+    "targetLabel": "Organisation",
+    "targetUrl": "OrganizationSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "targetLabel": "Agent (provenance)",
+    "targetUrl": "AgentSemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds__post",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds__post",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds__post",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsto__post",
+    "label": "reportsto",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsto__post",
+    "label": "reportsto",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsto__post",
+    "label": "reportsto",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "W3C-ORG#10",
+   "source": "W3C-ORG",
+   "section": null,
+   "url": "https://www.w3.org/ns/org.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "W3C-ORG#10",
+   "source": "W3C-ORG",
+   "section": "term: post",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "A Post represents some position within an organization that exists independently of the person or persons filling it."
+  },
+  {
+   "kind": "obligation",
+   "record": "W3C-ORG#19",
+   "source": "W3C-ORG",
+   "section": "org:Post",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Posts may be used to represent situations where a person is a member of an organization ex officio",
+   "verb": "may",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "W3C-ORG"
+ ]
+}

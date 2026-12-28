@@ -1,0 +1,192 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+ "localName": "SecurityScheme",
+ "label": "Security scheme",
+ "definition": "A declaration that defines a security scheme that can be used to secure an agent's endpoints",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ApiKeySecurityScheme",
+   "label": "API key security scheme",
+   "url": "ApiKeySecurityScheme.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HttpAuthSecurityScheme",
+   "label": "HTTP auth security scheme",
+   "url": "HttpAuthSecurityScheme.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MutualTlsSecurityScheme",
+   "label": "Mutual TLS security scheme",
+   "url": "MutualTlsSecurityScheme.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth2SecurityScheme",
+   "label": "OAuth2 security scheme",
+   "url": "Oauth2SecurityScheme.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OpenidConnectSecurityScheme",
+   "label": "OpenID Connect security scheme",
+   "url": "OpenidConnectSecurityScheme.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServerAgentProtocols",
+    "targetLabel": "A2A server",
+    "targetUrl": "ServerAgentProtocols.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#24",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Defines a security scheme that can be used to secure an agent's endpoints."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_api_key_variant__apikeysecurityscheme",
+    "label": "has api key variant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ApiKeySecurityScheme",
+    "targetLabel": "API key security scheme",
+    "targetUrl": "ApiKeySecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_http_authentication_variant__httpauthsecurityscheme",
+    "label": "has http authentication variant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/HttpAuthSecurityScheme",
+    "targetLabel": "HTTP auth security scheme",
+    "targetUrl": "HttpAuthSecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_mutual_tls_variant__mutualtlssecurityscheme",
+    "label": "has mutual tls variant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MutualTlsSecurityScheme",
+    "targetLabel": "Mutual TLS security scheme",
+    "targetUrl": "MutualTlsSecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_oauth_2_0_variant__oauth2securityscheme",
+    "label": "has oauth 2 0 variant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Oauth2SecurityScheme",
+    "targetLabel": "OAuth2 security scheme",
+    "targetUrl": "Oauth2SecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_openid_connect_variant__openidconnectsecurityscheme",
+    "label": "has openid connect variant",
+    "target": "https://w3id.org/agentic-banking-authz/ref/OpenidConnectSecurityScheme",
+    "targetLabel": "OpenID Connect security scheme",
+    "targetUrl": "OpenidConnectSecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares_security_scheme__securityscheme",
+    "label": "declares security scheme",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+    "fromLabel": "Agent card",
+    "fromUrl": "AgentCardAgentProtocols.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/referencesScheme",
+    "label": "referencesScheme",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityRequirement",
+    "fromLabel": "Security requirement",
+    "fromUrl": "SecurityRequirement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/api_key_security_scheme",
+   "label": "api_key_security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/http_auth_security_scheme",
+   "label": "http_auth_security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mtls_security_scheme",
+   "label": "mtls_security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/oauth2_security_scheme",
+   "label": "oauth2_security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/open_id_connect_security_scheme",
+   "label": "open_id_connect_security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#24",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#24",
+   "source": "A2A-SPEC",
+   "section": "term: security scheme",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines a security scheme that can be used to secure an agent's endpoints."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

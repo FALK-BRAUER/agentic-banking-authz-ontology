@@ -1,0 +1,376 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+ "localName": "ToolMcp",
+ "label": "MCP tool",
+ "definition": "A record that defines a tool an MCP client can call, uniquely identified by a name and with metadata describing its input schema",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerPrimitive",
+   "label": "Server primitive",
+   "url": "ServerPrimitive.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/annotatedBy",
+    "label": "annotatedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Toolannotation",
+    "targetLabel": "Tool annotations",
+    "targetUrl": "Toolannotation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/nameUniqueWithin",
+    "label": "nameUniqueWithin",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+    "targetLabel": "server [MCP]",
+    "targetUrl": "ServerMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returns",
+    "label": "returns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "targetLabel": "MCP resource",
+    "targetUrl": "ResourceMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/aggregates",
+    "label": "aggregates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "fromLabel": "client [MCP]",
+    "fromUrl": "ClientMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/aggregates",
+    "label": "aggregates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Proxy",
+    "fromLabel": "Proxy",
+    "fromUrl": "Proxy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdBy",
+    "label": "created by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Handle",
+    "fromLabel": "Handle",
+    "fromUrl": "Handle.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#13",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Additional properties describing a {@link Tool} to clients."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Toolannotation",
+    "fromLabel": "Tool annotations",
+    "fromUrl": "Toolannotation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS#9",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes__toolmcp",
+    "label": "exposes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+    "fromLabel": "server [MCP]",
+    "fromUrl": "ServerMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS#6",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LanguageModel",
+    "fromLabel": "Language model",
+    "fromUrl": "LanguageModel.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#11",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Parameters for a `tools/call` request."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+    "fromLabel": "tools/call request",
+    "fromUrl": "ToolCallRequest.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/annotation",
+   "label": "annotation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/icon",
+   "label": "icon",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inputschema",
+   "label": "inputschema",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inputschema_schema",
+   "label": "inputschema_schema",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inputschema_type",
+   "label": "inputschema_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/meta",
+   "label": "meta",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/outputschema",
+   "label": "outputschema",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/outputschema_schema",
+   "label": "outputschema_schema",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/title",
+   "label": "title",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/x_mcp_header",
+   "label": "x_mcp_header",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#10",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#10",
+   "source": "MCP-SCHEMA",
+   "section": "term: tool",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Definition for a tool the client can call."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#10",
+   "source": "MCP-ARCH",
+   "section": "term: tool",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Expose resources, tools and prompts via MCP primitives"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#10",
+   "source": "MCP-TOOLS",
+   "section": "term: tool",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Each tool is uniquely identified by a name and includes metadata describing its schema."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#79",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Tool names **SHOULD NOT** contain spaces, commas, or other special characters.",
+   "verb": "SHOULD NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#80",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Tool names SHOULD be unique within a server.",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#81",
+   "source": "MCP-TOOLS",
+   "section": "Tool",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "**MUST** be a valid JSON Schema object (not `null`)",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#82",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The following **SHOULD** be the only allowed characters: uppercase and lowercase ASCII letters (A-Z, a-z), digits   (0-9), underscore (\\_), hyphen (-), and dot (.)",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#83",
+   "source": "MCP-TOOLS",
+   "section": "Resource Links",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "A tool **MAY** return links to [Resources](/specification/2026-07-28/server/resources), to provide additional context or data.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#84",
+   "source": "MCP-TOOLS",
+   "section": "Structured Content",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "For backwards compatibility, a tool that returns structured content SHOULD also return the serialized JSON in a TextContent block.",
+   "verb": "SHOULD",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#85",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Tool names **SHOULD** be considered case-sensitive.",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#86",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Tool names **SHOULD** be between 1 and 128 characters in length (inclusive).",
+   "verb": "SHOULD",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "MCP-SCHEMA",
+  "MCP-TOOLS"
+ ]
+}

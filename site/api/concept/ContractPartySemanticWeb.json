@@ -1,0 +1,93 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+ "localName": "ContractPartySemanticWeb",
+ "label": "Contract party",
+ "definition": "A party role in which a legally competent party has entered a binding agreement and accepts its obligations and benefits",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+   "label": "Party role",
+   "url": "Partyrole.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPrincipal",
+   "label": "Contract principal",
+   "url": "ContractPrincipal.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+   "label": "Counterparty",
+   "url": "Counterparty.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#33",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractAiGovernance",
+    "fromLabel": "contract [AI governance]",
+    "fromUrl": "ContractAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enteredIntoBy",
+    "label": "enteredIntoBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#10",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#33",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: contract party",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#10",
+   "source": "FIBO",
+   "section": "term: contract party",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "legally competent party that has entered into a binding agreement, accepting and conceding obligations, responsibilities, and benefits as specified"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "IMDA-AGENT-LIABILITY"
+ ]
+}

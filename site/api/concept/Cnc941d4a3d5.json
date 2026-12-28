@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc941d4a3d5",
+ "localName": "Cnc941d4a3d5",
+ "label": "Register",
+ "definition": "A service that is the central point of discovery for both data holders and data recipients",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn462feb9848",
+    "targetLabel": "Software product",
+    "targetUrl": "Cn462feb9848.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#2352",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "Data Holders and the CDR Register **MUST** authenticate Data Recipient Software Products"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#4217",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "Register a client using a CDR Register issued Software Statement Assertion."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3f274248f2",
+    "fromLabel": "Software statement",
+    "fromUrl": "Cn3f274248f2.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#6",
+   "source": "AU-CDR",
+   "section": "term: Register",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The Register is a central point of discovery for both Data Holders and Data Recipients."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

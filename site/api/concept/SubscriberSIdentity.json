@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SubscriberSIdentity",
+ "localName": "SubscriberSIdentity",
+ "label": "Subscriber identity",
+ "definition": "An identity of a subscriber to which authenticators are bound, so authentication shows the claimant controls them",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/bound_to__subscribersidentity",
+    "label": "bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+    "fromLabel": "Authenticator",
+    "fromUrl": "Authenticator.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#22",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "rely upon a verifier’s assertion of a subscriber’s identity"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+    "fromLabel": "Subscriber",
+    "fromUrl": "Subscriber.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#72",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#72",
+   "source": "NIST-800-63-4",
+   "section": "term: subscriber s identity",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "A successful authentication process demonstrates that the claimant has possession and control of one or more valid authenticators that are bound to the subscriber’s identity."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

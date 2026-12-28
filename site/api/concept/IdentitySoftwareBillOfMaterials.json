@@ -1,0 +1,96 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdentitySoftwareBillOfMaterials",
+ "localName": "IdentitySoftwareBillOfMaterials",
+ "label": "Component identity",
+ "definition": "An identifier value such as a CPE or purl that a bill of materials concludes for a component from the available methods",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/analysedWith",
+    "label": "analysedWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolSoftwareBillOfMaterials",
+    "targetLabel": "Tool (BOM)",
+    "targetUrl": "ToolSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/concludedvalue",
+   "label": "concludedvalue",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/confidence",
+   "label": "confidence",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/field",
+   "label": "field",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/method",
+   "label": "method",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tool",
+   "label": "tool",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CYCLONEDX-MLBOM#184",
+   "source": "CYCLONEDX-MLBOM",
+   "section": null,
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "CYCLONEDX-MLBOM#184",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "term: identity",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "The value of the field (cpe, purl, etc) that has been concluded based on the aggregate of all methods (if available)."
+  },
+  {
+   "kind": "obligation",
+   "record": "CYCLONEDX-MLBOM#393",
+   "source": "CYCLONEDX-MLBOM",
+   "section": "6.6.1.29.14 BOM References",
+   "url": "https://ecma-international.org/wp-content/uploads/ECMA-424_2nd_edition_december_2025.pdf",
+   "quote": "Tools used for analysis should already be defined in the BOM, either in the metadata/tools, components, or formulation.",
+   "verb": "should",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "CYCLONEDX-MLBOM"
+ ]
+}

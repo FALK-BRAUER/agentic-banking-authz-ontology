@@ -1,0 +1,524 @@
+{
+ "id": "FX-GLOBAL-CODE",
+ "title": "FX Global Code",
+ "issuer": "Global Foreign Exchange Committee (GFXC)",
+ "version": "Updated December 2024",
+ "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+ "licence": "GFXC website terms",
+ "policy": "quote",
+ "attribution": "Source: Global Foreign Exchange Committee (globalfxc.org); no endorsement implied.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+   "label": "Agent (FX)",
+   "url": "../concept/AgentMarketsConduct.json",
+   "records": [
+    "FX-GLOBAL-CODE#1",
+    "FX-GLOBAL-CODE#54",
+    "FX-GLOBAL-CODE#55",
+    "FX-GLOBAL-CODE#56",
+    "FX-GLOBAL-CODE#57",
+    "FX-GLOBAL-CODE#58",
+    "FX-GLOBAL-CODE#59",
+    "FX-GLOBAL-CODE#60",
+    "FX-GLOBAL-CODE#61"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+   "label": "Audit trail",
+   "url": "../concept/AuditTrail.json",
+   "records": [
+    "FX-GLOBAL-CODE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMandate",
+   "label": "Client mandate",
+   "url": "../concept/ClientMandate.json",
+   "records": [
+    "FX-GLOBAL-CODE#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMarketsConduct",
+   "label": "Client (FX)",
+   "url": "../concept/ClientMarketsConduct.json",
+   "records": [
+    "FX-GLOBAL-CODE#2",
+    "FX-GLOBAL-CODE#62",
+    "FX-GLOBAL-CODE#63",
+    "FX-GLOBAL-CODE#64",
+    "FX-GLOBAL-CODE#65",
+    "FX-GLOBAL-CODE#66",
+    "FX-GLOBAL-CODE#67",
+    "FX-GLOBAL-CODE#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1b47f99677",
+   "label": "Stop loss order",
+   "url": "../concept/Cn1b47f99677.json",
+   "records": [
+    "FX-GLOBAL-CODE#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2929070980",
+   "label": "Order record",
+   "url": "../concept/Cn2929070980.json",
+   "records": [
+    "FX-GLOBAL-CODE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn48a49c1f3b",
+   "label": "Mark-up",
+   "url": "../concept/Cn48a49c1f3b.json",
+   "records": [
+    "FX-GLOBAL-CODE#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4eec92619f",
+   "label": "Settlement risk",
+   "url": "../concept/Cn4eec92619f.json",
+   "records": [
+    "FX-GLOBAL-CODE#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5452c7178c",
+   "label": "Interdealer broker",
+   "url": "../concept/Cn5452c7178c.json",
+   "records": [
+    "FX-GLOBAL-CODE#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6afa46bf54",
+   "label": "Prime brokerage participant",
+   "url": "../concept/Cn6afa46bf54.json",
+   "records": [
+    "FX-GLOBAL-CODE#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6b7b713212",
+   "label": "FX e-trading platform",
+   "url": "../concept/Cn6b7b713212.json",
+   "records": [
+    "FX-GLOBAL-CODE#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7813215a96",
+   "label": "Voice broker",
+   "url": "../concept/Cn7813215a96.json",
+   "records": [
+    "FX-GLOBAL-CODE#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8585f39f84",
+   "label": "Direct payment",
+   "url": "../concept/Cn8585f39f84.json",
+   "records": [
+    "FX-GLOBAL-CODE#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna3fd409d19",
+   "label": "Fixing order",
+   "url": "../concept/Cna3fd409d19.json",
+   "records": [
+    "FX-GLOBAL-CODE#5",
+    "FX-GLOBAL-CODE-C08#1070"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnad129ff59e",
+   "label": "Prime brokerage client",
+   "url": "../concept/Cnad129ff59e.json",
+   "records": [
+    "FX-GLOBAL-CODE#31",
+    "FX-GLOBAL-CODE-C08#4222"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb60609ccfa",
+   "label": "Trader mandate",
+   "url": "../concept/Cnb60609ccfa.json",
+   "records": [
+    "FX-GLOBAL-CODE#18",
+    "FX-GLOBAL-CODE#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne7b4ecc405",
+   "label": "Prime broker",
+   "url": "../concept/Cne7b4ecc405.json",
+   "records": [
+    "FX-GLOBAL-CODE#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf54c3e7f13",
+   "label": "Third-party payment",
+   "url": "../concept/Cnf54c3e7f13.json",
+   "records": [
+    "FX-GLOBAL-CODE#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+   "label": "Counterparty",
+   "url": "../concept/Counterparty.json",
+   "records": [
+    "FX-GLOBAL-CODE#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LastLook",
+   "label": "Last look",
+   "url": "../concept/LastLook.json",
+   "records": [
+    "FX-GLOBAL-CODE#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MarketParticipant",
+   "label": "market participant",
+   "url": "../concept/MarketParticipant.json",
+   "records": [
+    "FX-GLOBAL-CODE#100",
+    "FX-GLOBAL-CODE#101",
+    "FX-GLOBAL-CODE#102",
+    "FX-GLOBAL-CODE#103",
+    "FX-GLOBAL-CODE#104",
+    "FX-GLOBAL-CODE#105",
+    "FX-GLOBAL-CODE#106",
+    "FX-GLOBAL-CODE#107",
+    "FX-GLOBAL-CODE#108",
+    "FX-GLOBAL-CODE#109",
+    "FX-GLOBAL-CODE#110",
+    "FX-GLOBAL-CODE#111",
+    "FX-GLOBAL-CODE#112",
+    "FX-GLOBAL-CODE#113",
+    "FX-GLOBAL-CODE#114",
+    "FX-GLOBAL-CODE#115",
+    "FX-GLOBAL-CODE#116",
+    "FX-GLOBAL-CODE#117",
+    "FX-GLOBAL-CODE#118",
+    "FX-GLOBAL-CODE#119",
+    "FX-GLOBAL-CODE#120",
+    "FX-GLOBAL-CODE#121",
+    "FX-GLOBAL-CODE#122",
+    "FX-GLOBAL-CODE#123",
+    "FX-GLOBAL-CODE#124",
+    "FX-GLOBAL-CODE#125",
+    "FX-GLOBAL-CODE#126",
+    "FX-GLOBAL-CODE#127",
+    "FX-GLOBAL-CODE#128",
+    "FX-GLOBAL-CODE#129",
+    "FX-GLOBAL-CODE#130",
+    "FX-GLOBAL-CODE#131",
+    "FX-GLOBAL-CODE#132",
+    "FX-GLOBAL-CODE#133",
+    "FX-GLOBAL-CODE#134",
+    "FX-GLOBAL-CODE#135",
+    "FX-GLOBAL-CODE#136",
+    "FX-GLOBAL-CODE#137",
+    "FX-GLOBAL-CODE#138",
+    "FX-GLOBAL-CODE#139",
+    "FX-GLOBAL-CODE#140",
+    "FX-GLOBAL-CODE#141",
+    "FX-GLOBAL-CODE#142",
+    "FX-GLOBAL-CODE#143",
+    "FX-GLOBAL-CODE#144",
+    "FX-GLOBAL-CODE#145",
+    "FX-GLOBAL-CODE#146",
+    "FX-GLOBAL-CODE#147",
+    "FX-GLOBAL-CODE#148",
+    "FX-GLOBAL-CODE#149",
+    "FX-GLOBAL-CODE#150",
+    "FX-GLOBAL-CODE#151",
+    "FX-GLOBAL-CODE#152",
+    "FX-GLOBAL-CODE#153",
+    "FX-GLOBAL-CODE#154",
+    "FX-GLOBAL-CODE#155",
+    "FX-GLOBAL-CODE#156",
+    "FX-GLOBAL-CODE#157",
+    "FX-GLOBAL-CODE#158",
+    "FX-GLOBAL-CODE#159",
+    "FX-GLOBAL-CODE#160",
+    "FX-GLOBAL-CODE#161",
+    "FX-GLOBAL-CODE#162",
+    "FX-GLOBAL-CODE#163",
+    "FX-GLOBAL-CODE#164",
+    "FX-GLOBAL-CODE#165",
+    "FX-GLOBAL-CODE#166",
+    "FX-GLOBAL-CODE#167",
+    "FX-GLOBAL-CODE#168",
+    "FX-GLOBAL-CODE#169",
+    "FX-GLOBAL-CODE#170",
+    "FX-GLOBAL-CODE#171",
+    "FX-GLOBAL-CODE#172",
+    "FX-GLOBAL-CODE#173",
+    "FX-GLOBAL-CODE#174",
+    "FX-GLOBAL-CODE#175",
+    "FX-GLOBAL-CODE#176",
+    "FX-GLOBAL-CODE#177",
+    "FX-GLOBAL-CODE#178",
+    "FX-GLOBAL-CODE#179",
+    "FX-GLOBAL-CODE#180",
+    "FX-GLOBAL-CODE#181",
+    "FX-GLOBAL-CODE#182",
+    "FX-GLOBAL-CODE#183",
+    "FX-GLOBAL-CODE#184",
+    "FX-GLOBAL-CODE#185",
+    "FX-GLOBAL-CODE#186",
+    "FX-GLOBAL-CODE#187",
+    "FX-GLOBAL-CODE#188",
+    "FX-GLOBAL-CODE#189",
+    "FX-GLOBAL-CODE#190",
+    "FX-GLOBAL-CODE#191",
+    "FX-GLOBAL-CODE#192",
+    "FX-GLOBAL-CODE#193",
+    "FX-GLOBAL-CODE#194",
+    "FX-GLOBAL-CODE#195",
+    "FX-GLOBAL-CODE#196",
+    "FX-GLOBAL-CODE#197",
+    "FX-GLOBAL-CODE#198",
+    "FX-GLOBAL-CODE#199",
+    "FX-GLOBAL-CODE#200",
+    "FX-GLOBAL-CODE#201",
+    "FX-GLOBAL-CODE#202",
+    "FX-GLOBAL-CODE#203",
+    "FX-GLOBAL-CODE#204",
+    "FX-GLOBAL-CODE#205",
+    "FX-GLOBAL-CODE#206",
+    "FX-GLOBAL-CODE#207",
+    "FX-GLOBAL-CODE#208",
+    "FX-GLOBAL-CODE#209",
+    "FX-GLOBAL-CODE#210",
+    "FX-GLOBAL-CODE#211",
+    "FX-GLOBAL-CODE#212",
+    "FX-GLOBAL-CODE#213",
+    "FX-GLOBAL-CODE#214",
+    "FX-GLOBAL-CODE#215",
+    "FX-GLOBAL-CODE#216",
+    "FX-GLOBAL-CODE#217",
+    "FX-GLOBAL-CODE#218",
+    "FX-GLOBAL-CODE#219",
+    "FX-GLOBAL-CODE#220",
+    "FX-GLOBAL-CODE#221",
+    "FX-GLOBAL-CODE#222",
+    "FX-GLOBAL-CODE#223",
+    "FX-GLOBAL-CODE#224",
+    "FX-GLOBAL-CODE#225",
+    "FX-GLOBAL-CODE#226",
+    "FX-GLOBAL-CODE#227",
+    "FX-GLOBAL-CODE#228",
+    "FX-GLOBAL-CODE#229",
+    "FX-GLOBAL-CODE#230",
+    "FX-GLOBAL-CODE#231",
+    "FX-GLOBAL-CODE#232",
+    "FX-GLOBAL-CODE#233",
+    "FX-GLOBAL-CODE#234",
+    "FX-GLOBAL-CODE#235",
+    "FX-GLOBAL-CODE#236",
+    "FX-GLOBAL-CODE#237",
+    "FX-GLOBAL-CODE#238",
+    "FX-GLOBAL-CODE#239",
+    "FX-GLOBAL-CODE#240",
+    "FX-GLOBAL-CODE#241",
+    "FX-GLOBAL-CODE#242",
+    "FX-GLOBAL-CODE#243",
+    "FX-GLOBAL-CODE#244",
+    "FX-GLOBAL-CODE#245",
+    "FX-GLOBAL-CODE#246",
+    "FX-GLOBAL-CODE#247",
+    "FX-GLOBAL-CODE#248",
+    "FX-GLOBAL-CODE#249",
+    "FX-GLOBAL-CODE#250",
+    "FX-GLOBAL-CODE#251",
+    "FX-GLOBAL-CODE#252",
+    "FX-GLOBAL-CODE#253",
+    "FX-GLOBAL-CODE#254",
+    "FX-GLOBAL-CODE#255",
+    "FX-GLOBAL-CODE#256",
+    "FX-GLOBAL-CODE#257",
+    "FX-GLOBAL-CODE#258",
+    "FX-GLOBAL-CODE#259",
+    "FX-GLOBAL-CODE#260",
+    "FX-GLOBAL-CODE#261",
+    "FX-GLOBAL-CODE#262",
+    "FX-GLOBAL-CODE#263",
+    "FX-GLOBAL-CODE#264",
+    "FX-GLOBAL-CODE#265",
+    "FX-GLOBAL-CODE#266",
+    "FX-GLOBAL-CODE#267",
+    "FX-GLOBAL-CODE#268",
+    "FX-GLOBAL-CODE#269",
+    "FX-GLOBAL-CODE#270",
+    "FX-GLOBAL-CODE#271",
+    "FX-GLOBAL-CODE#272",
+    "FX-GLOBAL-CODE#273",
+    "FX-GLOBAL-CODE#274",
+    "FX-GLOBAL-CODE#275",
+    "FX-GLOBAL-CODE#276",
+    "FX-GLOBAL-CODE#277",
+    "FX-GLOBAL-CODE#278",
+    "FX-GLOBAL-CODE#279",
+    "FX-GLOBAL-CODE#280",
+    "FX-GLOBAL-CODE#281",
+    "FX-GLOBAL-CODE#282",
+    "FX-GLOBAL-CODE#283",
+    "FX-GLOBAL-CODE#284",
+    "FX-GLOBAL-CODE#285",
+    "FX-GLOBAL-CODE#286",
+    "FX-GLOBAL-CODE#287",
+    "FX-GLOBAL-CODE#288",
+    "FX-GLOBAL-CODE#289",
+    "FX-GLOBAL-CODE#290",
+    "FX-GLOBAL-CODE#291",
+    "FX-GLOBAL-CODE#292",
+    "FX-GLOBAL-CODE#293",
+    "FX-GLOBAL-CODE#294",
+    "FX-GLOBAL-CODE#295",
+    "FX-GLOBAL-CODE#296",
+    "FX-GLOBAL-CODE#297",
+    "FX-GLOBAL-CODE#298",
+    "FX-GLOBAL-CODE#299",
+    "FX-GLOBAL-CODE#300",
+    "FX-GLOBAL-CODE#301",
+    "FX-GLOBAL-CODE#302",
+    "FX-GLOBAL-CODE#303",
+    "FX-GLOBAL-CODE#304",
+    "FX-GLOBAL-CODE#305",
+    "FX-GLOBAL-CODE#306",
+    "FX-GLOBAL-CODE#307",
+    "FX-GLOBAL-CODE#308",
+    "FX-GLOBAL-CODE#309",
+    "FX-GLOBAL-CODE#310",
+    "FX-GLOBAL-CODE#311",
+    "FX-GLOBAL-CODE#312",
+    "FX-GLOBAL-CODE#313",
+    "FX-GLOBAL-CODE#314",
+    "FX-GLOBAL-CODE#315",
+    "FX-GLOBAL-CODE#316",
+    "FX-GLOBAL-CODE#317",
+    "FX-GLOBAL-CODE#318",
+    "FX-GLOBAL-CODE#319",
+    "FX-GLOBAL-CODE#320",
+    "FX-GLOBAL-CODE#321",
+    "FX-GLOBAL-CODE#322",
+    "FX-GLOBAL-CODE#323",
+    "FX-GLOBAL-CODE#324",
+    "FX-GLOBAL-CODE#325",
+    "FX-GLOBAL-CODE#326",
+    "FX-GLOBAL-CODE#327",
+    "FX-GLOBAL-CODE#328",
+    "FX-GLOBAL-CODE#329",
+    "FX-GLOBAL-CODE#330",
+    "FX-GLOBAL-CODE#331",
+    "FX-GLOBAL-CODE#332",
+    "FX-GLOBAL-CODE#333",
+    "FX-GLOBAL-CODE#334",
+    "FX-GLOBAL-CODE#335",
+    "FX-GLOBAL-CODE#336",
+    "FX-GLOBAL-CODE#337",
+    "FX-GLOBAL-CODE#338",
+    "FX-GLOBAL-CODE#339",
+    "FX-GLOBAL-CODE#340",
+    "FX-GLOBAL-CODE#341",
+    "FX-GLOBAL-CODE#342",
+    "FX-GLOBAL-CODE#343",
+    "FX-GLOBAL-CODE#344",
+    "FX-GLOBAL-CODE#345",
+    "FX-GLOBAL-CODE#346",
+    "FX-GLOBAL-CODE#347",
+    "FX-GLOBAL-CODE#348",
+    "FX-GLOBAL-CODE#349",
+    "FX-GLOBAL-CODE#350",
+    "FX-GLOBAL-CODE#351",
+    "FX-GLOBAL-CODE#352",
+    "FX-GLOBAL-CODE#353",
+    "FX-GLOBAL-CODE#354",
+    "FX-GLOBAL-CODE#355",
+    "FX-GLOBAL-CODE#356",
+    "FX-GLOBAL-CODE#357",
+    "FX-GLOBAL-CODE#358",
+    "FX-GLOBAL-CODE#359",
+    "FX-GLOBAL-CODE#360",
+    "FX-GLOBAL-CODE#361",
+    "FX-GLOBAL-CODE#362",
+    "FX-GLOBAL-CODE#363",
+    "FX-GLOBAL-CODE#84",
+    "FX-GLOBAL-CODE#85",
+    "FX-GLOBAL-CODE#86",
+    "FX-GLOBAL-CODE#87",
+    "FX-GLOBAL-CODE#88",
+    "FX-GLOBAL-CODE#89",
+    "FX-GLOBAL-CODE#90",
+    "FX-GLOBAL-CODE#91",
+    "FX-GLOBAL-CODE#92",
+    "FX-GLOBAL-CODE#93",
+    "FX-GLOBAL-CODE#94",
+    "FX-GLOBAL-CODE#95",
+    "FX-GLOBAL-CODE#96",
+    "FX-GLOBAL-CODE#97",
+    "FX-GLOBAL-CODE#98",
+    "FX-GLOBAL-CODE#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Order",
+   "label": "FX trading order",
+   "url": "../concept/Order.json",
+   "records": [
+    "FX-GLOBAL-CODE#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalMarketsConduct",
+   "label": "Principal capacity",
+   "url": "../concept/PrincipalMarketsConduct.json",
+   "records": [
+    "FX-GLOBAL-CODE#13",
+    "FX-GLOBAL-CODE#373",
+    "FX-GLOBAL-CODE#374",
+    "FX-GLOBAL-CODE#375",
+    "FX-GLOBAL-CODE#376",
+    "FX-GLOBAL-CODE#377",
+    "FX-GLOBAL-CODE#378",
+    "FX-GLOBAL-CODE#379",
+    "FX-GLOBAL-CODE#380",
+    "FX-GLOBAL-CODE#381",
+    "FX-GLOBAL-CODE#382",
+    "FX-GLOBAL-CODE#383",
+    "FX-GLOBAL-CODE#384",
+    "FX-GLOBAL-CODE#385",
+    "FX-GLOBAL-CODE#386",
+    "FX-GLOBAL-CODE#387"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "FX-GLOBAL-CODE#393"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StandardSettlementInstruction",
+   "label": "Standard settlement instructions",
+   "url": "../concept/StandardSettlementInstruction.json",
+   "records": [
+    "FX-GLOBAL-CODE#15"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/FederatedTrustRule",
+ "localName": "FederatedTrustRule",
+ "label": "federated trust rule",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "How it works",
+   "source": "MS-WID-FEDERATION",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation"
+  }
+ ],
+ "sources": [
+  "MS-WID-FEDERATION"
+ ]
+}

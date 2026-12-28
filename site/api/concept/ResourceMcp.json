@@ -1,0 +1,153 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+ "localName": "ResourceMcp",
+ "label": "MCP resource",
+ "definition": "A record of context data that an MCP server exposes as a primitive and that tools can link to",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerPrimitive",
+   "label": "Server primitive",
+   "url": "ServerPrimitive.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requires",
+    "label": "requires",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Scope",
+    "targetLabel": "Scope",
+    "targetUrl": "Scope.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#18",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "to indicate the scopes required for accessing the resource."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+    "fromLabel": "server [MCP]",
+    "fromUrl": "ServerMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#19",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "**MUST** be included in both authorization requests and token requests."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "fromLabel": "Token request",
+    "fromUrl": "AccessTokenRequest.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/embeds",
+    "label": "embeds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolResult",
+    "fromLabel": "Tool result",
+    "fromUrl": "ToolResult.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-ARCH#9",
+      "source": "MCP-ARCH",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+      "quote": "Expose resources, tools and prompts via MCP primitives"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+    "fromLabel": "MCP server",
+    "fromUrl": "McpServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+    "fromLabel": "server [MCP]",
+    "fromUrl": "ServerMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returns",
+    "label": "returns",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "fromLabel": "MCP tool",
+    "fromUrl": "ToolMcp.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#7",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-ARCH#7",
+   "source": "MCP-ARCH",
+   "section": "term: resource",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Expose resources, tools and prompts via MCP primitives"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#8",
+   "source": "MCP-TOOLS",
+   "section": "term: resource",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "A tool **MAY** return links to [Resources](/specification/2026-07-28/server/resources), to provide additional context or data."
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "MCP-TOOLS"
+ ]
+}

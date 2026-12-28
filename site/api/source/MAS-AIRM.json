@@ -1,0 +1,291 @@
+{
+ "id": "MAS-AIRM",
+ "title": "MAS Guidelines on AI Risk Management",
+ "issuer": "MAS",
+ "version": "Guidelines",
+ "url": "https://www.mas.gov.sg/regulation/guidelines",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControl",
+   "label": "Access control",
+   "url": "../concept/AccessControl.json",
+   "records": [
+    "MAS-AIRM#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "MAS-AIRM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+   "label": "ai agent [AI governance]",
+   "url": "../concept/AiAgentAiGovernance.json",
+   "records": [
+    "MAS-AIRM#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAiGovernance",
+   "label": "AI",
+   "url": "../concept/AiAiGovernance.json",
+   "records": [
+    "MAS-AIRM#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiInventory",
+   "label": "AI inventory",
+   "url": "../concept/AiInventory.json",
+   "records": [
+    "MAS-AIRM#129",
+    "MAS-AIRM#3",
+    "MAS-AIRM#43",
+    "MAS-AIRM#44",
+    "MAS-AIRM#45",
+    "MAS-AIRM#46"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+   "label": "AI use case",
+   "url": "../concept/AiUseCase.json",
+   "records": [
+    "MAS-AIRM#125",
+    "MAS-AIRM#26"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Board",
+   "label": "board",
+   "url": "../concept/Board.json",
+   "records": [
+    "MAS-AIRM#53",
+    "MAS-AIRM#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "MAS-AIRM#53",
+    "MAS-AIRM#55",
+    "MAS-AIRM#56",
+    "MAS-AIRM#57",
+    "MAS-AIRM#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeAiGovernance",
+   "label": "Change",
+   "url": "../concept/ChangeAiGovernance.json",
+   "records": [
+    "MAS-AIRM#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeControl",
+   "label": "Change control",
+   "url": "../concept/ChangeControl.json",
+   "records": [
+    "MAS-AIRM#32",
+    "MAS-AIRM#58",
+    "MAS-AIRM#59",
+    "MAS-AIRM-C08#1282"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ChangeToDeployedAi",
+   "label": "Change to deployed AI",
+   "url": "../concept/ChangeToDeployedAi.json",
+   "records": [
+    "MAS-AIRM#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn677ecf3936",
+   "label": "Approved list of AI tools",
+   "url": "../concept/Cn677ecf3936.json",
+   "records": [
+    "MAS-AIRM#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9bd727a437",
+   "label": "Version control system",
+   "url": "../concept/Cn9bd727a437.json",
+   "records": [
+    "MAS-AIRM#14",
+    "MAS-AIRM-C08#1286"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna145576a5c",
+   "label": "Control function",
+   "url": "../concept/Cna145576a5c.json",
+   "records": [
+    "MAS-AIRM#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne17ea5ecdf",
+   "label": "AI tool",
+   "url": "../concept/Cne17ea5ecdf.json",
+   "records": [
+    "MAS-AIRM#132"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContingencyPlan",
+   "label": "Contingency plan",
+   "url": "../concept/ContingencyPlan.json",
+   "records": [
+    "MAS-AIRM#60"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+   "label": "Financial institution",
+   "url": "../concept/FinancialInstitution.json",
+   "records": [
+    "MAS-AIRM#100",
+    "MAS-AIRM#101",
+    "MAS-AIRM#102",
+    "MAS-AIRM#103",
+    "MAS-AIRM#34",
+    "MAS-AIRM#69",
+    "MAS-AIRM#70",
+    "MAS-AIRM#71",
+    "MAS-AIRM#72",
+    "MAS-AIRM#73",
+    "MAS-AIRM#74",
+    "MAS-AIRM#75",
+    "MAS-AIRM#76",
+    "MAS-AIRM#77",
+    "MAS-AIRM#78",
+    "MAS-AIRM#79",
+    "MAS-AIRM#80",
+    "MAS-AIRM#81",
+    "MAS-AIRM#82",
+    "MAS-AIRM#83",
+    "MAS-AIRM#84",
+    "MAS-AIRM#85",
+    "MAS-AIRM#86",
+    "MAS-AIRM#87",
+    "MAS-AIRM#88",
+    "MAS-AIRM#89",
+    "MAS-AIRM#90",
+    "MAS-AIRM#91",
+    "MAS-AIRM#92",
+    "MAS-AIRM#93",
+    "MAS-AIRM#94",
+    "MAS-AIRM#95",
+    "MAS-AIRM#96",
+    "MAS-AIRM#97",
+    "MAS-AIRM#98",
+    "MAS-AIRM#99",
+    "MAS-AIRM-C08R#510"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+   "label": "Guardrail",
+   "url": "../concept/Guardrail.json",
+   "records": [
+    "MAS-AIRM#104"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+   "label": "Human oversight",
+   "url": "../concept/HumanOversight.json",
+   "records": [
+    "MAS-AIRM#105",
+    "MAS-AIRM#106",
+    "MAS-AIRM#107",
+    "MAS-AIRM#108",
+    "MAS-AIRM#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/InventoryAiGovernance",
+   "label": "inventory [AI governance]",
+   "url": "../concept/InventoryAiGovernance.json",
+   "records": [
+    "MAS-AIRM#129"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/KillSwitchAiGovernance",
+   "label": "Kill switch",
+   "url": "../concept/KillSwitchAiGovernance.json",
+   "records": [
+    "MAS-AIRM#110",
+    "MAS-AIRM#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Log",
+   "label": "Log",
+   "url": "../concept/Log.json",
+   "records": [
+    "MAS-AIRM#113",
+    "MAS-AIRM#114",
+    "MAS-AIRM#115"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+   "label": "Model",
+   "url": "../concept/ModelAiGovernance.json",
+   "records": [
+    "MAS-AIRM#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RiskMaterialityAssessment",
+   "label": "Risk materiality assessment",
+   "url": "../concept/RiskMaterialityAssessment.json",
+   "records": [
+    "MAS-AIRM#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "MAS-AIRM#11",
+    "MAS-AIRM#119",
+    "MAS-AIRM#120",
+    "MAS-AIRM#121",
+    "MAS-AIRM#122"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemAiGovernance",
+   "label": "System",
+   "url": "../concept/SystemAiGovernance.json",
+   "records": [
+    "MAS-AIRM#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyAi",
+   "label": "Third-party AI",
+   "url": "../concept/ThirdPartyAi.json",
+   "records": [
+    "MAS-AIRM#125",
+    "MAS-AIRM#126"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamAccessToken",
+ "localName": "UpstreamAccessToken",
+ "label": "Upstream access token",
+ "definition": "An OAuth access token that the upstream authorization server issues for an upstream API and that is separate from the token the MCP server accepted",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UpstreamAuthorizationServer",
+    "targetLabel": "Upstream AS",
+    "targetUrl": "UpstreamAuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#20",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+     },
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#215",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UpstreamApi",
+    "targetLabel": "Upstream API",
+    "targetUrl": "UpstreamApi.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#20",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#20",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#20",
+   "source": "MCP-AUTHZ",
+   "section": "term: upstream access token",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "The access token used at the upstream API is a separate token, issued by the upstream authorization server."
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

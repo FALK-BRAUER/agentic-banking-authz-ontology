@@ -1,0 +1,28 @@
+{
+ "id": "CEDAR-SCHEMA",
+ "title": "Cedar documentation: schema",
+ "issuer": "Cedar project",
+ "version": null,
+ "url": "https://docs.cedarpolicy.com/schema/schema.html",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "Project documentation; Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc874519865",
+   "label": "Namespace",
+   "url": "../concept/Cnc874519865.json",
+   "records": [
+    "CEDAR-SCHEMA-C08#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+   "label": "Schema",
+   "url": "../concept/Cne0c3d827fe.json",
+   "records": [
+    "CEDAR-SCHEMA-C08#36"
+   ]
+  }
+ ]
+}

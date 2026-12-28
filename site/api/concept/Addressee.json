@@ -1,0 +1,76 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Addressee",
+ "localName": "Addressee",
+ "label": "Addressee",
+ "definition": "A party role whose holder is intended by the originator to receive an electronic communication, excluding a party acting as an intermediary",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "PartySemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/intendedRecipientOf",
+    "label": "intendedRecipientOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+    "targetLabel": "Electronic communication",
+    "targetUrl": "ElectronicCommunication.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_intended_by_originator_to_receive__originator",
+    "label": "is intended by originator to receive",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Originator",
+    "targetLabel": "Originator",
+    "targetUrl": "Originator.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/nominatesForReceipt",
+    "label": "nominatesForReceipt",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ElectronicAddress",
+    "targetLabel": "Electronic address",
+    "targetUrl": "ElectronicAddress.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#1",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#1",
+   "source": "SG-ETA",
+   "section": "term: addressee",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“addressee”, in relation to an electronic communication, means a party who is intended by the originator to receive the electronic communication, but does not include a party acting as an intermediary"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

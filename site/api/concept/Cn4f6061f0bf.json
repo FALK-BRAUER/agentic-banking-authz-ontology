@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4f6061f0bf",
+ "localName": "Cn4f6061f0bf",
+ "label": "Membership",
+ "definition": "An authority relationship that relates an agent, an organisation and the role the agent holds in it",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Situation",
+   "label": "Situation",
+   "url": "Situation.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleSemanticWeb",
+    "targetLabel": "Organisational role",
+    "targetUrl": "RoleSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-ORG#6",
+      "source": "W3C-ORG",
+      "section": null,
+      "url": "https://www.w3.org/ns/org.ttl",
+      "quote": "Represents an n-ary relation between an Agent, an Organization and a Role."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-ORG#6",
+   "source": "W3C-ORG",
+   "section": "term: Membership",
+   "url": "https://www.w3.org/ns/org.ttl",
+   "quote": "Indicates the nature of an Agent's membership of an organization. Represents an n-ary relation between an Agent, an Organization and a Role."
+  }
+ ],
+ "sources": [
+  "W3C-ORG"
+ ]
+}

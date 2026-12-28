@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SoftwareStatementIssuer",
+ "localName": "SoftwareStatementIssuer",
+ "label": "Software statement issuer",
+ "definition": "A party role whose holder attests to the claims in a software statement",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/trusts",
+    "label": "trusts",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC7591#17",
+   "source": "RFC7591",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#17",
+   "source": "RFC7591",
+   "section": "term: software statement issuer",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "party attesting to the claims in the software statement."
+  }
+ ],
+ "sources": [
+  "RFC7591"
+ ]
+}

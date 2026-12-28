@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn869b5039d0",
+ "localName": "Cn869b5039d0",
+ "label": "Close date",
+ "definition": "A date that relates something to when it was closed",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FIBO#28",
+   "source": "FIBO",
+   "section": "term: closedate",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "relates something to the date that it was closed"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

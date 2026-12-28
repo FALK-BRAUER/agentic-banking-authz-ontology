@@ -1,0 +1,188 @@
+{
+ "id": "OMG-COMMONS",
+ "title": "OMG Commons Ontology Library 1.3: specification PDF plus Organizations, PartiesAndSituations and BusinessAuthorizations RDF",
+ "issuer": "OMG (Object Management Group)",
+ "version": "Commons Ontology Library 1.3 (formal/26-06-05); RDF files 20250801 (ptc/25-08-03)",
+ "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+ "licence": "MIT (Commons ontology files)",
+ "policy": "quote",
+ "attribution": "Copyright Object Management Group and contributors; MIT licence (ontology files).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActorSemanticWeb",
+   "label": "Relationship actor",
+   "url": "../concept/ActorSemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Agentrole",
+   "label": "Agent role",
+   "url": "../concept/Agentrole.json",
+   "records": [
+    "OMG-COMMONS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSemanticWeb",
+   "label": "Authorisation",
+   "url": "../concept/AuthorizationSemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authorizedparty",
+   "label": "Authorized party",
+   "url": "../concept/Authorizedparty.json",
+   "records": [
+    "OMG-COMMONS#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authorizingparty",
+   "label": "Authorizing party",
+   "url": "../concept/Authorizingparty.json",
+   "records": [
+    "OMG-COMMONS#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CapabilitySemanticWeb",
+   "label": "Capability",
+   "url": "../concept/CapabilitySemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Capacity",
+   "label": "Capacity",
+   "url": "../concept/Capacity.json",
+   "records": [
+    "OMG-COMMONS#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn376ef383e3",
+   "label": "Autonomous agent",
+   "url": "../concept/Cn376ef383e3.json",
+   "records": [
+    "OMG-COMMONS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FormalOrganization",
+   "label": "Formal organisation",
+   "url": "../concept/FormalOrganization.json",
+   "records": [
+    "OMG-COMMONS#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Functionalrole",
+   "label": "Functional role",
+   "url": "../concept/Functionalrole.json",
+   "records": [
+    "OMG-COMMONS#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Informalorganization",
+   "label": "Informal organisation",
+   "url": "../concept/Informalorganization.json",
+   "records": [
+    "OMG-COMMONS#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+   "label": "Legal entity",
+   "url": "../concept/LegalEntitySemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Legallydelegatedauthority",
+   "label": "Legally delegated authority",
+   "url": "../concept/Legallydelegatedauthority.json",
+   "records": [
+    "OMG-COMMONS#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Legalperson",
+   "label": "Legal person",
+   "url": "../concept/Legalperson.json",
+   "records": [
+    "OMG-COMMONS#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationalUnit",
+   "label": "Organisational unit",
+   "url": "../concept/OrganizationalUnit.json",
+   "records": [
+    "OMG-COMMONS#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Organizationalsubunit",
+   "label": "Organizational subunit",
+   "url": "../concept/Organizationalsubunit.json",
+   "records": [
+    "OMG-COMMONS#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "../concept/PartySemanticWeb.json",
+   "records": [
+    "OMG-COMMONS#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Partyrole",
+   "label": "Party role",
+   "url": "../concept/Partyrole.json",
+   "records": [
+    "OMG-COMMONS#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Responsibleparty",
+   "label": "Responsible party",
+   "url": "../concept/Responsibleparty.json",
+   "records": [
+    "OMG-COMMONS#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Situation",
+   "label": "Situation",
+   "url": "../concept/Situation.json",
+   "records": [
+    "OMG-COMMONS#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+   "label": "Software agent",
+   "url": "../concept/SoftwareAgent.json",
+   "records": [
+    "OMG-COMMONS#26"
+   ]
+  }
+ ]
+}

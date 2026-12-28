@@ -1,0 +1,44 @@
+{
+ "id": "MiCA",
+ "title": "Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA)",
+ "issuer": "EU",
+ "version": null,
+ "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CustodyArrangement",
+   "label": "custody arrangement",
+   "url": "../concept/CustodyArrangement.json",
+   "records": [
+    "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DigitalAssetServiceProvider",
+   "label": "digital asset service provider",
+   "url": "../concept/DigitalAssetServiceProvider.json",
+   "records": [
+    "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ReserveAssets",
+   "label": "reserve assets",
+   "url": "../concept/ReserveAssets.json",
+   "records": [
+    "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIssuer",
+   "label": "token issuer",
+   "url": "../concept/TokenIssuer.json",
+   "records": [
+    "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+   ]
+  }
+ ]
+}

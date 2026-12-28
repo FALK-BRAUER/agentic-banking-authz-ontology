@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee872ca005",
+ "localName": "Cnee872ca005",
+ "label": "Valid request",
+ "definition": "A time-stamp request that can be decoded correctly, has the form specified in Section 2.4 of RFC 3161, and comes from a supported TSA subscriber",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Timestampreq",
+   "label": "Time-stamp request",
+   "url": "Timestampreq.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC3161#12",
+   "source": "RFC3161",
+   "section": "term: valid request",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "a \"valid request\" shall mean one that can be decoded correctly, is of the form specified in Section 2.4, and is from a supported TSA subscriber."
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

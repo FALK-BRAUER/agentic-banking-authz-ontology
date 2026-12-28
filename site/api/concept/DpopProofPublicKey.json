@@ -1,0 +1,44 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DpopProofPublicKey",
+ "localName": "DpopProofPublicKey",
+ "label": "DPoP proof public key",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PublicKey",
+   "label": "Public key",
+   "url": "PublicKey.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9449#157",
+   "source": "RFC9449",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#157",
+   "source": "RFC9449",
+   "section": "term: dpop proof public key",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  }
+ ],
+ "sources": [
+  "RFC9449"
+ ]
+}

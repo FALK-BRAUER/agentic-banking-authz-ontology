@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityPolicyEngines",
+ "localName": "IdentityPolicyEngines",
+ "label": "Assigned identity",
+ "definition": "An identity that is assigned to a role and acquires the permissions of the policies associated with that role",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "targetLabel": "Role (access control)",
+    "targetUrl": "RoleAiGovernanceNistPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#10",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Each assigned identity acquires the permissions granted by the policies associated with the role."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assignedTo",
+    "label": "assigned to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "fromLabel": "Role (access control)",
+    "fromUrl": "RoleAiGovernanceNistPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#10",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#10",
+   "source": "CEDAR",
+   "section": "term: identity",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Each assigned identity acquires the permissions granted by the policies associated with the role."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

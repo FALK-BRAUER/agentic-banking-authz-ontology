@@ -1,0 +1,111 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ModelDeveloper",
+ "localName": "ModelDeveloper",
+ "label": "Model developer",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_share_liability_with__systemprovider",
+    "label": "may share liability with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SystemProvider",
+    "targetLabel": "System provider",
+    "targetUrl": "SystemProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#5",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#5",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: model developer",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#38",
+   "source": "PRA-SS1-23",
+   "section": "term: model developer",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#51",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Conclusion and future work Areas for further study",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "can",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#52",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Tort of Negligence - Standard of care",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#53",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Conclusion and future work Areas for further study",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENT-LIABILITY#54",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "Part 2 How existing law applies Tort of Negligence - Standard of care",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#38",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.4 Roles and responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#39",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.4 Roles and responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "PRA-SS1-23"
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+ "localName": "ItStrategyCommittee",
+ "label": "IT Strategy Committee",
+ "definition": "A board-level committee that a regulated entity establishes for its IT strategy (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/committeeOf",
+    "label": "committeeOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+    "targetLabel": "Board",
+    "targetUrl": "BoardOfDirector.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasMember",
+    "label": "has member",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Director",
+    "targetLabel": "Director",
+    "targetUrl": "Director.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Director",
+    "targetLabel": "Director",
+    "targetUrl": "Director.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#180",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Minimum of three directors as members;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/oversees",
+    "label": "oversees",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn6a19fa5045",
+    "targetLabel": "Information Security Committee",
+    "targetUrl": "Cn6a19fa5045.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#15",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "An Information Security Committee (ISC), under the oversight of the ITSC, shall be formed for managing cyber/ information security."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assists",
+    "label": "assists",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItSteeringCommittee",
+    "fromLabel": "IT Steering Committee",
+    "fromUrl": "ItSteeringCommittee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R10#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "the Risk Management Committee of the Board (RMCB) in consultation with the ITSC shall periodically review and update"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn366067ce08",
+    "fromLabel": "Risk Management Committee of the Board",
+    "fromUrl": "Cn366067ce08.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/permanentInviteeOf",
+    "label": "permanentInviteeOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+    "fromLabel": "CISO",
+    "fromUrl": "ChiefInformationSecurityOfficer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#23",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#23",
+   "source": "RBI-ITGRCA",
+   "section": "term: IT Strategy Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "REs shall establish a Board-level IT Strategy Committee (ITSC)"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#84",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall: […] Ensure that the RE has put in place processes for assessing and managing IT and cybersecurity risks;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#85",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall meet at least on a quarterly basis.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#86",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall: […] Satisfy itself that the IT Governance and Information Security Governance structure fosters accountability, is effective and efficient, has adequate skilled resources, well defined objectives and unambiguous responsibilities for each level in the organisation;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#87",
+   "source": "RBI-ITGRCA",
+   "section": "24 Information Security Policy and Cyber Security Policy",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The constitution of the ISC, with Chief Information Security Officer (CISO) and other representatives from business and IT functions, etc., shall be decided by the ITSC.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#88",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall: […] Ensure that the budgetary allocations for the IT function (including for IT security), cyber security are commensurate with the RE’s IT maturity, digital depth, threat environment and industry standards and are utilised in a manner intended for meeting the stated objectives;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#89",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall: […] Ensure that the RE has put an effective IT strategic planning process in place;",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#90",
+   "source": "RBI-ITGRCA",
+   "section": "6 IT Strategy Committee of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The ITSC shall: […] Guide in preparation of IT Strategy and ensure that the IT Strategy aligns with the overall strategy of the RE towards accomplishment of its business objectives;",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e6b214e87",
+ "localName": "Cn2e6b214e87",
+ "label": "Orchestrator agent",
+ "definition": "A system role in which an agent manages workflows across other agents and mediates sensitive operations such as signing",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/playedBy",
+    "label": "played by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#12",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#10",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the ability of one agent to decompose a complex task by delegating sub-tasks to other, more specialized agents."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3aec3ed3f2",
+    "fromLabel": "Sub-agent",
+    "fromUrl": "Cn3aec3ed3f2.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#12",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: orchestrator agent",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#13",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: orchestrator",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "orchestrators should mediate signing operations so that a compromised agent cannot simply exfiltrate or misuse long-lived keys"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10",
+  "SG-CSA-AGENTIC"
+ ]
+}

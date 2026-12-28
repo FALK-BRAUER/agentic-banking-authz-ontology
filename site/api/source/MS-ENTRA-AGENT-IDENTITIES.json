@@ -1,0 +1,20 @@
+{
+ "id": "MS-ENTRA-AGENT-IDENTITIES",
+ "title": "Overview of agent identities in Microsoft Entra (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/agent-id/identity-platform/agent-identities",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "MS-ENTRA-AGENT-IDENTITIES-C08#69"
+   ]
+  }
+ ]
+}

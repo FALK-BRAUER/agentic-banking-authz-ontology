@@ -1,0 +1,103 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderOauth",
+ "localName": "IdentityProviderOauth",
+ "label": "identity provider [OAuth]",
+ "definition": "a dedicated autho- rization server or Identity Provider (IdP)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/informs",
+    "label": "informs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+    "targetLabel": "Relying party",
+    "targetUrl": "RelyingPartyOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+    "fromLabel": "Relying party",
+    "fromUrl": "RelyingPartyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/externalizes_authentication_and_authorization_decisions_to__identityprovideroauth",
+    "label": "externalizes authentication and authorization decisions to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#14",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#88",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "a user's decision to revoke an agent's access at the identity provider can be reliably propagated throughout the ecosystem.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#89",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "The IdP must then broadcast a de-provisioning signal to all federated domains using protocols like the Shared Signals Framework (SSF).",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#90",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "This ensures the agent's identifier is purged from all access control lists (ACLs) to prevent orphaned privileges, and any stateful resources it owns are securely transferred or decommissioned.",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM"
+ ]
+}

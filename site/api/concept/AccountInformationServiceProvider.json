@@ -1,0 +1,444 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+ "localName": "AccountInformationServiceProvider",
+ "label": "AISP",
+ "definition": "A third party provider role whose holder accesses an ASPSP's interface to provide an account information service",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "PaymentServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#1",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP accessing the XS2A interface of an ASPSP while executing an account information service (AIS)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiedBy",
+    "label": "identified by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "targetLabel": "Qualified certificate",
+    "targetUrl": "QualifiedCertificate.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operates",
+    "label": "operates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+    "targetLabel": "Transaction monitoring mechanism",
+    "targetUrl": "TransactionMonitoringMechanism.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountInformationService",
+    "targetLabel": "AIS",
+    "targetUrl": "AccountInformationService.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#2",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "“account information service provider” means a payment service provider which provides account information services;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "targetLabel": "Account access consent",
+    "targetUrl": "AccountAccessConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#2",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     },
+     {
+      "kind": "relation",
+      "record": "UK-OB-RW#4",
+      "source": "UK-OB-RW",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsAccountInformationFrom",
+    "label": "requestsAccountInformationFrom",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_frequency_without_user_request",
+   "label": "access_frequency_without_user_request",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/explicit_user_consent",
+   "label": "explicit_user_consent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identification_each_communication_session",
+   "label": "identification_each_communication_session",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#2",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#1",
+   "source": "BERLIN-OPRULES",
+   "section": "term: account information service provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "AISP: Account Information Service Provider – TPP accessing the XS2A interface of an ASPSP while executing an account information service (AIS) according to article 67 of [PSD2]."
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#9",
+   "source": "EU-RTS-SCA",
+   "section": "term: account information service provider",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "no more than four times in a 24-hour period"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#2",
+   "source": "PSD2",
+   "section": "term: account information service provider",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘account information service provider’ means a payment service provider pursuing business activities as referred to in point (8) of Annex I"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#2",
+   "source": "UK-PSRS2017",
+   "section": "term: account information service provider",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“account information service provider” means a payment service provider which provides account information services;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#4",
+   "source": "UK-OB-RW",
+   "section": "term: account information service provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The Account Access Consents API is used by an AISP to request an ASPSP to create a new account-access-consent resource, retrieve the status of account-access-consent resource and delete the account-ac"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#61",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account information service providers shall have in place suitable and effective mechanisms that prevent access to information other than from designated payment accounts and associated payment transactions",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#62",
+   "source": "EU-RTS-SCA",
+   "section": "Article 36 Data exchanges",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "Account information service providers shall be able to access information from designated payment accounts and associated payment transactions held by account servicing payment service providers",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#63",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "shall ensure that those sessions are securely linked to relevant sessions established with the payment service user(s)",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-RTS-SCA#64",
+   "source": "EU-RTS-SCA",
+   "section": "Article 35 Security of communication session",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "shall keep the access sessions offered by account servicing payment service providers as short as possible and they shall actively terminate any such session as soon as the requested action has been completed",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#44",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "access only the information from designated payment accounts and associated payment transactions;",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#45",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "for each communication session, identify itself towards the account servicing payment service provider(s) of the payment service user",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#46",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "ensure that the personalised security credentials of the payment service user are not, with the exception of the user and the issuer of the personalised security credentials, accessible to other parties",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#47",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not use, access or store any data for purposes other than for performing the account information service explicitly requested by the payment service user",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#48",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "not request sensitive payment data linked to the payment accounts;",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#49",
+   "source": "PSD2",
+   "section": "Article 67 Rules on access to and use of payment account information in the case of account information services",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "provide services only where based on the payment service user’s explicit consent;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#50",
+   "source": "PSD2",
+   "section": "Article 97 Authentication",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Paragraphs 1 and 3 shall also apply when the information is requested through an account information service provider.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#32",
+   "source": "UK-OB-RW",
+   "section": "POST /account-access-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "An AISP is not able to pre-select a set of accounts for account-access-consent authorisation.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#33",
+   "source": "UK-OB-RW",
+   "section": "GET /account-access-consents/{ConsentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "An AISP may optionally retrieve an account-access-consent resource that they have created to check its status.",
+   "verb": "may",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#34",
+   "source": "UK-OB-RW",
+   "section": "DELETE /account-access-consents/{ConsentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "If the PSU revokes consent to data access with the AISP, the AISP **must** delete the account-access-consent resource with the ASPSP as soon as is practically possible.",
+   "verb": "must",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#35",
+   "source": "UK-OB-RW",
+   "section": "POST /account-access-consents",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Prior to calling the API, the AISP must have an access token issued by the ASPSP using a client credentials grant.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#36",
+   "source": "UK-OB-RW",
+   "section": "GET /account-access-consents/{ConsentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The usage of this API endpoint will be subject to an ASPSP's fair usage policies.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#48",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "An account information service provider must— (a) not provide account information services without the payment service user's explicit consent;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#49",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "for each communication session, identify itself to the account servicing payment service provider and communicate securely with the account servicing payment service provider and the payment service user",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#50",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(e) not request sensitive payment data linked to the payment accounts accessed;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#51",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(d) not access any information other than information from designated payment accounts and associated payment transactions;",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#52",
+   "source": "UK-PSRS2017",
+   "section": "63(4) Application of Part 7",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "This Part does not apply to registered account information service providers F98..., except for regulations 70 (access to payment accounts for account information services), 71(7) to (10) (denial of access to payment accounts)",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#53",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(b) ensure that the payment service user's personalised security credentials are— (i) not accessible to other parties, with the exception of the issuer of the credentials;",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#54",
+   "source": "UK-PSRS2017",
+   "section": "reg 70 Access to payment accounts for account information services",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "(f) not use, access or store any information for any purpose except for the provision of the account information service explicitly requested by the payment service user.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES",
+  "EU-RTS-SCA",
+  "PSD2",
+  "UK-OB-RW",
+  "UK-PSRS2017"
+ ]
+}

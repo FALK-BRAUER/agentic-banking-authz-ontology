@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc798557360",
+ "localName": "Cnc798557360",
+ "label": "Effect",
+ "definition": "An outcome that is the intended consequence of a satisfied rule, either Permit or Deny",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#27",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A target, an effect, a condition and (optionally) a set of obligations or advice."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#12",
+   "source": "XACML3",
+   "section": "term: Effect",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The intended consequence of a satisfied rule (either \"Permit\" or \"Deny\")"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

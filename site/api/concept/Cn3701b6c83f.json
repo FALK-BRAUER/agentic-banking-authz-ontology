@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3701b6c83f",
+ "localName": "Cn3701b6c83f",
+ "label": "Validator",
+ "definition": "A system role whose holder validates an X.509 SVID for authentication and must check its basic constraints extension (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/X509Svid",
+    "targetLabel": "X.509-SVID",
+    "targetUrl": "X509Svid.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#9",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "When validating an X.509 SVID for authentication purposes, the validator MUST ensure that the `cA` field in the basic constraints extension is set to `false`, and that `keyCertSign` and `cRLSign` are"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SPIFFE#9",
+   "source": "SPIFFE",
+   "section": "term: validator",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "When validating an X.509 SVID for authentication purposes, the validator MUST ensure that the `cA` field in the basic constraints extension is set to `false`, and that `keyCertSign` and `cRLSign` are"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

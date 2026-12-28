@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndd2864e627",
+ "localName": "Cndd2864e627",
+ "label": "Creditor agent",
+ "definition": "A party role that is held by the financial institution servicing an account for the creditor",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+    "targetLabel": "Creditor",
+    "targetUrl": "Cne31b1b432a.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#2",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the creditor."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-BM-C08#202",
+      "source": "ISO20022-BM",
+      "section": null,
+      "url": "https://www.iso20022.org/",
+      "quote": "Authorisation in favour of the creditor agent given by the creditor to initiate a credit transfer from its own account."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+    "fromLabel": "Credit transfer mandate",
+    "fromUrl": "Cn4963677d9e.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#2",
+   "source": "ISO20022-MANDATE",
+   "section": "term: CreditorAgent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Financial institution servicing an account for the creditor."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

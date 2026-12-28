@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaa9b91fe95",
+ "localName": "Cnaa9b91fe95",
+ "label": "Specified security procedure",
+ "definition": "A security procedure that is specified in the Second Schedule of the Electronic Transactions Act",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cneeeb4af417",
+   "label": "Security procedure",
+   "url": "Cneeeb4af417.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#18",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "“specified security procedure provider” means a person involved in the provision of a specified security procedure"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnf4445aedb5",
+    "fromLabel": "Specified security procedure provider",
+    "fromUrl": "Cnf4445aedb5.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-ETA#17",
+   "source": "SG-ETA",
+   "section": "term: specified security procedure",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“specified security procedure” means a security procedure which is specified in the Second Schedule"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

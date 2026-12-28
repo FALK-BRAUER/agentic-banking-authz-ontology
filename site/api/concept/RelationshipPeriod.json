@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelationshipPeriod",
+ "localName": "RelationshipPeriod",
+ "label": "Relationship period",
+ "definition": "A record of a period that is relevant to an LEI relationship and has an end date (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#3114",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "<xs:element name=\"RelationshipPeriods\" type=\"rr:RelationshipPeriodsType\" minOccurs=\"0\"> <xs:annotation> <xs:documentation>A collection of paired beginning and end dates relating to: the relationship itself"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipLegalEntityReferenceData",
+    "fromLabel": "Relationship (LEI)",
+    "fromUrl": "RelationshipLegalEntityReferenceData.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/enddate",
+   "label": "enddate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/periodtype",
+   "label": "periodtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/relationshipperiod",
+   "label": "relationshipperiod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/startdate",
+   "label": "startdate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#62",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#62",
+   "source": "GLEIF-L2",
+   "section": "term: relationship period",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The end date for a particular period relevant to the relationship."
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

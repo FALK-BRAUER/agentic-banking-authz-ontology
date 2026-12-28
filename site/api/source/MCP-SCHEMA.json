@@ -1,0 +1,182 @@
+{
+ "id": "MCP-SCHEMA",
+ "title": "MCP specification 2026-07-28: schema (schema.ts; ToolAnnotations and related types)",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": "2026-07-28",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Annotation",
+   "label": "Annotations",
+   "url": "../concept/Annotation.json",
+   "records": [
+    "MCP-SCHEMA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+   "label": "client [MCP]",
+   "url": "../concept/ClientMcp.json",
+   "records": [
+    "MCP-SCHEMA#68",
+    "MCP-SCHEMA#69",
+    "MCP-SCHEMA#70",
+    "MCP-SCHEMA#71"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Clientcapability",
+   "label": "Client capabilities",
+   "url": "../concept/Clientcapability.json",
+   "records": [
+    "MCP-SCHEMA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc7d33e26c3",
+   "label": "Implementation",
+   "url": "../concept/Cnc7d33e26c3.json",
+   "records": [
+    "MCP-SCHEMA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElicitationResult",
+   "label": "Elicitation result",
+   "url": "../concept/ElicitationResult.json",
+   "records": [
+    "MCP-SCHEMA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Inputrequiredresult",
+   "label": "Input required result",
+   "url": "../concept/Inputrequiredresult.json",
+   "records": [
+    "MCP-SCHEMA#5",
+    "MCP-SCHEMA#72"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "MCP-SCHEMA#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "MCP-SCHEMA#73",
+    "MCP-SCHEMA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Missingrequiredclientcapabilityerror",
+   "label": "Missing required client capability error",
+   "url": "../concept/Missingrequiredclientcapabilityerror.json",
+   "records": [
+    "MCP-SCHEMA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RequestMcp",
+   "label": "MCP request",
+   "url": "../concept/RequestMcp.json",
+   "records": [
+    "MCP-SCHEMA#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Requestmetaobject",
+   "label": "Request meta object",
+   "url": "../concept/Requestmetaobject.json",
+   "records": [
+    "MCP-SCHEMA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+   "label": "server [MCP]",
+   "url": "../concept/ServerMcp.json",
+   "records": [
+    "MCP-SCHEMA#73",
+    "MCP-SCHEMA#74",
+    "MCP-SCHEMA#75",
+    "MCP-SCHEMA#76",
+    "MCP-SCHEMA#77"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Servercapability",
+   "label": "Server capabilities",
+   "url": "../concept/Servercapability.json",
+   "records": [
+    "MCP-SCHEMA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+   "label": "tools/call request",
+   "url": "../concept/ToolCallRequest.json",
+   "records": [
+    "MCP-SCHEMA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolCallResult",
+   "label": "tool call result",
+   "url": "../concept/ToolCallResult.json",
+   "records": [
+    "MCP-SCHEMA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+   "label": "MCP tool",
+   "url": "../concept/ToolMcp.json",
+   "records": [
+    "MCP-SCHEMA#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolOutputschema",
+   "label": "Tool output schema",
+   "url": "../concept/ToolOutputschema.json",
+   "records": [
+    "MCP-SCHEMA#83"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ToolResult",
+   "label": "Tool result",
+   "url": "../concept/ToolResult.json",
+   "records": [
+    "MCP-SCHEMA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Toolannotation",
+   "label": "Tool annotations",
+   "url": "../concept/Toolannotation.json",
+   "records": [
+    "MCP-SCHEMA#13",
+    "MCP-SCHEMA#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UrlElicitation",
+   "label": "URL elicitation",
+   "url": "../concept/UrlElicitation.json",
+   "records": [
+    "MCP-SCHEMA#14"
+   ]
+  }
+ ]
+}

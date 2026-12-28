@@ -1,0 +1,180 @@
+{
+ "id": "OAUTH-GM",
+ "title": "Grant Management for OAuth 2.0",
+ "issuer": "OpenID Foundation",
+ "version": "Internet-Draft oauth-v2-grant-management-03 (title: Draft)",
+ "url": "https://openid.net/specs/oauth-v2-grant-management.html",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "OAUTH-GM#1",
+    "OAUTH-GM#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+   "label": "Token response",
+   "url": "../concept/AccessTokenResponse.json",
+   "records": [
+    "OAUTH-GM#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsObject",
+   "label": "Authorization details object",
+   "url": "../concept/AuthorizationDetailsObject.json",
+   "records": [
+    "OAUTH-GM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "OAUTH-GM#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "OAUTH-GM#4",
+    "OAUTH-GM#41",
+    "OAUTH-GM#42",
+    "OAUTH-GM#43",
+    "OAUTH-GM#44",
+    "OAUTH-GM#45",
+    "OAUTH-GM#46",
+    "OAUTH-GM#47",
+    "OAUTH-GM#48",
+    "OAUTH-GM#49",
+    "OAUTH-GM#50",
+    "OAUTH-GM#51",
+    "OAUTH-GM#52",
+    "OAUTH-GM#53",
+    "OAUTH-GM#54",
+    "OAUTH-GM#55",
+    "OAUTH-GM#56",
+    "OAUTH-GM#57",
+    "OAUTH-GM#58",
+    "OAUTH-GM#59",
+    "OAUTH-GM#60",
+    "OAUTH-GM#61",
+    "OAUTH-GM#62",
+    "OAUTH-GM#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "OAUTH-GM#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "OAUTH-GM#5",
+    "OAUTH-GM#63",
+    "OAUTH-GM#64",
+    "OAUTH-GM#65",
+    "OAUTH-GM#66",
+    "OAUTH-GM#67",
+    "OAUTH-GM#68",
+    "OAUTH-GM#69",
+    "OAUTH-GM#70",
+    "OAUTH-GM#71",
+    "OAUTH-GM#72"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentOauth",
+   "label": "Consent (OAuth)",
+   "url": "../concept/ConsentOauth.json",
+   "records": [
+    "OAUTH-GM#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CreatedResource",
+   "label": "Created resource",
+   "url": "../concept/CreatedResource.json",
+   "records": [
+    "OAUTH-GM#90"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Grant",
+   "label": "Grant",
+   "url": "../concept/Grant.json",
+   "records": [
+    "OAUTH-GM#11",
+    "OAUTH-GM#7",
+    "OAUTH-GM#74",
+    "OAUTH-GM#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/GrantManagementApi",
+   "label": "Grant Management API",
+   "url": "../concept/GrantManagementApi.json",
+   "records": [
+    "OAUTH-GM#76",
+    "OAUTH-GM#77",
+    "OAUTH-GM#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "OAUTH-GM#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "OAUTH-GM#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "OAUTH-GM#10",
+    "OAUTH-GM-C08#539"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "../concept/ResourceOwner.json",
+   "records": [
+    "OAUTH-GM#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "OAUTH-GM#12"
+   ]
+  }
+ ]
+}

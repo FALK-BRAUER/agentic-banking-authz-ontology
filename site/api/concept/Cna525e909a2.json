@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna525e909a2",
+ "localName": "Cna525e909a2",
+ "label": "Userset",
+ "definition": "A collection that is a group or set of users referenced as one user in relationships",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#21",
+   "source": "OPENFGA",
+   "section": "term: userset",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "a group or a set of users (also called a **userset**)"
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

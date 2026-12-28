@@ -1,0 +1,223 @@
+{
+ "id": "AUTHZEN",
+ "title": "OpenID AuthZEN Authorization API 1.0",
+ "issuer": "OpenID Foundation",
+ "version": "1.0",
+ "url": "https://openid.net/specs/authorization-api-1_0.html",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Action",
+   "label": "Action",
+   "url": "../concept/Action.json",
+   "records": [
+    "AUTHZEN#4",
+    "AUTHZEN#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+   "label": "Authorization request (policy engine)",
+   "url": "../concept/AuthorizationRequestPolicyEngines.json",
+   "records": [
+    "AUTHZEN#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+   "label": "Decision request",
+   "url": "../concept/Cn2e746f7962.json",
+   "records": [
+    "AUTHZEN#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn62350f21bb",
+   "label": "Resource search request",
+   "url": "../concept/Cn62350f21bb.json",
+   "records": [
+    "AUTHZEN#14",
+    "AUTHZEN-C08#1066",
+    "AUTHZEN-C08#1315"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7eb0296251",
+   "label": "Access evaluations response",
+   "url": "../concept/Cn7eb0296251.json",
+   "records": [
+    "AUTHZEN#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8bbf435fbc",
+   "label": "Request identifier",
+   "url": "../concept/Cn8bbf435fbc.json",
+   "records": [
+    "AUTHZEN#12",
+    "AUTHZEN-C08#1607",
+    "AUTHZEN-C08R#1607"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnae15e4f19c",
+   "label": "Search API response",
+   "url": "../concept/Cnae15e4f19c.json",
+   "records": [
+    "AUTHZEN#15",
+    "AUTHZEN-C08#1209"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc315693d11",
+   "label": "Subject search request",
+   "url": "../concept/Cnc315693d11.json",
+   "records": [
+    "AUTHZEN#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndade205eb9",
+   "label": "Access evaluations request",
+   "url": "../concept/Cndade205eb9.json",
+   "records": [
+    "AUTHZEN#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne15f12a51e",
+   "label": "Action search request",
+   "url": "../concept/Cne15f12a51e.json",
+   "records": [
+    "AUTHZEN#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Context",
+   "label": "Context",
+   "url": "../concept/Context.json",
+   "records": [
+    "AUTHZEN#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+   "label": "Policy decision",
+   "url": "../concept/Decision.json",
+   "records": [
+    "AUTHZEN#7",
+    "AUTHZEN#78",
+    "AUTHZEN#79",
+    "AUTHZEN#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+   "label": "Issuer",
+   "url": "../concept/Issuer.json",
+   "records": [
+    "AUTHZEN#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "AUTHZEN#81",
+    "AUTHZEN#82",
+    "AUTHZEN#83",
+    "AUTHZEN#84",
+    "AUTHZEN#85",
+    "AUTHZEN#86",
+    "AUTHZEN#87",
+    "AUTHZEN#88",
+    "AUTHZEN#89",
+    "AUTHZEN#9",
+    "AUTHZEN#90",
+    "AUTHZEN#91",
+    "AUTHZEN#92",
+    "AUTHZEN#93",
+    "AUTHZEN#94",
+    "AUTHZEN#95",
+    "AUTHZEN#96",
+    "AUTHZEN#97",
+    "AUTHZEN#98",
+    "AUTHZEN#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPointMetadata",
+   "label": "PDP metadata",
+   "url": "../concept/PolicyDecisionPointMetadata.json",
+   "records": [
+    "AUTHZEN#10",
+    "AUTHZEN#100",
+    "AUTHZEN#101",
+    "AUTHZEN#102",
+    "AUTHZEN#103",
+    "AUTHZEN#104"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "../concept/PolicyEnforcementPoint.json",
+   "records": [
+    "AUTHZEN#105",
+    "AUTHZEN#106",
+    "AUTHZEN#107",
+    "AUTHZEN#108",
+    "AUTHZEN#109",
+    "AUTHZEN#11",
+    "AUTHZEN#110",
+    "AUTHZEN#111",
+    "AUTHZEN#112",
+    "AUTHZEN#113",
+    "AUTHZEN#114",
+    "AUTHZEN#115",
+    "AUTHZEN#116",
+    "AUTHZEN#117",
+    "AUTHZEN#118",
+    "AUTHZEN#119"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "AUTHZEN#121",
+    "AUTHZEN#122",
+    "AUTHZEN#123",
+    "AUTHZEN#124",
+    "AUTHZEN#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SignedMetadata",
+   "label": "Signed metadata",
+   "url": "../concept/SignedMetadata.json",
+   "records": [
+    "AUTHZEN#129",
+    "AUTHZEN#130",
+    "AUTHZEN#131",
+    "AUTHZEN#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "AUTHZEN#132",
+    "AUTHZEN#133",
+    "AUTHZEN#134",
+    "AUTHZEN#135",
+    "AUTHZEN#17"
+   ]
+  }
+ ]
+}

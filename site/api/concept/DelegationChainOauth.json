@@ -1,0 +1,127 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationChainOauth",
+ "localName": "DelegationChainOauth",
+ "label": "Delegation chain",
+ "definition": "An authority relationship that links successive delegations in which an agent delegates sub-tasks to further agents",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+    "targetLabel": "Delegation",
+    "targetUrl": "DelegationAiGovernanceSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#10",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the ability of one agent to decompose a complex task by delegating sub-tasks to other, more specialized agents."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#10",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the ability of one agent to decompose a complex task by delegating sub-tasks to other, more specialized agents."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#22",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "A chain of delegation can be expressed by nesting one \"act\" claim within another."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnb594325cd6",
+    "fromLabel": "act claim",
+    "fromUrl": "Cnb594325cd6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#10",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#10",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: Delegation chain",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "the ability of one agent to decompose a complex task by delegating sub-tasks to other, more specialized agents."
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#8",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: Delegation chain",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "manipulating delegation chains, role inheritance, control flows, and agent context"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#82",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "If a user revokes the primary agent's access, there is no clear, immediate mechanism to propagate that revocation down a chain of offline tokens that may have already been further delegated.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#83",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "3.2 Delegated Authorization and Transitive Trust",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "Solving this requires scope attenuation: the ability to progressively and verifiably narrow permissions at each step in the delegation chain.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM",
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

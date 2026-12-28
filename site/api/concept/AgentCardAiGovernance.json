@@ -1,0 +1,41 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardAiGovernance",
+ "localName": "AgentCardAiGovernance",
+ "label": "Agent as described by its card",
+ "definition": "Require signed agent cards and continuous verification before accepting discovery or coordination messages.",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#2",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#127",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Require signed agent cards and continuous verification before accepting discovery or coordination messages.",
+   "verb": null,
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

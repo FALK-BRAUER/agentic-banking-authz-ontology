@@ -1,0 +1,84 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InvolvedParty",
+ "localName": "InvolvedParty",
+ "label": "involved party",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concludedBy",
+    "label": "concludedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+    "fromLabel": "Customer agreement",
+    "fromUrl": "CustomerAgreement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatedOnBehalfOf",
+    "label": "initiatedOnBehalfOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+    "fromLabel": "Payment order initiation transaction",
+    "fromUrl": "PaymentOrderInitiationTransaction.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signedBy",
+    "label": "signed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustomerAgreement",
+    "fromLabel": "Customer agreement",
+    "fromUrl": "CustomerAgreement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/involvementreference",
+   "label": "involvementreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/partyinvolvement",
+   "label": "partyinvolvement",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/partyreference",
+   "label": "partyreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#63",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

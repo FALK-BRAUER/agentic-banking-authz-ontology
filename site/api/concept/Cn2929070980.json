@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2929070980",
+ "localName": "Cn2929070980",
+ "label": "Order record",
+ "definition": "A record that a market participant keeps of client orders to create an audit trail for review and transparency to clients",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#10",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "to create an effective audit trail for review"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+    "fromLabel": "Audit trail",
+    "fromUrl": "AuditTrail.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#10",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: order record",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "to create an effective audit trail for review and to provide transparency to Clients where appropriate."
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

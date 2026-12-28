@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2a213774a3",
+ "localName": "Cn2a213774a3",
+ "label": "Human reviewer",
+ "definition": "A person role that reviews an agent action escalated to it when control thresholds require it",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7693cf1f86",
+   "label": "Senior reviewer",
+   "url": "Cn7693cf1f86.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/escalatesTo",
+    "label": "escalates to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7693cf1f86",
+    "targetLabel": "Senior reviewer",
+    "targetUrl": "Cn7693cf1f86.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#19",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#10",
+   "source": "MAS-SAFR",
+   "section": "term: human reviewer",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR"
+ ]
+}

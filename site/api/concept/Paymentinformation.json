@@ -1,0 +1,188 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Paymentinformation",
+ "localName": "Paymentinformation",
+ "label": "Payment information",
+ "definition": "A message block that holds the set of characteristics that applies to the debit side of the payment transactions included in the credit transfer initiation",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+    "targetLabel": "Credit transfer transaction information",
+    "targetUrl": "Credittransfertransactioninformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPaymentTypeInfo",
+    "label": "has payment type info",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+    "targetLabel": "Payment type information",
+    "targetUrl": "Paymenttypeinformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#23",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Definition: Set of characteristics that applies to the debit side of the payment transactions included in the credit transfer initiation."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MessageIso20022",
+    "fromLabel": "Payment status report",
+    "fromUrl": "MessageIso20022.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/batchbooking",
+   "label": "batchbooking",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/controlsum",
+   "label": "controlsum",
+   "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtor",
+   "label": "debtor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtoraccount",
+   "label": "debtoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtoragent",
+   "label": "debtoragent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/instructionfordebtoragent",
+   "label": "instructionfordebtoragent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/numberoftransaction",
+   "label": "numberoftransaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentinformationidentification",
+   "label": "paymentinformationidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentmethod",
+   "label": "paymentmethod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requestedexecutiondate",
+   "label": "requestedexecutiondate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ultimatedebtor",
+   "label": "ultimatedebtor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#23",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#23",
+   "source": "ISO20022-PAY",
+   "section": "term: PaymentInformation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Set of characteristics that applies to the debit side of the payment transactions included in the credit transfer initiation."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#150",
+   "source": "ISO20022-PAY",
+   "section": "2.4.2.4 BatchBooking <BtchBookg>",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Usage: Batch booking is used to request and not order a possible batch booking.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#151",
+   "source": "ISO20022-PAY",
+   "section": "2.4.2 PaymentInformation / InstructionForDebtorAgent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "when present, then the instructions for the debtor agent apply for all credit transfer transaction information occurrences, present in the payment information.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#152",
+   "source": "ISO20022-PAY",
+   "section": "2.4.2.8 RequestedExecutionDate <ReqdExctnDt>",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Usage: This is the date on which the debtor's account is to be debited.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

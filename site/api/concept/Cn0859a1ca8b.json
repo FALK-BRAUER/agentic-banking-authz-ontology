@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0859a1ca8b",
+ "localName": "Cn0859a1ca8b",
+ "label": "Account access",
+ "definition": "A record that is the part of an account information consent request stating which accounts and how detailed the requested account information is",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#7284",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "This object contains a.o. the detailed access rights, the current validity and a Consent-ID token."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+    "fromLabel": "Account access consent",
+    "fromUrl": "AccountAccessConsent.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#1",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: Account Access",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Is asking for detailed account information."
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

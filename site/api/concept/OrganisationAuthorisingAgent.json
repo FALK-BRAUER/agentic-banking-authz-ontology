@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OrganisationAuthorisingAgent",
+ "localName": "OrganisationAuthorisingAgent",
+ "label": "organisation authorising agent",
+ "definition": "The role of the individual identified as the agent who is providing authorisation.",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AU-CDS-COMMON · https://consumerdatastandardsaustralia.github.io/standards/includes/swagger/cds_common.json",
+   "source": "AU-CDS-COMMON",
+   "section": null,
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/includes/swagger/cds_common.json"
+  }
+ ],
+ "sources": [
+  "AU-CDS-COMMON"
+ ]
+}

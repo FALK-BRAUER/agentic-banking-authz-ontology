@@ -1,0 +1,220 @@
+{
+ "id": "SPIFFE",
+ "title": "SPIFFE standards: SPIFFE-ID, X509-SVID, JWT-SVID",
+ "issuer": "CNCF SPIFFE project",
+ "version": "SPIFFE standards at commit b79be24 (Stability: Stable)",
+ "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+ "licence": "Apache-2.0",
+ "policy": "quote",
+ "attribution": "Project documentation; Apache-2.0.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AdministratorWorkloadIdentity",
+   "label": "Administrator",
+   "url": "../concept/AdministratorWorkloadIdentity.json",
+   "records": [
+    "SPIFFE#46",
+    "SPIFFE-C08#84"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn31044b9e18",
+   "label": "CA bundle",
+   "url": "../concept/Cn31044b9e18.json",
+   "records": [
+    "SPIFFE#1",
+    "SPIFFE-C08#328",
+    "SPIFFE-C08#356"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3701b6c83f",
+   "label": "Validator",
+   "url": "../concept/Cn3701b6c83f.json",
+   "records": [
+    "SPIFFE#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn53bdfff094",
+   "label": "Leaf certificate",
+   "url": "../concept/Cn53bdfff094.json",
+   "records": [
+    "SPIFFE#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn698acdcc0c",
+   "label": "X509-SVID CA certificate",
+   "url": "../concept/Cn698acdcc0c.json",
+   "records": [
+    "SPIFFE#135"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn79798cee1f",
+   "label": "JWT-SVID signing key",
+   "url": "../concept/Cn79798cee1f.json",
+   "records": [
+    "SPIFFE#134"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn878c4d79c3",
+   "label": "Signing certificate",
+   "url": "../concept/Cn878c4d79c3.json",
+   "records": [
+    "SPIFFE#5",
+    "SPIFFE-C08#280",
+    "SPIFFE-C08R#280"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbeae1b8007",
+   "label": "Foreign trust domain authority",
+   "url": "../concept/Cnbeae1b8007.json",
+   "records": [
+    "SPIFFE#129"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "SPIFFE#49",
+    "SPIFFE#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/JwtSvid",
+   "label": "JWT-SVID",
+   "url": "../concept/JwtSvid.json",
+   "records": [
+    "SPIFFE#2",
+    "SPIFFE#55",
+    "SPIFFE#56",
+    "SPIFFE#57",
+    "SPIFFE#58",
+    "SPIFFE#59",
+    "SPIFFE#60",
+    "SPIFFE#61",
+    "SPIFFE#62",
+    "SPIFFE#63",
+    "SPIFFE#64",
+    "SPIFFE#65",
+    "SPIFFE#66"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OperatorWorkloadIdentity",
+   "label": "Operator (workload identity)",
+   "url": "../concept/OperatorWorkloadIdentity.json",
+   "records": [
+    "SPIFFE#71",
+    "SPIFFE#72",
+    "SPIFFE#73",
+    "SPIFFE#74",
+    "SPIFFE#75"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecondarySystem",
+   "label": "Secondary system",
+   "url": "../concept/SecondarySystem.json",
+   "records": [
+    "SPIFFE#138"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceAccount",
+   "label": "Service account",
+   "url": "../concept/ServiceAccount.json",
+   "records": [
+    "SPIFFE#137"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SigningAuthority",
+   "label": "Signing authority",
+   "url": "../concept/SigningAuthority.json",
+   "records": [
+    "SPIFFE#4",
+    "SPIFFE#76",
+    "SPIFFE#77",
+    "SPIFFE#78",
+    "SPIFFE#79",
+    "SPIFFE#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SpiffeId",
+   "label": "SPIFFE ID",
+   "url": "../concept/SpiffeId.json",
+   "records": [
+    "SPIFFE#6",
+    "SPIFFE#89",
+    "SPIFFE#90",
+    "SPIFFE#91",
+    "SPIFFE#92",
+    "SPIFFE#93",
+    "SPIFFE#94"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Svid",
+   "label": "SVID",
+   "url": "../concept/Svid.json",
+   "records": [
+    "SPIFFE#100",
+    "SPIFFE#101",
+    "SPIFFE#102",
+    "SPIFFE#7",
+    "SPIFFE#96",
+    "SPIFFE#97",
+    "SPIFFE#98",
+    "SPIFFE#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+   "label": "Trust domain",
+   "url": "../concept/TrustDomain.json",
+   "records": [
+    "SPIFFE#105",
+    "SPIFFE#106",
+    "SPIFFE#107",
+    "SPIFFE#108",
+    "SPIFFE#109",
+    "SPIFFE#110",
+    "SPIFFE#4",
+    "SPIFFE#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+   "label": "Workload",
+   "url": "../concept/WorkloadOauth.json",
+   "records": [
+    "SPIFFE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WorkloadWorkloadIdentity",
+   "label": "workload [Workload identity]",
+   "url": "../concept/WorkloadWorkloadIdentity.json",
+   "records": [
+    "SPIFFE#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/X509Svid",
+   "label": "X.509-SVID",
+   "url": "../concept/X509Svid.json",
+   "records": [
+    "SPIFFE#11",
+    "SPIFFE#124"
+   ]
+  }
+ ]
+}

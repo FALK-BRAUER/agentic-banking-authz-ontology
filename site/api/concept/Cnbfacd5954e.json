@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbfacd5954e",
+ "localName": "Cnbfacd5954e",
+ "label": "Deny-biased PEP",
+ "definition": "A policy enforcement point that permits only on a Permit decision and denies on every other decision; our wording from XACML 3.0 section 7.2.2, the quote is the heading",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "PolicyEnforcementPoint.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#11",
+   "source": "XACML3",
+   "section": "term: deny-biased pep",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "### 7.2.2 Deny-biased PEP"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

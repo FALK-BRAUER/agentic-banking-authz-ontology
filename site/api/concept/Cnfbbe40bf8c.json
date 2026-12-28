@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfbbe40bf8c",
+ "localName": "Cnfbbe40bf8c",
+ "label": "Policy-combining algorithm",
+ "definition": "A constraint that is the procedure for combining the decisions and obligations of several policies",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#23",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A set of policies, other policy sets, a policy-combining algorithm"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "fromLabel": "Policy set",
+    "fromUrl": "PolicySet.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "XACML3#24",
+   "source": "XACML3",
+   "section": "term: Policy-combining algorithm",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The procedure for combining the decision and obligations from multiple policies"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

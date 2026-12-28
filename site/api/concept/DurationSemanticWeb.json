@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+ "localName": "DurationSemanticWeb",
+ "label": "Duration",
+ "definition": "A period of time during which an agreement such as a contract or mandate is intended to be in force, bounded by a start date and possibly an end date",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FIBO#37",
+      "source": "FIBO",
+      "section": null,
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "quote": "indicates the period of time during which a contract is intended to be in force"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inForceFor",
+    "label": "inForceFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#37",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#31",
+   "source": "ISO20022-MANDATE",
+   "section": "term: duration",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Start date of the range."
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#37",
+   "source": "FIBO",
+   "section": "term: duration",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "indicates the period of time during which a contract is intended to be in force once it has been executed"
+  }
+ ],
+ "sources": [
+  "FIBO",
+  "ISO20022-MANDATE"
+ ]
+}

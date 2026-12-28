@@ -1,0 +1,110 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+ "localName": "Cnf39ed5950f",
+ "label": "CDR Arrangement ID",
+ "definition": "An identifier that is a unique string representing a consent arrangement between a data recipient's software product and a data holder for one consumer",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn3423c3a1ba",
+    "targetLabel": "Data recipient",
+    "targetUrl": "Cn3423c3a1ba.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "representing a consent arrangement between a Data Recipient Software Product and Data Holder for a given consumer."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "targetLabel": "Data holder",
+    "targetUrl": "Cn914dd8962e.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "representing a consent arrangement between a Data Recipient Software Product and Data Holder for a given consumer."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApac",
+    "targetLabel": "Consent (CDR)",
+    "targetUrl": "ConsentOpenBankingApac.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#1",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "The CDR Arrangement ID is a unique string representing a consent arrangement"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR-C08#3878",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "- *cdr_arrangement_id*: The ID of the arrangement that the client wants to revoke."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+    "fromLabel": "Arrangement revocation request",
+    "fromUrl": "RevocationRequestOpenBankingApac.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#1",
+   "source": "AU-CDR",
+   "section": "term: CDR Arrangement ID",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "The CDR Arrangement ID is a unique string representing a consent arrangement between a Data Recipient Software Product and Data Holder for a given consumer."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

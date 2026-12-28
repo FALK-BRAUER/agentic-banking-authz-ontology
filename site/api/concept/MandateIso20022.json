@@ -1,0 +1,339 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+ "localName": "MandateIso20022",
+ "label": "Mandate (direct debit)",
+ "definition": "An authority relationship signed between the (ultimate) creditor and the (ultimate) debtor that lets the creditor have the debtor's account debited",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+   "label": "Mandate",
+   "url": "Cn1f08fa77d9.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DirectDebit",
+    "targetLabel": "Direct debit",
+    "targetUrl": "DirectDebit.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL#270",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022State",
+    "targetLabel": "MandateIso20022State",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE-SPEC#1643",
+      "source": "ISO20022-MANDATE-SPEC",
+      "section": null,
+      "url": "https://www.iso20022.org/catalogue-messages/iso-20022-messages-archive"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0f30201a63",
+    "fromLabel": "Mandate acceptance report",
+    "fromUrl": "Cn0f30201a63.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#13",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The MandateInitiationRequest message is used to setup the instruction that allows the debtor agent to accept instructions from the creditor, through the creditor agent, to debit the account of the deb"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4defd33bc5",
+    "fromLabel": "Mandate initiation request",
+    "fromUrl": "Cn4defd33bc5.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/modifies",
+    "label": "modifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#10",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateAmendmentRequest message is used to request the amendment of specific information in an existing mandate."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbf25a1aa4c",
+    "fromLabel": "Mandate amendment request",
+    "fromUrl": "Cnbf25a1aa4c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#12",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateCopyRequest message is used to request a copy of an existing mandate."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn082b982d73",
+    "fromLabel": "Mandate copy request",
+    "fromUrl": "Cn082b982d73.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#11",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateCancellationRequest message is used to request the cancellation of an existing mandate."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn18fde901dd",
+    "fromLabel": "Mandate cancellation request",
+    "fromUrl": "Cn18fde901dd.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#3",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn6e4054986c",
+    "fromLabel": "Debtor",
+    "fromUrl": "Cn6e4054986c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#1",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that signs the mandate and to whom an amount of money is due."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne31b1b432a",
+    "fromLabel": "Creditor",
+    "fromUrl": "Cne31b1b432a.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suspends",
+    "label": "suspends",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#14",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "A MandateSuspensionRequest message is used to request the suspension of an existing mandate until the suspension is lifted."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cncc838282c2",
+    "fromLabel": "Mandate suspension request",
+    "fromUrl": "Cncc838282c2.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/adjustment",
+   "label": "adjustment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authentication",
+   "label": "authentication",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/code",
+   "label": "code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/collectionamount",
+   "label": "collectionamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditoraccount",
+   "label": "creditoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debtoraccount",
+   "label": "debtoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/firstcollectionamount",
+   "label": "firstcollectionamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mandateidentification",
+   "label": "mandateidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mandatereference",
+   "label": "mandatereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mandaterequestidentification",
+   "label": "mandaterequestidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/maximumamount",
+   "label": "maximumamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/occurrence",
+   "label": "occurrence",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/proprietary",
+   "label": "proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reason",
+   "label": "reason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/trackingindicator",
+   "label": "trackingindicator",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#8",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#8",
+   "source": "ISO20022-MANDATE",
+   "section": "term: mandate",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Set of elements used to provide the details of the mandate signed between the (ultimate) creditor and the (ultimate) debtor."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

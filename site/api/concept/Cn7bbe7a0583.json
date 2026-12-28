@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bbe7a0583",
+ "localName": "Cn7bbe7a0583",
+ "label": "Funds confirmation response",
+ "definition": "A response object that is used for the response to a VRP funds confirmation call (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn234fb76f25",
+    "targetLabel": "Funds confirmation request",
+    "targetUrl": "Cn234fb76f25.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#3",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBVRPFundsConfirmationResponse object will be used for a response to a call to:"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#3",
+   "source": "UK-OB-VRP",
+   "section": "term: OBVRPFundsConfirmationResponse",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The OBVRPFundsConfirmationResponse object will be used for a response to a call to:"
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

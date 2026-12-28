@@ -1,0 +1,158 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMarketsConduct",
+ "localName": "ClientMarketsConduct",
+ "label": "Client (FX)",
+ "definition": "A party role in which a market participant requests transactions from, or via, other participants that provide trade execution in the FX market",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#1",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "executes orders on behalf of its Clients"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+    "fromLabel": "Agent (FX)",
+    "fromUrl": "AgentMarketsConduct.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/executesOrdersOnBehalfOf",
+    "label": "executesOrdersOnBehalfOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+    "fromLabel": "Agent (FX)",
+    "fromUrl": "AgentMarketsConduct.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE-C08#1070",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Client’s order to transact at a particular fixing rate"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cna3fd409d19",
+    "fromLabel": "Fixing order",
+    "fromUrl": "Cna3fd409d19.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#2",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#2",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: client",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Client: A Market Participant requesting transactions and activity from, or via, other Market Participants that provide market making or other trade execution services in the FX Market."
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#62",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "regularly evaluate the execution they receive.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#63",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#64",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 39",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "avoiding spurious or extraneous requests. When requesting data, a Client should outline",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#65",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Risk Management and Compliance Principle 41",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Prime Brokerage Clients should strive for Real-Time monitoring of their available lines and permitted transaction types and tenors so that only trades within permitted parameters are executed.",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#66",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 18",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "should",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#67",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "be aware of the responsibilities they should expect of others as highlighted above;",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FX-GLOBAL-CODE#68",
+   "source": "FX-GLOBAL-CODE",
+   "section": "Principle 9 / ROLES",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "be aware of the risks associated with the transactions they request and undertake; and",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

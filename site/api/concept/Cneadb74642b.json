@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cneadb74642b",
+ "localName": "Cneadb74642b",
+ "label": "Resource owner password credentials",
+ "definition": "An authorization grant credential that consists of the resource owner's username and password used directly to obtain an access token",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+   "label": "Authorization grant",
+   "url": "AuthorizationGrant.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC6749#20",
+   "source": "RFC6749",
+   "section": "term: resource owner password credential",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The resource owner password credentials (i.e., username and password) can be used directly as an authorization grant to obtain an access token."
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

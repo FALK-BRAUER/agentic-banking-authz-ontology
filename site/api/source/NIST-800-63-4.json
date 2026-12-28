@@ -1,0 +1,336 @@
+{
+ "id": "NIST-800-63-4",
+ "title": "NIST SP 800-63-4 Digital Identity Guidelines",
+ "issuer": "NIST",
+ "version": "SP 800-63-4",
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Aal",
+   "label": "aal",
+   "url": "../concept/Aal.json",
+   "records": [
+    "NIST-800-63-4#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Aal1",
+   "label": "AAL1",
+   "url": "../concept/Aal1.json",
+   "records": [
+    "NIST-800-63-4#2",
+    "NIST-800-63-4#35",
+    "NIST-800-63-4#36",
+    "NIST-800-63-4#37",
+    "NIST-800-63-4#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Aal2",
+   "label": "AAL2",
+   "url": "../concept/Aal2.json",
+   "records": [
+    "NIST-800-63-4#3",
+    "NIST-800-63-4#39",
+    "NIST-800-63-4#40",
+    "NIST-800-63-4#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Aal3",
+   "label": "AAL3",
+   "url": "../concept/Aal3.json",
+   "records": [
+    "NIST-800-63-4#4",
+    "NIST-800-63-4#42",
+    "NIST-800-63-4#43",
+    "NIST-800-63-4#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Applicant",
+   "label": "applicant",
+   "url": "../concept/Applicant.json",
+   "records": [
+    "Defs",
+    "NIST-800-63-4-C08#711"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+   "label": "Protected session",
+   "url": "../concept/AuthenticatedSessionNist.json",
+   "records": [
+    "NIST-800-63-4#20",
+    "NIST-800-63-4#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationAssuranceLevel",
+   "label": "AAL",
+   "url": "../concept/AuthenticationAssuranceLevel.json",
+   "records": [
+    "NIST-800-63-4#1",
+    "NIST-800-63-4#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+   "label": "Authentication event",
+   "url": "../concept/AuthenticationEventNist.json",
+   "records": [
+    "NIST-800-63-4#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationFactor",
+   "label": "Authentication factor",
+   "url": "../concept/AuthenticationFactor.json",
+   "records": [
+    "NIST-800-63-4#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationIntent",
+   "label": "Authentication intent",
+   "url": "../concept/AuthenticationIntent.json",
+   "records": [
+    "NIST-800-63-4#11",
+    "NIST-800-63-4-C08#3243"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationNist",
+   "label": "Authentication",
+   "url": "../concept/AuthenticationNist.json",
+   "records": [
+    "NIST-800-63-4#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+   "label": "Authenticator",
+   "url": "../concept/Authenticator.json",
+   "records": [
+    "NIST-800-63-4#10",
+    "NIST-800-63-4#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2b250744b6",
+   "label": "Applicant",
+   "url": "../concept/Cn2b250744b6.json",
+   "records": [
+    "NIST-800-63-4#5",
+    "NIST-800-63-4-C08#711"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3e31e2c4c4",
+   "label": "Identity subject",
+   "url": "../concept/Cn3e31e2c4c4.json",
+   "records": [
+    "NIST-800-63-4#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6bc6955be6",
+   "label": "IAL",
+   "url": "../concept/Cn6bc6955be6.json",
+   "records": [
+    "NIST-800-63-4#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn742b1f3f38",
+   "label": "CSP",
+   "url": "../concept/Cn742b1f3f38.json",
+   "records": [
+    "NIST-800-63-4#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnba09503cff",
+   "label": "Claimant",
+   "url": "../concept/Cnba09503cff.json",
+   "records": [
+    "NIST-800-63-4#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfe0fbcffa4",
+   "label": "FAL",
+   "url": "../concept/Cnfe0fbcffa4.json",
+   "records": [
+    "NIST-800-63-4#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfe360b529b",
+   "label": "PPID",
+   "url": "../concept/Cnfe360b529b.json",
+   "records": [
+    "NIST-800-63-4-C08#3738"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FederationAssuranceLevel",
+   "label": "federation assurance level",
+   "url": "../concept/FederationAssuranceLevel.json",
+   "records": [
+    "2 Introduction",
+    "NIST-800-63-4-C08#444"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "../concept/IdentityAssertion.json",
+   "records": [
+    "NIST-800-63-4#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+   "label": "IdP",
+   "url": "../concept/IdentityProviderNist.json",
+   "records": [
+    "NIST-800-63-4#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Login",
+   "label": "Login",
+   "url": "../concept/Login.json",
+   "records": [
+    "NIST-800-63-4#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MultiFactorAuthentication",
+   "label": "MFA",
+   "url": "../concept/MultiFactorAuthentication.json",
+   "records": [
+    "NIST-800-63-4#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OnlineServiceNist",
+   "label": "Online service",
+   "url": "../concept/OnlineServiceNist.json",
+   "records": [
+    "NIST-800-63-4#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationNist",
+   "label": "organization [NIST]",
+   "url": "../concept/OrganizationNist.json",
+   "records": [
+    "NIST-800-63-4#52",
+    "NIST-800-63-4#53",
+    "NIST-800-63-4#54",
+    "NIST-800-63-4#55",
+    "NIST-800-63-4#56",
+    "NIST-800-63-4#57",
+    "NIST-800-63-4#58",
+    "NIST-800-63-4#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "NIST-800-63-4#52"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Reauthentication",
+   "label": "Reauthentication",
+   "url": "../concept/Reauthentication.json",
+   "records": [
+    "NIST-800-63-4#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+   "label": "relying party [NIST]",
+   "url": "../concept/RelyingPartyNist.json",
+   "records": [
+    "NIST-800-63-4#22",
+    "NIST-800-63-4#60",
+    "NIST-800-63-4#61",
+    "NIST-800-63-4#62",
+    "NIST-800-63-4#63",
+    "NIST-800-63-4#64"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyOauth.json",
+   "records": [
+    "NIST-800-63-4#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderNist",
+   "label": "Service provider",
+   "url": "../concept/ServiceProviderNist.json",
+   "records": [
+    "NIST-800-63-4#23",
+    "NIST-800-63-4-C08#708"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Session",
+   "label": "Session",
+   "url": "../concept/Session.json",
+   "records": [
+    "NIST-800-63-4#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Subscriber",
+   "label": "Subscriber",
+   "url": "../concept/Subscriber.json",
+   "records": [
+    "NIST-800-63-4#22",
+    "NIST-800-63-4#26",
+    "NIST-800-63-4#65"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubscriberAccount",
+   "label": "Subscriber account",
+   "url": "../concept/SubscriberAccount.json",
+   "records": [
+    "NIST-800-63-4#27"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubscriberSIdentity",
+   "label": "Subscriber identity",
+   "url": "../concept/SubscriberSIdentity.json",
+   "records": [
+    "NIST-800-63-4#72"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VerifierNist",
+   "label": "Verifier",
+   "url": "../concept/VerifierNist.json",
+   "records": [
+    "NIST-800-63-4#28",
+    "NIST-800-63-4#66",
+    "NIST-800-63-4#67",
+    "NIST-800-63-4#68",
+    "NIST-800-63-4-C08#720"
+   ]
+  }
+ ]
+}

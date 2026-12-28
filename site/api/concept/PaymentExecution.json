@@ -1,0 +1,47 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentExecution",
+ "localName": "PaymentExecution",
+ "label": "Payment execution",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#17",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#17",
+   "source": "BIAN-SL",
+   "section": "term: payment execution",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#198",
+   "source": "BIAN-SL",
+   "section": "05-PaymentExecution-v13 / Payment Execution",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

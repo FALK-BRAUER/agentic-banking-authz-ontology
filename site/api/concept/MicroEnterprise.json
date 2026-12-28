@@ -1,0 +1,63 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MicroEnterprise",
+ "localName": "MicroEnterprise",
+ "label": "Micro-enterprise",
+ "definition": "An organisation that is, when the payment services contract is concluded, an enterprise as defined in Article 1 and Article 2(1) and (3) of the Annex to the EU recommendation the sources cite",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assessment_time",
+   "label": "assessment_time",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/enterprise_definition",
+   "label": "enterprise_definition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#9",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#9",
+   "source": "PSD2",
+   "section": "term: microenterprise",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘microenterprise’ means an enterprise, which at the time of conclusion of the payment service contract, is an enterprise as defined in Article 1 and Article 2(1) and (3) of the Annex to Recommendation"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#10",
+   "source": "UK-PSRS2017",
+   "section": "term: micro-enterprise",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“micro-enterprise” means an enterprise which, at the time at which the contract for payment services is entered into, is an enterprise as defined in Article 1 and Article 2(1) and (3) of the Annex to"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

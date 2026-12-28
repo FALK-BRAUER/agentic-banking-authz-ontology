@@ -1,0 +1,133 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiation",
+ "localName": "PaymentInitiation",
+ "label": "Payment initiation",
+ "definition": "An event in which a payment initiation request creates a payment resource at the bank, returning links such as the one to start authorisation",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationSubResource",
+    "label": "has authorization sub resource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "targetLabel": "Authorisation sub-resource",
+    "targetUrl": "AuthorizationSubResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationState",
+    "targetLabel": "PaymentInitiationState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__paymentinitiation",
+    "label": "contains paymentinitiation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BulkPayment",
+    "fromLabel": "Bulk payment",
+    "fromUrl": "BulkPayment.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains__paymentinitiation",
+    "label": "contains paymentinitiation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/authorisationid",
+   "label": "authorisationid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/link",
+   "label": "link",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/transactionstatus",
+   "label": "transactionstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-NGPSD2#71",
+   "source": "BERLIN-NGPSD2",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#71",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: payment initiation",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "_links                      Links                  Mandatory        \"startAuthorisation\":"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#187",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.13 Transaction Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Remark: This code may be used only in case of bulk payments. It is only used in a situation where all mandated authorisations have been applied, but some payments have been rejected.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#188",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The related payment initiation cannot yet be executed since a multilevel SCA is mandated.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#189",
+   "source": "BERLIN-NGPSD2",
+   "section": "4.14.1 Status Information for PIS",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The transaction status of a payment initiation is changing during the initiation process, depending on the results of sub-steps like format checks, SCA checks, PSU related profile checks, funds availability checks",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2"
+ ]
+}

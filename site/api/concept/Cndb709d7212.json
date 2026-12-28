@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb709d7212",
+ "localName": "Cndb709d7212",
+ "label": "Agent identity registry",
+ "definition": "A trusted registry record that lists the identities of agents",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "targetLabel": "Agent identity",
+    "targetUrl": "AgentIdentityAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC#3",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#2",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn0cf1a48d90",
+    "fromLabel": "Agent identity check",
+    "fromUrl": "Cn0cf1a48d90.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#3",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: agent identity registry",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

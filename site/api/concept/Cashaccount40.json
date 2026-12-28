@@ -1,0 +1,114 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cashaccount40",
+ "localName": "Cashaccount40",
+ "label": "Cash account identification block",
+ "definition": "A record that provides the details to identify an account in an ISO 20022 message",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountSemanticWeb",
+    "targetLabel": "Account",
+    "targetUrl": "AccountSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#6",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Provides the details to identify an account."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#4",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the debtor."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+    "fromLabel": "Debtor agent",
+    "fromUrl": "DebtorAgent.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/currency",
+   "label": "currency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identification",
+   "label": "identification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#6",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#6",
+   "source": "ISO20022-PAY",
+   "section": "term: CashAccount40",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Provides the details to identify an account."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#124",
+   "source": "ISO20022-PAY",
+   "section": "6.1.1.1.3",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Currency should only be used in case one and the same account number covers several         currencies          and the initiating party needs to identify which currency needs to be used for settlement on the account.",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#125",
+   "source": "ISO20022-PAY",
+   "section": "6.1.1.1 CashAccount40",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Identification must be present or Proxy must be present. Both may be present.",
+   "verb": "must",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

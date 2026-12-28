@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessReview",
+ "localName": "AccessReview",
+ "label": "access review",
+ "definition": "user-role review whereby it can be efciently determined which roles a given user belongs to and which users a given role is assigned to",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "targetLabel": "Role (access control)",
+    "targetUrl": "RoleAiGovernanceNistPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-RBAC-TSAPPS-C08#448",
+      "source": "NIST-RBAC-TSAPPS",
+      "section": null,
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916402",
+      "quote": "user-role review whereby it can be efciently determined which roles a given user belongs to and which users a given role is assigned to."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Flat RBAC",
+   "source": "NIST-RBAC-TSAPPS",
+   "section": null,
+   "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=916402"
+  }
+ ],
+ "sources": [
+  "NIST-RBAC-TSAPPS"
+ ]
+}

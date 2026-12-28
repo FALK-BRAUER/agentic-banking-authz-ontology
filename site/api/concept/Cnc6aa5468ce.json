@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc6aa5468ce",
+ "localName": "Cnc6aa5468ce",
+ "label": "Change advisory board",
+ "definition": "A governance role whose holder, a board of key stakeholders including business and IT management, approves and prioritises changes",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviews",
+    "label": "reviews",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ChangeOperationalResilience",
+    "targetLabel": "Change",
+    "targetUrl": "ChangeOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-TRM-C08R#997",
+      "source": "MAS-TRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "MAS-TRM#4",
+   "source": "MAS-TRM",
+   "section": "term: change advisory board",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  }
+ ],
+ "sources": [
+  "MAS-TRM"
+ ]
+}

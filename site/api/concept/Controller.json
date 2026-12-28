@@ -1,0 +1,279 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Controller",
+ "localName": "Controller",
+ "label": "Controller",
+ "definition": "A party role in which a natural or legal person, public authority, agency or other body, alone or jointly with others, determines the purposes and means of the processing of personal data",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/controllerOf",
+    "label": "controllerOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Processing",
+    "targetLabel": "Processing",
+    "targetUrl": "Processing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#6",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "‘processor’ means a natural or legal person, public authority, agency or other body which processes personal data on behalf of the controller"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Processor",
+    "fromLabel": "Processor",
+    "fromUrl": "Processor.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#9",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RightToErasure",
+    "fromLabel": "Right to erasure",
+    "fromUrl": "RightToErasure.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintainedBy",
+    "label": "maintained by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RecordOfProcessingActivity",
+    "fromLabel": "Record of processing activities",
+    "fromUrl": "RecordOfProcessingActivity.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/may_obtain_erasure_from__controller",
+    "label": "may obtain erasure from",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DataSubject",
+    "fromLabel": "Data subject",
+    "fromUrl": "DataSubject.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/processesOnBehalfOf",
+    "label": "processesOnBehalfOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Processor",
+    "fromLabel": "Processor",
+    "fromUrl": "Processor.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#1",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#1",
+   "source": "EU-GDPR",
+   "section": "term: controller",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "‘controller’ means the natural or legal person, public authority, agency or other body which, alone or jointly with others, determines the purposes and means of the processing of personal data"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#29",
+   "source": "EU-GDPR",
+   "section": "Article 4 Definitions",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "where the purposes and means of such processing are determined by Union or Member State law, the controller or the specific criteria for its nomination may be provided for by Union or Member State law",
+   "verb": "may",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#30",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies:",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#31",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary:",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#32",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: […] for exercising the right of freedom of expression and information;",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#33",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: […] for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject or for the performance of a task carried out in the public interest or in the exercise",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#34",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: […] for reasons of public interest in the area of public health in accordance with points (h) and (i) of Article 9(2) as well as Article 9(3);",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#35",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: […] for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) in so far as the right referred to in paragraph 1 is likely to render",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#36",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Paragraphs 1 and 2 shall not apply to the extent that processing is necessary: […] for the establishment, exercise or defence of legal claims.",
+   "verb": "shall not",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#37",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the personal data are no longer necessary in relation to the purposes for which they were collected or otherwise processed;",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#38",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the data subject withdraws consent on which the processing is based according to point (a) of Article 6(1), or point (a) of Article 9(2)",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#39",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the data subject objects to the processing pursuant to Article 21(1) and there are no overriding legitimate grounds for the processing",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#40",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the personal data have been unlawfully processed;",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#41",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the personal data have to be erased for compliance with a legal obligation in Union or Member State law to which the controller is subject;",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#42",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the personal data have been collected in relation to the offer of information society services referred to in Article 8(1).",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#43",
+   "source": "EU-GDPR",
+   "section": "Article 17 Right to erasure (‘right to be forgotten’)",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "the controller, taking account of available technology and the cost of implementation, shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#44",
+   "source": "EU-GDPR",
+   "section": "Article 30 Records of processing activities",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility.",
+   "verb": "shall",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

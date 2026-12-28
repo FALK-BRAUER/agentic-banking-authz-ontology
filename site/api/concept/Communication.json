@@ -1,0 +1,45 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Communication",
+ "localName": "Communication",
+ "label": "Communication",
+ "definition": "A record that includes any statement, declaration, demand, notice, request, offer or the acceptance of an offer",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ElectronicCommunication",
+   "label": "Electronic communication",
+   "url": "ElectronicCommunication.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#4",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#4",
+   "source": "SG-ETA",
+   "section": "term: communication",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“communication” includes any statement, declaration, demand, notice, request, offer or the acceptance of an offer"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

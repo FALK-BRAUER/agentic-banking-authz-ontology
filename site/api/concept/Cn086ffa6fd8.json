@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn086ffa6fd8",
+ "localName": "Cn086ffa6fd8",
+ "label": "Dual authorisation",
+ "definition": "A constraint that requires two individuals to authorise a privileged command or action before it is executed",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#9",
+   "source": "NIST-800-53",
+   "section": "term: dual authorization",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Enforce dual authorization for [Assignment: organization-defined privileged commands and/or other organization-defined actions]."
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AppendOnlyLog",
+ "localName": "AppendOnlyLog",
+ "label": "Append-only log",
+ "definition": "A record that is a statement sequence comprising the entire registration history of a transparency service",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StatementSequence",
+   "label": "Statement sequence",
+   "url": "StatementSequence.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/capturedBy",
+    "label": "capturedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+    "targetLabel": "Verifiable data structure",
+    "targetUrl": "VerifiableDataStructure.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "targetLabel": "Signed statement",
+    "targetUrl": "SignedStatement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#1",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#1",
+   "source": "IETF-SCITT",
+   "section": "term: append-only log",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Append-only Log: a Statement Sequence comprising the entire registration history of the TS."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

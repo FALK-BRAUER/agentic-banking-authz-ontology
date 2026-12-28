@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn305d2f5629",
+ "localName": "Cn305d2f5629",
+ "label": "Cyber event",
+ "definition": "An observable occurrence that happens in an information system",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn172e50963a",
+   "label": "Cyber incident",
+   "url": "Cn172e50963a.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#7",
+   "source": "RBI-ITGRCA",
+   "section": "term: cyber event",
+   "url": "https://www.rbi.org.in/",
+   "quote": "‘Cyber event’ – Any observable occurrence in an information system. Cyber events sometimes provide indication that a cyber incident is occurring."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

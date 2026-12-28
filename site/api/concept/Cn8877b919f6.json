@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8877b919f6",
+ "localName": "Cn8877b919f6",
+ "label": "Presentation",
+ "definition": "A record of data derived from one or more verifiable credentials, issued by one or more issuers, that is shared with a specific verifier",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifierSemanticWeb",
+    "targetLabel": "Verifier",
+    "targetUrl": "VerifierSemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#9",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Data derived from one or more [verifiable credentials](#dfn-verifiable-credential) issued by one or more [issuers](#dfn-issuers) that is shared with a specific [verifier](#dfn-verifier)."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/wasDerivedFrom",
+    "label": "was derived from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#9",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Data derived from one or more [verifiable credentials](#dfn-verifiable-credential) issued by one or more [issuers](#dfn-issuers) that is shared with a specific [verifier](#dfn-verifier)."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#9",
+   "source": "W3C-VC2",
+   "section": "term: presentation",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Data derived from one or more [verifiable credentials](#dfn-verifiable-credential) issued by one or more [issuers](#dfn-issuers) that is shared with a specific [verifier](#dfn-verifier)."
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

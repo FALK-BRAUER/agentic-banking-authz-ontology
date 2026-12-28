@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn53bdfff094",
+ "localName": "Cn53bdfff094",
+ "label": "Leaf certificate",
+ "definition": "A public key certificate that is an X.509 SVID identifying a caller or resource and suitable for authentication",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Svid",
+   "label": "SVID",
+   "url": "Svid.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE-C08#280",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "SHOULD reside in the trust domain of any leaf SVIDs it issues."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn878c4d79c3",
+    "fromLabel": "Signing certificate",
+    "fromUrl": "Cn878c4d79c3.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SPIFFE#3",
+   "source": "SPIFFE",
+   "section": "term: leaf certificate",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "A leaf certificate is an SVID which serves to identify a caller or resource and are suitable for use in authentication processes."
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

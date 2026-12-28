@@ -1,0 +1,159 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolCallRequest",
+ "localName": "ToolCallRequest",
+ "label": "tools/call request",
+ "definition": "A record in which an MCP client asks a server to invoke a named tool with arguments, possibly retried with input responses",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#11",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "Parameters for a `tools/call` request."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS-C08#793",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "| **10.2.5** | **Verify that** MCP servers enforce access control on every tool invocation, validating that the user's access token authorizes both the requested tool and the specific argument values supplied. | 2 |"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#1",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnc0df782250",
+    "fromLabel": "Action trace",
+    "fromUrl": "Cnc0df782250.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08R#176",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`](/specification/2026-07-28/basic/patterns/mrtr#inputrequiredresult) to indicate that additional input is needed before the tool call can be completed."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Inputrequiredresult",
+    "fromLabel": "Input required result",
+    "fromUrl": "Inputrequiredresult.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-SCHEMA#12",
+      "source": "MCP-SCHEMA",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+      "quote": "that represent the unstructured result of the tool call."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolResult",
+    "fromLabel": "Tool result",
+    "fromUrl": "ToolResult.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/argument",
+   "label": "argument",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#11",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#14",
+   "source": "MCP-TOOLS",
+   "section": "term: tools call request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "When retrying the request with input responses, clients include `inputResponses` and, if provided by the server, `requestState` in the request parameters:"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#11",
+   "source": "MCP-SCHEMA",
+   "section": "term: tool call request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Parameters for a `tools/call` request."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA",
+  "MCP-TOOLS"
+ ]
+}

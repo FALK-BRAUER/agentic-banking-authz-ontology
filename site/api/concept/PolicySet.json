@@ -1,0 +1,440 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+ "localName": "PolicySet",
+ "label": "Policy set",
+ "definition": "A constraint that groups policies and other policy sets under a policy-combining algorithm",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "targetLabel": "Policy set",
+    "targetUrl": "PolicySet.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#23",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A set of policies, other policy sets"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnfbbe40bf8c",
+    "targetLabel": "Policy-combining algorithm",
+    "targetUrl": "Cnfbbe40bf8c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#23",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A set of policies, other policy sets, a policy-combining algorithm"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "fromLabel": "Policy set",
+    "fromUrl": "PolicySet.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#19",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that creates a policy or policy set"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrationPoint",
+    "fromLabel": "PAP",
+    "fromUrl": "PolicyAdministrationPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates__policyset",
+    "label": "creates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrationPoint",
+    "fromLabel": "PAP",
+    "fromUrl": "PolicyAdministrationPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#3",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The set of policies and policy sets that governs access for a specific decision request"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn11c93183ef",
+    "fromLabel": "Applicable policy",
+    "fromUrl": "Cn11c93183ef.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/adviceexpression",
+   "label": "adviceexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/combinerparameter",
+   "label": "combinerparameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/maxdelegationdepth",
+   "label": "maxdelegationdepth",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/obligationexpression",
+   "label": "obligationexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policy",
+   "label": "policy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policycombinerparameter",
+   "label": "policycombinerparameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policycombiningalgid",
+   "label": "policycombiningalgid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policyidreference",
+   "label": "policyidreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policyissuer",
+   "label": "policyissuer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policyset",
+   "label": "policyset",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policysetcombinerparameter",
+   "label": "policysetcombinerparameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policysetdefault",
+   "label": "policysetdefault",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policysetid",
+   "label": "policysetid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/policysetidreference",
+   "label": "policysetidreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/target",
+   "label": "target",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "XACML3#23",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#23",
+   "source": "XACML3",
+   "section": "term: Policy set",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A set of policies, other policy sets, a policy-combining algorithm and (optionally) a set of obligations or advice."
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#177",
+   "source": "XACML3",
+   "section": "7.13 Policy Set evaluation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "In such a case, the values of these parameters associated with the policies, MUST be taken into account when evaluating the policy set.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#178",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<Target\\> element MAY be declared by the creator of the \\<PolicySet\\> or it MAY be computed from the \\<Target\\> elements of the referenced \\<Policy\\> elements, either as an intersection or as a union.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#179",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Policies MAY be included in an enclosing \\<PolicySet\\> element either directly using the \\<Policy\\> element or indirectly using the \\<PolicyIdReference\\> element.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#180",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Policy sets MAY be included in an enclosing \\<PolicySet\\> element either directly using the \\<PolicySet\\> element or indirectly using the \\<PolicySetIdReference\\> element.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#181",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A \\<PolicySet\\> element MAY contain a \\<PolicyIssuer\\> element.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#182",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Policy sets and policies included in a \\<PolicySet\\> element MUST be combined using the algorithm identified by the PolicyCombiningAlgId attribute.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#183",
+   "source": "XACML3",
+   "section": "7.13 Policy Set evaluation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The value of a policy set SHALL be determined by its contents, considered in relation to the contents of the request context.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#184",
+   "source": "XACML3",
+   "section": "7.13 Policy Set evaluation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A policy set's value SHALL be determined by evaluation of the policy set's target, and, according to the specified policy-combining algorithm, policies and policy sets,",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#185",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A reference to a policy that MUST be included in this policy set.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#186",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A reference to a policy set that MUST be included in this policy set.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#187",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The scope of the \\<PolicySetDefaults\\> element SHALL be the enclosing policy set.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#188",
+   "source": "XACML3",
+   "section": "7.13 Policy Set evaluation",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If the implementation supports combiner parameters and if combiner parameters are present in a policy, then the parameter values MUST be supplied to the combining algorithm implementation.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#189",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A \\<PolicySet\\> element may be evaluated, in which case the evaluation procedure defined in Section 7.13 SHALL be used.",
+   "verb": "SHALL",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConfidentialClient",
+ "localName": "ConfidentialClient",
+ "label": "Confidential client",
+ "definition": "An OAuth client role whose holder can keep its credentials confidential or authenticate securely",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "ClientOauth.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98efdcb4f1",
+   "label": "Web application",
+   "url": "Cn98efdcb4f1.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticatesTo",
+    "label": "authenticates to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+    "targetLabel": "Client credentials",
+    "targetUrl": "ClientCredential.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/OauthTokenOauth",
+    "fromLabel": "oauth token [OAuth]",
+    "fromUrl": "OauthTokenOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/senderConstrainedTo",
+    "label": "senderConstrainedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC9449#9",
+   "source": "RFC9449",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#9",
+   "source": "RFC9449",
+   "section": "term: confidential client",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "Refresh tokens issued to confidential clients (those having established authentication credentials with the authorization server) are not bound to the DPoP proof public key because they are already se"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#5",
+   "source": "RFC7009",
+   "section": "term: confidential client",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "The authorization server first validates the client credentials (in case of a confidential client) and then verifies whether the token was issued to the client making the revocation request."
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#10",
+   "source": "FAPI2-SEC",
+   "section": "term: confidential client",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#11",
+   "source": "RFC6749",
+   "section": "term: confidential client",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "Clients capable of maintaining the confidentiality of their credentials (e.g., client implemented on a secure server with restricted access to the client credentials), or capable of secure client auth"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#117",
+   "source": "FAPI2-SEC",
+   "section": "1 Scope",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#118",
+   "source": "FAPI2-SEC",
+   "section": "1 Scope",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#75",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The OAuth 2.0 Authorization Framework [RFC6749] already requires that an authorization server bind refresh tokens to the client to which they were issued and that confidential clients authenticate to the authorization server when presenting a refresh token.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#76",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "that confidential clients authenticate to the authorization server when presenting a refresh token.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "RFC6749",
+  "RFC7009",
+  "RFC9449"
+ ]
+}

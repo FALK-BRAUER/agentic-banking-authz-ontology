@@ -1,0 +1,2450 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ps: <https://w3id.org/agentic-banking-authz/process/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rv: <https://w3id.org/agentic-banking-authz/vocab/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix src: <https://w3id.org/agentic-banking-authz/source/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ps:Spine a rv:ProcessSpine ;
+    rdfs:label "Agent entitlement lifecycle (working spine)"@en ;
+    rv:hasStage ps:authorize,
+        ps:decide,
+        ps:discover,
+        ps:invoke,
+        ps:record,
+        ps:register,
+        ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/a2a-spec-141> a rv:SequenceEvidence ;
+    dct:source src:A2A-SPEC ;
+    rv:firstStage ps:authorize ;
+    rv:quote "Once authenticated, the A2A Server authorizes requests based on the authenticated identity and its own policies. Authorization logic is implementation-specific and MAY consider:" ;
+    rv:recordId "A2A-SPEC#141" ;
+    rv:thenStage ps:record .
+
+<https://w3id.org/agentic-banking-authz/process/seq/a2a-spec-162> a rv:SequenceEvidence ;
+    dct:source src:A2A-SPEC ;
+    rv:firstStage ps:authorize ;
+    rv:quote "In the course of performing a task, an agent may require authorization to perform some action. Examples include: […] An agent requiring human approval before a destructive action is taken" ;
+    rv:recordId "A2A-SPEC#162" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/au-cdr-35> a rv:SequenceEvidence ;
+    dct:source src:AU-CDR ;
+    rv:firstStage ps:revoke ;
+    rv:quote "the Data Holder **MUST** revoke any existing tokens related to the arrangement once the new consent is successfully established and a new set of tokens has been provided to the Data Recipient Software Product." ;
+    rv:recordId "AU-CDR#35" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/berlin-mcm-22> a rv:SequenceEvidence ;
+    dct:source src:BERLIN-MCM ;
+    rv:firstStage ps:authorize ;
+    rv:quote "then the former consent automatically expires as soon as the new consent request is authorised by the PSU." ;
+    rv:recordId "BERLIN-MCM#22" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/berlin-ngpsd2-170> a rv:SequenceEvidence ;
+    dct:source src:BERLIN-NGPSD2 ;
+    rv:firstStage ps:authorize ;
+    rv:quote "then the former consent automatically expires as soon as the new consent request is authorised by the PSU." ;
+    rv:recordId "BERLIN-NGPSD2#170" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/berlin-ngpsd2-235> a rv:SequenceEvidence ;
+    dct:source src:BERLIN-NGPSD2 ;
+    rv:firstStage ps:authorize ;
+    rv:quote "then the former consent automatically expires as soon as the new consent request is authorised by the PSU." ;
+    rv:recordId "BERLIN-NGPSD2#235" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/eu-gdpr-38> a rv:SequenceEvidence ;
+    dct:source src:EU-GDPR ;
+    rv:firstStage ps:revoke ;
+    rv:quote "the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies: […] the data subject withdraws consent on which the processing is based according to point (a) of Article 6(1), or point (a) of Article 9(2)" ;
+    rv:recordId "EU-GDPR#38" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/id-jag-170> a rv:SequenceEvidence ;
+    dct:source src:ID-JAG ;
+    rv:firstStage ps:authorize ;
+    rv:quote "IdP Authorization Servers SHOULD also provide a mechanism to revoke Refresh Tokens and to invalidate outstanding sessions for a subject, so that a detected compromise can be contained before the affected subject tokens expire." ;
+    rv:recordId "ID-JAG#170" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/ietf-scitt-119> a rv:SequenceEvidence ;
+    dct:source src:IETF-SCITT ;
+    rv:firstStage ps:authorize ;
+    rv:quote "This VDS MUST support the following security requirements: […] Replayability: the VDS includes sufficient information to enable authorized actors with access to its content to check that each data structure representing each Signed Statement has been correctly registered." ;
+    rv:recordId "IETF-SCITT#119" ;
+    rv:thenStage ps:register .
+
+<https://w3id.org/agentic-banking-authz/process/seq/imda-mgf-agentic-63> a rv:SequenceEvidence ;
+    dct:source src:IMDA-MGF-AGENTIC ;
+    rv:firstStage ps:decide ;
+    rv:recordId "IMDA-MGF-AGENTIC#63" ;
+    rv:thenStage ps:invoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/in-aa-22> a rv:SequenceEvidence ;
+    dct:source src:IN-AA ;
+    rv:firstStage ps:decide ;
+    rv:recordId "IN-AA#22" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mas-safr-2> a rv:SequenceEvidence ;
+    dct:source src:MAS-SAFR ;
+    rv:firstStage ps:register ;
+    rv:recordId "MAS-SAFR#2" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mas-safr-35> a rv:SequenceEvidence ;
+    dct:source src:MAS-SAFR ;
+    rv:firstStage ps:register ;
+    rv:recordId "MAS-SAFR#35" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mas-safr-52> a rv:SequenceEvidence ;
+    dct:source src:MAS-SAFR ;
+    rv:firstStage ps:invoke ;
+    rv:recordId "MAS-SAFR#52" ;
+    rv:thenStage ps:record .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-authz-120> a rv:SequenceEvidence ;
+    dct:source src:MCP-AUTHZ ;
+    rv:firstStage ps:invoke ;
+    rv:quote "Before initiating the authorization flow, MCP clients **MUST** obtain a client ID through one of three registration mechanisms: Client ID Metadata Documents, pre-registration, or Dynamic Client Registration, following the requirements and selection priority defined in" ;
+    rv:recordId "MCP-AUTHZ#120" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-authz-132> a rv:SequenceEvidence ;
+    dct:source src:MCP-AUTHZ ;
+    rv:firstStage ps:record ;
+    rv:quote "Before redirecting the user-agent, the client **MUST** record the `issuer` value from the selected authorization server's validated metadata document" ;
+    rv:recordId "MCP-AUTHZ#132" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-authz-170> a rv:SequenceEvidence ;
+    dct:source src:MCP-AUTHZ ;
+    rv:firstStage ps:authorize ;
+    rv:quote "MCP proxy servers using static client IDs **MUST** obtain user consent for each [dynamically registered client](/specification/2026-07-28/basic/authorization/client-registration#dynamic-client-registration) before forwarding to third-party authorization servers" ;
+    rv:recordId "MCP-AUTHZ#170" ;
+    rv:thenStage ps:register .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-authz-189> a rv:SequenceEvidence ;
+    dct:source src:MCP-AUTHZ ;
+    rv:firstStage ps:discover ;
+    rv:quote "MCP servers **MUST** implement one of the following discovery mechanisms to provide authorization server location information to MCP clients:" ;
+    rv:recordId "MCP-AUTHZ#189" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-authz-69> a rv:SequenceEvidence ;
+    dct:source src:MCP-AUTHZ ;
+    rv:firstStage ps:authorize ;
+    rv:quote "MCP authorization servers **MUST** provide at least one of the following discovery mechanisms:" ;
+    rv:recordId "MCP-AUTHZ#69" ;
+    rv:thenStage ps:discover .
+
+<https://w3id.org/agentic-banking-authz/process/seq/mcp-tools-72> a rv:SequenceEvidence ;
+    dct:source src:MCP-TOOLS ;
+    rv:firstStage ps:revoke ;
+    rv:quote "Because handles outlive any single connection, the server's   retention policy should be stated in the creation tool's description (e.g.,   \"baskets expire after 24 hours of inactivity\") so the model can see it when   deciding to create state." ;
+    rv:recordId "MCP-TOOLS#72" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/nist-800-207-52> a rv:SequenceEvidence ;
+    dct:source src:NIST-800-207 ;
+    rv:firstStage ps:revoke ;
+    rv:quote "The final determination is then passed to the PA for execution. The PA’s job is to configure the necessary PEPs to enable authorized communication." ;
+    rv:recordId "NIST-800-207#52" ;
+    rv:thenStage ps:invoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/oidc-core-56> a rv:SequenceEvidence ;
+    dct:source src:OIDC-CORE ;
+    rv:firstStage ps:authorize ;
+    rv:recordId "OIDC-CORE#56" ;
+    rv:thenStage ps:record .
+
+<https://w3id.org/agentic-banking-authz/process/seq/owasp-agentic-top10-158> a rv:SequenceEvidence ;
+    dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:firstStage ps:invoke ;
+    rv:quote "Display a pre-execution plan or dry-run diff before final approval; where possible, present a dry-run or diff preview to the user before high-impact actions are approved." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#158" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/owasp-aisvs-52> a rv:SequenceEvidence ;
+    dct:source src:OWASP-AISVS ;
+    rv:firstStage ps:decide ;
+    rv:quote "Verify that external resources named in model output are verified against an approved allow-list or registry before the agent installs or invokes them." ;
+    rv:recordId "OWASP-AISVS#52" ;
+    rv:thenStage ps:register .
+
+<https://w3id.org/agentic-banking-authz/process/seq/psd2-94> a rv:SequenceEvidence ;
+    dct:source src:PSD2 ;
+    rv:firstStage ps:revoke ;
+    rv:quote "the payer shall not revoke the payment order after giving consent to the payment initiation service provider to initiate the payment transaction or after giving consent to execute the payment transaction to the payee." ;
+    rv:recordId "PSD2#94" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/rfc6749-124> a rv:SequenceEvidence ;
+    dct:source src:RFC6749 ;
+    rv:firstStage ps:invoke ;
+    rv:quote "Before initiating the protocol, the client registers with the authorization server." ;
+    rv:recordId "RFC6749#124" ;
+    rv:thenStage ps:register .
+
+<https://w3id.org/agentic-banking-authz/process/seq/rfc6749-53> a rv:SequenceEvidence ;
+    dct:source src:RFC6749 ;
+    rv:firstStage ps:authorize ;
+    rv:quote "The authorization server MAY revoke the old refresh token after issuing a new refresh token to the client." ;
+    rv:recordId "RFC6749#53" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/rfc7591-42> a rv:SequenceEvidence ;
+    dct:source src:RFC7591 ;
+    rv:firstStage ps:authorize ;
+    rv:quote "an authorization server MAY decide to expire registrations for existing clients meeting certain criteria after a period of time has elapsed." ;
+    rv:recordId "RFC7591#42" ;
+    rv:thenStage ps:decide .
+
+<https://w3id.org/agentic-banking-authz/process/seq/rfc9396-82> a rv:SequenceEvidence ;
+    dct:source src:RFC9396 ;
+    rv:firstStage ps:authorize ;
+    rv:quote "Using authorization details in a certain deployment will require the following steps: […] If needed, enrich authorization details in the user consent process (e.g., add selected accounts or set expirations)." ;
+    rv:recordId "RFC9396#82" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/sg-pdpa-52> a rv:SequenceEvidence ;
+    dct:source src:SG-PDPA ;
+    rv:firstStage ps:authorize ;
+    rv:quote "an organisation may use personal data about an individual collected before 2 July 2014 for the purposes for which the personal data was collected unless — […] consent for such use is withdrawn in accordance with section 16; or" ;
+    rv:recordId "SG-PDPA#52" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/seq/txn-tokens-128> a rv:SequenceEvidence ;
+    dct:source src:TXN-TOKENS ;
+    rv:firstStage ps:decide ;
+    rv:quote "A workload that receives a Txn-Token MUST evaluate the token for validity before authorizing it for activities supported by the workload." ;
+    rv:recordId "TXN-TOKENS#128" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/uk-ob-pis-47> a rv:SequenceEvidence ;
+    dct:source src:UK-OB-PIS ;
+    rv:firstStage ps:revoke ;
+    rv:quote "A PSU cannot revoke a payment-order consent once it has been authorized." ;
+    rv:recordId "UK-OB-PIS#47" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/uk-psrs2017-75> a rv:SequenceEvidence ;
+    dct:source src:UK-PSRS2017 ;
+    rv:firstStage ps:revoke ;
+    rv:quote "The payer may withdraw its consent to a payment transaction at any time before the point at which the payment order can no longer be revoked under regulation 83" ;
+    rv:recordId "UK-PSRS2017#75" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/uk-psrs2017-98> a rv:SequenceEvidence ;
+    dct:source src:UK-PSRS2017 ;
+    rv:firstStage ps:revoke ;
+    rv:quote "the payer may not revoke the payment order after giving consent to the payment initiation service provider to initiate the payment transaction" ;
+    rv:recordId "UK-PSRS2017#98" ;
+    rv:thenStage ps:authorize .
+
+<https://w3id.org/agentic-banking-authz/process/seq/xacml3-146> a rv:SequenceEvidence ;
+    dct:source src:XACML3 ;
+    rv:firstStage ps:decide ;
+    rv:quote "If any of the attribute assignment expressions in an obligation or advice expression with a matching FulfillOn or AppliesTo attribute evaluates to “Indeterminate”, then the whole rule, policy, or policy set SHALL be “Indeterminate”." ;
+    rv:recordId "XACML3#146" ;
+    rv:thenStage ps:revoke .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-11> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto AgentSkill" ;
+    rv:quote "Represents a distinct capability or function that an agent can perform." ;
+    rv:recordId "A2A-SPEC#11" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-117> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "7.3 Client Authentication Process" ;
+    rv:quote "Credential Transmission: The client includes these credentials in protocol-appropriate headers or metadata for every A2A request." ;
+    rv:recordId "A2A-SPEC#117" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-121> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto AgentInterface" ;
+    rv:quote "When set, clients MUST include this value in the tenant field of all // request messages sent to this interface." ;
+    rv:recordId "A2A-SPEC#121" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-126> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "3.6.2 Server Responsibilities" ;
+    rv:quote "Agents MUST process requests using the semantics of the requested A2A-Version (matching Major.Minor). If the version is not supported by the interface, agents MUST return a" ;
+    rv:recordId "A2A-SPEC#126" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-138> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.1 Data Access and Authorization Scoping" ;
+    rv:quote "Implementations MUST ensure appropriate scope limitation based on the authenticated caller's authorization boundaries." ;
+    rv:recordId "A2A-SPEC#138" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-152> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.4 General Security Best Practices" ;
+    rv:quote "Agents MAY implement different rate limits for different operations or user tiers" ;
+    rv:recordId "A2A-SPEC#152" ;
+    rv:verb "MAY" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-156> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.4 General Security Best Practices" ;
+    rv:quote "Agents SHOULD implement credential revocation mechanisms" ;
+    rv:recordId "A2A-SPEC#156" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-157> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.4 General Security Best Practices" ;
+    rv:quote "Agents SHOULD log authentication failures and implement rate limiting to prevent brute-force attacks" ;
+    rv:recordId "A2A-SPEC#157" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-159> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.4 General Security Best Practices" ;
+    rv:quote "Agents SHOULD provide audit trails for sensitive operations" ;
+    rv:recordId "A2A-SPEC#159" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-163> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "13.4 General Security Best Practices" ;
+    rv:quote "Logs MUST NOT include sensitive information (credentials, personal data) unless required and properly protected" ;
+    rv:recordId "A2A-SPEC#163" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-18> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto HTTPAuthSecurityScheme" ;
+    rv:quote "Defines a security scheme using HTTP authentication." ;
+    rv:recordId "A2A-SPEC#18" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-19> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto MutualTlsSecurityScheme" ;
+    rv:quote "Defines a security scheme using mTLS authentication." ;
+    rv:recordId "A2A-SPEC#19" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-240> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "8.4.3 Signature Verification" ;
+    rv:quote "Expired or revoked keys MUST NOT be used for verification" ;
+    rv:recordId "A2A-SPEC#240" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-246> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto AgentCard" ;
+    rv:quote "The security scheme details used for authenticating with this agent." ;
+    rv:recordId "A2A-SPEC#246" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-248> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto AgentCard" ;
+    rv:quote "Ordered list of supported interfaces. The first entry is preferred." ;
+    rv:recordId "A2A-SPEC#248" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-267> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "A2A-SPEC · 8.4.3. Signature Verification · https://a2a-protocol.org/latest/specification/" ;
+    rv:quote "Expired or revoked keys **MUST NOT** be used for verification" ;
+    rv:recordId "A2A-SPEC#267" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-271> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto TaskState" ;
+    rv:quote "Indicates that the agent has decided to not perform the task." ;
+    rv:recordId "A2A-SPEC#271" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-3> dct:source src:A2A-SPEC ;
+    rv:family "Agent protocols" ;
+    rv:locator "a2a.proto AgentCapabilities" ;
+    rv:quote "Defines optional capabilities supported by an agent." ;
+    rv:recordId "A2A-SPEC#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/au-cdr-26> dct:source src:AU-CDR ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Withdrawal Standards" ;
+    rv:quote "As part of the withdrawal process, the data holder **MUST** advise the consumer to review the consequences of withdrawal with the Data Recipient before they stop sharing their data." ;
+    rv:recordId "AU-CDR#26" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/au-cdr-33> dct:source src:AU-CDR ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Token Revocation endpoint" ;
+    rv:quote "Revocation of Refresh Tokens and Access Tokens **MUST** be supported." ;
+    rv:recordId "AU-CDR#33" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/au-cdr-34> dct:source src:AU-CDR ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Withdrawal Standards" ;
+    rv:quote "data holders **MUST** advise the consumer: That removing a secondary user instruction will stop all current and future data sharing for the secondary user(s)" ;
+    rv:recordId "AU-CDR#34" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/au-cdr-61> dct:source src:AU-CDR ;
+    rv:family "Open banking APAC" ;
+    rv:locator "CDR Arrangement Revocation endpoint" ;
+    rv:quote "Data Holders **MUST** publish their CDR Arrangement Revocation endpoint using their OpenID Provider Metadata Discovery endpoint." ;
+    rv:recordId "AU-CDR#61" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/au-cdr-81> dct:source src:AU-CDR ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Data Recipient" ;
+    rv:quote "A Data Recipient **MUST** be accredited in order to participate in the CDR Federation." ;
+    rv:recordId "AU-CDR#81" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/authzen-85> dct:source src:AUTHZEN ;
+    rv:family "Policy engines" ;
+    rv:locator "9 Policy Decision Point Metadata" ;
+    rv:recordId "AUTHZEN#85" ;
+    rv:verb "RECOMMENDED" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-10> dct:source src:BERLIN-MCM ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "4.1 Signing Messages at Application Layer" ;
+    rv:quote "The ASPSP may require the TPP to sign request messages in general for using the XS2A Interface." ;
+    rv:recordId "BERLIN-MCM#10" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-21> dct:source src:BERLIN-MCM ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "5.1.1 Extension for the Detailed Consent Model" ;
+    rv:quote "The remark on side effects above does not apply within the Multiple Consent Service." ;
+    rv:recordId "BERLIN-MCM#21" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-27> dct:source src:BERLIN-MCM ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "4.3 Multiple Consents within Establishing a Consent" ;
+    rv:quote "there will be no impact on the status of other consent tokens related to the PSU involved" ;
+    rv:recordId "BERLIN-MCM#27" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-44> dct:source src:BERLIN-MCM ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "1.1 Background" ;
+    rv:quote "then the former consent automatically expires as soon as the new consent request is authorised by the PSU." ;
+    rv:recordId "BERLIN-MCM#44" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-128> dct:source src:BERLIN-NGPSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "4.11.5 Signing-baskets Endpoint" ;
+    rv:quote "Read a list of all authorisation sub-  baskets/{basketId}/authoris                                                                resources IDs which have been  ations                                                                                     created." ;
+    rv:recordId "BERLIN-NGPSD2#128" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-133> dct:source src:BERLIN-NGPSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "5.3.3 Payment Initiation for Bulk Payments" ;
+    rv:quote "ASPSPs might make the usage of instructionIds or UETR mandatory for bulk initiations." ;
+    rv:recordId "BERLIN-NGPSD2#133" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-165> dct:source src:BERLIN-NGPSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "5.5 Get Bulk Extended Status Request" ;
+    rv:quote "Can check the overall status of a bulk payment initiation together with reporting rejected transactions." ;
+    rv:recordId "BERLIN-NGPSD2#165" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-260> dct:source src:BERLIN-NGPSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "14.15 Consent Status" ;
+    rv:quote "The consent has been revoked by the PSU towards the ASPSP." ;
+    rv:recordId "BERLIN-NGPSD2#260" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-261> dct:source src:BERLIN-NGPSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "14.15 Consent Status" ;
+    rv:quote "The corresponding TPP has terminated the consent by applying the DELETE method to the consent resource." ;
+    rv:recordId "BERLIN-NGPSD2#261" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/berlin-oprules-95> dct:source src:BERLIN-OPRULES ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "6.4 Decision about strong customer authentication" ;
+    rv:quote "The TPP has to follow the decision of the ASPSP." ;
+    rv:recordId "BERLIN-OPRULES#95" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-176> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "07-CustomerAgreement-v14 paths ./Grant" ;
+    rv:recordId "BIAN-SL#176" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-188> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "08-PartyReferenceDataDirectory-v14 paths ./Control" ;
+    rv:recordId "BIAN-SL#188" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-189> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "08-PartyReferenceDataDirectory-v14 paths ./Initiate" ;
+    rv:recordId "BIAN-SL#189" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-193> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "03-PaymentConfirmation-v14-portal / Payment Confirmation" ;
+    rv:recordId "BIAN-SL#193" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-194> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "03-PaymentConfirmation-v14-portal Role Definition" ;
+    rv:recordId "BIAN-SL#194" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-201> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "04-PaymentOrchestration-v14-portal / Payment Orchestration" ;
+    rv:recordId "BIAN-SL#201" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-206> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "04-PaymentOrchestration-v14-portal / Payment Orchestration" ;
+    rv:recordId "BIAN-SL#206" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-219> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "05-PaymentExecution-v13 paths ./PaymentExecution/Initiate" ;
+    rv:recordId "BIAN-SL#219" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-221> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "01-PaymentOrderInitiation-v14 paths ./PaymentOrderInitiation/Initiate" ;
+    rv:recordId "BIAN-SL#221" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-225> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "02-PaymentOrder-v13 paths ./PaymentOrder/Initiate" ;
+    rv:recordId "BIAN-SL#225" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-262> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "09-AccountReconciliation-v14 Conditionstatustypevalues" ;
+    rv:recordId "BIAN-SL#262" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-279> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "01-PaymentOrderInitiation-v14 Limitstatustypevalues" ;
+    rv:recordId "BIAN-SL#279" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-280> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "01-PaymentOrderInitiation-v14 Limitstatustypevalues" ;
+    rv:recordId "BIAN-SL#280" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-304> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "01-PaymentOrderInitiation-v14 Paymenttransactionstatustypevalues" ;
+    rv:recordId "BIAN-SL#304" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/bian-sl-307> dct:source src:BIAN-SL ;
+    rv:family "Banking service standards" ;
+    rv:locator "07-CustomerAgreement-v14 Rulesettypevalues" ;
+    rv:recordId "BIAN-SL#307" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cedar-8> dct:source src:CEDAR ;
+    rv:family "Policy engines" ;
+    rv:locator "Entity" ;
+    rv:quote "Entities are referenced by their type and identifier, together called the entity’s *unique identifier* (UID)." ;
+    rv:recordId "CEDAR#8" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ciba-184> dct:source src:CIBA ;
+    rv:family "OAuth" ;
+    rv:locator "13 Authentication Error Response" ;
+    rv:recordId "CIBA#184" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ciba-93> dct:source src:CIBA ;
+    rv:family "OAuth" ;
+    rv:locator "4 Registration and Discovery Metadata" ;
+    rv:recordId "CIBA#93" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-2> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.1.1 Assessor" ;
+    rv:quote "The list of assessors evaluating claims and determining conformance to requirements and confidence in that assessment." ;
+    rv:recordId "CYCLONEDX-MLBOM#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-21> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.4.1.98 Reviewer" ;
+    rv:quote "The reviewer of the evidence." ;
+    rv:recordId "CYCLONEDX-MLBOM#21" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-349> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.6 Affirmation" ;
+    rv:quote "It includes a list of authorized signatories who assert the validity of the document on behalf of the organization." ;
+    rv:recordId "CYCLONEDX-MLBOM#349" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-351> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.1.1 Assessor" ;
+    rv:quote "The assessor who evaluates claims and determines conformance to requirements and confidence in that assessment." ;
+    rv:recordId "CYCLONEDX-MLBOM#351" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-358> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.3.1 Claim" ;
+    rv:quote "Each mitigation strategy should include an explanation of how any weaknesses in the evidence will be mitigated." ;
+    rv:recordId "CYCLONEDX-MLBOM#358" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-366> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.6.1.15 Component Scope" ;
+    rv:quote "If scope is not specified, 'required' scope should be assumed by the consumer of the BOM." ;
+    rv:recordId "CYCLONEDX-MLBOM#366" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-379> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.6.1.23 Software Heritage Identifier" ;
+    rv:quote "The SWHID, if specified, shall be valid and conform to the specification defined at: https://docs.softwareheritage.org/devel/ swh-model/persistent-identifiers.html." ;
+    rv:recordId "CYCLONEDX-MLBOM#379" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-417> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.6 Affirmation" ;
+    rv:quote "The list of signatories authorized on behalf of an organization to assert validity of this document." ;
+    rv:recordId "CYCLONEDX-MLBOM#417" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-424> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.14.3.1 Claim" ;
+    rv:quote "The list of bom-ref to evidence that supports this claim." ;
+    rv:recordId "CYCLONEDX-MLBOM#424" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-466> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.7.1.15 Services" ;
+    rv:quote "A list of services included or deployed behind the parent service." ;
+    rv:recordId "CYCLONEDX-MLBOM#466" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-483> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.5.2.1.3 Phase" ;
+    rv:quote "decommission BOM containing inventory that will be, or has been retired from operations." ;
+    rv:recordId "CYCLONEDX-MLBOM#483" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-484> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.5.2.1.3 Phase" ;
+    rv:quote "design BOM produced early in the development lifecycle containing an inventory of components and services that are proposed or planned to be used." ;
+    rv:recordId "CYCLONEDX-MLBOM#484" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-485> dct:source src:CYCLONEDX-MLBOM ;
+    rv:family "Software bill of materials" ;
+    rv:locator "6.5.2.1.3 Phase" ;
+    rv:quote "discovery BOM consisting of information observed through network discovery providing point-in-time enumeration of embedded, on-premise, and cloud-native services such as server applications, connected devices, microservices, and serverless functions." ;
+    rv:recordId "CYCLONEDX-MLBOM#485" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/dora-43> dct:source src:DORA ;
+    rv:family "Operational resilience" ;
+    rv:locator "Article 9 Protection and prevention" ;
+    rv:quote "implement policies and protocols for strong authentication mechanisms, based on relevant standards and dedicated control systems" ;
+    rv:recordId "DORA#43" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/dora-79> dct:source src:DORA ;
+    rv:family "Operational resilience" ;
+    rv:locator "Article 9 Protection and prevention" ;
+    rv:quote "the ICT change management process shall be approved by appropriate lines of management and shall have specific protocols in place." ;
+    rv:recordId "DORA#79" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eba-ict-gl-15> dct:source src:EBA-ICT-GL ;
+    rv:family "Operational resilience" ;
+    rv:locator "3.4.2 Logical security" ;
+    rv:quote "In the case of termination of employment, access rights should be promptly withdrawn." ;
+    rv:recordId "EBA-ICT-GL#15" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eba-ict-gl-49> dct:source src:EBA-ICT-GL ;
+    rv:family "Operational resilience" ;
+    rv:locator "3.4.2 Logical security" ;
+    rv:quote "Users should be granted minimum access rights that are strictly required to execute their duties (principle of ‘least privilege’)," ;
+    rv:recordId "EBA-ICT-GL#49" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-dora-inc-its-148> dct:source src:EU-DORA-INC-ITS ;
+    rv:family "Operational resilience" ;
+    rv:locator "Annex II Data glossary and instructions" ;
+    rv:quote "— final report;" ;
+    rv:recordId "EU-DORA-INC-ITS#148" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-dora-inc-its-150> dct:source src:EU-DORA-INC-ITS ;
+    rv:family "Operational resilience" ;
+    rv:locator "Annex II Data glossary and instructions" ;
+    rv:quote "— intermediate report;" ;
+    rv:recordId "EU-DORA-INC-ITS#150" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-44> dct:source src:EU-GDPR ;
+    rv:family "Data protection" ;
+    rv:locator "Article 30 Records of processing activities" ;
+    rv:quote "Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility." ;
+    rv:recordId "EU-GDPR#44" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-56> dct:source src:EU-GDPR ;
+    rv:family "Data protection" ;
+    rv:locator "Article 30 Records of processing activities" ;
+    rv:quote "That record shall contain all of the following information:" ;
+    rv:recordId "EU-GDPR#56" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-8> dct:source src:EU-GDPR ;
+    rv:family "Data protection" ;
+    rv:locator "Article 30 Records of processing activities" ;
+    rv:quote "Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility." ;
+    rv:recordId "EU-GDPR#8" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-103> dct:source src:EU-RTS-SCA ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 4 Authentication code" ;
+    rv:quote "The authentication code shall be only accepted once by the payment service provider" ;
+    rv:recordId "EU-RTS-SCA#103" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-107> dct:source src:EU-RTS-SCA ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 24 Association with the payment service user" ;
+    rv:quote "the association of the payment service user's identity with personalised security credentials, authentication devices and software is carried out in secure environments under the payment service provider's responsibility" ;
+    rv:recordId "EU-RTS-SCA#107" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-124> dct:source src:EU-RTS-SCA ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 2 General authentication requirements" ;
+    rv:quote "Payment service providers shall ensure that the transaction monitoring mechanisms take into account, at a minimum, each of the following risk-based factors:" ;
+    rv:recordId "EU-RTS-SCA#124" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-127> dct:source src:EU-RTS-SCA ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 21 Monitoring" ;
+    rv:quote "Payment service providers shall make the results of the monitoring in accordance with paragraph 1 available to competent authorities and to EBA, with prior notification to the relevant competent authority(ies), upon their request." ;
+    rv:recordId "EU-RTS-SCA#127" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fapi2-sec-126> dct:source src:FAPI2-SEC ;
+    rv:family "OAuth" ;
+    rv:locator "6.8 Key Compromise" ;
+    rv:recordId "FAPI2-SEC#126" ;
+    rv:verb "recommended" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-21> dct:source src:FIBO ;
+    rv:family "Semantic web" ;
+    rv:locator "FIBO-ACCOUNTS TransactionRecord" ;
+    rv:quote "record of transactions associated with an account" ;
+    rv:recordId "FIBO#21" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-3> dct:source src:FIBO ;
+    rv:family "Semantic web" ;
+    rv:locator "FIBO-ACCOUNTS AccountIdentifier" ;
+    rv:quote "identifier that denotes an account" ;
+    rv:recordId "FIBO#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-50> dct:source src:FIBO ;
+    rv:family "Semantic web" ;
+    rv:locator "FIBO-RELATIONS confers" ;
+    rv:quote "grants or bestows by virtue of some authority" ;
+    rv:recordId "FIBO#50" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-56> dct:source src:FIBO ;
+    rv:family "Semantic web" ;
+    rv:locator "FIBO-ACCOUNTS appliesToAccount" ;
+    rv:quote "indicates the account to which the transaction record or individual transaction applies" ;
+    rv:recordId "FIBO#56" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-accounts-3> dct:source src:FIBO-ACCOUNTS ;
+    rv:family "Semantic web" ;
+    rv:locator "ClientsAndAccounts: AccountIdentifier" ;
+    rv:quote "identifier that denotes an account" ;
+    rv:recordId "FIBO-ACCOUNTS#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fibo-roles-2> dct:source src:FIBO-ROLES ;
+    rv:family "Semantic web" ;
+    rv:locator "Parties: PartyRoleIdentificationScheme" ;
+    rv:quote "system for allocating identifiers to roles that parties play" ;
+    rv:recordId "FIBO-ROLES#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-1> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Glossary of Terms" ;
+    rv:quote "Agent: A Market Participant that executes orders on behalf of its Clients pursuant to the Client mandate, and without taking on market risk in connection with the order." ;
+    rv:recordId "FX-GLOBAL-CODE#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-144> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Confirmation and Settlement Principle 50" ;
+    rv:quote "Market Participants should properly measure, monitor and control their Settlement Risk equivalently to other counterparty credit exposures." ;
+    rv:recordId "FX-GLOBAL-CODE#144" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-228> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 27" ;
+    rv:quote "Market Participants should have practices in place to limit, monitor, and control the risks related to their FX Market trading activity." ;
+    rv:recordId "FX-GLOBAL-CODE#228" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-295> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 27" ;
+    rv:quote "Timely reporting to a senior body or individual(s) when risk limits have been breached, including follow-up action to bring exposures within limits" ;
+    rv:recordId "FX-GLOBAL-CODE#295" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-322> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Confirmation and Settlement Principle 51" ;
+    rv:quote "The responsibility for entering, authenticating, and maintaining SSIs should reside with personnel clearly segregated from a Market Participant’s trading and sales personnel" ;
+    rv:recordId "FX-GLOBAL-CODE#322" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-341> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 36" ;
+    rv:quote "Market Participants should apply sufficiently granular and consistent time-stamping so that they record both when an order is accepted and when it is triggered/executed." ;
+    rv:recordId "FX-GLOBAL-CODE#341" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-343> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 38" ;
+    rv:quote "Market Participants should maintain trader or desk mandates, which detail what prod-" ;
+    rv:recordId "FX-GLOBAL-CODE#343" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-346> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 39" ;
+    rv:quote "Market Participants should generate a timely and accurate record of transactions undertaken to enable effective monitoring and auditability." ;
+    rv:recordId "FX-GLOBAL-CODE#346" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-371> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 41" ;
+    rv:quote "Prime Brokerage Participants should strive to develop and/or implement robust control systems that include the timely allocation, monitoring, amendment, and/or termination of credit limits and permissions" ;
+    rv:recordId "FX-GLOBAL-CODE#371" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-395> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Principle 16" ;
+    rv:quote "Voice Brokers that undertake name switching should: […] execute, and book, such transactions as promptly as possible" ;
+    rv:recordId "FX-GLOBAL-CODE#395" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-401> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Glossary of Terms" ;
+    rv:quote "Agent: A Market Participant that executes orders on behalf of its Clients pursuant to the" ;
+    rv:recordId "FX-GLOBAL-CODE#401" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-73> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Risk Management and Compliance Principle 41" ;
+    rv:quote "Executing dealers should strive for Real-Time monitoring of designation limits to validate trade requests prior to execution." ;
+    rv:recordId "FX-GLOBAL-CODE#73" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-97> dct:source src:FX-GLOBAL-CODE ;
+    rv:family "Markets conduct" ;
+    rv:locator "Confirmation and Settlement Principle 51" ;
+    rv:quote "soon as practicable. These instructions should be exchanged via an authenticated" ;
+    rv:recordId "FX-GLOBAL-CODE#97" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-103> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "GLEIF-L2 · / Entity · https://www.gleif.org/en/about-lei/common-data-file-format" ;
+    rv:quote "The `Entity` data is supplied by the legal entity, and recorded and published by the LOU." ;
+    rv:recordId "GLEIF-L2#103" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-104> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "GLEIF-L2 · / Relationship Attributes · https://www.gleif.org/en/about-lei/common-data-file-format" ;
+    rv:quote "The data is supplied by the legal entity, and recorded and published by the LOU." ;
+    rv:recordId "GLEIF-L2#104" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-105> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "GLEIF-L2 · / ValidationSourcesTypeEnum · https://www.gleif.org/en/about-lei/common-data-file-format" ;
+    rv:quote "Records with this <code>ValidationSources</code> value SHALL NOT be published." ;
+    rv:recordId "GLEIF-L2#105" ;
+    rv:verb "SHALL NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-119> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "LEI-CDF 3.1 Registration" ;
+    rv:quote "The Registration data is maintained by the LOU." ;
+    rv:recordId "GLEIF-L2#119" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-145> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "LEI-CDF 3.1 XSD" ;
+    rv:quote "The validation of the reference data provided by the registrant has not yet occurred." ;
+    rv:recordId "GLEIF-L2#145" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-3> dct:source src:GLEIF-L2 ;
+    rv:family "Legal entity reference data" ;
+    rv:locator "LEI-CDF 3.1 LEI Data Record" ;
+    rv:quote "An LEI Data Record describes a single LEI registration." ;
+    rv:recordId "GLEIF-L2#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-12> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "45 Ongoing monitoring of TSPs" ;
+    rv:recordId "HKMA-OAPI#12" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-13> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "B 7 Security" ;
+    rv:recordId "HKMA-OAPI#13" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-23> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "49 Publication of partnership" ;
+    rv:recordId "HKMA-OAPI#23" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-55> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Footnote 7" ;
+    rv:recordId "HKMA-OAPI#55" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-56> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "B 5 Security" ;
+    rv:recordId "HKMA-OAPI#56" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-6> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "35 Phase I Registration" ;
+    rv:recordId "HKMA-OAPI#6" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-64> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Footnote 6 to para 47" ;
+    rv:recordId "HKMA-OAPI#64" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-7> dct:source src:HKMA-OAPI ;
+    rv:family "Open banking APAC" ;
+    rv:locator "48 Publication of partnership" ;
+    rv:recordId "HKMA-OAPI#7" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/id-jag-125> dct:source src:ID-JAG ;
+    rv:family "OAuth" ;
+    rv:locator "9.2 Storage of Subject Tokens" ;
+    rv:quote "IdP Authorization Servers SHOULD record the audience, resource, scope, and authenticated client of each Token Exchange request" ;
+    rv:recordId "ID-JAG#125" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-1> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "3 Terminology" ;
+    rv:quote "Append-only Log: a Statement Sequence comprising the entire registration history of the TS." ;
+    rv:recordId "IETF-SCITT#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-121> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "3 Terminology" ;
+    rv:quote "An Auditor is an example of a specialized Relying Party." ;
+    rv:recordId "IETF-SCITT#121" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-124> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "6.3 Registration of Signed Statements" ;
+    rv:quote "A Client authenticates with the TS before registering Signed Statements on behalf of one or more Issuers." ;
+    rv:recordId "IETF-SCITT#124" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-46> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "6.3 Registration of Signed Statements" ;
+    rv:quote "A Client authenticates with the TS before registering Signed Statements on behalf of one or more Issuers." ;
+    rv:recordId "IETF-SCITT#46" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-47> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "7 Transparent Statements" ;
+    rv:quote "Client applications MAY register Signed Statements on behalf of one or more Issuers." ;
+    rv:recordId "IETF-SCITT#47" ;
+    rv:verb "MAY" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-68> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "9.7 Threat Model" ;
+    rv:quote "It is the role of the relying party to decide which TSs and Issuers they choose to trust for their scenario." ;
+    rv:recordId "IETF-SCITT#68" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-75> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "7.1 Validation" ;
+    rv:quote "A Relying Party MAY decide to verify only a single Receipt that is acceptable to them and not check the signature on the Signed Statement or Receipts that rely on VDSs they do not understand." ;
+    rv:recordId "IETF-SCITT#75" ;
+    rv:verb "MAY" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-99> dct:source src:IETF-SCITT ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "5.1.1 Registration Policies" ;
+    rv:quote "To enable auditability, TSs MUST maintain Registration Policies." ;
+    rv:recordId "IETF-SCITT#99" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/imda-mgf-agentic-36> dct:source src:IMDA-MGF-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "2.1.2 Bound risks through design by defining agents limits and permissions / Agent identity" ;
+    rv:recordId "IMDA-MGF-AGENTIC#36" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/imda-mgf-agentic-58> dct:source src:IMDA-MGF-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "2.2.2 Design for meaningful human oversight" ;
+    rv:recordId "IMDA-MGF-AGENTIC#58" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/in-aa-19> dct:source src:IN-AA ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Account Aggregator (AA) APIs" ;
+    rv:recordId "IN-AA#19" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/in-aa-2> dct:source src:IN-AA ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Account Discovery" ;
+    rv:recordId "IN-AA#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/in-aa-26> dct:source src:IN-AA ;
+    rv:family "Open banking APAC" ;
+    rv:locator "Interfaces" ;
+    rv:recordId "IN-AA#26" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-1> dct:source src:ISO20022-MANDATE ;
+    rv:family "ISO 20022" ;
+    rv:locator "Mandate Creditor" ;
+    rv:quote "Party that signs the mandate and to whom an amount of money is due." ;
+    rv:recordId "ISO20022-MANDATE#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-108> dct:source src:ISO20022-MANDATE ;
+    rv:family "ISO 20022" ;
+    rv:locator "3.1 MandateAmendmentRequestV08 Scope" ;
+    rv:quote "The MandateAmendmentRequest message is forwarded by the agent of the initiator to the agent of the counterparty." ;
+    rv:recordId "ISO20022-MANDATE#108" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-3> dct:source src:ISO20022-MANDATE ;
+    rv:family "ISO 20022" ;
+    rv:locator "Mandate Debtor" ;
+    rv:quote "Party that signs the mandate and owes an amount of money to the (ultimate) creditor." ;
+    rv:recordId "ISO20022-MANDATE#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-5> dct:source src:ISO20022-MANDATE ;
+    rv:family "ISO 20022" ;
+    rv:locator "GroupHeader InitiatingParty" ;
+    rv:quote "Party that initiates the mandate message." ;
+    rv:recordId "ISO20022-MANDATE#5" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-133> dct:source src:ISO20022-PAY ;
+    rv:family "ISO 20022" ;
+    rv:locator "2.1 MessageDefinition Functionality" ;
+    rv:quote "The CustomerCreditTransferInitiation message must not be used by the debtor agent to execute the credit transfer instruction(s)." ;
+    rv:recordId "ISO20022-PAY#133" ;
+    rv:verb "must not" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-136> dct:source src:ISO20022-PAY ;
+    rv:family "ISO 20022" ;
+    rv:locator "2.1 MessageDefinition Functionality" ;
+    rv:quote "It will forward the CustomerCreditTransferInitiation message to the debtor agent." ;
+    rv:recordId "ISO20022-PAY#136" ;
+    rv:verb "will" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-19> dct:source src:ISO20022-PAY ;
+    rv:family "ISO 20022" ;
+    rv:locator "6.1.11.1 NumberOfTransactionsPerStatus5" ;
+    rv:quote "Definition: Set of elements used to provide detailed information on the number of transactions that are reported with a specific transaction status." ;
+    rv:recordId "ISO20022-PAY#19" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-20> dct:source src:ISO20022-PAY ;
+    rv:family "ISO 20022" ;
+    rv:locator "3.4.2 OriginalGroupInformationAndStatus" ;
+    rv:quote "Definition: Original group information concerning the group of transactions, to which the status report message refers to." ;
+    rv:recordId "ISO20022-PAY#20" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-21> dct:source src:ISO20022-PAY ;
+    rv:family "ISO 20022" ;
+    rv:locator "3.4.3 OriginalPaymentInformationAndStatus" ;
+    rv:quote "Information concerning the original payment information, to which the status report message refers." ;
+    rv:recordId "ISO20022-PAY#21" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-airm-2> dct:source src:MAS-AIRM ;
+    rv:family "AI governance" ;
+    rv:locator "1.11 Risks" ;
+    rv:recordId "MAS-AIRM#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-1> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "2.1 Definitions" ;
+    rv:recordId "MAS-EUPG#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-31> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "3.17" ;
+    rv:recordId "MAS-EUPG#31" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-33> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "5.3" ;
+    rv:recordId "MAS-EUPG#33" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-47> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "4.7" ;
+    rv:recordId "MAS-EUPG#47" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-48> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "4.14" ;
+    rv:recordId "MAS-EUPG#48" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-5> dct:source src:MAS-EUPG ;
+    rv:family "Singapore payments" ;
+    rv:locator "2.1 Definitions" ;
+    rv:recordId "MAS-EUPG#5" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-n644-27> dct:source src:MAS-N644 ;
+    rv:family "Operational resilience" ;
+    rv:locator "Technology Risk Management" ;
+    rv:recordId "MAS-N644#27" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-safr-4> dct:source src:MAS-SAFR ;
+    rv:family "AI governance" ;
+    rv:locator "The SAFR Framework" ;
+    rv:recordId "MAS-SAFR#4" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mas-trm-51> dct:source src:MAS-TRM ;
+    rv:family "Operational resilience" ;
+    rv:locator "9.1 User Access Management" ;
+    rv:recordId "MAS-TRM#51" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-arch-23> dct:source src:MCP-ARCH ;
+    rv:family "MCP" ;
+    rv:locator "Host" ;
+    rv:quote "Controls client connection permissions and lifecycle" ;
+    rv:recordId "MCP-ARCH#23" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-arch-30> dct:source src:MCP-ARCH ;
+    rv:family "MCP" ;
+    rv:locator "Host" ;
+    rv:quote "Handles user authorization decisions" ;
+    rv:recordId "MCP-ARCH#30" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-13> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "index > Authorization Response Validation" ;
+    rv:quote "associate it with the same per-request record used to store the PKCE code verifier (and the `state` value, if used)." ;
+    rv:recordId "MCP-AUTHZ#13" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-137> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "authorization-server-discovery > Authorization Server Metadata Discovery" ;
+    rv:quote "If they differ, the client MUST NOT use the metadata." ;
+    rv:recordId "MCP-AUTHZ#137" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-139> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "index > Resource Parameter Implementation" ;
+    rv:quote "MUST be included in both authorization requests and token requests." ;
+    rv:recordId "MCP-AUTHZ#139" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-143> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "authorization-server-discovery > Authorization Server Location" ;
+    rv:quote "Clients MUST maintain separate registration state (client credentials, tokens) per authorization server" ;
+    rv:recordId "MCP-AUTHZ#143" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-205> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "client-registration > Authorization Server Binding" ;
+    rv:quote "credentials with the specific authorization server that issued them, keyed by the authorization server's issuer identifier." ;
+    rv:recordId "MCP-AUTHZ#205" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-208> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "index > Roles" ;
+    rv:quote "making protected resource requests on behalf of a resource owner." ;
+    rv:recordId "MCP-AUTHZ#208" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-51> dct:source src:MCP-AUTHZ ;
+    rv:family "MCP" ;
+    rv:locator "index > Token Requirements" ;
+    rv:quote "Access tokens MUST NOT be included in the URI query string" ;
+    rv:recordId "MCP-AUTHZ#51" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-cc-25> dct:source src:MCP-EXT-CC ;
+    rv:family "MCP" ;
+    rv:locator "Client Authentication Methods" ;
+    rv:quote "Clients MUST authenticate using one of these methods:" ;
+    rv:recordId "MCP-EXT-CC#25" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-cc-5> dct:source src:MCP-EXT-CC ;
+    rv:family "MCP" ;
+    rv:locator "Client Credentials Flow > Overview" ;
+    rv:quote "This flow requires pre-registered client credentials, which are typically established out-of-band through administrative channels." ;
+    rv:recordId "MCP-EXT-CC#5" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-ema-3> dct:source src:MCP-EXT-EMA ;
+    rv:family "MCP" ;
+    rv:locator "4.1 Processing Rules" ;
+    rv:quote "The IdP evaluates administrator-defined policies for the token exchange request" ;
+    rv:recordId "MCP-EXT-EMA#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-2> dct:source src:MCP-SCHEMA ;
+    rv:family "MCP" ;
+    rv:locator "ClientCapabilities" ;
+    rv:quote "Capabilities a client may support." ;
+    rv:recordId "MCP-SCHEMA#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-75> dct:source src:MCP-SCHEMA ;
+    rv:family "MCP" ;
+    rv:locator "RequestMetaObject" ;
+    rv:quote "Servers SHOULD NOT use it to change their behavior, and SHOULD NOT rely on it for security decisions." ;
+    rv:recordId "MCP-SCHEMA#75" ;
+    rv:verb "SHOULD NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-77> dct:source src:MCP-SCHEMA ;
+    rv:family "MCP" ;
+    rv:locator "CallToolResult" ;
+    rv:quote "Any errors that originate from the tool SHOULD be reported inside the result object, with `isError` set to true, _not_ as an MCP protocol-level error response." ;
+    rv:recordId "MCP-SCHEMA#77" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-9> dct:source src:MCP-SCHEMA ;
+    rv:family "MCP" ;
+    rv:locator "ServerCapabilities" ;
+    rv:quote "Capabilities that a server may support." ;
+    rv:recordId "MCP-SCHEMA#9" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-tools-46> dct:source src:MCP-TOOLS ;
+    rv:family "MCP" ;
+    rv:locator "Security Considerations" ;
+    rv:quote "Clients SHOULD: […] Log tool usage for audit purposes" ;
+    rv:recordId "MCP-TOOLS#46" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/mcp-tools-53> dct:source src:MCP-TOOLS ;
+    rv:family "MCP" ;
+    rv:locator "Security Considerations" ;
+    rv:quote "Clients SHOULD: […] Implement timeouts for tool calls" ;
+    rv:recordId "MCP-TOOLS#53" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-14> dct:source src:NIST-800-162 ;
+    rv:family "Policy engines" ;
+    rv:locator "2.2 ABAC definition" ;
+    rv:quote "An operation is the execution of a function at the request of a subject upon an object." ;
+    rv:recordId "NIST-800-162#14" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-55> dct:source src:NIST-800-162 ;
+    rv:family "Policy engines" ;
+    rv:locator "3.1.2.3 Need to Review Privilege and Monitor Authorizations" ;
+    rv:quote "there are some requirements to know what access each individual has before the requests are made. This is sometimes referred to as “before the fact audit”." ;
+    rv:recordId "NIST-800-162#55" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-57> dct:source src:NIST-800-162 ;
+    rv:family "Policy engines" ;
+    rv:locator "2.4.2 Attribute Management in Enterprise ABAC" ;
+    rv:quote "Attributes shared across organizations should be located, retrieved, published, validated, updated, modified, and revoked." ;
+    rv:recordId "NIST-800-162#57" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-85> dct:source src:NIST-800-162 ;
+    rv:family "Policy engines" ;
+    rv:locator "3.1.3.3 Subject Attributes" ;
+    rv:quote "only security authorities should be able to provision and assert clearance attributes and attribute values based on authoritative personnel clearance information" ;
+    rv:recordId "NIST-800-162#85" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-86> dct:source src:NIST-800-162 ;
+    rv:family "Policy engines" ;
+    rv:locator "2.3 Basic ABAC Concepts" ;
+    rv:quote "These subject attributes are assigned and managed by an authority within the organization that maintains the subject identity information" ;
+    rv:recordId "NIST-800-162#86" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-1> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "3.3 Trust Algorithm" ;
+    rv:quote "Access request: This is the actual request from the subject." ;
+    rv:recordId "NIST-800-207#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-14> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "3.3 Trust Algorithm" ;
+    rv:quote "The trust algorithm (TA) is the process used by the policy engine to ultimately grant or deny access to a resource." ;
+    rv:recordId "NIST-800-207#14" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-40> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "2.1 Tenets of Zero Trust" ;
+    rv:quote "Access to individual enterprise resources is granted on a per-session basis." ;
+    rv:recordId "NIST-800-207#40" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-53> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "3 Logical Components of Zero Trust Architecture" ;
+    rv:quote "The policy engine makes and logs the decision (as approved, or denied), and the policy administrator executes the decision." ;
+    rv:recordId "NIST-800-207#53" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-72> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "3 Logical Components of Zero Trust Architecture" ;
+    rv:quote "The PEP communicates with the PA to forward requests and/or receive policy updates from the PA." ;
+    rv:recordId "NIST-800-207#72" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-9> dct:source src:NIST-800-207 ;
+    rv:family "NIST" ;
+    rv:locator "3 Logical Components of Zero Trust Architecture" ;
+    rv:quote "Policy engine (PE): This component is responsible for the ultimate decision to grant access to a resource for a given subject." ;
+    rv:recordId "NIST-800-207#9" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-36> dct:source src:NIST-800-53 ;
+    rv:family "NIST" ;
+    rv:locator "AC-2 Account Management" ;
+    rv:quote "Monitor the use of accounts;" ;
+    rv:recordId "NIST-800-53#36" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-38> dct:source src:NIST-800-53 ;
+    rv:family "NIST" ;
+    rv:locator "AC-2 Account Management" ;
+    rv:quote "Revoke access when privileged role or attribute assignments are no longer appropriate." ;
+    rv:recordId "NIST-800-53#38" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-47> dct:source src:NIST-800-53 ;
+    rv:family "NIST" ;
+    rv:locator "AC-5 Separation of Duties" ;
+    rv:quote "Define system access authorizations to support separation of duties." ;
+    rv:recordId "NIST-800-53#47" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-83> dct:source src:NIST-800-53 ;
+    rv:family "NIST" ;
+    rv:locator "AC-6 Least Privilege" ;
+    rv:quote "Log the execution of privileged functions." ;
+    rv:recordId "NIST-800-53#83" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-25> dct:source src:NIST-800-63-4 ;
+    rv:family "NIST" ;
+    rv:locator "2.1 Overview" ;
+    rv:quote "Subject: In these guidelines, a subject is a person and is represented by one of three roles, depending on where they are in the digital identity process." ;
+    rv:recordId "NIST-800-63-4#25" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-26> dct:source src:NIST-800-63-4 ;
+    rv:family "NIST" ;
+    rv:locator "2.1 Overview" ;
+    rv:quote "Subscriber — A subject who has successfully completed the identity proofing and enrollment process or who has been successfully authenticated to an online service." ;
+    rv:recordId "NIST-800-63-4#26" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-8> dct:source src:NIST-800-63-4 ;
+    rv:family "NIST" ;
+    rv:locator "Appendix B. Glossary" ;
+    rv:quote "A category that describes the strength of the authentication process." ;
+    rv:recordId "NIST-800-63-4#8" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-23> dct:source src:NIST-800-63B ;
+    rv:family "NIST" ;
+    rv:locator "5.1. Session Bindings" ;
+    rv:quote "POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect against cross-site request forgery (CSRF)." ;
+    rv:recordId "NIST-800-63B#23" ;
+    rv:verb "SHALL" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-38> dct:source src:NIST-800-63B ;
+    rv:family "NIST" ;
+    rv:locator "5.2. Reauthentication" ;
+    rv:quote "When either timeout expires, the session SHALL be terminated." ;
+    rv:recordId "NIST-800-63B#38" ;
+    rv:verb "SHALL" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-61> dct:source src:NIST-800-63B ;
+    rv:family "NIST" ;
+    rv:locator "5. Session Management" ;
+    rv:quote "The session MAY be terminated for any number of reasons, including an inactivity timeout or an explicit logout event." ;
+    rv:recordId "NIST-800-63B#61" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-airmf-28> dct:source src:NIST-AIRMF ;
+    rv:family "NIST" ;
+    rv:locator "Appendix C: AI Risk Management and Human-AI Interaction" ;
+    rv:quote "Human roles and responsibilities in decision making and overseeing AI systems need to be clearly defined and differentiated." ;
+    rv:recordId "NIST-AIRMF#28" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nist-airmf-29> dct:source src:NIST-AIRMF ;
+    rv:family "NIST" ;
+    rv:locator "5.1 Govern" ;
+    rv:quote "Mechanisms are in place to inventory AI systems […] and are resourced according to organizational risk priorities." ;
+    rv:recordId "NIST-AIRMF#29" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-13> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.1 Definitions." ;
+    rv:recordId "NYDFS-500#13" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-150> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.5(a)(2) Vulnerability management" ;
+    rv:recordId "NYDFS-500#150" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-26> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.13Asset management and data retention requirements." ;
+    rv:recordId "NYDFS-500#26" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-30> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.12 Multi-factor authentication." ;
+    rv:recordId "NYDFS-500#30" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-58> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.7 Access privileges and management." ;
+    rv:recordId "NYDFS-500#58" ;
+    rv:verb "shall" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-85> dct:source src:NYDFS-500 ;
+    rv:family "Operational resilience" ;
+    rv:locator "500.7 Access privileges and management." ;
+    rv:recordId "NYDFS-500#85" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/odrl22-16> dct:source src:ODRL22 ;
+    rv:family "Policy engines" ;
+    rv:locator ":Policy" ;
+    rv:quote "A non-empty group of Permissions and/or Prohibitions." ;
+    rv:recordId "ODRL22#16" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/odrl22-3> dct:source src:ODRL22 ;
+    rv:family "Policy engines" ;
+    rv:locator ":Agreement" ;
+    rv:quote "A Policy that grants the assignee a Rule over an Asset from an assigner." ;
+    rv:recordId "ODRL22#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/odrl22-77> dct:source src:ODRL22 ;
+    rv:family "Policy engines" ;
+    rv:locator ":permission" ;
+    rv:quote "Relates an individual Permission to a Policy." ;
+    rv:recordId "ODRL22#77" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-125> dct:source src:OIDF-AGENTIC-IAM ;
+    rv:family "OAuth" ;
+    rv:locator "2.11 Closing the Auditability Gap" ;
+    rv:quote "This enables the PEP to generate enriched audit logs" ;
+    rv:recordId "OIDF-AGENTIC-IAM#125" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-72> dct:source src:OIDF-AGENTIC-IAM ;
+    rv:family "OAuth" ;
+    rv:locator "3.4 Scalable Human Governance and Consent" ;
+    rv:quote "The IAM system then enforces this policy programmatically." ;
+    rv:recordId "OIDF-AGENTIC-IAM#72" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-85> dct:source src:OIDF-AGENTIC-IAM ;
+    rv:family "OAuth" ;
+    rv:locator "3.4 Scalable Human Governance and Consent" ;
+    rv:quote "Guardrails can set rate limits and resource quotas to prevent system overload and unnecessary costs." ;
+    rv:recordId "OIDF-AGENTIC-IAM#85" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/omg-commons-41> dct:source src:OMG-COMMONS ;
+    rv:family "Semantic web" ;
+    rv:locator "8.2 Ontology: Business Authorizations / Table 8.4" ;
+    rv:quote "Property Restriction: ∃ isAuthorizedThrough.Authorization" ;
+    rv:recordId "OMG-COMMONS#41" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/omg-commons-45> dct:source src:OMG-COMMONS ;
+    rv:family "Semantic web" ;
+    rv:locator "8.2 Ontology: Business Authorizations / Table 8.4" ;
+    rv:quote "Property Restriction: ∃ authorizesThrough.Authorization" ;
+    rv:recordId "OMG-COMMONS#45" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/opa-28> dct:source src:OPA ;
+    rv:family "Policy engines" ;
+    rv:locator "What is OPA?" ;
+    rv:quote "Services offload policy decisions to OPA by executing *queries*." ;
+    rv:recordId "OPA#28" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/openfga-10> dct:source src:OPENFGA ;
+    rv:family "Policy engines" ;
+    rv:locator "What Is A List Users Request?" ;
+    rv:quote "A **list users request** is a call to the OpenFGA list users endpoint that returns all users of a given type that have a specified relationship with an object." ;
+    rv:recordId "OPENFGA#10" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/openfga-9> dct:source src:OPENFGA ;
+    rv:family "Policy engines" ;
+    rv:locator "What Is A List Objects Request?" ;
+    rv:quote "A **list objects request** is a call to the OpenFGA list objects endpoint that returns all objects of a given type that a user has a specified relationship with." ;
+    rv:recordId "OPENFGA#9" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-127> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines" ;
+    rv:quote "Require signed agent cards and continuous verification before accepting discovery or coordination messages." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#127" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-128> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI10 Rogue Agents / Prevention and Mitigation Guidelines" ;
+    rv:quote "Implement per-agent cryptographic identity attestation and enforce behavioral integrity baselines throughout the agent lifecycle." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#128" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-143> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines" ;
+    rv:quote "Include automated revocation on idle or anomaly." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#143" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-145> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI03 Identity and Privilege Abuse / Prevention and Mitigation Guidelines" ;
+    rv:quote "Require re-authentication on context switch." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#145" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-162> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines" ;
+    rv:quote "Maintain immutable logs of all tool invocations and parameter changes." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#162" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-166> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines" ;
+    rv:quote "Run tool or code execution in isolated sandboxes. Enforce outbound allowlists and deny all non-approved network destinations." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#166" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-17> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines" ;
+    rv:quote "Use registries or marketplaces that provide digital attestation of agent identity, provenance, and descriptor integrity." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#17" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-180> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines" ;
+    rv:quote "issues short-lived credentials, and revokes or audits on drift." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#180" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-191> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines" ;
+    rv:quote "Grant temporary credentials or API tokens that expire immediately after use." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#191" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-2> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines" ;
+    rv:quote "Require signed agent cards and continuous verification before accepting discovery or coordination messages." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-78> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines" ;
+    rv:quote "Authenticate all discovery and coordination messages using cryptographic identity." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#78" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-79> dct:source src:OWASP-AGENTIC-TOP10 ;
+    rv:family "AI governance" ;
+    rv:locator "ASI09 Human-Agent Trust Exploitation / Prevention and Mitigation Guidelines" ;
+    rv:quote "Block any network or state-changing calls during preview context and display a risk badge with source provenance and expected side effects." ;
+    rv:recordId "OWASP-AGENTIC-TOP10#79" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/owasp-aisvs-65> dct:source src:OWASP-AISVS ;
+    rv:family "AI governance" ;
+    rv:locator "C8.3 Memory Expiry & Revocation" ;
+    rv:quote "Retention and revocation must be explicit and enforceable for memory and RAG indices." ;
+    rv:recordId "OWASP-AISVS#65" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/pra-ss1-23-29> dct:source src:PRA-SS1-23 ;
+    rv:family "Operational resilience" ;
+    rv:locator "Principle 1.2 Model inventory" ;
+    rv:recordId "PRA-SS1-23#29" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-36> dct:source src:PRA-SS2-21 ;
+    rv:family "Operational resilience" ;
+    rv:locator "4.10 Governance" ;
+    rv:recordId "PRA-SS2-21#36" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-42> dct:source src:PRA-SS2-21 ;
+    rv:family "Operational resilience" ;
+    rv:locator "9.7 Sub-outsourcing" ;
+    rv:recordId "PRA-SS2-21#42" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-52> dct:source src:PRA-SS2-21 ;
+    rv:family "Operational resilience" ;
+    rv:locator "8.6 Access, audit and information rights" ;
+    rv:recordId "PRA-SS2-21#52" ;
+    rv:verb "expects" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-59> dct:source src:PRA-SS2-21 ;
+    rv:family "Operational resilience" ;
+    rv:locator "8.5 Access, audit and information rights" ;
+    rv:recordId "PRA-SS2-21#59" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/prov-o-6> dct:source src:PROV-O ;
+    rv:family "Semantic web" ;
+    rv:locator ":Invalidation" ;
+    rv:quote "Invalidation is the start of the destruction, cessation, or expiry of an existing entity by an activity. The entity is no longer available for use (or further invalidation) after invalidation. Any generation or usage of an entity precedes its invalidation." ;
+    rv:recordId "PROV-O#6" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/psd2-109> dct:source src:PSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 72 Evidence on authentication and execution of payment transactions" ;
+    rv:quote "it is for the payment service provider to prove that the payment transaction was authenticated, accurately recorded, entered in the accounts and not affected by a technical breakdown" ;
+    rv:recordId "PSD2#109" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/psd2-43> dct:source src:PSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 67 Rules on access to and use of payment account information in the case of account information services" ;
+    rv:quote "The provision of account information services shall not be dependent on the existence of a contractual relationship between the account information service providers and the account servicing payment service providers for that purpose." ;
+    rv:recordId "PSD2#43" ;
+    rv:verb "shall not" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/psd2-80> dct:source src:PSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 68 Limits of the use of the payment instrument" ;
+    rv:quote "the payer and the payer’s payment service provider may agree on spending limits for payment transactions executed through that payment instrument." ;
+    rv:recordId "PSD2#80" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/psd2-97> dct:source src:PSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 66 Rules on access to payment account in the case of payment initiation services" ;
+    rv:quote "The provision of payment initiation services shall not be dependent on the existence of a contractual relationship between the payment initiation service providers and the account servicing payment service providers for that purpose." ;
+    rv:recordId "PSD2#97" ;
+    rv:verb "shall not" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/psd2-98> dct:source src:PSD2 ;
+    rv:family "PSD2 and open banking EU" ;
+    rv:locator "Article 66 Rules on access to payment account in the case of payment initiation services" ;
+    rv:quote "every time a payment is initiated, identify itself towards the account servicing payment service provider of the payer" ;
+    rv:recordId "PSD2#98" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc3161-119> dct:source src:RFC3161 ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "4 Security Considerations" ;
+    rv:quote "at any future time, the tokens signed with the corresponding key will be considered as invalid, but tokens generated before the revocation time will remain valid." ;
+    rv:recordId "RFC3161#119" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc3161-97> dct:source src:RFC3161 ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "4 Security Considerations" ;
+    rv:quote "When a TSA shall not be used anymore, but the TSA private key has not been compromised, the authority's certificate SHALL be revoked." ;
+    rv:recordId "RFC3161#97" ;
+    rv:verb "SHALL" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc3161-98> dct:source src:RFC3161 ;
+    rv:family "Transparency and time-stamping" ;
+    rv:locator "4 Security Considerations" ;
+    rv:quote "When the TSA private key has been compromised, then the corresponding certificate SHALL be revoked." ;
+    rv:recordId "RFC3161#98" ;
+    rv:verb "SHALL" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-124> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "2 Client Registration" ;
+    rv:quote "Before initiating the protocol, the client registers with the authorization server." ;
+    rv:recordId "RFC6749#124" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-139> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "1.5 Refresh Token" ;
+    rv:quote "used to obtain a new access token when the current access token becomes invalid or expires" ;
+    rv:recordId "RFC6749#139" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-140> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "1.5 Refresh Token" ;
+    rv:quote "used to obtain a new access token when the current access token becomes invalid or expires" ;
+    rv:recordId "RFC6749#140" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-19> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "1.1 Roles" ;
+    rv:quote "An entity capable of granting access to a protected resource." ;
+    rv:recordId "RFC6749#19" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-65> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "6 Refreshing an Access Token" ;
+    rv:quote "The authorization server MUST: […] validate the refresh token." ;
+    rv:recordId "RFC6749#65" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-67> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "2.2 Client Identifier" ;
+    rv:quote "The authorization server SHOULD document the size of any identifier it issues." ;
+    rv:recordId "RFC6749#67" ;
+    rv:verb "SHOULD" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc6749-90> dct:source src:RFC6749 ;
+    rv:family "OAuth" ;
+    rv:locator "7.1 Access Token Types" ;
+    rv:quote "The client MUST NOT use an access token if it does not understand the token type." ;
+    rv:recordId "RFC6749#90" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc7009-51> dct:source src:RFC7009 ;
+    rv:family "OAuth" ;
+    rv:locator "5 Security Considerations" ;
+    rv:recordId "RFC7009#51" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc9396-60> dct:source src:RFC9396 ;
+    rv:family "OAuth" ;
+    rv:locator "7 Token Response" ;
+    rv:quote "The AS MAY omit values in the authorization_details to the client." ;
+    rv:recordId "RFC9396#60" ;
+    rv:verb "MAY" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc9449-77> dct:source src:RFC9449 ;
+    rv:family "OAuth" ;
+    rv:locator "7 Protected Resource Access" ;
+    rv:quote "The DPoP proof MUST include the ath claim with a valid hash of the associated access token." ;
+    rv:recordId "RFC9449#77" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc9728-10> dct:source src:RFC9728 ;
+    rv:family "OAuth" ;
+    rv:locator "2 Protected Resource Metadata" ;
+    rv:quote "Protected resources can have metadata describing their configuration." ;
+    rv:recordId "RFC9728#10" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc9728-50> dct:source src:RFC9728 ;
+    rv:family "OAuth" ;
+    rv:locator "3.2 Protected Resource Metadata Response" ;
+    rv:quote "any metadata parameters that are not understood MUST be ignored." ;
+    rv:recordId "RFC9728#50" ;
+    rv:verb "MUST" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/rfc9728-89> dct:source src:RFC9728 ;
+    rv:family "OAuth" ;
+    rv:locator "2 Protected Resource Metadata" ;
+    rv:quote "Protected resources can have metadata describing their configuration." ;
+    rv:recordId "RFC9728#89" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-3> dct:source src:SG-CSA-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "4.3 Treatment measures / controls: 2. Development" ;
+    rv:recordId "SG-CSA-AGENTIC#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-66> dct:source src:SG-CSA-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "4.3 Treatment measures / controls: 4. Operations and maintenance" ;
+    rv:recordId "SG-CSA-AGENTIC#66" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-67> dct:source src:SG-CSA-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "4.3 Treatment measures / controls: 4. Operations and maintenance" ;
+    rv:recordId "SG-CSA-AGENTIC#67" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-70> dct:source src:SG-CSA-AGENTIC ;
+    rv:family "AI governance" ;
+    rv:locator "4.3 Treatment measures / controls: 2. Development" ;
+    rv:recordId "SG-CSA-AGENTIC#70" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-18> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“specified security procedure provider” means a person involved in the provision of a specified security procedure" ;
+    rv:recordId "SG-ETA#18" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-2> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“automated message system” means a computer program or an electronic or other automated means used to initiate an action or respond to data messages or performances in whole or in part, without review or intervention by a natural person" ;
+    rv:recordId "SG-ETA#2" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-42> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "16 Error in electronic communications" ;
+    rv:quote "that person, or the party on whose behalf that person was acting, has the right to withdraw the portion of the electronic communication in which the input error was made." ;
+    rv:recordId "SG-ETA#42" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-62> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "17 Secure electronic record" ;
+    rv:quote "such record is treated as a secure electronic record from such specific point in time to the time of verification" ;
+    rv:recordId "SG-ETA#62" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-78> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "means any communication that the parties make by means of electronic records" ;
+    rv:recordId "SG-ETA#78" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-eta-8> dct:source src:SG-ETA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“electronic record” means a record generated, communicated, received or stored by electronic means in an information system or for transmission from one information system to another;" ;
+    rv:recordId "SG-ETA#8" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-1> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s14 Provision of consent" ;
+    rv:quote "An individual has not given consent under this Act for the collection, use or disclosure of personal data about the individual by an organisation for a purpose unless —" ;
+    rv:recordId "SG-PDPA#1" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-31> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s16 Withdrawal of consent" ;
+    rv:quote "On giving reasonable notice to the organisation, an individual may at any time withdraw any consent given, or deemed to have been given under this Act" ;
+    rv:recordId "SG-PDPA#31" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-50> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s16 Withdrawal of consent" ;
+    rv:quote "An organisation must not prohibit an individual from withdrawing his or her consent to the collection, use or disclosure of personal data about the individual" ;
+    rv:recordId "SG-PDPA#50" ;
+    rv:verb "must not" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-60> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s20 Notification of purpose" ;
+    rv:quote "Subsection (1) does not apply if — […] the organisation collects, uses or discloses the personal data without the individual’s consent in accordance with section 17." ;
+    rv:recordId "SG-PDPA#60" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-63> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s14 Provision of consent" ;
+    rv:quote "An individual has not given consent under this Act for the collection, use or disclosure of personal data about the individual by an organisation for a purpose unless —" ;
+    rv:recordId "SG-PDPA#63" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-73> dct:source src:SG-PDPA ;
+    rv:family "Data protection" ;
+    rv:locator "s16 Withdrawal of consent" ;
+    rv:quote "On giving reasonable notice to the organisation, an individual may at any time withdraw any consent given, or deemed to have been given under this Act" ;
+    rv:recordId "SG-PDPA#73" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-psa-11> dct:source src:SG-PSA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“payment order” means an instruction to a payment service provider requesting for the execution of a payment transaction;" ;
+    rv:recordId "SG-PSA#11" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-psa-31> dct:source src:SG-PSA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“licensee” means a payment service provider the licence of which is in force;" ;
+    rv:recordId "SG-PSA#31" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-psa-35> dct:source src:SG-PSA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "is held in the names, or associated with the unique identifiers, of 2 or more persons, and is used by any of those persons for the initiation of a payment order or the execution of a payment transaction, or both; and" ;
+    rv:recordId "SG-PSA#35" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-psa-36> dct:source src:SG-PSA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“payment order” means an instruction to a payment service provider requesting for the execution of a payment transaction;" ;
+    rv:recordId "SG-PSA#36" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/sg-psa-9> dct:source src:SG-PSA ;
+    rv:family "Singapore payments" ;
+    rv:locator "2 Interpretation" ;
+    rv:quote "“payer” means a person that initiates, or consents to the initiation of, a payment order for the transfer of money;" ;
+    rv:recordId "SG-PSA#9" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-138> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 2.2 Path · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "Metadata, such as geographic location, logical system partitioning and/or service name, may be provided by a secondary system, where identities and their attributes are registered." ;
+    rv:recordId "SPIFFE#138" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-141> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 3 SPIFFE Verifiable Identity Document · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "A SPIFFE Verifiable Identity Document (SVID) is the mechanism through which a workload communicates its identity to a resource or caller." ;
+    rv:recordId "SPIFFE#141" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-3> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 3.1 Leaf Certificates · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "A leaf certificate is an SVID which serves to identify a caller or resource and are suitable for use in authentication processes." ;
+    rv:recordId "SPIFFE#3" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-62> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 2 JOSE Header · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "Any header not described here, registered or private, MUST NOT be included in the JWT-SVID JOSE Header." ;
+    rv:recordId "SPIFFE#62" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-63> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 3 JWT Claims · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "Registered claims not described in this document, in addition to private claims, MAY be used as implementers see fit." ;
+    rv:recordId "SPIFFE#63" ;
+    rv:verb "MAY" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-69> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 3.1 Leaf Certificates · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "is the only type which may serve to identify a resource or caller." ;
+    rv:recordId "SPIFFE#69" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-73> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 3.2 SVID Components · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "operators should exercise caution when using this information as input to a security decision, particularly if the SVID being validated belongs to a different trust domain." ;
+    rv:recordId "SPIFFE#73" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-75> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 4.1.3 Interpretation · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "The operator should, however, limit processing of that data to only the trust domains with which the meaning has been agreed" ;
+    rv:recordId "SPIFFE#75" ;
+    rv:verb "should" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-78> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 4.1.3 Interpretation · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "When arbitrary SVID information is consumed as part of a security decision (such as whether to allow a request or connection), it is critical that the authority issuing the SVID has the same meaning or interpretation of the information as the entity consuming the SVID." ;
+    rv:recordId "SPIFFE#78" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/spiffe-99> dct:source src:SPIFFE ;
+    rv:family "Workload identity" ;
+    rv:locator "SPIFFE · 4.1.1 Temporal Accuracy · https://github.com/spiffe/spiffe/tree/main/standards" ;
+    rv:quote "effecting a change to this assertion (or revoking it) on a live system will be protracted as all SVIDs with the old assertion must first expire." ;
+    rv:recordId "SPIFFE#99" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/txn-tokens-126> dct:source src:TXN-TOKENS ;
+    rv:family "OAuth" ;
+    rv:locator "13.13 Transaction Tokens Are Not OAuth 2.0 Access Tokens" ;
+    rv:quote "A workload MUST NOT use a transaction token as an OAuth 2.0 Access Token." ;
+    rv:recordId "TXN-TOKENS#126" ;
+    rv:verb "MUST NOT" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-rw-46> dct:source src:UK-OB-RW ;
+    rv:family "UK payments" ;
+    rv:locator "Account Access Consent Status" ;
+    rv:quote "The account access consent is awaiting authorisation." ;
+    rv:recordId "UK-OB-RW#46" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-rw-48> dct:source src:UK-OB-RW ;
+    rv:family "UK payments" ;
+    rv:locator "Account Access Consent Status (GET)" ;
+    rv:quote "The consent has passed its expiry date. The ASPSP then marks the consent as ‘Expired’" ;
+    rv:recordId "UK-OB-RW#48" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-6> dct:source src:UK-OB-VRP ;
+    rv:family "UK payments" ;
+    rv:locator "Overview" ;
+    rv:quote "The Domestic VRP Consents resource is used by a TPP to register a consent to initiate one or more of domestic payments within the control parameters agreed with the PSU." ;
+    rv:recordId "UK-OB-VRP#6" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-63> dct:source src:UK-OB-VRP ;
+    rv:family "UK payments" ;
+    rv:locator "POST /domestic-vrp-consents" ;
+    rv:quote "The ASPSP **must** allow a PSU to have multiple VRP consents for a given account." ;
+    rv:recordId "UK-OB-VRP#63" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-8> dct:source src:UK-OB-VRP ;
+    rv:family "UK payments" ;
+    rv:locator "Overview" ;
+    rv:quote "The Domestic VRP Consents resource is used by a TPP to register a consent to initiate one or more of domestic payments within the control parameters agreed with the PSU." ;
+    rv:recordId "UK-OB-VRP#8" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-91> dct:source src:UK-OB-VRP ;
+    rv:family "UK payments" ;
+    rv:locator "State Model - VRP consents" ;
+    rv:quote "The consent resource is awaiting PSU authorisation." ;
+    rv:recordId "UK-OB-VRP#91" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-93> dct:source src:UK-OB-VRP ;
+    rv:family "UK payments" ;
+    rv:locator "State Model - VRP consents" ;
+    rv:quote "The consent resource has expired." ;
+    rv:recordId "UK-OB-VRP#93" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-121> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 75 Evidence on authentication and execution of payment transactions" ;
+    rv:quote "the payment service provider must provide supporting evidence to the payer." ;
+    rv:recordId "UK-PSRS2017#121" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-50> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 70 Access to payment accounts for account information services" ;
+    rv:quote "(e) not request sensitive payment data linked to the payment accounts accessed;" ;
+    rv:recordId "UK-PSRS2017#50" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-51> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 70 Access to payment accounts for account information services" ;
+    rv:quote "(d) not access any information other than information from designated payment accounts and associated payment transactions;" ;
+    rv:recordId "UK-PSRS2017#51" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-59> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 71 Limits on the use of payment instruments and access to payment accounts" ;
+    rv:quote "An account servicing payment service provider may deny an account information service provider or a payment initiation service provider access to a payment account for reasonably justified and duly evidenced reasons" ;
+    rv:recordId "UK-PSRS2017#59" ;
+    rv:verb "may" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-6> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "2(1) Interpretation" ;
+    rv:quote "“charity”, in Parts 6 (information requirements for payment services) and 7 (rights and obligations in relation to the provision of payment services), means a body whose annual income is less than £1 million and is—" ;
+    rv:recordId "UK-PSRS2017#6" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-68> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 71 Limits on the use of payment instruments and access to payment accounts" ;
+    rv:quote "the account servicing payment service provider must immediately report the incident to the FCA in such form as the FCA may direct" ;
+    rv:recordId "UK-PSRS2017#68" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-76> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 71 Limits on the use of payment instruments and access to payment accounts" ;
+    rv:quote "When the FCA receives a report under paragraph (8)(c), it must assess the case and take such measures as it considers appropriate." ;
+    rv:recordId "UK-PSRS2017#76" ;
+    rv:verb "must" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-94> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 69 Access to payment accounts for payment initiation services" ;
+    rv:quote "(f) not request any information from a payer except information required to provide the payment initiation service;" ;
+    rv:recordId "UK-PSRS2017#94" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-97> dct:source src:UK-PSRS2017 ;
+    rv:family "UK payments" ;
+    rv:locator "reg 83 Revocation of a payment order" ;
+    rv:quote "a payment service user may not revoke a payment order after it has been received by the payer's payment service provider." ;
+    rv:recordId "UK-PSRS2017#97" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-122> dct:source src:W3C-VC2 ;
+    rv:family "Semantic web" ;
+    rv:locator "5.6 Evidence" ;
+    rv:quote "Evidence can be included by an [issuer](#dfn-issuers) to provide the [verifier](#dfn-verifier) with additional supporting information in a [verifiable credential](#dfn-verifiable-credential)." ;
+    rv:recordId "W3C-VC2#122" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-144> dct:source src:W3C-VC2 ;
+    rv:family "Semantic web" ;
+    rv:locator "4.10 Status" ;
+    rv:quote "This specification defines the **credentialStatus** [property](#dfn-property) for discovering information related to the status of a [verifiable credential](#dfn-verifiable-credential), such as whether it is suspended or revoked." ;
+    rv:recordId "W3C-VC2#144" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-148> dct:source src:W3C-VC2 ;
+    rv:family "Semantic web" ;
+    rv:locator "2. Terminology" ;
+    rv:quote "The evaluation of whether a [verifiable credential](#dfn-verifiable-credential) or [verifiable presentation](#dfn-verifiable-presentation) is an authentic and current statement of the issuer or presenter, respectively." ;
+    rv:recordId "W3C-VC2#148" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-61> dct:source src:W3C-VC2 ;
+    rv:family "Semantic web" ;
+    rv:locator "5.1 Trust Model" ;
+    rv:quote "The [holder](#dfn-holders) and [verifier](#dfn-verifier) expect the [issuer](#dfn-issuers) to stand by [claims](#dfn-claims) […] and to revoke [credentials](#dfn-credential) quickly if and when they no longer stand by those [claims](#dfn-claims)." ;
+    rv:recordId "W3C-VC2#61" ;
+    rv:verb "expect" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/xacml3-10> dct:source src:XACML3 ;
+    rv:family "Policy engines" ;
+    rv:locator "1.1.1 Preferred terms" ;
+    rv:quote "The request by a PEP to a PDP to render an authorization decision" ;
+    rv:recordId "XACML3#10" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/xacml3-156> dct:source src:XACML3 ;
+    rv:family "Policy engines" ;
+    rv:locator "7.2.1 Base PEP" ;
+    rv:quote "If obligations accompany the decision, then the PEP SHALL permit access only if it understands and it can and will discharge those obligations." ;
+    rv:recordId "XACML3#156" ;
+    rv:verb "SHALL" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/xacml3-208> dct:source src:XACML3 ;
+    rv:family "Policy engines" ;
+    rv:locator "9.2.6 Trust model" ;
+    rv:quote "The PEP depends on the PDP to correctly evaluate policies." ;
+    rv:recordId "XACML3#208" .
+
+<https://w3id.org/agentic-banking-authz/process/ev/xacml3-21> dct:source src:XACML3 ;
+    rv:family "Policy engines" ;
+    rv:locator "1.1.1 Preferred terms" ;
+    rv:quote "The system entity that performs access control, by making decision requests and enforcing authorization decisions." ;
+    rv:recordId "XACML3#21" .
+
+ps:discover a rv:Stage ;
+    rdfs:label "Discover"@en ;
+    skos:definition "A party finds out what another party offers or requires: metadata, endpoints, capabilities, lists."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-11>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-248>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/au-cdr-61>,
+        <https://w3id.org/agentic-banking-authz/process/ev/authzen-85>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-128>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-466>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-485>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-7>,
+        <https://w3id.org/agentic-banking-authz/process/ev/in-aa-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-137>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-9>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-150>,
+        <https://w3id.org/agentic-banking-authz/process/ev/openfga-10>,
+        <https://w3id.org/agentic-banking-authz/process/ev/openfga-9>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-127>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-78>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc9728-10>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc9728-50>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc9728-89> ;
+    rv:order 2 ;
+    rv:precedes ps:authorize ;
+    rv:recordCount 520 ;
+    rv:sourceCount 46 .
+
+ps:record a rv:Stage ;
+    rdfs:label "Record"@en ;
+    skos:definition "What happened is logged, evidenced, reported or reviewed."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-157>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-159>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-163>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-165>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-201>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-262>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-21>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-358>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-424>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-dora-inc-its-148>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-dora-inc-its-150>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-44>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-56>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-gdpr-8>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-127>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fapi2-sec-126>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-21>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-56>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-295>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-341>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-346>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-103>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-104>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-105>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-23>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-64>,
+        <https://w3id.org/agentic-banking-authz/process/ev/id-jag-125>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-121>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-99>,
+        <https://w3id.org/agentic-banking-authz/process/ev/imda-mgf-agentic-36>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-19>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-20>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-21>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-n644-27>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-safr-4>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-13>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-77>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-tools-46>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-55>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-53>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-36>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-83>,
+        <https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-125>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-162>,
+        <https://w3id.org/agentic-banking-authz/process/ev/psd2-109>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-62>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-78>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-8>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-121>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-68>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-76>,
+        <https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-122> ;
+    rv:order 6 ;
+    rv:precedes ps:revoke ;
+    rv:recordCount 1668 ;
+    rv:sourceCount 78 .
+
+ps:register a rv:Stage ;
+    rdfs:label "Register"@en ;
+    skos:definition "An agent, client, tool or provider is entered into a registry, accredited or onboarded so that it can be recognised."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/au-cdr-81>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-189>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cedar-8>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ciba-93>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-379>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-484>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-107>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-accounts-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-roles-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-119>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-145>,
+        <https://w3id.org/agentic-banking-authz/process/ev/gleif-l2-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-56>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-6>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-124>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-46>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-47>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-143>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-205>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-cc-5>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-85>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-86>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-25>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-26>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-airmf-29>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-13>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-26>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-128>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-17>,
+        <https://w3id.org/agentic-banking-authz/process/ev/pra-ss1-23-29>,
+        <https://w3id.org/agentic-banking-authz/process/ev/psd2-43>,
+        <https://w3id.org/agentic-banking-authz/process/ev/psd2-97>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-124>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-67>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-18>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-psa-31>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-psa-35>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-138>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-62>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-63>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-6>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-8>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-6> ;
+    rv:order 1 ;
+    rv:precedes ps:discover ;
+    rv:recordCount 1415 ;
+    rv:sourceCount 81 .
+
+ps:invoke a rv:Stage ;
+    rdfs:label "Invoke"@en ;
+    skos:definition "The agent uses the authority: a call, request, initiation or tool execution."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-117>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-121>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-126>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-10>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-133>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-219>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-221>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-225>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-395>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-401>,
+        <https://w3id.org/agentic-banking-authz/process/ev/in-aa-26>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-5>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-133>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-pay-136>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-airm-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-208>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-51>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-tools-53>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-14>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-72>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-23>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-58>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-166>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-79>,
+        <https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-52>,
+        <https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-59>,
+        <https://w3id.org/agentic-banking-authz/process/ev/psd2-98>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-90>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc9449-77>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-psa-11>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-psa-36>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-141>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-69>,
+        <https://w3id.org/agentic-banking-authz/process/ev/txn-tokens-126>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-50>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-51>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-94>,
+        <https://w3id.org/agentic-banking-authz/process/ev/xacml3-156>,
+        <https://w3id.org/agentic-banking-authz/process/ev/xacml3-21> ;
+    rv:order 5 ;
+    rv:precedes ps:decide ;
+    rv:recordCount 745 ;
+    rv:sourceCount 69 .
+
+ps:decide a rv:Stage ;
+    rdfs:label "Decide"@en ;
+    skos:definition "A decision point evaluates the request against policy, limits or risk and permits, denies or escalates."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-138>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-152>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-271>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-oprules-95>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-193>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-194>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-307>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ciba-184>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-2>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-351>,
+        <https://w3id.org/agentic-banking-authz/process/ev/dora-79>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-124>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-144>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-228>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-73>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-12>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-68>,
+        <https://w3id.org/agentic-banking-authz/process/ev/ietf-scitt-75>,
+        <https://w3id.org/agentic-banking-authz/process/ev/imda-mgf-agentic-58>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-33>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-47>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-arch-30>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-ema-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-schema-75>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-14>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-9>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-airmf-28>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-30>,
+        <https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-72>,
+        <https://w3id.org/agentic-banking-authz/process/ev/oidf-agentic-iam-85>,
+        <https://w3id.org/agentic-banking-authz/process/ev/opa-28>,
+        <https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-36>,
+        <https://w3id.org/agentic-banking-authz/process/ev/psd2-80>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-66>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-67>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-73>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-75>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-78>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-59>,
+        <https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-148>,
+        <https://w3id.org/agentic-banking-authz/process/ev/xacml3-10>,
+        <https://w3id.org/agentic-banking-authz/process/ev/xacml3-208> ;
+    rv:order 4 ;
+    rv:precedes ps:record ;
+    rv:recordCount 1578 ;
+    rv:sourceCount 83 .
+
+ps:revoke a rv:Stage ;
+    rdfs:label "Revoke"@en ;
+    skos:definition "Authority ends or is cut: revocation, expiry, withdrawal, suspension, kill switch, decommissioning."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-156>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-240>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-267>,
+        <https://w3id.org/agentic-banking-authz/process/ev/au-cdr-26>,
+        <https://w3id.org/agentic-banking-authz/process/ev/au-cdr-33>,
+        <https://w3id.org/agentic-banking-authz/process/ev/au-cdr-34>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-44>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-260>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-ngpsd2-261>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-188>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-279>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-280>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-483>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eba-ict-gl-15>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-371>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-31>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-48>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-162-57>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-38>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-38>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63b-61>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nydfs-500-85>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-143>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-191>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-aisvs-65>,
+        <https://w3id.org/agentic-banking-authz/process/ev/pra-ss2-21-42>,
+        <https://w3id.org/agentic-banking-authz/process/ev/prov-o-6>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc3161-119>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc3161-97>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc3161-98>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-139>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-140>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc7009-51>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-eta-42>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-31>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-50>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-73>,
+        <https://w3id.org/agentic-banking-authz/process/ev/spiffe-99>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-rw-48>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-93>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-psrs2017-97>,
+        <https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-144>,
+        <https://w3id.org/agentic-banking-authz/process/ev/w3c-vc2-61> ;
+    rv:order 7 ;
+    rv:recordCount 563 ;
+    rv:sourceCount 66 .
+
+ps:authorize a rv:Stage ;
+    rdfs:label "Authorize"@en ;
+    skos:definition "Authority is established: authentication, consent, grant, scope, delegation, credential issue."@en ;
+    rv:evidence <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-18>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-19>,
+        <https://w3id.org/agentic-banking-authz/process/ev/a2a-spec-246>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-21>,
+        <https://w3id.org/agentic-banking-authz/process/ev/berlin-mcm-27>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-176>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-206>,
+        <https://w3id.org/agentic-banking-authz/process/ev/bian-sl-304>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-349>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-366>,
+        <https://w3id.org/agentic-banking-authz/process/ev/cyclonedx-mlbom-417>,
+        <https://w3id.org/agentic-banking-authz/process/ev/dora-43>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eba-ict-gl-49>,
+        <https://w3id.org/agentic-banking-authz/process/ev/eu-rts-sca-103>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fibo-50>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-322>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-343>,
+        <https://w3id.org/agentic-banking-authz/process/ev/fx-global-code-97>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-13>,
+        <https://w3id.org/agentic-banking-authz/process/ev/hkma-oapi-55>,
+        <https://w3id.org/agentic-banking-authz/process/ev/in-aa-19>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-108>,
+        <https://w3id.org/agentic-banking-authz/process/ev/iso20022-mandate-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-eupg-5>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mas-trm-51>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-arch-23>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-authz-139>,
+        <https://w3id.org/agentic-banking-authz/process/ev/mcp-ext-cc-25>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-207-40>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-53-47>,
+        <https://w3id.org/agentic-banking-authz/process/ev/nist-800-63-4-8>,
+        <https://w3id.org/agentic-banking-authz/process/ev/odrl22-16>,
+        <https://w3id.org/agentic-banking-authz/process/ev/odrl22-3>,
+        <https://w3id.org/agentic-banking-authz/process/ev/odrl22-77>,
+        <https://w3id.org/agentic-banking-authz/process/ev/omg-commons-41>,
+        <https://w3id.org/agentic-banking-authz/process/ev/omg-commons-45>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-145>,
+        <https://w3id.org/agentic-banking-authz/process/ev/owasp-agentic-top10-180>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-19>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc6749-65>,
+        <https://w3id.org/agentic-banking-authz/process/ev/rfc9396-60>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-csa-agentic-70>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-1>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-60>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-pdpa-63>,
+        <https://w3id.org/agentic-banking-authz/process/ev/sg-psa-9>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-rw-46>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-63>,
+        <https://w3id.org/agentic-banking-authz/process/ev/uk-ob-vrp-91> ;
+    rv:order 3 ;
+    rv:precedes ps:invoke ;
+    rv:recordCount 3174 ;
+    rv:sourceCount 89 .
+

@@ -1,0 +1,289 @@
+{
+ "id": "EU-RTS-SCA",
+ "title": "RTS on SCA (Reg 2018/389)",
+ "issuer": "EU",
+ "version": "Delegated Regulation (EU) 2018/389, OJ L 69, 13.3.2018 (original text)",
+ "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "../concept/AccountInformationServiceProvider.json",
+   "records": [
+    "EU-RTS-SCA#61",
+    "EU-RTS-SCA#62",
+    "EU-RTS-SCA#63",
+    "EU-RTS-SCA#64",
+    "EU-RTS-SCA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "EU-RTS-SCA#1",
+    "EU-RTS-SCA#65",
+    "EU-RTS-SCA#66",
+    "EU-RTS-SCA#67",
+    "EU-RTS-SCA#68",
+    "EU-RTS-SCA#69",
+    "EU-RTS-SCA#70",
+    "EU-RTS-SCA#71",
+    "EU-RTS-SCA#72",
+    "EU-RTS-SCA#73",
+    "EU-RTS-SCA#74",
+    "EU-RTS-SCA-C08#219"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionPsd2AndOpenBankingEu",
+   "label": "Authenticated session",
+   "url": "../concept/AuthenticatedSessionPsd2AndOpenBankingEu.json",
+   "records": [
+    "EU-RTS-SCA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationFactor",
+   "label": "Authentication factor",
+   "url": "../concept/AuthenticationFactor.json",
+   "records": [
+    "EU-RTS-SCA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd202e06ae8",
+   "label": "Authentication code",
+   "url": "../concept/Cnd202e06ae8.json",
+   "records": [
+    "EU-RTS-SCA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CompetentAuthority",
+   "label": "Competent authority",
+   "url": "../concept/CompetentAuthority.json",
+   "records": [
+    "EU-RTS-SCA#80",
+    "EU-RTS-SCA#81"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+   "label": "Payment consent",
+   "url": "../concept/ConsentUkPayments.json",
+   "records": [
+    "EU-RTS-SCA-C08#499"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+   "label": "Credit transfer",
+   "url": "../concept/CreditTransfer.json",
+   "records": [
+    "EU-RTS-SCA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DedicatedPaymentProcessOrProtocol",
+   "label": "Dedicated payment process or protocol",
+   "url": "../concept/DedicatedPaymentProcessOrProtocol.json",
+   "records": [
+    "EU-RTS-SCA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ExemptionMonitoringRecord",
+   "label": "Exemption monitoring record",
+   "url": "../concept/ExemptionMonitoringRecord.json",
+   "records": [
+    "EU-RTS-SCA#21",
+    "EU-RTS-SCA-C08#173"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Interface",
+   "label": "interface",
+   "url": "../concept/Interface.json",
+   "records": [
+    "EU-RTS-SCA#87",
+    "EU-RTS-SCA#88",
+    "EU-RTS-SCA#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+   "label": "Trusted beneficiaries",
+   "url": "../concept/ListOfTrustedBeneficiary.json",
+   "records": [
+    "EU-RTS-SCA#164",
+    "EU-RTS-SCA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LowValueTransaction",
+   "label": "Low-value transaction",
+   "url": "../concept/LowValueTransaction.json",
+   "records": [
+    "EU-RTS-SCA#24"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Payee",
+   "label": "Payee",
+   "url": "../concept/Payee.json",
+   "records": [
+    "EU-RTS-SCA#164"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payer",
+   "url": "../concept/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "EU-RTS-SCA#5",
+    "EU-RTS-SCA#91"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "EU-RTS-SCA#92",
+    "EU-RTS-SCA#93",
+    "EU-RTS-SCA#94"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "../concept/PaymentServiceProvider.json",
+   "records": [
+    "EU-RTS-SCA#100",
+    "EU-RTS-SCA#101",
+    "EU-RTS-SCA#102",
+    "EU-RTS-SCA#103",
+    "EU-RTS-SCA#104",
+    "EU-RTS-SCA#105",
+    "EU-RTS-SCA#106",
+    "EU-RTS-SCA#107",
+    "EU-RTS-SCA#108",
+    "EU-RTS-SCA#109",
+    "EU-RTS-SCA#110",
+    "EU-RTS-SCA#111",
+    "EU-RTS-SCA#112",
+    "EU-RTS-SCA#113",
+    "EU-RTS-SCA#114",
+    "EU-RTS-SCA#115",
+    "EU-RTS-SCA#116",
+    "EU-RTS-SCA#117",
+    "EU-RTS-SCA#118",
+    "EU-RTS-SCA#119",
+    "EU-RTS-SCA#120",
+    "EU-RTS-SCA#121",
+    "EU-RTS-SCA#122",
+    "EU-RTS-SCA#123",
+    "EU-RTS-SCA#124",
+    "EU-RTS-SCA#125",
+    "EU-RTS-SCA#126",
+    "EU-RTS-SCA#127",
+    "EU-RTS-SCA#128",
+    "EU-RTS-SCA#129",
+    "EU-RTS-SCA#130",
+    "EU-RTS-SCA#131",
+    "EU-RTS-SCA#132",
+    "EU-RTS-SCA#133",
+    "EU-RTS-SCA#134",
+    "EU-RTS-SCA#135",
+    "EU-RTS-SCA#136",
+    "EU-RTS-SCA#137",
+    "EU-RTS-SCA#138",
+    "EU-RTS-SCA#139",
+    "EU-RTS-SCA#140",
+    "EU-RTS-SCA#141",
+    "EU-RTS-SCA#142",
+    "EU-RTS-SCA#143",
+    "EU-RTS-SCA#144",
+    "EU-RTS-SCA#145",
+    "EU-RTS-SCA#146",
+    "EU-RTS-SCA#147",
+    "EU-RTS-SCA#148",
+    "EU-RTS-SCA#149",
+    "EU-RTS-SCA#150",
+    "EU-RTS-SCA#151",
+    "EU-RTS-SCA#95",
+    "EU-RTS-SCA#96",
+    "EU-RTS-SCA#97",
+    "EU-RTS-SCA#98",
+    "EU-RTS-SCA#99",
+    "EU-RTS-SCA-C08R#796"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalizedSecurityCredential",
+   "label": "Personalised security credentials",
+   "url": "../concept/PersonalizedSecurityCredential.json",
+   "records": [
+    "EU-RTS-SCA#152",
+    "EU-RTS-SCA#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+   "label": "Qualified certificate",
+   "url": "../concept/QualifiedCertificate.json",
+   "records": [
+    "EU-RTS-SCA#155",
+    "EU-RTS-SCA#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeriesOfRecurringTransaction",
+   "label": "Recurring transactions",
+   "url": "../concept/SeriesOfRecurringTransaction.json",
+   "records": [
+    "EU-RTS-SCA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthentication",
+   "label": "SCA",
+   "url": "../concept/StrongCustomerAuthentication.json",
+   "records": [
+    "EU-RTS-SCA#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthenticationExemption",
+   "label": "SCA exemption",
+   "url": "../concept/StrongCustomerAuthenticationExemption.json",
+   "records": [
+    "EU-RTS-SCA#38"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionMonitoringMechanism",
+   "label": "Transaction monitoring mechanism",
+   "url": "../concept/TransactionMonitoringMechanism.json",
+   "records": [
+    "EU-RTS-SCA#157",
+    "EU-RTS-SCA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionRiskAnalysis",
+   "label": "Transaction risk analysis",
+   "url": "../concept/TransactionRiskAnalysis.json",
+   "records": [
+    "EU-RTS-SCA#47",
+    "EU-RTS-SCA-C08#158",
+    "EU-RTS-SCA-C08#695"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VirtualDocument",
+ "localName": "VirtualDocument",
+ "label": "Virtual document",
+ "definition": "A document whose location under data is controlled by the policies themselves through the package directive",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/computedBy",
+    "label": "computedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA-C08#51",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "OPA lets you query for both base and virtual documents"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd7e2d69c70",
+    "fromLabel": "Query",
+    "fromUrl": "Cnd7e2d69c70.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPA#12",
+   "source": "OPA",
+   "section": null,
+   "url": "https://www.openpolicyagent.org/docs/philosophy"
+  },
+  {
+   "kind": "term",
+   "record": "OPA#12",
+   "source": "OPA",
+   "section": "term: virtual document",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "On the other hand, the location of virtual documents under `data` is controlled by policies themselves using the `package` directive in the language."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

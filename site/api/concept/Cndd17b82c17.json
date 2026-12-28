@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cndd17b82c17",
+ "localName": "Cndd17b82c17",
+ "label": "Type-bound public access",
+ "definition": "A constraint that is a wildcard user meaning every object of a type when used in a relationship tuple",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#335",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "type bound public access (represented by `<type>:*`) is a special OpenFGA syntax meaning “every object of \\[type\\]” when invoked as a user within a relationship tuple"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn435613fa4b",
+    "fromLabel": "Relationship tuple",
+    "fromUrl": "Cn435613fa4b.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#18",
+   "source": "OPENFGA",
+   "section": "term: Type bound public access",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "is a special OpenFGA syntax meaning “every object of \\[type\\]” when invoked as a user within a relationship tuple."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

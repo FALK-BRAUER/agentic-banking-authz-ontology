@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn735e5493a1",
+ "localName": "Cn735e5493a1",
+ "label": "Auditor",
+ "definition": "A party role whose holder checks the correctness and consistency of all transparent statements, or the transparent statement sequence, issued by a transparency service",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/validates",
+    "label": "validates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparentStatement",
+    "targetLabel": "Transparent statement",
+    "targetUrl": "TransparentStatement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#3",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Auditor: an entity that checks the correctness and consistency of all Transparent Statements, or the transparent Statement Sequence, issued by a TS."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#3",
+   "source": "IETF-SCITT",
+   "section": "term: auditor",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Auditor: an entity that checks the correctness and consistency of all Transparent Statements, or the transparent Statement Sequence, issued by a TS."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

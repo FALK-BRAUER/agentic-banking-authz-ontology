@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn93551ae3eb",
+ "localName": "Cn93551ae3eb",
+ "label": "Qualified electronic seal certificate",
+ "definition": "An eIDAS qualified certificate that has the QSealC profile of ETSI TS 119 495 and is used by a TPP to seal application-level messages",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1942",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The TPP needs a qualified certificate for electronic seals"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+    "fromLabel": "TPP",
+    "fromUrl": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#9",
+   "source": "BERLIN-OPRULES",
+   "section": "term: qsealc",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The profile of these certificates (QSealC profile) is specified by the technical specification [TS 119 495] of ETSI."
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

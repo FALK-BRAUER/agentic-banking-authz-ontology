@@ -1,0 +1,184 @@
+{
+ "id": "MCP-EXT-EMA",
+ "title": "MCP authorization extension: Enterprise-Managed Authorization (stable)",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": "2026-07-28",
+ "url": "https://github.com/modelcontextprotocol/ext-auth",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "MCP-EXT-EMA#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "MCP-EXT-EMA#2",
+    "MCP-EXT-EMA#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+   "label": "Token response",
+   "url": "../concept/AccessTokenResponse.json",
+   "records": [
+    "MCP-EXT-EMA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+   "label": "Administrator-defined policy",
+   "url": "../concept/AdministratorDefinedPolicy.json",
+   "records": [
+    "MCP-EXT-EMA#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "MCP-EXT-EMA#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+   "label": "Client ID metadata document",
+   "url": "../concept/ClientIdMetadataDocument.json",
+   "records": [
+    "MCP-EXT-EMA#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+   "label": "ID-JAG",
+   "url": "../concept/IdJag.json",
+   "records": [
+    "MCP-EXT-EMA#26",
+    "MCP-EXT-EMA#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityAssertion",
+   "label": "Identity assertion",
+   "url": "../concept/IdentityAssertion.json",
+   "records": [
+    "MCP-EXT-EMA#6",
+    "MCP-EXT-EMA#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdpAuthorizationServer",
+   "label": "IdP authorization server",
+   "url": "../concept/IdpAuthorizationServer.json",
+   "records": [
+    "MCP-EXT-EMA#27",
+    "MCP-EXT-EMA#28",
+    "MCP-EXT-EMA#29",
+    "MCP-EXT-EMA#30",
+    "MCP-EXT-EMA#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "MCP-EXT-EMA#10",
+    "MCP-EXT-EMA#31",
+    "MCP-EXT-EMA#32",
+    "MCP-EXT-EMA#33",
+    "MCP-EXT-EMA#34"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "MCP-EXT-EMA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth20TokenResponse",
+   "label": "oauth 2 0 token response",
+   "url": "../concept/Oauth20TokenResponse.json",
+   "records": [
+    "MCP-EXT-EMA#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+   "label": "Protected resource metadata",
+   "url": "../concept/ProtectedResourceMetadata.json",
+   "records": [
+    "MCP-EXT-EMA#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "MCP-EXT-EMA#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+   "label": "Resource AS",
+   "url": "../concept/ResourceAuthorizationServer.json",
+   "records": [
+    "MCP-EXT-EMA#15",
+    "MCP-EXT-EMA#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SamlAssertion",
+   "label": "SAML assertion",
+   "url": "../concept/SamlAssertion.json",
+   "records": [
+    "MCP-EXT-EMA#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+   "label": "Subject token",
+   "url": "../concept/SubjectToken.json",
+   "records": [
+    "MCP-EXT-EMA#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeRequest",
+   "label": "Token exchange request",
+   "url": "../concept/TokenExchangeRequest.json",
+   "records": [
+    "MCP-EXT-EMA#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenExchangeResponse",
+   "label": "Token exchange response",
+   "url": "../concept/TokenExchangeResponse.json",
+   "records": [
+    "MCP-EXT-EMA#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserMcp",
+   "label": "Enterprise user",
+   "url": "../concept/UserMcp.json",
+   "records": [
+    "MCP-EXT-EMA#20"
+   ]
+  }
+ ]
+}

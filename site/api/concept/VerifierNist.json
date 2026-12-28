@@ -1,0 +1,180 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/VerifierNist",
+ "localName": "VerifierNist",
+ "label": "Verifier",
+ "definition": "An entity that confirms the claimant's identity by verifying the claimant's possession and control of one or more authenticators using an authentication protocol",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnba09503cff",
+    "targetLabel": "Claimant",
+    "targetUrl": "Cnba09503cff.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#720",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "A verifier confirms the claimant’s identity by verifying the claimant’s possession and control of one or more authenticators"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/passesResultTo",
+    "label": "passesResultTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyNist",
+    "targetLabel": "relying party [NIST]",
+    "targetUrl": "RelyingPartyNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#28",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#28",
+   "source": "NIST-800-63-4",
+   "section": "term: verifier",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "A verifier confirms the claimant’s identity by verifying the claimant’s possession and control of one or more authenticators using an authentication protocol."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#66",
+   "source": "NIST-800-63-4",
+   "section": "2.1 Overview",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "To do this, the verifier needs to confirm the binding of the authenticators with the subscriber account and check that the subscriber account is active.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#67",
+   "source": "NIST-800-63-4",
+   "section": "2.3.2 Authentication Process",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The authentication process enables an RP to trust that a claimant is who they say they are to some level of assurance.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63-4#68",
+   "source": "NIST-800-63-4",
+   "section": "3.3.2.2 Authentication Assurance Level",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Verifiers are expected to make multi-factor authentication options available at AAL1 and encourage their use.",
+   "verb": "expected",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#48",
+   "source": "NIST-800-63B",
+   "section": "2.3.2 Authenticator and Verifier Requirements",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "All authentication and reauthentication processes at AAL3 SHALL demonstrate authentication intent from at least one authenticator",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#49",
+   "source": "NIST-800-63B",
+   "section": "2.1.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "An inactivity timeout MAY be applied but is not required at AAL1.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#50",
+   "source": "NIST-800-63B",
+   "section": "2.2.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Periodic reauthentication of subscriber sessions SHALL be performed, as described in Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which SHOULD be no more than 24 hours at AAL2.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#51",
+   "source": "NIST-800-63B",
+   "section": "2.1.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Periodic reauthentication of subscriber sessions SHALL be performed, as described in Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which SHOULD be no more than 30 days at AAL1.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#52",
+   "source": "NIST-800-63B",
+   "section": "2.3.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "Periodic reauthentication of subscriber sessions SHALL be performed, as described in Sec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12 hours.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#53",
+   "source": "NIST-800-63B",
+   "section": "2.2.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "The inactivity timeout SHOULD be no more than 1 hour.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#54",
+   "source": "NIST-800-63B",
+   "section": "2.3.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3 reauthentication requirements are the same as for initial authentication at AAL3.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-63B#55",
+   "source": "NIST-800-63B",
+   "section": "2.2.3 Reauthentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf",
+   "quote": "When the inactivity timeout has occurred but the overall timeout has not yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a successful password or biometric comparison in conjunction with the session secret, as described in Sec. 5.1.",
+   "verb": "MAY",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4",
+  "NIST-800-63B"
+ ]
+}

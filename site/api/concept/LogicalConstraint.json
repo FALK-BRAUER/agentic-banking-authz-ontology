@@ -1,0 +1,148 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+ "localName": "LogicalConstraint",
+ "label": "Logical constraint",
+ "definition": "A rule constraint that is a logical expression combining other constraints",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__logicalconstraint",
+    "label": "has refinement logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AssetCollection",
+    "fromLabel": "Asset collection",
+    "fromUrl": "AssetCollection.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_refinement__logicalconstraint",
+    "label": "has refinement logicalconstraint",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Partycollection",
+    "fromLabel": "Party collection",
+    "fromUrl": "Partycollection.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uid",
+   "label": "uid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#11",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#11",
+   "source": "ODRL22",
+   "section": "term: logical constraint",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "A logical expression that refines the semantics of an Action and Party/Asset Collection or declare the conditions applicable to a Rule."
+  }
+ ],
+ "sources": [
+  "ODRL22"
+ ]
+}

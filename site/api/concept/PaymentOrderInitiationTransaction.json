@@ -1,0 +1,243 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiationTransaction",
+ "localName": "PaymentOrderInitiationTransaction",
+ "label": "Payment order initiation transaction",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentAccount",
+    "targetLabel": "Payment account",
+    "targetUrl": "PaymentAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/credits",
+    "label": "credits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProductAgreement",
+    "targetLabel": "Product agreement",
+    "targetUrl": "ProductAgreement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProductAgreement",
+    "targetLabel": "Product agreement",
+    "targetUrl": "ProductAgreement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatedOnBehalfOf",
+    "label": "initiatedOnBehalfOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InvolvedParty",
+    "targetLabel": "involved party",
+    "targetUrl": "InvolvedParty.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderBankingServiceStandards",
+    "targetLabel": "Payment order (BIAN)",
+    "targetUrl": "PaymentOrderBankingServiceStandards.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount",
+   "label": "amount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/currency",
+   "label": "currency",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/customerreference",
+   "label": "customerreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/datetype",
+   "label": "datetype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/documentcontent",
+   "label": "documentcontent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/documentdirectoryentryinstancereference",
+   "label": "documentdirectoryentryinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payeebankreference",
+   "label": "payeebankreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payeeproductinstancereference",
+   "label": "payeeproductinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payeereference",
+   "label": "payeereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payerbankreference",
+   "label": "payerbankreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payerproductinstancereference",
+   "label": "payerproductinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payerreference",
+   "label": "payerreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentfeescharge",
+   "label": "paymentfeescharge",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentmechanism",
+   "label": "paymentmechanism",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentpurpose",
+   "label": "paymentpurpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymenttransactiontype",
+   "label": "paymenttransactiontype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/recurringpaymentcustomerreference",
+   "label": "recurringpaymentcustomerreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/recurringpaymentrecord",
+   "label": "recurringpaymentrecord",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#22",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#22",
+   "source": "BIAN-SL",
+   "section": "term: payment order initiation transaction",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#221",
+   "source": "BIAN-SL",
+   "section": "01-PaymentOrderInitiation-v14 paths ./PaymentOrderInitiation/Initiate",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#222",
+   "source": "BIAN-SL",
+   "section": "01-PaymentOrderInitiation-v14 paths ./Update",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#223",
+   "source": "BIAN-SL",
+   "section": "01-PaymentOrderInitiation-v14 paths ./Confirmation/Exchange",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

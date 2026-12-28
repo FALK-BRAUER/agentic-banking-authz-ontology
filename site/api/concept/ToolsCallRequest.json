@@ -1,0 +1,46 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolsCallRequest",
+ "localName": "ToolsCallRequest",
+ "label": "tools call request",
+ "definition": "When retrying the request with input responses, clients include `inputResponses` and, if provided by the server, `requestState` in the request parameters:",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/inputrespons",
+   "label": "inputrespons",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/requeststate",
+   "label": "requeststate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#14",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

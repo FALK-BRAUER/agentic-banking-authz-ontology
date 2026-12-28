@@ -1,0 +1,49 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/InformationAiGovernance",
+ "localName": "InformationAiGovernance",
+ "label": "information [AI governance]",
+ "definition": "at the latest at the time of the first interaction or exposure",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/time_of_provision_at_the_latest_first_interaction_or_exposure",
+   "label": "time_of_provision_at_the_latest_first_interaction_or_exposure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#14",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#45",
+   "source": "EU-AIA",
+   "section": "Art. 50(5) Transparency obligations",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "The information shall conform to the applicable accessibility requirements",
+   "verb": "shall",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

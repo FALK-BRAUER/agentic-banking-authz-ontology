@@ -1,0 +1,252 @@
+{
+ "id": "MAS-OUTSOURCING",
+ "title": "MAS Guidelines on Outsourcing (banks) / third-party risk",
+ "issuer": "MAS",
+ "version": "Guidelines on Outsourcing (Banks), December 2023",
+ "url": "https://www.mas.gov.sg/regulation/guidelines",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Auditor",
+   "label": "Auditor",
+   "url": "../concept/Auditor.json",
+   "records": [
+    "MAS-OUTSOURCING#2",
+    "MAS-OUTSOURCING#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+   "label": "Bank",
+   "url": "../concept/BankOperationalResilience.json",
+   "records": [
+    "MAS-OUTSOURCING#100",
+    "MAS-OUTSOURCING#101",
+    "MAS-OUTSOURCING#102",
+    "MAS-OUTSOURCING#103",
+    "MAS-OUTSOURCING#104",
+    "MAS-OUTSOURCING#167",
+    "MAS-OUTSOURCING#3",
+    "MAS-OUTSOURCING#45",
+    "MAS-OUTSOURCING#46",
+    "MAS-OUTSOURCING#47",
+    "MAS-OUTSOURCING#48",
+    "MAS-OUTSOURCING#49",
+    "MAS-OUTSOURCING#50",
+    "MAS-OUTSOURCING#51",
+    "MAS-OUTSOURCING#52",
+    "MAS-OUTSOURCING#53",
+    "MAS-OUTSOURCING#54",
+    "MAS-OUTSOURCING#55",
+    "MAS-OUTSOURCING#56",
+    "MAS-OUTSOURCING#57",
+    "MAS-OUTSOURCING#58",
+    "MAS-OUTSOURCING#59",
+    "MAS-OUTSOURCING#60",
+    "MAS-OUTSOURCING#61",
+    "MAS-OUTSOURCING#62",
+    "MAS-OUTSOURCING#63",
+    "MAS-OUTSOURCING#64",
+    "MAS-OUTSOURCING#65",
+    "MAS-OUTSOURCING#66",
+    "MAS-OUTSOURCING#67",
+    "MAS-OUTSOURCING#68",
+    "MAS-OUTSOURCING#69",
+    "MAS-OUTSOURCING#70",
+    "MAS-OUTSOURCING#71",
+    "MAS-OUTSOURCING#72",
+    "MAS-OUTSOURCING#73",
+    "MAS-OUTSOURCING#74",
+    "MAS-OUTSOURCING#75",
+    "MAS-OUTSOURCING#76",
+    "MAS-OUTSOURCING#77",
+    "MAS-OUTSOURCING#78",
+    "MAS-OUTSOURCING#79",
+    "MAS-OUTSOURCING#80",
+    "MAS-OUTSOURCING#81",
+    "MAS-OUTSOURCING#82",
+    "MAS-OUTSOURCING#83",
+    "MAS-OUTSOURCING#84",
+    "MAS-OUTSOURCING#85",
+    "MAS-OUTSOURCING#86",
+    "MAS-OUTSOURCING#87",
+    "MAS-OUTSOURCING#88",
+    "MAS-OUTSOURCING#89",
+    "MAS-OUTSOURCING#90",
+    "MAS-OUTSOURCING#91",
+    "MAS-OUTSOURCING#92",
+    "MAS-OUTSOURCING#93",
+    "MAS-OUTSOURCING#94",
+    "MAS-OUTSOURCING#95",
+    "MAS-OUTSOURCING#96",
+    "MAS-OUTSOURCING#97",
+    "MAS-OUTSOURCING#98",
+    "MAS-OUTSOURCING#99"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Board",
+   "label": "board",
+   "url": "../concept/Board.json",
+   "records": [
+    "MAS-OUTSOURCING#105",
+    "MAS-OUTSOURCING#106",
+    "MAS-OUTSOURCING#107",
+    "MAS-OUTSOURCING#108",
+    "MAS-OUTSOURCING#109",
+    "MAS-OUTSOURCING#110",
+    "MAS-OUTSOURCING#111",
+    "MAS-OUTSOURCING#112"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "MAS-OUTSOURCING#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0ac6d23f56",
+   "label": "Outsourcing management control group",
+   "url": "../concept/Cn0ac6d23f56.json",
+   "records": [
+    "MAS-OUTSOURCING#9",
+    "MAS-OUTSOURCING-C08#816"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn171c9ad841",
+   "label": "Outsourcing register",
+   "url": "../concept/Cn171c9ad841.json",
+   "records": [
+    "MAS-OUTSOURCING#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8b592851eb",
+   "label": "Regulator's agent",
+   "url": "../concept/Cn8b592851eb.json",
+   "records": [
+    "MAS-OUTSOURCING#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8df3394779",
+   "label": "Outsourcing agreement",
+   "url": "../concept/Cn8df3394779.json",
+   "records": [
+    "MAS-OUTSOURCING#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna6316f9a56",
+   "label": "Outsourcing management group",
+   "url": "../concept/Cna6316f9a56.json",
+   "records": [
+    "MAS-OUTSOURCING#10",
+    "MAS-OUTSOURCING-C08#812"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DueDiligence",
+   "label": "Due diligence",
+   "url": "../concept/DueDiligence.json",
+   "records": [
+    "MAS-OUTSOURCING#113",
+    "MAS-OUTSOURCING#114",
+    "MAS-OUTSOURCING#115",
+    "MAS-OUTSOURCING#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+   "label": "MAS",
+   "url": "../concept/MasOperationalResilience.json",
+   "records": [
+    "MAS-OUTSOURCING#118",
+    "MAS-OUTSOURCING#119",
+    "MAS-OUTSOURCING#120",
+    "MAS-OUTSOURCING#121",
+    "MAS-OUTSOURCING#122",
+    "MAS-OUTSOURCING#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/NotificationOfSubContractorEngagement",
+   "label": "Sub-contractor engagement notification",
+   "url": "../concept/NotificationOfSubContractorEngagement.json",
+   "records": [
+    "MAS-OUTSOURCING#28",
+    "MAS-OUTSOURCING-C08#713"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OutsourcingArrangement",
+   "label": "Outsourcing arrangement",
+   "url": "../concept/OutsourcingArrangement.json",
+   "records": [
+    "MAS-OUTSOURCING#131",
+    "MAS-OUTSOURCING#132",
+    "MAS-OUTSOURCING#133",
+    "MAS-OUTSOURCING#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ReviewFrequency",
+   "label": "Review frequency",
+   "url": "../concept/ReviewFrequency.json",
+   "records": [
+    "MAS-OUTSOURCING#135",
+    "MAS-OUTSOURCING#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+   "label": "Senior management",
+   "url": "../concept/SeniorManagement.json",
+   "records": [
+    "MAS-OUTSOURCING#12",
+    "MAS-OUTSOURCING#136",
+    "MAS-OUTSOURCING#137",
+    "MAS-OUTSOURCING#138",
+    "MAS-OUTSOURCING#139",
+    "MAS-OUTSOURCING#140",
+    "MAS-OUTSOURCING#141"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceProviderOperationalResilience",
+   "label": "Service provider",
+   "url": "../concept/ServiceProviderOperationalResilience.json",
+   "records": [
+    "MAS-OUTSOURCING#13",
+    "MAS-OUTSOURCING#142",
+    "MAS-OUTSOURCING#143",
+    "MAS-OUTSOURCING-C08R#714"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubContracting",
+   "label": "Sub-contracting",
+   "url": "../concept/SubContracting.json",
+   "records": [
+    "MAS-OUTSOURCING#167"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubContractor",
+   "label": "Sub-contractor",
+   "url": "../concept/SubContractor.json",
+   "records": [
+    "MAS-OUTSOURCING#15",
+    "MAS-OUTSOURCING#153",
+    "MAS-OUTSOURCING#154",
+    "MAS-OUTSOURCING#155"
+   ]
+  }
+ ]
+}

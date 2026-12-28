@@ -1,0 +1,130 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/StatusPolicyEngines",
+ "localName": "StatusPolicyEngines",
+ "label": "Status",
+ "definition": "A record that represents the status of an authorization decision result",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cncc1048ece5",
+    "targetLabel": "Result",
+    "targetUrl": "Cncc1048ece5.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#29",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The \\<Status\\> element represents the status of the authorization decision result."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn2f858a2f1c",
+    "targetLabel": "Status code",
+    "targetUrl": "Cn2f858a2f1c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3-C08#4755",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "\\<xs:complexType name=\"StatusType\"\\> \\<xs:sequence\\> \\<xs:element ref=\"xacml:StatusCode\"/\\>"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasStatus",
+    "label": "has status",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#29",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "represents the status of the authorization decision result."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Decision",
+    "fromLabel": "Policy decision",
+    "fromUrl": "Decision.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statuscode",
+   "label": "statuscode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusdetail",
+   "label": "statusdetail",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/statusmessage",
+   "label": "statusmessage",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "XACML3#29",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#29",
+   "source": "XACML3",
+   "section": "term: Status",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<Status\\> element represents the status of the authorization decision result."
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#199",
+   "source": "XACML3",
+   "section": "7.19.3 Missing attributes",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "In this case, the \\<Status\\> element MAY list the names and data-types of any attributes that are needed by the PDP to refine its decision (see Section 5.58).",
+   "verb": "MAY",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

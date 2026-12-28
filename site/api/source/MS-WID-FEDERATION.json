@@ -1,0 +1,20 @@
+{
+ "id": "MS-WID-FEDERATION",
+ "title": "Workload Identity Federation - Microsoft Entra Workload ID (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FederatedTrustRule",
+   "label": "federated trust rule",
+   "url": "../concept/FederatedTrustRule.json",
+   "records": [
+    "How it works"
+   ]
+  }
+ ]
+}

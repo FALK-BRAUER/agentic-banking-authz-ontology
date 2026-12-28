@@ -1,0 +1,137 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+ "localName": "UserNist",
+ "label": "System user",
+ "definition": "A party role that is uniquely identified and authenticated to access an institution's information systems, including technical users",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn400f8efde0",
+   "label": "Organisational user",
+   "url": "Cn400f8efde0.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+   "label": "Privileged user",
+   "url": "PrivilegedUser.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SystemNist",
+    "targetLabel": "system [NIST]",
+    "targetUrl": "SystemNist.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#25840",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "user Individual, or (system) process acting on behalf of an individual, authorized to access a system."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mayAssume",
+    "label": "mayAssume",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+    "targetLabel": "Role (access control)",
+    "targetUrl": "RoleAiGovernanceNistPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53#16",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "allowing only authorized accesses for users (or processes acting on behalf of users)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn08a0ef0825",
+    "fromLabel": "Process acting for a user",
+    "fromUrl": "Cn08a0ef0825.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProcessNist",
+    "fromLabel": "Process",
+    "fromUrl": "ProcessNist.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-53#98",
+   "source": "NIST-800-53",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#98",
+   "source": "NIST-800-53",
+   "section": "term: user",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication]."
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#5",
+   "source": "EBA-ICT-GL",
+   "section": "term: user",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "where the term ‘user’ also includes technical users:"
+  },
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#6",
+   "source": "HKMA-TMG1",
+   "section": "term: user",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-53#98",
+   "source": "NIST-800-53",
+   "section": "IA-11 Re-authentication",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication].",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "HKMA-TMG1",
+  "NIST-800-53"
+ ]
+}

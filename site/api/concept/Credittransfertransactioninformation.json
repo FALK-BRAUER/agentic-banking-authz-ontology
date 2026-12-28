@@ -1,0 +1,145 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+ "localName": "Credittransfertransactioninformation",
+ "label": "Credit transfer transaction information",
+ "definition": "A message block that provides information on the individual transactions included in the message",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasExchangeRateInfo",
+    "label": "hasExchangeRateInfo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Exchangerateinformation",
+    "targetLabel": "Exchange rate information",
+    "targetUrl": "Exchangerateinformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPaymentTypeInfo",
+    "label": "has payment type info",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+    "targetLabel": "Payment type information",
+    "targetUrl": "Paymenttypeinformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Amounttype4choice",
+    "targetLabel": "Amount type choice",
+    "targetUrl": "Amounttype4choice.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#272",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"CreditTransferTransaction76\"> <xs:sequence> <xs:element name=\"PmtId\" type=\"PaymentIdentification6\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"PmtTpInf\" type=\"PaymentTypeInformation26\"/> <xs:element name=\"Amt\" type=\"AmountType4Choice\"/>"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Paymentidentification6",
+    "targetLabel": "Payment identification",
+    "targetUrl": "Paymentidentification6.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#272",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"CreditTransferTransaction76\"> <xs:sequence> <xs:element name=\"PmtId\" type=\"PaymentIdentification6\""
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Paymentinformation",
+    "fromLabel": "Payment information",
+    "fromUrl": "Paymentinformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/amount",
+   "label": "amount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditor",
+   "label": "creditor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditoraccount",
+   "label": "creditoraccount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/creditoragent",
+   "label": "creditoragent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentidentification",
+   "label": "paymentidentification",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#7",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#7",
+   "source": "ISO20022-PAY",
+   "section": "term: CreditTransferTransactionInformation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Provides information on the individual transaction(s) included in the message."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

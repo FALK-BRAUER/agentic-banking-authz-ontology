@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/SignatureSingaporePayments",
+ "localName": "SignatureSingaporePayments",
+ "label": "Signature",
+ "definition": "An identification method, electronic or otherwise, that identifies a person and indicates the intention of that person about the information in a record",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1353c8d1e9",
+   "label": "Secure electronic signature",
+   "url": "Cn1353c8d1e9.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Person",
+    "targetLabel": "Natural person",
+    "targetUrl": "Person.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#16",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "a method (electronic or otherwise) used to identify a person and to indicate the intention of that person in respect of the information contained in a record"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#16",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#16",
+   "source": "SG-ETA",
+   "section": "term: signature",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“signed” or “signature” means a method (electronic or otherwise) used to identify a person and to indicate the intention of that person in respect of the information contained in a record"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

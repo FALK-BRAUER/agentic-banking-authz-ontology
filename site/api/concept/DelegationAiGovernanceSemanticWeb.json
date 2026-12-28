@@ -1,0 +1,143 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DelegationAiGovernanceSemanticWeb",
+ "localName": "DelegationAiGovernanceSemanticWeb",
+ "label": "Delegation",
+ "definition": null,
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#10",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "the ability of one agent to decompose a complex task by delegating sub-tasks to other, more specialized agents."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DelegationChainOauth",
+    "fromLabel": "Delegation chain",
+    "fromUrl": "DelegationChainOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/qualifiedDelegation",
+    "label": "qualifiedDelegation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentSemanticWeb",
+    "fromLabel": "Agent (provenance)",
+    "fromUrl": "AgentSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/qualifiedDelegation",
+    "label": "qualifiedDelegation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/qualifiedDelegation",
+    "label": "qualifiedDelegation",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SoftwareAgent",
+    "fromLabel": "Software agent",
+    "fromUrl": "SoftwareAgent.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#11",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "fromLabel": "Mandate (agent)",
+    "fromUrl": "MandateAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-MGF-AGENTIC#36",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#133",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: Delegation",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Occurs when a high-privilege manager delegates tasks without applying least-privilege scoping"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#36",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: Delegation",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "PROV-O#4",
+   "source": "PROV-O",
+   "section": "term: Delegation",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "Delegation is the assignment of authority and responsibility to an agent (by itself or by another agent) to carry out a specific activity as a delegate or representative"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#36",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.1.2 Bound risks through design by defining agents limits and permissions / Agent identity",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#133",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI03 Identity and Privilege Abuse / Common Examples of the Vulnerability",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Occurs when a high-privilege manager delegates tasks without applying least-privilege scoping",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-MGF-AGENTIC",
+  "OWASP-AGENTIC-TOP10",
+  "PROV-O"
+ ]
+}

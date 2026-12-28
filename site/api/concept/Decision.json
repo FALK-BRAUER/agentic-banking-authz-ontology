@@ -1,0 +1,447 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+ "localName": "Decision",
+ "label": "Policy decision",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9c7c897ec5",
+   "label": "Evaluation result",
+   "url": "Cn9c7c897ec5.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasStatus",
+    "label": "has status",
+    "target": "https://w3id.org/agentic-banking-authz/ref/StatusPolicyEngines",
+    "targetLabel": "Status",
+    "targetUrl": "StatusPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#29",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "represents the status of the authorization decision result."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DecisionState",
+    "targetLabel": "DecisionState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "targetLabel": "PEP",
+    "targetUrl": "PolicyEnforcementPoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#5",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The result of evaluating applicable policy, returned by the PDP to the PEP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accompanies",
+    "label": "accompanies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#2",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "which is provided to the PEP with the decision of the PDP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn34162d51d7",
+    "fromLabel": "Advice",
+    "fromUrl": "Cn34162d51d7.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accompanies",
+    "label": "accompanies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#16",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "that should be performed by the PEP in conjunction with the enforcement of an authorization decision"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4f93cd376b",
+    "fromLabel": "Obligation",
+    "fromUrl": "Cn4f93cd376b.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#21",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that performs access control, by making decision requests and enforcing authorization decisions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+    "fromLabel": "Resource server",
+    "fromUrl": "ResourceServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforces__decision",
+    "label": "enforces",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#5",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The result of evaluating applicable policy, returned by the PDP to the PEP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207-C08#811",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "The policy engine makes and logs the decision (as approved, or denied)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+    "fromLabel": "Policy engine",
+    "fromUrl": "PolicyEngine.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasDecision",
+    "label": "hasDecision",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePolicyEngines",
+    "fromLabel": "Authorization response (policy engine)",
+    "fromUrl": "AuthorizationResponsePolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#6",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "It ultimately produces an ***authorization response*** that consists of the decision (`Allow` or `Deny`), and the list of ***determining policies*** that are the reasons for that decision."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponsePolicyEngines",
+    "fromLabel": "Authorization response (policy engine)",
+    "fromUrl": "AuthorizationResponsePolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#3",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn7eb0296251",
+    "fromLabel": "Access evaluations response",
+    "fromUrl": "Cn7eb0296251.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162-C08#1854",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "access decisions can be captured in required audit records"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+    "fromLabel": "Audit record",
+    "fromUrl": "Cne3d6541222.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/renders",
+    "label": "renders",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#26",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The \\<Result\\> element represents an authorization decision result."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cncc1048ece5",
+    "fromLabel": "Result",
+    "fromUrl": "Cncc1048ece5.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#10",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The request by a PEP to a PDP to render an authorization decision"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn2e746f7962",
+    "fromLabel": "Decision request",
+    "fromUrl": "Cn2e746f7962.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPA-C08R2#55",
+      "source": "OPA",
+      "section": null,
+      "url": "https://www.openpolicyagent.org/docs/philosophy",
+      "quote": "On the other hand, base documents can also be pushed or pulled into OPA *synchronously* when your software queries OPA for policy decisions."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnd7e2d69c70",
+    "fromLabel": "Query",
+    "fromUrl": "Cnd7e2d69c70.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#58",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "the list of ***determining policies*** that are the reasons for that decision."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/DeterminingPolicy",
+    "fromLabel": "Determining policy",
+    "fromUrl": "DeterminingPolicy.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/context",
+   "label": "context",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/decision",
+   "label": "decision",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/value",
+   "label": "value",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AUTHZEN#7",
+   "source": "AUTHZEN",
+   "section": null,
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#76",
+   "source": "CEDAR",
+   "section": "term: Decision",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "producing a decision to **allow** or **deny** the request."
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#5",
+   "source": "XACML3",
+   "section": "term: Authorization decision",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The result of evaluating applicable policy, returned by the PDP to the PEP."
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#7",
+   "source": "AUTHZEN",
+   "section": "term: Decision",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-53#2",
+   "source": "NIST-800-53",
+   "section": "term: Access control decision",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "[Assignment: organization-defined access control decisions] are applied to each access request prior to access enforcement."
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#78",
+   "source": "AUTHZEN",
+   "section": "5.5 Decision",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#79",
+   "source": "AUTHZEN",
+   "section": "5.5.1 Decision Context",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "AUTHZEN#80",
+   "source": "AUTHZEN",
+   "section": "7.1.2.1 Evaluations semantics",
+   "url": "https://openid.net/specs/authorization-api-1_0.html",
+   "verb": "MAY",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "CEDAR",
+  "NIST-800-53",
+  "XACML3"
+ ]
+}

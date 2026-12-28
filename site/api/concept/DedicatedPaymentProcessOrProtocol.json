@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DedicatedPaymentProcessOrProtocol",
+ "localName": "DedicatedPaymentProcessOrProtocol",
+ "label": "Dedicated payment process or protocol",
+ "definition": "A payment process or protocol that is only made available to payers who are not consumers",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DedicatedPaymentProcessOrProtocolState",
+    "targetLabel": "DedicatedPaymentProcessOrProtocolState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/available_only_to_non_consumer",
+   "label": "available_only_to_non_consumer",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#4",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#4",
+   "source": "EU-RTS-SCA",
+   "section": "term: dedicated payment process or protocol",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "dedicated payment processes or protocols that are only made available to payers who are not consumers"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

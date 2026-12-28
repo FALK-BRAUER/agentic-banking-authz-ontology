@@ -1,0 +1,175 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+ "localName": "EntityPolicyEngines",
+ "label": "Cedar entity",
+ "definition": "A record that represents a principal, resource or other object with attributes known to the authorisation system",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/memberOf",
+    "label": "member of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#8",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Entities are referenced by their type and identifier, together called the entity’s *unique identifier* (UID)."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn18238f0573",
+    "fromLabel": "Entity UID",
+    "fromUrl": "Cn18238f0573.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#9",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "All entities with the same parent can be considered members of that group."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/GroupPolicyEngines",
+    "fromLabel": "Group (Cedar)",
+    "fromUrl": "GroupPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/memberOf",
+    "label": "member of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "fromLabel": "Cedar entity",
+    "fromUrl": "EntityPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "fromLabel": "Action",
+    "fromUrl": "Action.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalPolicyEngines",
+    "fromLabel": "Requester",
+    "fromUrl": "PrincipalPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representedAs",
+    "label": "represented as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+    "fromLabel": "Resource",
+    "fromUrl": "ResourcePolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/attribute",
+   "label": "attribute",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/parent",
+   "label": "parent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/unique_identifier",
+   "label": "unique_identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#28",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#28",
+   "source": "CEDAR",
+   "section": "term: entity",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "Entities have attributes that correspond to information that’s known, such as information that’s stored in a database."
+  },
+  {
+   "kind": "obligation",
+   "record": "CEDAR#50",
+   "source": "CEDAR",
+   "section": "Entity",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "When creating entities, you should define the attributes that are useful to your scenario.",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

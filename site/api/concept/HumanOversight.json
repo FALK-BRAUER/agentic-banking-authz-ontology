@@ -1,0 +1,245 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOversight",
+ "localName": "HumanOversight",
+ "label": "Human oversight",
+ "definition": "A control in which humans review, approve, reject or modify an AI system's outputs and actions in order to prevent or minimise risks to health, safety or fundamental rights",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reviews",
+    "label": "reviews",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#22",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#8",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfcc588d21c",
+    "fromLabel": "Human overseer",
+    "fromUrl": "Cnfcc588d21c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/supports",
+    "label": "supports",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM-RTF#4",
+      "source": "MAS-AIRM-RTF",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn509b15510d",
+    "fromLabel": "Decision deferral",
+    "fromUrl": "Cn509b15510d.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/human_override_rate",
+   "label": "human_override_rate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mandatory_human_review_and_validation_of_ai_outputs_prior_to_use",
+   "label": "mandatory_human_review_and_validation_of_ai_outputs_prior_to_use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#5",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#5",
+   "source": "EU-AIA",
+   "section": "term: human oversight",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "Human oversight shall aim to prevent or minimise the risks to health, safety or fundamental rights"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#22",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: human oversight",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-FREE-AI#55",
+   "source": "RBI-FREE-AI",
+   "section": "term: human oversight",
+   "url": "https://www.rbi.org.in/",
+   "quote": "this should include human oversight, especially for medium and high-risk use cases and applications"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#7",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: human oversight",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#35",
+   "source": "MAS-AIRM",
+   "section": "term: human oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-AIA#44",
+   "source": "EU-AIA",
+   "section": "Art. 14 Human oversight (3)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "The oversight measures shall be commensurate with the risks, level of autonomy and context of use of the high-risk AI system",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#41",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3 Step 4 Monitor and re-test",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#42",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.2.1 Setting up the testing environment and harness",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "can",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#43",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.4 Continuously monitor and re-test",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "can",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#43",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.2.2 Design for meaningful human oversight",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#105",
+   "source": "MAS-AIRM",
+   "section": "5.9(a) Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#106",
+   "source": "MAS-AIRM",
+   "section": "5.9 Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#107",
+   "source": "MAS-AIRM",
+   "section": "5.9(c) Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#108",
+   "source": "MAS-AIRM",
+   "section": "5.9(d) Human Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#55",
+   "source": "RBI-FREE-AI",
+   "section": "Recommendation 16 – AI System Governance Framework",
+   "url": "https://www.rbi.org.in/",
+   "quote": "this should include human oversight, especially for medium and high-risk use cases and applications",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-FREE-AI#56",
+   "source": "RBI-FREE-AI",
+   "section": "4.4.49",
+   "url": "https://www.rbi.org.in/",
+   "quote": "human oversight remains a critical factor in medium-risk to high-risk tasks",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "EU-AIA",
+  "IMDA-AGENTIC-TESTKIT",
+  "IMDA-MGF-AGENTIC",
+  "MAS-AIRM",
+  "RBI-FREE-AI"
+ ]
+}

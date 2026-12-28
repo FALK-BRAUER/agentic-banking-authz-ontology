@@ -1,0 +1,138 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+ "localName": "Paymenttypeinformation",
+ "label": "Payment type information",
+ "definition": "A message block that provides further details of the type of payment",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Categorypurpose",
+    "targetLabel": "Category purpose",
+    "targetUrl": "Categorypurpose.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#945",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"PaymentTypeInformation26\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"InstrPrty\" type=\"Priority2Code\"/> <xs:element maxOccurs=\"unbounded\" minOccurs=\"0\" name=\"SvcLvl\" type=\"ServiceLevel8Choice\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"LclInstrm\" type=\"LocalInstrument2Choice\"/> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"CtgyPurp\" type=\"CategoryPurpose1Choice\"/>"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Servicelevel",
+    "targetLabel": "Service level",
+    "targetUrl": "Servicelevel.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#945",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"PaymentTypeInformation26\"> <xs:sequence> <xs:element maxOccurs=\"1\" minOccurs=\"0\" name=\"InstrPrty\" type=\"Priority2Code\"/> <xs:element maxOccurs=\"unbounded\" minOccurs=\"0\" name=\"SvcLvl\" type=\"ServiceLevel8Choice\"/>"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPaymentTypeInfo",
+    "label": "has payment type info",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Credittransfertransactioninformation",
+    "fromLabel": "Credit transfer transaction information",
+    "fromUrl": "Credittransfertransactioninformation.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPaymentTypeInfo",
+    "label": "has payment type info",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Paymentinformation",
+    "fromLabel": "Payment information",
+    "fromUrl": "Paymentinformation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/categorypurpose",
+   "label": "categorypurpose",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/instructionpriority",
+   "label": "instructionpriority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/localinstrument",
+   "label": "localinstrument",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/servicelevel",
+   "label": "servicelevel",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#24",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#24",
+   "source": "ISO20022-PAY",
+   "section": "term: PaymentTypeInformation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Provides further details of the type of payment."
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#153",
+   "source": "ISO20022-PAY",
+   "section": "3.3 Constraints",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "If PaymentTypeInformation is present, then CreditTransferTransactionInformation/ PaymentTypeInformation is not allowed.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

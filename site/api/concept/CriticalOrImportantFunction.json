@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CriticalOrImportantFunction",
+ "localName": "CriticalOrImportantFunction",
+ "label": "critical or important function",
+ "definition": "a function, the disruption of which would materially impair the financial performance of a financial entity, or the soundness or continuity of its services and activities",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "DORA · https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "source": "DORA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

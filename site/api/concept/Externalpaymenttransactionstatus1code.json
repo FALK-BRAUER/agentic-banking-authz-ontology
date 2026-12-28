@@ -1,0 +1,98 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Externalpaymenttransactionstatus1code",
+ "localName": "Externalpaymenttransactionstatus1code",
+ "label": "Payment transaction status code",
+ "definition": "A code that specifies the status of an individual payment instruction, as published in an external payment transaction status code set",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment order",
+    "targetUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#38998",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "6.2.3.32 ExternalPaymentTransactionStatus1Code Definition: Specifies the status of an individual payment instructions, as published in an external payment transaction status code set."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2069",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"NumberOfTransactionsPerStatus5\"> <xs:sequence> <xs:element name=\"DtldNbOfTxs\" type=\"Max15NumericText\"/> <xs:element name=\"DtldSts\" type=\"ExternalPaymentTransactionStatus1Code\"/>"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Numberoftransactionsperstatus5",
+    "fromLabel": "Number of transactions per status",
+    "fromUrl": "Numberoftransactionsperstatus5.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS-C08#2278",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The domestic-payment - payment-details must have one of the following `ExternalPaymentTransactionStatus1Code` code-set enumerations"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentDetails",
+    "fromLabel": "payment details",
+    "fromUrl": "PaymentDetails.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#13",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#13",
+   "source": "ISO20022-PAY",
+   "section": "term: ExternalPaymentTransactionStatus1Code",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Specifies the status of an individual payment instructions, as published in an external payment transaction status code set."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

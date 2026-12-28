@@ -1,0 +1,122 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+ "localName": "ConditionPolicyEngines",
+ "label": "Condition",
+ "definition": "A constraint that is an expression of predicates evaluating to a boolean outcome",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#4",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "conditioned upon the evaluation of a [condition]"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn1643bdc1d1",
+    "fromLabel": "Conditional relationship tuple",
+    "fromUrl": "Cn1643bdc1d1.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#27",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A target, an effect, a condition and (optionally) a set of obligations or advice."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/expression",
+   "label": "expression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/parameter",
+   "label": "parameter",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OPENFGA#3",
+   "source": "OPENFGA",
+   "section": null,
+   "url": "https://openfga.dev/docs/concepts"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#7",
+   "source": "XACML3",
+   "section": "term: Condition",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "An expression of predicates."
+  },
+  {
+   "kind": "term",
+   "record": "OPENFGA#3",
+   "source": "OPENFGA",
+   "section": "term: Condition",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "is a function composed of one or more parameters and an expression. Every condition evaluates to a boolean outcome"
+  }
+ ],
+ "sources": [
+  "OPENFGA",
+  "XACML3"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToleranceForDisruption",
+ "localName": "ToleranceForDisruption",
+ "label": "tolerance for disruption",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES-C08#251",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+    "fromLabel": "Board",
+    "fromUrl": "BoardOfDirector.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BCBS-OPRES · https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "source": "BCBS-OPRES",
+   "section": null,
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LowValueTransaction",
+ "localName": "LowValueTransaction",
+ "label": "Low-value transaction",
+ "definition": "A remote electronic payment transaction that is exempt from SCA while amount and count limits since the last SCA are not exceeded, such as at most five consecutive transactions",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment transaction",
+   "url": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/count_since_last_sca_limit_five",
+   "label": "count_since_last_sca_limit_five",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cumulative_amount_since_last_sca_limit_eur_100",
+   "label": "cumulative_amount_since_last_sca_limit_eur_100",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/single_amount_limit_eur_30",
+   "label": "single_amount_limit_eur_30",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-RTS-SCA#24",
+   "source": "EU-RTS-SCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#24",
+   "source": "EU-RTS-SCA",
+   "section": "term: low-value transaction",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the number of previous remote electronic payment transactions initiated by the payer since the last application of strong customer authentication does not exceed five consecutive individual remote"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA"
+ ]
+}

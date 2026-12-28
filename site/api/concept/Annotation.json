@@ -1,0 +1,61 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Annotation",
+ "localName": "Annotation",
+ "label": "Annotations",
+ "definition": "A record of optional annotations that an MCP object carries for the client",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience",
+   "label": "audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lastmodified",
+   "label": "lastmodified",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/priority",
+   "label": "priority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#1",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#1",
+   "source": "MCP-SCHEMA",
+   "section": "term: annotations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Optional annotations for the client."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb575b2d9fc",
+ "localName": "Cnb575b2d9fc",
+ "label": "PAR",
+ "definition": "An OAuth authorization request that the client pushes directly to the authorization server with client authentication before redirecting the user",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FAPI2-SEC#44",
+      "source": "FAPI2-SEC",
+      "section": null,
+      "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RequestUri",
+    "fromLabel": "request_uri",
+    "fromUrl": "RequestUri.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#17",
+   "source": "FAPI2-SEC",
+   "section": "term: pushed authorization request",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC"
+ ]
+}

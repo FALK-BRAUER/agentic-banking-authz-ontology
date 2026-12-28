@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Impersonation",
+ "localName": "Impersonation",
+ "label": "Impersonation",
+ "definition": "An authority relationship in which one principal is given all rights of another within a defined rights context and is indistinguishable from it there",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnf96b70b2fd",
+    "targetLabel": "Principal (token exchange)",
+    "targetUrl": "Cnf96b70b2fd.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8693#8",
+      "source": "RFC8693",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "quote": "When principal A impersonates principal B, A is given all the rights that B has within some defined rights context"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#8",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8693#8",
+   "source": "RFC8693",
+   "section": "term: Impersonation",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "When principal A impersonates principal B, A is given all the rights that B has within some defined rights context and is indistinguishable from B in that context."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#74",
+   "source": "RFC8693",
+   "section": "1.1 Delegation vs. Impersonation Semantics",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "A's ability to impersonate B could be limited in scope or time, or even with a one- time-use restriction, whether via the contents of the token or an out-of-band mechanism.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC8693#75",
+   "source": "RFC8693",
+   "section": "1.1 Delegation vs. Impersonation Semantics",
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+   "quote": "For all intents and purposes, when A is impersonating B, A is B within the context of the rights authorized by the token.",
+   "verb": null,
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "RFC8693"
+ ]
+}

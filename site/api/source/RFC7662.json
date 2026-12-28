@@ -1,0 +1,11 @@
+{
+ "id": "RFC7662",
+ "title": "RFC 7662 OAuth 2.0 Token Introspection",
+ "issuer": "IETF",
+ "version": null,
+ "url": "https://www.rfc-editor.org/rfc/rfc7662.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": []
+}

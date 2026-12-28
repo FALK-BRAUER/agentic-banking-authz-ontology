@@ -1,0 +1,301 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+ "localName": "AuthorizationGrant",
+ "label": "Authorization grant",
+ "definition": "A credential that represents the resource owner's authorization to access its protected resources and that the client uses to obtain an access token",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CredentialOauth",
+   "label": "Credential",
+   "url": "CredentialOauth.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+   "label": "Authorization code",
+   "url": "AuthorizationCodeOauth.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientCredentialsGrant",
+   "label": "Client credentials grant",
+   "url": "ClientCredentialsGrant.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cneadb74642b",
+   "label": "Resource owner password credentials",
+   "url": "Cneadb74642b.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+   "label": "ID-JAG",
+   "url": "IdJag.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedFor",
+    "label": "exchanged for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#5",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An authorization grant is a credential representing the resource owner's authorization (to access its protected resources) used by the client to obtain an access token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issued_to__clientoauth",
+    "label": "issued to clientoauth",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrantState",
+    "targetLabel": "AuthorizationGrantState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+    "targetLabel": "Authorization grant",
+    "targetUrl": "Cn0c313ffdad.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#5",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An authorization grant is a credential representing the resource owner's authorization (to access its protected resources)"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/representsAuthorizationOf",
+    "label": "represents authorization of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CompositeToken",
+    "fromLabel": "Composite token",
+    "fromUrl": "CompositeToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/basedOn",
+    "label": "based on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "fromLabel": "OAuth token",
+    "fromUrl": "TokenOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/boundTo",
+    "label": "bound to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "fromLabel": "Refresh token",
+    "fromUrl": "RefreshToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+    "fromLabel": "Authorization code",
+    "fromUrl": "AuthorizationCodeOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenOauth",
+    "fromLabel": "OAuth token",
+    "fromUrl": "TokenOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "fromLabel": "Resource owner",
+    "fromUrl": "ResourceOwner.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/revokes",
+    "label": "revokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009-C08#259",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOauth",
+    "fromLabel": "Revocation request",
+    "fromUrl": "RevocationRequestOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedAs",
+    "label": "used as",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#8",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The client credentials (or other forms of client authentication) can be used as an authorization grant"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+    "fromLabel": "Client credentials",
+    "fromUrl": "ClientCredential.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedAs",
+    "label": "used as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientSecret",
+    "fromLabel": "Client secret",
+    "fromUrl": "ClientSecret.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "fromLabel": "Client",
+    "fromUrl": "ClientOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses_client_authentication_as__authorizationgrant",
+    "label": "uses client authentication as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientCredentialsGrant",
+    "fromLabel": "Client credentials grant",
+    "fromUrl": "ClientCredentialsGrant.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#5",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#5",
+   "source": "RFC6749",
+   "section": "term: authorization grant",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "An authorization grant is a credential representing the resource owner's authorization (to access its protected resources) used by the client to obtain an access token."
+  }
+ ],
+ "sources": [
+  "RFC6749"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "MS-AID-GOVERNANCE",
+ "title": "Governing Agent identities and access - Microsoft Entra ID Governance (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessConditionPolicy",
+   "label": "access condition policy",
+   "url": "../concept/AccessConditionPolicy.json",
+   "records": [
+    "Conditional Access for agent identities"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "../concept/AgentIdentityAiGovernance.json",
+   "records": [
+    "MS-AID-GOVERNANCE-C08#85"
+   ]
+  }
+ ]
+}

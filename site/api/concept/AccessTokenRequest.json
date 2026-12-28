@@ -1,0 +1,332 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+ "localName": "AccessTokenRequest",
+ "label": "Token request",
+ "definition": "A record that a client sends to the token endpoint to exchange an authorization grant, assertion or refresh token for tokens",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndf9fd4d91f",
+   "label": "Refresh request",
+   "url": "Cndf9fd4d91f.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "targetLabel": "MCP resource",
+    "targetUrl": "ResourceMcp.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#19",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "**MUST** be included in both authorization requests and token requests."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#32",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "The authorization_details token request parameter can be used to specify the authorization details that a client wants the AS to assign to an access token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DpopProof",
+    "targetLabel": "DPoP proof",
+    "targetUrl": "DpopProof.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9449#2",
+      "source": "RFC9449",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+      "quote": "the client MUST provide a valid DPoP proof JWT in a DPoP header when making an access token request"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceIdentifier",
+    "targetLabel": "Resource identifier",
+    "targetUrl": "ResourceIdentifier.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#2",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "When the \"resource\" parameter is used on an access token request made to the token endpoint, for all grant types, it indicates the target service or protected resource"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IdJag",
+    "targetLabel": "ID-JAG",
+    "targetUrl": "IdJag.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ID-JAG#1",
+      "source": "ID-JAG",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "quote": "The Client makes an access token request to the Resource Authorization Server's token endpoint using the previously obtained Identity Assertion JWT Authorization Grant as a JWT Bearer Assertion"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "targetLabel": "MCP client",
+    "targetUrl": "McpClient.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#2",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The MCP Client presents the ID-JAG to the Resource Authorization Server's token endpoint"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceAuthorizationServer",
+    "targetLabel": "Resource AS",
+    "targetUrl": "ResourceAuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-EMA#2",
+      "source": "MCP-EXT-EMA",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "The MCP Client presents the ID-JAG to the Resource Authorization Server's token endpoint"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#17",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "the authorization server must indicate the access token's effective scope to the client in the \"scope\" response parameter value when it differs from the scope requested by the client."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+    "fromLabel": "Token response",
+    "fromUrl": "AccessTokenResponse.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/assertion",
+   "label": "assertion",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/dpop",
+   "label": "dpop",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/grant_type",
+   "label": "grant_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/resource",
+   "label": "resource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#2",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "CIBA#22",
+   "source": "CIBA",
+   "section": "term: token request",
+   "url": "https://openid.net/specs/openid-client-initiated-backchannel-authentication-core-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#32",
+   "source": "RFC9396",
+   "section": "term: token request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "The authorization_details token request parameter can be used to specify the authorization details that a client wants the AS to assign to an access token."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#19",
+   "source": "MCP-AUTHZ",
+   "section": "term: token request",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "**MUST** be included in both authorization requests and token requests."
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#2",
+   "source": "RFC6749",
+   "section": "term: access token request",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The client makes a request to the token endpoint by adding the following parameters"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#2",
+   "source": "MCP-EXT-EMA",
+   "section": "term: access token request",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The MCP Client presents the ID-JAG to the Resource Authorization Server's token endpoint"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#2",
+   "source": "RFC9449",
+   "section": "term: access token request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "To request an access token that is bound to a public key using DPoP, the client MUST provide a valid DPoP proof JWT in a DPoP header when making an access token request to the authorization server's t"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#25",
+   "source": "MCP-EXT-EMA",
+   "section": "term: token request",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "using grant_type urn:ietf:params:oauth:grant-type:jwt-bearer and the ID-JAG as the assertion."
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#2",
+   "source": "RFC8707",
+   "section": "term: access token request",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "When the \"resource\" parameter is used on an access token request made to the token endpoint, for all grant types, it indicates the target service or protected resource where the client intends to use"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#18",
+   "source": "MCP-EXT-CC",
+   "section": "term: token request",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "&client_assertion=eyJhbGciOiJSUzI1NiIsImtpZCI6IjIyIn0."
+  },
+  {
+   "kind": "term",
+   "record": "ID-JAG#1",
+   "source": "ID-JAG",
+   "section": "term: access token request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+   "quote": "The Client makes an access token request to the Resource Authorization Server's token endpoint using the previously obtained Identity Assertion JWT Authorization Grant as a JWT Bearer Assertion as def"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#159",
+   "source": "RFC9449",
+   "section": "term: token request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "If the DPoP proof is invalid, the authorization server issues an error response per Section 5.2 of [RFC6749] with invalid_dpop_proof as the value of the error parameter."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#42",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "The DPoP HTTP header field MUST contain a valid DPoP proof JWT.",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "CIBA",
+  "ID-JAG",
+  "MCP-AUTHZ",
+  "MCP-EXT-CC",
+  "MCP-EXT-EMA",
+  "RFC6749",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449"
+ ]
+}

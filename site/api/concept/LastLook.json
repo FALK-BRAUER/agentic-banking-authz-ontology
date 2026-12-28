@@ -1,0 +1,39 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LastLook",
+ "localName": "LastLook",
+ "label": "Last look",
+ "definition": "A practice in electronic trading in which a market participant receiving a trade request has a final opportunity to accept or reject the request against its quoted price",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FX-GLOBAL-CODE#8",
+   "source": "FX-GLOBAL-CODE",
+   "section": null,
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#8",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: last look",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Last look is a practice utilised in Electronic Trading Activities whereby a Market Par- ticipant receiving a trade request has a final opportunity to accept or reject the request against its quoted pr"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

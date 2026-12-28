@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc73bae49c9",
+ "localName": "Cnc73bae49c9",
+ "label": "A2A client credentials flow configuration",
+ "definition": "An A2A OAuth flows configuration that defines details for the OAuth 2.0 client credentials flow",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientCredentialsFlow",
+    "targetLabel": "Client credentials flow",
+    "targetUrl": "ClientCredentialsFlow.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#14",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Defines configuration details for the OAuth 2.0 Client Credentials flow."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#14",
+   "source": "A2A-SPEC",
+   "section": "term: client credentials oauth flow",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines configuration details for the OAuth 2.0 Client Credentials flow."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

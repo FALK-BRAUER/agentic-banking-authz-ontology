@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UserMcp",
+ "localName": "UserMcp",
+ "label": "Enterprise user",
+ "definition": "An end-user role that is held by a person who signs in to a client application through the enterprise identity provider of the organisation it works for",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+    "fromLabel": "MCP client",
+    "fromUrl": "McpClient.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-EMA#20",
+   "source": "MCP-EXT-EMA",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#20",
+   "source": "MCP-EXT-EMA",
+   "section": "term: user",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "A user logs in to an MCP Client through their enterprise Identity Provider"
+  }
+ ],
+ "sources": [
+  "MCP-EXT-EMA"
+ ]
+}

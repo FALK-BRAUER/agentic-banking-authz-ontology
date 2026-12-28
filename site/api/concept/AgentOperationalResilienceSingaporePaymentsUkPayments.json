@@ -1,0 +1,98 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentOperationalResilienceSingaporePaymentsUkPayments",
+ "localName": "AgentOperationalResilienceSingaporePaymentsUkPayments",
+ "label": "Payment agent",
+ "definition": "A person role that acts on behalf of a payment institution in the provision of payment services",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "targetLabel": "PSP",
+    "targetUrl": "PaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#4",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "“agent” means a person who acts on behalf of an [F3authorised payment institution"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appointed_to_act_on_behalf_of__masoperationalresilience",
+    "label": "appointed to act on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MasOperationalResilience",
+    "targetLabel": "MAS",
+    "targetUrl": "MasOperationalResilience.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-PSRS2017#4",
+   "source": "UK-PSRS2017",
+   "section": null,
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#23",
+   "source": "SG-PSA",
+   "section": "term: agent",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "the agent has in force a licence that entitles the agent to carry on a business of providing that type of payment service; or"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#4",
+   "source": "UK-PSRS2017",
+   "section": "term: agent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“agent” means a person who acts on behalf of an [F3authorised payment institution, a small payment institution or a registered account information service provider] in the provision of payment service"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PSA#23",
+   "source": "SG-PSA",
+   "section": "18 Prohibition against use of unlicensed agent",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "the agent has in force a licence that entitles the agent to carry on a business of providing that type of payment service; or",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-PSA#24",
+   "source": "SG-PSA",
+   "section": "18 Prohibition against use of unlicensed agent",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "the agent is an exempt payment service provider in respect of that type of payment service.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

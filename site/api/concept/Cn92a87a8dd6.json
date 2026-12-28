@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn92a87a8dd6",
+ "localName": "Cn92a87a8dd6",
+ "label": "Credential repository",
+ "definition": "A software store, such as a file system, vault or wallet, that stores and protects access to holders' verifiable credentials",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableCredential",
+    "targetLabel": "Verifiable credential",
+    "targetUrl": "VerifiableCredential.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "W3C-VC2#3",
+      "source": "W3C-VC2",
+      "section": null,
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "quote": "Software, such as a file system, storage vault, or personal [verifiable credential](#dfn-verifiable-credential) wallet, that stores and protects access to [holders'](#dfn-holders) [verifiable credenti"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "W3C-VC2#3",
+   "source": "W3C-VC2",
+   "section": "term: credential repository",
+   "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "quote": "Software, such as a file system, storage vault, or personal [verifiable credential](#dfn-verifiable-credential) wallet, that stores and protects access to"
+  }
+ ],
+ "sources": [
+  "W3C-VC2"
+ ]
+}

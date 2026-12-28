@@ -1,0 +1,53 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+ "localName": "Cn1f08fa77d9",
+ "label": "Mandate",
+ "definition": "An authority relationship in which an issuing party authorises a holder party to act on the issuer's behalf",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CashAccountMandate",
+   "label": "Cash account mandate",
+   "url": "CashAccountMandate.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4963677d9e",
+   "label": "Credit transfer mandate",
+   "url": "Cn4963677d9e.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/MandateIso20022",
+   "label": "Mandate (direct debit)",
+   "url": "MandateIso20022.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PowerOfAttorney",
+   "label": "Power of attorney",
+   "url": "PowerOfAttorney.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-BM#3280",
+   "source": "ISO20022-BM",
+   "section": "term: mandate",
+   "url": "https://www.iso20022.org/",
+   "quote": "Authorisation given by an issuing party to a holder party to act on the issuer's behalf."
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

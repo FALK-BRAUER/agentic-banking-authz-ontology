@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/HttpAuthSecurityScheme",
+ "localName": "HttpAuthSecurityScheme",
+ "label": "HTTP auth security scheme",
+ "definition": "An A2A security scheme that uses HTTP authentication",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+   "label": "Security scheme",
+   "url": "SecurityScheme.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_http_authentication_variant__httpauthsecurityscheme",
+    "label": "has http authentication variant",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "fromLabel": "Security scheme",
+    "fromUrl": "SecurityScheme.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bearer_format",
+   "label": "bearer_format",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scheme",
+   "label": "scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#18",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#18",
+   "source": "A2A-SPEC",
+   "section": "term: http auth security scheme",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines a security scheme using HTTP authentication."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#232",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · HTTPAuthSecurityScheme · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "This value should be registered in the IANA Authentication Scheme registry.",
+   "verb": "should",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

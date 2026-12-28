@@ -1,0 +1,21 @@
+{
+ "id": "MS-FDY-CLASSIC-THREADS",
+ "title": "Threads, Runs, and Messages in the Foundry Agent Service (classic) - Microsoft Foundry (classic) portal (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/agents/concepts/threads-runs-messages",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentConversationThread",
+   "label": "agent conversation thread",
+   "url": "../concept/AgentConversationThread.json",
+   "records": [
+    "MS-FDY-CLASSIC-THREADS-C08#75",
+    "Threads"
+   ]
+  }
+ ]
+}

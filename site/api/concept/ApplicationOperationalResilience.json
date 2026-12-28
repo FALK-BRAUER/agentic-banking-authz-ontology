@@ -1,0 +1,177 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ApplicationOperationalResilience",
+ "localName": "ApplicationOperationalResilience",
+ "label": "Application",
+ "definition": "A software system that accomplishes a task for a use case, including all its components, and accesses data and ICT systems to provide a service",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+    "targetLabel": "Information asset",
+    "targetUrl": "InformationAsset.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EBA-ICT-GL#18",
+      "source": "EBA-ICT-GL",
+      "section": null,
+      "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+      "quote": "Electronic access by applications to data and ICT systems should be limited to a minimum"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#18",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#18",
+   "source": "EBA-ICT-GL",
+   "section": "term: application",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Electronic access by applications to data and ICT systems should be limited to a minimum required to provide the relevant service."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9728#2",
+   "source": "RFC9728",
+   "section": "term: application",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "The term \"application\", as used below (and as used in [RFC8414]), encompasses all the components used to accomplish the task for the use case."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#1",
+   "source": "MCP-TOOLS",
+   "section": "term: application",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Applications **SHOULD**:"
+  },
+  {
+   "kind": "obligation",
+   "record": "EBA-ICT-GL#18",
+   "source": "EBA-ICT-GL",
+   "section": "3.4.2 Logical security",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "Electronic access by applications to data and ICT systems should be limited to a minimum required to provide the relevant service.",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#33",
+   "source": "MCP-TOOLS",
+   "section": "User Interaction Model",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Applications **SHOULD**:  - Provide UI that makes clear which tools are being exposed to the AI model - Insert clear visual indicators when tools are invoked - Present confirmation prompts to the user for operations, to ensure a human is in the   loop",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#34",
+   "source": "MCP-TOOLS",
+   "section": "User Interaction Model",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "For trust & safety and security, there **SHOULD** always be a human in the loop with the ability to deny tool invocations.",
+   "verb": "SHOULD",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#35",
+   "source": "MCP-TOOLS",
+   "section": "User Interaction Model",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Applications **SHOULD**:  - Provide UI that makes clear which tools are being exposed to the AI model - Insert clear visual indicators when tools are invoked",
+   "verb": "SHOULD",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#36",
+   "source": "MCP-TOOLS",
+   "section": "User Interaction Model",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Applications **SHOULD**:  - Provide UI that makes clear which tools are being exposed to the AI model",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#34",
+   "source": "RFC9728",
+   "section": "3 Obtaining Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "An OAuth 2.0 application using this specification MUST specify what well-known URI suffix it will use for this purpose.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#35",
+   "source": "RFC9728",
+   "section": "3 Obtaining Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Different applications utilizing OAuth protected resources in application-specific ways MAY define and register different well- known URI path suffixes for publishing protected resource metadata used by those applications.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#36",
+   "source": "RFC9728",
+   "section": "7.1 TLS Requirements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "They MUST follow the guidance in [BCP195], which provides recommendations and requirements for improving the security of deployed services that use TLS.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#37",
+   "source": "RFC9728",
+   "section": "7.1 TLS Requirements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "Implementations MUST support TLS.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#38",
+   "source": "RFC9728",
+   "section": "7.4 Audience-Restricted Access Tokens",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "the use of audience-restricted access tokens and Resource Indicators [RFC8707] is RECOMMENDED when using the features in this specification.",
+   "verb": "RECOMMENDED",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL",
+  "MCP-TOOLS",
+  "RFC9728"
+ ]
+}

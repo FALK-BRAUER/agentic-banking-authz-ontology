@@ -1,0 +1,73 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19957dbd2f",
+ "localName": "Cn19957dbd2f",
+ "label": "Cedar policy",
+ "definition": "A constraint that declares which principals are explicitly permitted or forbidden to perform an action on a resource",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc86b1c68",
+   "label": "Policy template",
+   "url": "Cn1fc86b1c68.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn64737285c6",
+   "label": "Static policy",
+   "url": "Cn64737285c6.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb280d91579",
+   "label": "Template-linked policy",
+   "url": "Cnb280d91579.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DeterminingPolicy",
+   "label": "Determining policy",
+   "url": "DeterminingPolicy.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR-C08#137",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "Cedar can use the schema to validate your authorization policies."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne0c3d827fe",
+    "fromLabel": "Schema",
+    "fromUrl": "Cne0c3d827fe.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#12",
+   "source": "CEDAR",
+   "section": "term: Policy",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "A policy is a statement that declares which principals are explicitly permitted, or explicitly forbidden, to perform an action on a resource."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

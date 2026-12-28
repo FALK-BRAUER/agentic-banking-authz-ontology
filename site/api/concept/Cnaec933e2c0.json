@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaec933e2c0",
+ "localName": "Cnaec933e2c0",
+ "label": "SMF",
+ "definition": "A person role whose holder performs a senior management function and can be made accountable, for example for overall oversight of the model risk management framework (our wording from usage)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4cdabe1fc0",
+   "label": "SMF24",
+   "url": "Cn4cdabe1fc0.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnfdc2f5f56d",
+    "targetLabel": "Prescribed responsibility for outsourcing",
+    "targetUrl": "Cnfdc2f5f56d.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PRA-SS2-21#5",
+      "source": "PRA-SS2-21",
+      "section": null,
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#6",
+   "source": "PRA-SS1-23",
+   "section": "term: SMF",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  }
+ ],
+ "sources": [
+  "PRA-SS1-23"
+ ]
+}

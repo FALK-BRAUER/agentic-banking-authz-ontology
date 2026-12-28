@@ -1,0 +1,156 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgenticSystem",
+ "localName": "AgenticSystem",
+ "label": "Agentic system",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "targetLabel": "AI agent",
+    "targetUrl": "AgentAiGovernanceOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENTIC-TESTKIT#2",
+      "source": "IMDA-AGENTIC-TESTKIT",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-CSA-AGENTIC-C08#597",
+      "source": "SG-CSA-AGENTIC",
+      "section": null,
+      "url": "https://www.csa.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RiskAssessmentAiGovernance",
+    "fromLabel": "risk assessment [AI governance]",
+    "fromUrl": "RiskAssessmentAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantsAutonomyTo",
+    "label": "grantsAutonomyTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ActorAiGovernance",
+    "fromLabel": "Value chain actor",
+    "fromUrl": "ActorAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/action_space",
+   "label": "action_space",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/autonomy",
+   "label": "autonomy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/human_approval_of_intermediate_step",
+   "label": "human_approval_of_intermediate_step",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/rules_based_access_controls_on_tool",
+   "label": "rules_based_access_controls_on_tool",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tool_set",
+   "label": "tool_set",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENT-LIABILITY#6",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#1",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: agentic ai",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENT-LIABILITY#6",
+   "source": "IMDA-AGENT-LIABILITY",
+   "section": "term: agentic system",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#2",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: agentic system",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#37",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.4 Continuously monitor and re-test",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#38",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "2.1 Basics of agents and agentic systems",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "may",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENT-LIABILITY",
+  "IMDA-AGENTIC-TESTKIT",
+  "MAS-AIRM-RTF"
+ ]
+}

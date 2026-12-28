@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnba6aa8b2f7",
+ "localName": "Cnba6aa8b2f7",
+ "label": "Secondary data holder",
+ "definition": "A system role whose holder is designated to provide CDR data through a standard data holder acting as gateway",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesDataVia",
+    "label": "provides data via",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+    "targetLabel": "Data holder",
+    "targetUrl": "Cn914dd8962e.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AU-CDR#7",
+      "source": "AU-CDR",
+      "section": null,
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "quote": "designated to provide CDR data but does so via a standard Data Holder acting as a gateway."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "AU-CDR#7",
+   "source": "AU-CDR",
+   "section": "term: secondary data holder",
+   "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+   "quote": "A Secondary Data Holder (SDH) is a system entity that is designated to provide CDR data but does so via a standard Data Holder acting as a gateway."
+  }
+ ],
+ "sources": [
+  "AU-CDR"
+ ]
+}

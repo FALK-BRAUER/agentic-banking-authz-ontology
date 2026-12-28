@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/CashAccountMandate",
+ "localName": "CashAccountMandate",
+ "label": "Cash account mandate",
+ "definition": "Authorisation given to a mandate holder to perform some operation on an account",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1f08fa77d9",
+   "label": "Mandate",
+   "url": "Cn1f08fa77d9.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-BM · https://www.iso20022.org/",
+   "source": "ISO20022-BM",
+   "section": null,
+   "url": "https://www.iso20022.org/"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-BM#3294",
+   "source": "ISO20022-BM",
+   "section": "term: cash account mandate",
+   "url": "https://www.iso20022.org/",
+   "quote": "Authorisation given to a mandate holder to perform some operation on an account."
+  }
+ ],
+ "sources": [
+  "ISO20022-BM"
+ ]
+}

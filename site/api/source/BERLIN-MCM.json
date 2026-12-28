@@ -1,0 +1,82 @@
+{
+ "id": "BERLIN-MCM",
+ "title": "Berlin Group NextGenPSD2 Multiple Consents Service",
+ "issuer": "Berlin Group",
+ "version": "Extended Services: Multiple Consents Service IG 1.0",
+ "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+ "licence": "CC BY-ND 4.0 (verbatim excerpts only)",
+ "policy": "quote",
+ "attribution": "The Berlin Group; CC BY-ND 4.0; excerpts unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountAccessConsent",
+   "label": "Account access consent",
+   "url": "../concept/AccountAccessConsent.json",
+   "records": [
+    "BERLIN-MCM#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "BERLIN-MCM#10",
+    "BERLIN-MCM#11",
+    "BERLIN-MCM#12",
+    "BERLIN-MCM#13",
+    "BERLIN-MCM#14",
+    "BERLIN-MCM#15",
+    "BERLIN-MCM#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "BERLIN-MCM#35",
+    "BERLIN-MCM#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9176ab1a74",
+   "label": "Consent token",
+   "url": "../concept/Cn9176ab1a74.json",
+   "records": [
+    "BERLIN-MCM#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+   "label": "Consent (XS2A)",
+   "url": "../concept/ConsentPsd2AndOpenBankingEu.json",
+   "records": [
+    "BERLIN-MCM#21",
+    "BERLIN-MCM#22",
+    "BERLIN-MCM#23",
+    "BERLIN-MCM#24",
+    "BERLIN-MCM#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+   "label": "Payment service user",
+   "url": "../concept/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+   "records": [
+    "BERLIN-MCM#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "../concept/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "BERLIN-MCM#2",
+    "BERLIN-MCM#36",
+    "BERLIN-MCM#37",
+    "BERLIN-MCM#38"
+   ]
+  }
+ ]
+}

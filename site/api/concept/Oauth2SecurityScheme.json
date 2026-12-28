@@ -1,0 +1,108 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth2SecurityScheme",
+ "localName": "Oauth2SecurityScheme",
+ "label": "OAuth2 security scheme",
+ "definition": "An A2A security scheme that uses OAuth 2.0",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+   "label": "Security scheme",
+   "url": "SecurityScheme.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn0b120b580f",
+    "targetLabel": "A2A OAuth flows configuration",
+    "targetUrl": "Cn0b120b580f.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#4160",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "message OAuth2SecurityScheme { // An optional description for the security scheme. string description = 1; // An object containing configuration information for the supported OAuth 2.0 flows. OAuthFlows flows = 2 [(google.api.field_behavior) = REQUIRED];"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_oauth_2_0_variant__oauth2securityscheme",
+    "label": "has oauth 2 0 variant",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "fromLabel": "Security scheme",
+    "fromUrl": "SecurityScheme.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/flow",
+   "label": "flow",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/oauth2_metadata_url",
+   "label": "oauth2_metadata_url",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#20",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#20",
+   "source": "A2A-SPEC",
+   "section": "term: oauth2 security scheme",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines a security scheme using OAuth 2.0."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#236",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · OAuth2SecurityScheme · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "TLS is required.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

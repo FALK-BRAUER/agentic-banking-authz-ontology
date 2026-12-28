@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14ab5053e4",
+ "localName": "Cn14ab5053e4",
+ "label": "Non-human identity",
+ "definition": "An identity that is held by software such as an agent, service or workload rather than by a person",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+   "label": "Agent identity",
+   "url": "AgentIdentityAiGovernance.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#11",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: non-human identity",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

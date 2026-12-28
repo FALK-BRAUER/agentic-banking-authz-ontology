@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnea6ef2d597",
+ "localName": "Cnea6ef2d597",
+ "label": "ICT risk",
+ "definition": "A reasonably identifiable circumstance that relates to the use of network and information systems (DORA; the quote is the opening of the definition)",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbb14c5423c",
+   "label": "ICT third-party risk",
+   "url": "Cnbb14c5423c.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#7",
+   "source": "DORA",
+   "section": "term: ICT risk",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "any reasonably identifiable circumstance in relation to the use of network and information systems"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

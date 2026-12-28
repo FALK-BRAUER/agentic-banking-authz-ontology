@@ -1,0 +1,43 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6afa46bf54",
+ "localName": "Cn6afa46bf54",
+ "label": "Prime brokerage participant",
+ "definition": "A market participant role whose holder is a prime broker, a client using the services of a prime broker, or a market participant acting as an executing dealer",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnad129ff59e",
+   "label": "Prime brokerage client",
+   "url": "Cnad129ff59e.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne7b4ecc405",
+   "label": "Prime broker",
+   "url": "Cne7b4ecc405.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#12",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Prime Brokerage Participant",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Prime Brokerage Participant: A Market Participant that is either (i) a Prime Broker, (ii) a Client using the services of a Prime Broker, or (iii) a Market Participant acting as an executing dealer (pr"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

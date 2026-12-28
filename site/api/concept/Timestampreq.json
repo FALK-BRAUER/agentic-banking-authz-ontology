@@ -1,0 +1,128 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Timestampreq",
+ "localName": "Timestampreq",
+ "label": "Time-stamp request",
+ "definition": "A request that a requesting entity sends to a TSA to request a time-stamp token",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee872ca005",
+   "label": "Valid request",
+   "url": "Cnee872ca005.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Timestamptoken",
+    "targetLabel": "Time-stamp token",
+    "targetUrl": "Timestamptoken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC3161#6",
+      "source": "RFC3161",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+      "quote": "requests a time-stamp token by sending a request (which is or includes a TimeStampReq, as defined below)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/certreq",
+   "label": "certreq",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/extensions",
+   "label": "extensions",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/messageimprint",
+   "label": "messageimprint",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nonce",
+   "label": "nonce",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reqpolicy",
+   "label": "reqpolicy",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC3161#6",
+   "source": "RFC3161",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt"
+  },
+  {
+   "kind": "term",
+   "record": "RFC3161#6",
+   "source": "RFC3161",
+   "section": "term: TimeStampReq",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "requests a time-stamp token by sending a request (which is or includes a TimeStampReq, as defined below)"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#60",
+   "source": "RFC3161",
+   "section": "2.4.1 Request Format",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The time-stamp request does not identify the requester, as this information is not validated by the TSA (See Section 2.1).",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC3161#61",
+   "source": "RFC3161",
+   "section": "4 Security Considerations",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "Using a nonce always allows to detect replays, and hence its use is RECOMMENDED.",
+   "verb": "RECOMMENDED",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

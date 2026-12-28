@@ -1,0 +1,281 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+ "localName": "EntityLegalEntityReferenceData",
+ "label": "LEI entity data",
+ "definition": "A record that holds attributes describing a legal entity, supplied by the entity and published by the LEI issuer",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+    "targetLabel": "Legal entity",
+    "targetUrl": "LegalEntitySemanticWeb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#1",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Attributes describing the legal entity itself."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/feederTo",
+    "label": "feederTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "targetLabel": "LEI entity data",
+    "targetUrl": "EntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceDataState",
+    "targetLabel": "EntityLegalEntityReferenceDataState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/subFundOf",
+    "label": "subFundOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "targetLabel": "LEI entity data",
+    "targetUrl": "EntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/suppliedBy",
+    "label": "supplied by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LegalEntityLegalEntityReferenceData",
+    "targetLabel": "legal entity [Legal entity reference data]",
+    "targetUrl": "LegalEntityLegalEntityReferenceData.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/feederTo",
+    "label": "feederTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "fromLabel": "LEI entity data",
+    "fromUrl": "EntityLegalEntityReferenceData.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/subFundOf",
+    "label": "subFundOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/EntityLegalEntityReferenceData",
+    "fromLabel": "LEI entity data",
+    "fromUrl": "EntityLegalEntityReferenceData.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitycategory",
+   "label": "entitycategory",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitycategory_branch",
+   "label": "entitycategory_branch",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitycategory_sole_proprietor",
+   "label": "entitycategory_sole_proprietor",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitycreationdate",
+   "label": "entitycreationdate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entityexpirationdate",
+   "label": "entityexpirationdate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entityexpirationreason",
+   "label": "entityexpirationreason",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitylegalformcode",
+   "label": "entitylegalformcode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/entitystatus",
+   "label": "entitystatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/headquartersaddress",
+   "label": "headquartersaddress",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legaladdress",
+   "label": "legaladdress",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legalentityevent",
+   "label": "legalentityevent",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legalform",
+   "label": "legalform",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legaljurisdiction",
+   "label": "legaljurisdiction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/legalname",
+   "label": "legalname",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/otherentityname",
+   "label": "otherentityname",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/otherentityname_trading_or_operating_name",
+   "label": "otherentityname_trading_or_operating_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registrationauthority",
+   "label": "registrationauthority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registrationauthorityentityid",
+   "label": "registrationauthorityentityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/successorentity",
+   "label": "successorentity",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/successorlei",
+   "label": "successorlei",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#1",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#1",
+   "source": "GLEIF-L2",
+   "section": "term: entity",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "Attributes describing the legal entity itself. The Entity data is supplied by the legal entity, and recorded and published by the LOU."
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#91",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / Entity · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The `Entity` data is supplied by the legal entity, and recorded and published by the LOU.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#92",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / Relationship Attributes · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "The data is supplied by the legal entity, and recorded and published by the LOU.",
+   "verb": null,
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

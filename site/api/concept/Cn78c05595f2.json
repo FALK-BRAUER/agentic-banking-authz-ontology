@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn78c05595f2",
+ "localName": "Cn78c05595f2",
+ "label": "Authentication level",
+ "definition": "An assessment outcome in which a resource server rates the authentication method used to obtain a token for the requested resource",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC9470#4",
+   "source": "RFC9470",
+   "section": "term: authentication level",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "the assessment by the resource server of the specific authentication method used to obtain a token for the requested resource is called an \"authentication level\"."
+  }
+ ],
+ "sources": [
+  "RFC9470"
+ ]
+}

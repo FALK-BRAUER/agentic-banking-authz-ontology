@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cna87001d4ec",
+ "localName": "Cna87001d4ec",
+ "label": "Directly related user type",
+ "definition": "A type restriction in a relationship definition that lists which user types may be directly related to that relation",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "targetLabel": "Relationship user",
+    "targetUrl": "UserPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA#7",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **directly related user type** is an array specified in the type definition to indicate which types of users can be directly related to that relation."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPENFGA#7",
+   "source": "OPENFGA",
+   "section": "term: directly related user type",
+   "url": "https://openfga.dev/docs/concepts",
+   "quote": "A **directly related user type** is an array specified in the type definition to indicate which types of users can be directly related to that relation."
+  }
+ ],
+ "sources": [
+  "OPENFGA"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/KillSwitchSingaporePayments",
+ "localName": "KillSwitchSingaporePayments",
+ "label": "Kill switch",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/blocksAccessTo",
+    "label": "blocksAccessTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedAccount",
+    "targetLabel": "Protected account",
+    "targetUrl": "ProtectedAccount.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-EUPG#45",
+   "source": "MAS-EUPG",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#45",
+   "source": "MAS-EUPG",
+   "section": "term: kill switch",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG-SPEC#816",
+   "source": "MAS-EUPG",
+   "section": "term: kill switch",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#45",
+   "source": "MAS-EUPG",
+   "section": "4.14",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

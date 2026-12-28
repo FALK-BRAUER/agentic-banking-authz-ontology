@@ -1,0 +1,138 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+ "localName": "AutomatedMessageSystem",
+ "label": "Automated message system",
+ "definition": "A computer program or other automated means that is used to initiate an action or respond to data messages or performances, in whole or in part, without review by a natural person",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSingaporePayments",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSingaporePayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-ETA#5",
+      "source": "SG-ETA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/ETA2010",
+      "quote": "A contract formed by the interaction of an automated message system and a natural person, or by the interaction of automated message systems,"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/formsContractWith",
+    "label": "formsContractWith",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+    "targetLabel": "Automated message system",
+    "targetUrl": "AutomatedMessageSystem.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/forms_contract_without_natural_person_review__contractsingaporepayments",
+    "label": "forms contract without natural person review",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ContractSingaporePayments",
+    "targetLabel": "Contract",
+    "targetUrl": "ContractSingaporePayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/interacts_to_form_a_contract_with__naturalpersonsingaporepayments",
+    "label": "interacts to form a contract with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/NaturalPersonSingaporePayments",
+    "targetLabel": "natural person [Singapore payments]",
+    "targetUrl": "NaturalPersonSingaporePayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/formsContractWith",
+    "label": "formsContractWith",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AutomatedMessageSystem",
+    "fromLabel": "Automated message system",
+    "fromUrl": "AutomatedMessageSystem.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/opportunity_to_correct_the_error",
+   "label": "opportunity_to_correct_the_error",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-ETA#2",
+   "source": "SG-ETA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/ETA2010"
+  },
+  {
+   "kind": "term",
+   "record": "SG-ETA#2",
+   "source": "SG-ETA",
+   "section": "term: automated message system",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "“automated message system” means a computer program or an electronic or other automated means used to initiate an action or respond to data messages or performances in whole or in part, without review"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#41",
+   "source": "SG-ETA",
+   "section": "15 Use of automated message systems for contract formation",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "A contract formed by the interaction of an automated message system and a natural person, or by the interaction of automated message systems, is not to be denied validity or enforceability solely on the ground that no natural person reviewed or intervened",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-ETA#42",
+   "source": "SG-ETA",
+   "section": "16 Error in electronic communications",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "quote": "that person, or the party on whose behalf that person was acting, has the right to withdraw the portion of the electronic communication in which the input error was made.",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "SG-ETA"
+ ]
+}

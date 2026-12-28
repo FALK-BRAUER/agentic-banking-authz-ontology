@@ -1,0 +1,91 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Registrationauthority",
+ "localName": "Registrationauthority",
+ "label": "Registration authority",
+ "definition": "A code that references a registration authority, either a legacy code not yet in the GLEIF Registration Authorities Code List or the designation of an interim registration authority",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2-C08#1419",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "<xs:complexType name=\"ValidationAuthorityType\"> <xs:sequence> <xs:element name=\"ValidationAuthorityID\" type=\"lei:RegistrationAuthorityEnum\""
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Validationauthority",
+    "fromLabel": "Validation authority",
+    "fromUrl": "Validationauthority.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/otherregistrationauthorityid",
+   "label": "otherregistrationauthorityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registrationauthorityentityid",
+   "label": "registrationauthorityentityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registrationauthorityid",
+   "label": "registrationauthorityid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#51",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#51",
+   "source": "GLEIF-L2",
+   "section": "term: RegistrationAuthority",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "A legacy / historical reference code of a registration authority which is not yet entered in the Registration Authorities Code List (RA list) maintained by GLEIF, or the designation of an interim regi"
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#106",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / RegistrationAuthorityEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "A current code from the GLEIF-maintained list SHALL be used used.",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

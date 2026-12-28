@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4039ae40bd",
+ "localName": "Cn4039ae40bd",
+ "label": "Cyber-attack",
+ "definition": "A malicious attempt that seeks to exploit vulnerabilities through the cyber medium to damage, disrupt or gain unauthorized access to assets",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#11",
+   "source": "RBI-ITGRCA",
+   "section": "term: cyber-attack",
+   "url": "https://www.rbi.org.in/",
+   "quote": "‘Cyber-attack’ - Malicious attempt(s) to exploit vulnerabilities through the cyber medium to damage, disrupt or gain unauthorized access to assets."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

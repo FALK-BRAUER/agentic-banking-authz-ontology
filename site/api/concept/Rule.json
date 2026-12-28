@@ -1,0 +1,469 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Rule",
+ "localName": "Rule",
+ "label": "Rule",
+ "definition": "A constraint that is the unit a policy consists of, with a target, an effect and a condition, of which permissions, prohibitions and duties are kinds",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Duty",
+   "label": "Duty",
+   "url": "Duty.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PermissionPolicyEngines",
+   "label": "Permission",
+   "url": "PermissionPolicyEngines.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+   "label": "Prohibition",
+   "url": "Prohibition.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/componentOf",
+    "label": "component of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates_target__targetpolicyengines",
+    "label": "evaluates target",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TargetPolicyEngines",
+    "targetLabel": "Target",
+    "targetUrl": "TargetPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/generates",
+    "label": "generates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VirtualDocument",
+    "targetLabel": "Virtual document",
+    "targetUrl": "VirtualDocument.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAction",
+    "label": "has action",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Action",
+    "targetLabel": "Action",
+    "targetUrl": "Action.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssignee",
+    "label": "has assignee",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "targetLabel": "Rule party",
+    "targetUrl": "PartyPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAssigner",
+    "label": "has assigner",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartyPolicyEngines",
+    "targetLabel": "Rule party",
+    "targetUrl": "PartyPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasCondition",
+    "label": "has condition",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConditionPolicyEngines",
+    "targetLabel": "Condition",
+    "targetUrl": "ConditionPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#27",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A target, an effect, a condition and (optionally) a set of obligations or advice."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasConstraint",
+    "label": "has constraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "targetLabel": "Constraint",
+    "targetUrl": "Constraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_constraint__logicalconstraint",
+    "label": "has constraint logicalconstraint",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LogicalConstraint",
+    "targetLabel": "Logical constraint",
+    "targetUrl": "LogicalConstraint.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RuleState",
+    "targetLabel": "RuleState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "targetLabel": "Rule",
+    "targetUrl": "Rule.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/resultsIn",
+    "label": "results in",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnc798557360",
+    "targetLabel": "Effect",
+    "targetUrl": "Cnc798557360.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#27",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A target, an effect, a condition and (optionally) a set of obligations or advice."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/targets",
+    "label": "targets",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AssetPolicyEngines",
+    "targetLabel": "Asset",
+    "targetUrl": "AssetPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#9",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "declare the conditions applicable to a Rule."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "fromLabel": "Constraint",
+    "fromUrl": "Constraint.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22#3",
+      "source": "ODRL22",
+      "section": null,
+      "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+      "quote": "A Policy that grants the assignee a Rule over an Asset from an assigner."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgreementPolicyEngines",
+    "fromLabel": "Agreement",
+    "fromUrl": "AgreementPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+    "fromLabel": "Access control policy",
+    "fromUrl": "AccessControlPolicyNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+    "fromLabel": "Digital policy",
+    "fromUrl": "AccessControlPolicyOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AdministratorDefinedPolicy",
+    "fromLabel": "Administrator-defined policy",
+    "fromUrl": "AdministratorDefinedPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicyEngines",
+    "fromLabel": "Authorisation evaluation",
+    "fromUrl": "AuthorizationPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasPart",
+    "label": "has part",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ODRL22-SPEC-C08#191",
+      "source": "ODRL22-SPEC",
+      "section": null,
+      "url": "https://www.w3.org/TR/odrl-model/",
+      "quote": "`Set` - a subclass of Policy that supports expressing generic Rules."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn97040f9807",
+    "fromLabel": "Set",
+    "fromUrl": "Cn97040f9807.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#18",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "A set of rules, an identifier for the rule-combining algorithm"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "fromLabel": "Policy",
+    "fromUrl": "Policy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Duty",
+    "fromLabel": "Duty",
+    "fromUrl": "Duty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Prohibition",
+    "fromLabel": "Prohibition",
+    "fromUrl": "Prohibition.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Rule",
+    "fromLabel": "Rule",
+    "fromUrl": "Rule.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/adviceexpression",
+   "label": "adviceexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/condition",
+   "label": "condition",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/effect",
+   "label": "effect",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/obligationexpression",
+   "label": "obligationexpression",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/ruleid",
+   "label": "ruleid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/target",
+   "label": "target",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/uid",
+   "label": "uid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ODRL22#19",
+   "source": "ODRL22",
+   "section": null,
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl"
+  },
+  {
+   "kind": "term",
+   "record": "ODRL22#19",
+   "source": "ODRL22",
+   "section": "term: Rule",
+   "url": "https://www.w3.org/ns/odrl/2/ODRL22.ttl",
+   "quote": "An abstract concept that represents the common characteristics of Permissions, Prohibitions, and Duties."
+  },
+  {
+   "kind": "term",
+   "record": "OPA#10",
+   "source": "OPA",
+   "section": "term: rule",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "Policies almost always consist of multiple rules that refer to other rules (possibly authored by different groups)."
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#27",
+   "source": "XACML3",
+   "section": "term: Rule",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A target, an effect, a condition and (optionally) a set of obligations or advice."
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#194",
+   "source": "XACML3",
+   "section": "5.21 Element \\<Rule\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The \\<Rule\\> element SHALL define the individual rules in the policy.",
+   "verb": "SHALL",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#195",
+   "source": "XACML3",
+   "section": "5.21 Element \\<Rule\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "If this element is omitted, then the target for the \\<Rule\\> SHALL be defined by the \\<Target\\> element of the enclosing \\<Policy\\> element.",
+   "verb": "SHALL",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#196",
+   "source": "XACML3",
+   "section": "5.21 Element \\<Rule\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A predicate that MUST be satisfied for the rule to be assigned its Effect value.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#197",
+   "source": "XACML3",
+   "section": "5.21 Element \\<Rule\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "A \\<Rule\\> element may be evaluated, in which case the evaluation procedure defined in Section 7.10 SHALL be used.",
+   "verb": "SHALL",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "ODRL22",
+  "OPA",
+  "XACML3"
+ ]
+}

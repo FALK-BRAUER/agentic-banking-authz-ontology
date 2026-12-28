@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn372a0ffbea",
+ "localName": "Cn372a0ffbea",
+ "label": "Exempt PSP",
+ "definition": "A payment service provider role whose holder is exempt under Singapore law from the requirement to hold a licence for a payment service",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "PaymentServiceProvider.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-PSA#5",
+   "source": "SG-PSA",
+   "section": "term: exempt payment service provider",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“exempt payment service provider”, in respect of any payment service, means a person that is exempt under section 13(1) from the requirement under section 5(1) to have in force a licence"
+  }
+ ],
+ "sources": [
+  "SG-PSA"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Thing",
+ "localName": "Thing",
+ "label": "thing",
+ "definition": "grants or bestows by virtue of some authority",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/controls",
+    "label": "controls",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/heldBy",
+    "label": "held by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "targetLabel": "Party",
+    "targetUrl": "PartySemanticWeb.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mandates",
+    "label": "mandates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "targetLabel": "thing",
+    "targetUrl": "Thing.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/assesses",
+    "label": "assesses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/confers",
+    "label": "confers",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/controls",
+    "label": "controls",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/definesTermsFor",
+    "label": "definesTermsFor",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+    "fromLabel": "Party",
+    "fromUrl": "PartySemanticWeb.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/mandates",
+    "label": "mandates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Thing",
+    "fromLabel": "thing",
+    "fromUrl": "Thing.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#50",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

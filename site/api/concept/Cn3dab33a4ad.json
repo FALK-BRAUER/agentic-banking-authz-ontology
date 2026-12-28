@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3dab33a4ad",
+ "localName": "Cn3dab33a4ad",
+ "label": "Activity role",
+ "definition": "A role that is the function of an entity or agent with respect to an activity, in the context of a usage, generation, association or similar",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PROV-O#10",
+   "source": "PROV-O",
+   "section": "term: Role",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "A role is the function of an entity or agent with respect to an activity, in the context of a usage, generation, invalidation, association, start, and end."
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

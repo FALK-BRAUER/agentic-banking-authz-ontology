@@ -1,0 +1,81 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/UrlElicitation",
+ "localName": "UrlElicitation",
+ "label": "URL elicitation",
+ "definition": "A request whose parameters elicit information from the user via a URL in the client",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserConsent",
+    "targetLabel": "user consent",
+    "targetUrl": "UserConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM-C08#464",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "URL mode elicitation provides a secure conduit for obtaining explicit user consent"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/message",
+   "label": "message",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/mode",
+   "label": "mode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/url",
+   "label": "url",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-SCHEMA#14",
+   "source": "MCP-SCHEMA",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-SCHEMA#14",
+   "source": "MCP-SCHEMA",
+   "section": "term: URL elicitation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "The parameters for a request to elicit information from the user via a URL in the client."
+  }
+ ],
+ "sources": [
+  "MCP-SCHEMA"
+ ]
+}

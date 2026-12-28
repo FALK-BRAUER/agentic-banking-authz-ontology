@@ -1,0 +1,140 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrator",
+ "localName": "PolicyAdministrator",
+ "label": "Policy administrator (PA)",
+ "definition": "A system role that establishes or shuts down the communication path between a subject and a resource through commands to the relevant policy enforcement points",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "targetLabel": "PEP",
+    "targetUrl": "PolicyEnforcementPoint.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-207#7",
+      "source": "NIST-800-207",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+      "quote": "This component is responsible for establishing and/or shutting down the communication path between a subject and a resource (via commands to relevant PEPs)."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reliesOnDecisionOf",
+    "label": "reliesOnDecisionOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+    "targetLabel": "Policy engine",
+    "targetUrl": "PolicyEngine.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/communicatesWith",
+    "label": "communicates with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+    "fromLabel": "PEP",
+    "fromUrl": "PolicyEnforcementPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-207#7",
+   "source": "NIST-800-207",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-207#7",
+   "source": "NIST-800-207",
+   "section": "term: policy administrator",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Policy administrator (PA): This component is responsible for establishing and/or shutting down the communication path between a subject and a resource (via commands to relevant PEPs)."
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#47",
+   "source": "NIST-800-207",
+   "section": "3 Logical Components of Zero Trust Architecture",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "If the session is denied (or a previous approval is countermanded), the PA signals to the PEP to shut down the connection.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#48",
+   "source": "NIST-800-207",
+   "section": "3 Logical Components of Zero Trust Architecture",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "If the session is authorized and the request authenticated, the PA configures the PEP to allow the session to start.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#49",
+   "source": "NIST-800-207",
+   "section": "3 Logical Components of Zero Trust Architecture",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "It would generate any session-specific authentication and authentication token or credential used by a client to access an enterprise resource.",
+   "verb": "would",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#50",
+   "source": "NIST-800-207",
+   "section": "3.3 Trust Algorithm",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The PA is also responsible for issuing the command to terminate the connection based on policy (e.g., after a time-out, when the workflow has been completed, due to a security alert).",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#51",
+   "source": "NIST-800-207",
+   "section": "3.3 Trust Algorithm",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "PAs may also place a hold or pause on a communication session to reauthenticate and reauthorize the connection in accordance with policy requirements.",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-207#52",
+   "source": "NIST-800-207",
+   "section": "3.3 Trust Algorithm",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "The final determination is then passed to the PA for execution. The PA’s job is to configure the necessary PEPs to enable authorized communication.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

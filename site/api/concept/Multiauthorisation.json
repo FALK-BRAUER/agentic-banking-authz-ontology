@@ -1,0 +1,135 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+ "localName": "Multiauthorisation",
+ "label": "Multi-authorisation",
+ "definition": "A record that indicates that a payment order requires multiple authorisations and holds their status",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/MultiauthorisationState",
+    "targetLabel": "MultiauthorisationState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returnedOn",
+    "label": "returnedOn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DomesticPayment",
+    "targetLabel": "Domestic payment",
+    "targetUrl": "DomesticPayment.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/returned_on_file_payment_resource__filepayment",
+    "label": "returned on file payment resource",
+    "target": "https://w3id.org/agentic-banking-authz/ref/FilePayment",
+    "targetLabel": "File payment",
+    "targetUrl": "FilePayment.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#4",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The multiple authorisation flow response from the ASPSP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationStatus",
+    "label": "hasAuthorizationStatus",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment order",
+    "fromUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasStatus",
+    "label": "has status",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#2",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The MultiAuthorisation object indicates to the PISP that the payment-order requires multiple authorisations."
+     },
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#52",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment order",
+    "fromUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-PIS#2",
+   "source": "UK-OB-PIS",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#2",
+   "source": "UK-OB-PIS",
+   "section": "term: multiauthorisation",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The MultiAuthorisation object indicates to the PISP that the payment-order requires multiple authorisations."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#4",
+   "source": "UK-OB-PIS",
+   "section": "term: obmultiauthorisation1",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "The multiple authorisation flow response from the ASPSP."
+  }
+ ],
+ "sources": [
+  "UK-OB-PIS"
+ ]
+}

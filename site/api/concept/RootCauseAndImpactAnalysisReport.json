@@ -1,0 +1,155 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RootCauseAndImpactAnalysisReport",
+ "localName": "RootCauseAndImpactAnalysisReport",
+ "label": "Root cause and impact analysis report",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+    "targetLabel": "Relevant incident",
+    "targetUrl": "RelevantIncident.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#9",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reports_on__relevantincident",
+    "label": "reports on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+    "targetLabel": "Relevant incident",
+    "targetUrl": "RelevantIncident.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Authority",
+    "targetLabel": "Authority",
+    "targetUrl": "Authority.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#9",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description_of_the_impact_on_compliance_with_laws_and_regulations_applicable_to_the_bank",
+   "label": "description_of_the_impact_on_compliance_with_laws_and_regulations_applicable_to_the_bank",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description_of_the_impact_on_operation",
+   "label": "description_of_the_impact_on_operation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/executive_summary",
+   "label": "executive_summary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/impact_description",
+   "label": "impact_description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/remedial_measure",
+   "label": "remedial_measure",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/root_cause_analysis",
+   "label": "root_cause_analysis",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#9",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#9",
+   "source": "MAS-N644",
+   "section": "term: root cause and impact analysis report",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#32",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management, paragraph 8",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#33",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management, paragraph 8",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#34",
+   "source": "MAS-N644",
+   "section": "Technology Risk Management, paragraph 8",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "must",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccountUser",
+ "localName": "AccountUser",
+ "label": "Account user (EUPG)",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizedBy",
+    "label": "authorized by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+    "targetLabel": "Account holder (EUPG)",
+    "targetUrl": "AccountHolderSingaporePayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08R#135",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationDevice",
+    "fromLabel": "Authentication device (EUPG)",
+    "fromUrl": "AuthenticationDevice.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lacksConsentOf",
+    "label": "lacks consent of",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#12",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfdd59c30e7",
+    "fromLabel": "Unauthorised transaction",
+    "fromUrl": "Cnfdd59c30e7.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-EUPG#4",
+   "source": "MAS-EUPG",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#4",
+   "source": "MAS-EUPG",
+   "section": "term: account user",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#35",
+   "source": "MAS-EUPG",
+   "section": "3.4",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#36",
+   "source": "MAS-EUPG",
+   "section": "3.4",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#37",
+   "source": "MAS-EUPG",
+   "section": "3.7",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#38",
+   "source": "MAS-EUPG",
+   "section": "3.4",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#39",
+   "source": "MAS-EUPG",
+   "section": "3.4",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#40",
+   "source": "MAS-EUPG",
+   "section": "5.2",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#41",
+   "source": "MAS-EUPG",
+   "section": "3.8",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#42",
+   "source": "MAS-EUPG",
+   "section": "3.12",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#43",
+   "source": "MAS-EUPG",
+   "section": "3.5",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-EUPG#44",
+   "source": "MAS-EUPG",
+   "section": "3.6",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MAS-EUPG"
+ ]
+}

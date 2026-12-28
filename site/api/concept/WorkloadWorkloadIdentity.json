@@ -1,0 +1,63 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/WorkloadWorkloadIdentity",
+ "localName": "WorkloadWorkloadIdentity",
+ "label": "workload [Workload identity]",
+ "definition": "A SPIFFE Verifiable Identity Document (SVID) is the mechanism through which a workload communicates its identity to a resource or caller.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/communicatesIdentityVia",
+    "label": "communicatesIdentityVia",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "targetLabel": "SVID",
+    "targetUrl": "Svid.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SpiffeId",
+    "fromLabel": "SPIFFE ID",
+    "fromUrl": "SpiffeId.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/JwtSvid",
+    "fromLabel": "JWT-SVID",
+    "fromUrl": "JwtSvid.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#10",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ExecutiveDirectorOverseeingRiskManagement",
+ "localName": "ExecutiveDirectorOverseeingRiskManagement",
+ "label": "Executive director overseeing risk management",
+ "definition": "A person role whose holder is the executive director, or equivalent executive, overseeing the risk management function",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA#169",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "The CISO shall directly report to the Executive Director or equivalent executive overseeing the risk management function;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ChiefInformationSecurityOfficer",
+    "fromLabel": "CISO",
+    "fromUrl": "ChiefInformationSecurityOfficer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RBI-ITGRCA#169",
+   "source": "RBI-ITGRCA",
+   "section": null,
+   "url": "https://www.rbi.org.in/"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#169",
+   "source": "RBI-ITGRCA",
+   "section": "term: executive director overseeing risk management",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The CISO shall directly report to the Executive Director or equivalent executive overseeing the risk management function;"
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

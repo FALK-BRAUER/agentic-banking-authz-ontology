@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnba09503cff",
+ "localName": "Cnba09503cff",
+ "label": "Claimant",
+ "definition": "A subject role whose holder makes a claim to be eligible for authentication",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authenticates",
+    "label": "authenticates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#720",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "A verifier confirms the claimant’s identity by verifying the claimant’s possession and control of one or more authenticators"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VerifierNist",
+    "fromLabel": "Verifier",
+    "fromUrl": "VerifierNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4-C08#3243",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The process of confirming the claimant’s intent to authenticate or reauthenticate by requiring user intervention in the authentication flow."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationIntent",
+    "fromLabel": "Authentication intent",
+    "fromUrl": "AuthenticationIntent.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#13",
+   "source": "NIST-800-63-4",
+   "section": "term: claimant",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "Claimant — A subject “making a claim” to be eligible for authentication."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

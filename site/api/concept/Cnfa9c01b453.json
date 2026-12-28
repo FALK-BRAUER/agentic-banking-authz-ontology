@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfa9c01b453",
+ "localName": "Cnfa9c01b453",
+ "label": "Information owner",
+ "definition": "A person role whose holder is assigned as business owner of an application system and is accountable for protecting the information it processes and stores",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accountableFor",
+    "label": "accountable for",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn3d9ec041dd",
+    "targetLabel": "Application system",
+    "targetUrl": "Cn3d9ec041dd.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-TMG1#3",
+      "source": "HKMA-TMG1",
+      "section": null,
+      "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "HKMA-TMG1#3",
+   "source": "HKMA-TMG1",
+   "section": "term: information owner",
+   "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20030624-2-EN/TM-G-1.pdf"
+  }
+ ],
+ "sources": [
+  "HKMA-TMG1"
+ ]
+}

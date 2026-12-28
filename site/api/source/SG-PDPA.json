@@ -1,0 +1,125 @@
+{
+ "id": "SG-PDPA",
+ "title": "Personal Data Protection Act 2012 (Singapore), current version as at 17 Dec 2026, whole Act",
+ "issuer": "Singapore Statutes Online (Attorney-General's Chambers)",
+ "version": "2020 Revised Edition as amended; SSO current version as at 17 Dec 2026 (in force 16 Oct 2026)",
+ "url": "https://sso.agc.gov.sg/Act/PDPA2012",
+ "licence": "Singapore Statutes Online terms cl 13",
+ "policy": "quote",
+ "attribution": "Subject to Singapore Government copyright, used with the permission of the Attorney-General's Chambers; check sso.agc.gov.sg for the latest version.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentDataProtection",
+   "label": "Consent (personal data)",
+   "url": "../concept/ConsentDataProtection.json",
+   "records": [
+    "SG-PDPA#1",
+    "SG-PDPA#22",
+    "SG-PDPA#23",
+    "SG-PDPA#24",
+    "SG-PDPA#25",
+    "SG-PDPA#26",
+    "SG-PDPA#27",
+    "SG-PDPA#28",
+    "SG-PDPA#29",
+    "SG-PDPA#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractDataProtection",
+   "label": "contract [Data protection]",
+   "url": "../concept/ContractDataProtection.json",
+   "records": [
+    "SG-PDPA#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DataIntermediary",
+   "label": "Data intermediary",
+   "url": "../concept/DataIntermediary.json",
+   "records": [
+    "SG-PDPA#68"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IndividualDataProtection",
+   "label": "individual [Data protection]",
+   "url": "../concept/IndividualDataProtection.json",
+   "records": [
+    "SG-PDPA#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/NotificationDataProtection",
+   "label": "notification [Data protection]",
+   "url": "../concept/NotificationDataProtection.json",
+   "records": [
+    "SG-PDPA#13",
+    "SG-PDPA-C08#560"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationDataProtection",
+   "label": "Organisation (PDPA)",
+   "url": "../concept/OrganizationDataProtection.json",
+   "records": [
+    "SG-PDPA#2",
+    "SG-PDPA#32",
+    "SG-PDPA#33",
+    "SG-PDPA#34",
+    "SG-PDPA#35",
+    "SG-PDPA#36",
+    "SG-PDPA#37",
+    "SG-PDPA#38",
+    "SG-PDPA#39",
+    "SG-PDPA#40",
+    "SG-PDPA#41",
+    "SG-PDPA#42",
+    "SG-PDPA#43",
+    "SG-PDPA#44",
+    "SG-PDPA#45",
+    "SG-PDPA#46",
+    "SG-PDPA#47",
+    "SG-PDPA#48",
+    "SG-PDPA#49",
+    "SG-PDPA#50",
+    "SG-PDPA#51",
+    "SG-PDPA#52",
+    "SG-PDPA#53",
+    "SG-PDPA#54",
+    "SG-PDPA#55",
+    "SG-PDPA#56",
+    "SG-PDPA#57",
+    "SG-PDPA#58",
+    "SG-PDPA#59",
+    "SG-PDPA#60",
+    "SG-PDPA#61",
+    "SG-PDPA#62"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Person",
+   "label": "Natural person",
+   "url": "../concept/Person.json",
+   "records": [
+    "SG-PDPA#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonValidlyActingOnThatIndividualSBehalf",
+   "label": "Person acting for an individual",
+   "url": "../concept/PersonValidlyActingOnThatIndividualSBehalf.json",
+   "records": [
+    "SG-PDPA#64"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+   "label": "Personal data",
+   "url": "../concept/PersonalData.json",
+   "records": [
+    "SG-PDPA#3"
+   ]
+  }
+ ]
+}

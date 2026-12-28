@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6279264188",
+ "localName": "Cn6279264188",
+ "label": "Access request",
+ "definition": "A record that is the actual request from a subject for access to an enterprise resource, intercepted by the policy enforcement point",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-207#1",
+   "source": "NIST-800-207",
+   "section": "term: access request",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+   "quote": "Access request: This is the actual request from the subject."
+  }
+ ],
+ "sources": [
+  "NIST-800-207"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cncca3496d89",
+ "localName": "Cncca3496d89",
+ "label": "External endpoint",
+ "definition": "A published interface to a trust domain whose invocation results in the invocation of a workload within the trust domain",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+    "targetLabel": "Workload",
+    "targetUrl": "WorkloadOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#5",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "External Endpoint: A published interface to a Trust Domain that results in the invocation of a workload within the Trust Domain."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#5",
+   "source": "TXN-TOKENS",
+   "section": "term: external endpoint",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "External Endpoint: A published interface to a Trust Domain that results in the invocation of a workload within the Trust Domain."
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7a10c86d0b",
+ "localName": "Cn7a10c86d0b",
+ "label": "Residual risk",
+ "definition": "A risk that remains and is to be explicitly assessed, accepted and owned by the appropriate risk owner (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENTIC-TESTKIT#11",
+      "source": "IMDA-AGENTIC-TESTKIT",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cne50970e07b",
+    "fromLabel": "Risk owner",
+    "fromUrl": "Cne50970e07b.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#78",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: residual risk",
+   "url": "https://www.imda.gov.sg/"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT"
+ ]
+}

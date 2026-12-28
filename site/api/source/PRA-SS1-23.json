@@ -1,0 +1,115 @@
+{
+ "id": "PRA-SS1-23",
+ "title": "PRA SS1/23 Model risk management",
+ "issuer": "PRA",
+ "version": "SS1/23",
+ "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Board",
+   "label": "board",
+   "url": "../concept/Board.json",
+   "records": [
+    "PRA-SS1-23#19",
+    "PRA-SS1-23#20",
+    "PRA-SS1-23#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+   "label": "Board",
+   "url": "../concept/BoardOfDirector.json",
+   "records": [
+    "PRA-SS1-23#19",
+    "PRA-SS1-23#22",
+    "PRA-SS1-23#23",
+    "PRA-SS1-23#24",
+    "PRA-SS1-23#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn511a4623ab",
+   "label": "Exception",
+   "url": "../concept/Cn511a4623ab.json",
+   "records": [
+    "PRA-SS1-23#1",
+    "PRA-SS1-23-C08#1317"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn98e63f8f57",
+   "label": "Model validation function",
+   "url": "../concept/Cn98e63f8f57.json",
+   "records": [
+    "PRA-SS1-23#4",
+    "PRA-SS1-23-C08#1093"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnaec933e2c0",
+   "label": "SMF",
+   "url": "../concept/Cnaec933e2c0.json",
+   "records": [
+    "PRA-SS1-23#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne64ab6f615",
+   "label": "MRM function",
+   "url": "../concept/Cne64ab6f615.json",
+   "records": [
+    "PRA-SS1-23#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf14ad701ff",
+   "label": "Model approval authority",
+   "url": "../concept/Cnf14ad701ff.json",
+   "records": [
+    "PRA-SS1-23#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelAiGovernance",
+   "label": "Model",
+   "url": "../concept/ModelAiGovernance.json",
+   "records": [
+    "PRA-SS1-23#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelDeveloper",
+   "label": "Model developer",
+   "url": "../concept/ModelDeveloper.json",
+   "records": [
+    "PRA-SS1-23#38",
+    "PRA-SS1-23#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelInventory",
+   "label": "Model inventory",
+   "url": "../concept/ModelInventory.json",
+   "records": [
+    "PRA-SS1-23#3",
+    "PRA-SS1-23#43",
+    "PRA-SS1-23#44",
+    "PRA-SS1-23#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelOperationalResilience",
+   "label": "model [Operational resilience]",
+   "url": "../concept/ModelOperationalResilience.json",
+   "records": [
+    "PRA-SS1-23#32",
+    "PRA-SS1-23#33",
+    "PRA-SS1-23#34",
+    "PRA-SS1-23#7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb7fa987538",
+ "localName": "Cnb7fa987538",
+ "label": "Unsigned JSON object",
+ "definition": "A JSON object without signature that a requester may use as a subject token value (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedAs",
+    "label": "used as",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectToken",
+    "targetLabel": "Subject token",
+    "targetUrl": "SubjectToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#13",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "A requester MAY use an unsigned JSON object as a subject_token value."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#13",
+   "source": "TXN-TOKENS",
+   "section": "term: unsigned JSON object",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A requester MAY use an unsigned JSON object as a subject_token value."
+  }
+ ],
+ "sources": [
+  "TXN-TOKENS"
+ ]
+}

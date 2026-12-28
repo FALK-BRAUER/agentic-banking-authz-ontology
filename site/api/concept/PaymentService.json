@@ -1,0 +1,69 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentService",
+ "localName": "PaymentService",
+ "label": "Payment service",
+ "definition": "An event of providing a service that is specified in Part 1 of the First Schedule of the Payment Services Act and not excluded by its Part 2",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "fromLabel": "PSP",
+    "fromUrl": "PaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PSA-C08#383",
+      "source": "SG-PSA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "quote": "“payment service user” means any person that uses a payment service in the capacity of a payer or a payee, or of both;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SG-PSA#12",
+   "source": "SG-PSA",
+   "section": null,
+   "url": "https://sso.agc.gov.sg/Act/PSA2019"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#12",
+   "source": "SG-PSA",
+   "section": "term: payment service",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payment service” means any service that is specified in Part 1 of the First Schedule, but excludes any service that is specified in Part 2 of that Schedule;"
+  }
+ ],
+ "sources": [
+  "SG-PSA"
+ ]
+}

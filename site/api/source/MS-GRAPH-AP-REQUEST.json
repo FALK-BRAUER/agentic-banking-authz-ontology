@@ -1,0 +1,21 @@
+{
+ "id": "MS-GRAPH-AP-REQUEST",
+ "title": "accessPackageAssignmentRequest resource type - Microsoft Graph v1.0 (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessRequest",
+   "label": "access request",
+   "url": "../concept/AccessRequest.json",
+   "records": [
+    "MS-GRAPH-AP-REQUEST-C08#47",
+    "accessPackageAssignmentRequest resource type"
+   ]
+  }
+ ]
+}

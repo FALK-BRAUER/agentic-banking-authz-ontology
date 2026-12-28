@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn05c882645f",
+ "localName": "Cn05c882645f",
+ "label": "Third-party entity",
+ "definition": "A party role whose holders, such as providers, developers, vendors and evaluators, supply data, algorithms, models, systems or related services for another organization",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#12",
+   "source": "NIST-AIRMF",
+   "section": "term: Third-party entity",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "Third-party entities include providers, developers, vendors, and evaluators of data, algorithms, models, and/or systems and related services for another organization or the organization’s customers or"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

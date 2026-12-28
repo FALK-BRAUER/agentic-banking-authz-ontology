@@ -1,0 +1,105 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Counterparty",
+ "localName": "Counterparty",
+ "label": "Counterparty",
+ "definition": "A party role that is held by a party to a contract with whom one negotiates on a given agreement",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+   "label": "Contract party",
+   "url": "ContractPartySemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/payeeOf",
+    "label": "payee of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn8585f39f84",
+    "targetLabel": "Direct payment",
+    "targetUrl": "Cn8585f39f84.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#4",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Direct Payment: The transfer of funds in settlement of an FX transaction to the account of the counterparty to the transaction."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentMarketsConduct",
+    "fromLabel": "Agent (FX)",
+    "fromUrl": "AgentMarketsConduct.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "FX-GLOBAL-CODE#14",
+      "source": "FX-GLOBAL-CODE",
+      "section": null,
+      "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+      "quote": "Settlement Risk: The risk of outright loss of the full value of a transaction resulting from the counterparty’s failure to settle."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4eec92619f",
+    "fromLabel": "Settlement risk",
+    "fromUrl": "Cn4eec92619f.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+    "fromLabel": "Contract",
+    "fromUrl": "ContractSemanticWeb.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO#15",
+   "source": "FIBO",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/"
+  },
+  {
+   "kind": "term",
+   "record": "FIBO#15",
+   "source": "FIBO",
+   "section": "term: Counterparty",
+   "url": "https://spec.edmcouncil.org/fibo/",
+   "quote": "party to a contract with whom one negotiates on a given agreement"
+  }
+ ],
+ "sources": [
+  "FIBO"
+ ]
+}

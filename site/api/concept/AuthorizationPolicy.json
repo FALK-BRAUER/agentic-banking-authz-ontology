@@ -1,0 +1,50 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicy",
+ "localName": "AuthorizationPolicy",
+ "label": "Authorization policy",
+ "definition": "A constraint that is an IAM or authorization policy stanza attached to a tool",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasLeastPrivilegeProfile",
+    "label": "hasLeastPrivilegeProfile",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+    "fromLabel": "Tool",
+    "fromUrl": "ToolAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#183",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#183",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: authorization policy",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "express these profiles as IAM or authorization policy stanzas attached to each tool"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

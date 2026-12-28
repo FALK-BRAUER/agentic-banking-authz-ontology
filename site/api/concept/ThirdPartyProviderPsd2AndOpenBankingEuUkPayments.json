@@ -1,0 +1,1005 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+ "localName": "ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+ "label": "TPP",
+ "definition": "A payment service provider role whose holder executes PSD2 services on behalf of a PSU through the ASPSP's access interface, under the PSU's consent",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+   "label": "PSP",
+   "url": "PaymentServiceProvider.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountInformationServiceProvider",
+   "label": "AISP",
+   "url": "AccountInformationServiceProvider.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5e9f13ddd6",
+   "label": "PIISP",
+   "url": "Cn5e9f13ddd6.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "PaymentInitiationServiceProvider.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accessesAccountsAt",
+    "label": "accessesAccountsAt",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "targetLabel": "ASPSP",
+    "targetUrl": "AccountServicingPaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment service user",
+    "targetUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#18",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "TPP: Executes services defined by [PSD2] on behalf of a PSU."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/deletes",
+    "label": "deletes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentPsd2AndOpenBankingEu",
+    "targetLabel": "Consent (XS2A)",
+    "targetUrl": "ConsentPsd2AndOpenBankingEu.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds",
+    "label": "holds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn93551ae3eb",
+    "targetLabel": "Qualified electronic seal certificate",
+    "targetUrl": "Cn93551ae3eb.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1942",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The TPP needs a qualified certificate for electronic seals"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/holds_role__paymentinitiationserviceprovider",
+    "label": "holds role",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "targetLabel": "PISP",
+    "targetUrl": "PaymentInitiationServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn1f985396a6",
+    "targetLabel": "Transaction (XS2A)",
+    "targetUrl": "Cn1f985396a6.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES-C08#1231",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The transaction at the XS2A interface is initiated by the TPP."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/obtainsFrom",
+    "label": "obtains from",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Qtsp",
+    "targetLabel": "QTSP",
+    "targetUrl": "Qtsp.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#10",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The TPP shall obtain the qualified certificates to be used for its identification at the XS2A interface from a Trust Service Provider with a qualified status (QTSP) compliant with [eIDAS]."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers",
+    "label": "registers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#6",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The Domestic VRP Consents resource is used by a TPP to register a consent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn9176ab1a74",
+    "targetLabel": "Consent token",
+    "targetUrl": "Cn9176ab1a74.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-MCM#2",
+      "source": "BERLIN-MCM",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "a consent token which is then used for getting access to the accounts by the TPPs"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne1712016b4",
+    "targetLabel": "QWAC",
+    "targetUrl": "Cne1712016b4.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#933",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "For this authentication the TPP has to use a qualified certificate for website authentication."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TechnicalServiceProvider",
+    "targetLabel": "Technical service provider",
+    "targetUrl": "TechnicalServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#17",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "A TPP may decide to use the support of a technical service provider(s) to access the XS2A interface of an ASPSP."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsAs",
+    "label": "acts as",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/groups_transactions_of__thirdpartyproviderpsd2andopenbankingeuukpayments",
+    "label": "groups transactions of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifies",
+    "label": "identifies",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#11",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "the qualified certificate that the TPP uses for identification at the XS2A interface."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "fromLabel": "Qualified certificate",
+    "fromUrl": "QualifiedCertificate.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#8",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The PSU implicitly or explicitly instructs the TPP to perform a PSD2 service towards its ASPSP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+    "fromLabel": "PSU (open banking)",
+    "fromUrl": "Cn8c7f4cb421.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment service user",
+    "fromUrl": "PaymentServiceUserPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listsRolesOf",
+    "label": "listsRolesOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+    "fromLabel": "Qualified certificate",
+    "fromUrl": "QualifiedCertificate.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#2",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "ASPSP: Provides an XS2A interface to the TPP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesServicesTo",
+    "label": "provides services to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-OPRULES#17",
+      "source": "BERLIN-OPRULES",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "A TPP may decide to use the support of a technical service provider(s) to access the XS2A interface of an ASPSP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TechnicalServiceProvider",
+    "fromLabel": "Technical service provider",
+    "fromUrl": "TechnicalServiceProvider.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2-C08#3187",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The Payment Initiation Request is followed by an explicit request of the TPP to start the authorisation."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPsd2AndOpenBankingEu",
+    "fromLabel": "Start authorisation request",
+    "fromUrl": "AuthorizationRequestPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#3",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The authorisation type request from the TPP."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Obauthorisation1",
+    "fromLabel": "Authorisation type request",
+    "fromUrl": "Obauthorisation1.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-OPRULES#18",
+   "source": "BERLIN-OPRULES",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#6",
+   "source": "UK-OB-VRP",
+   "section": "term: third party provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The Domestic VRP Consents resource is used by a TPP to register a consent to initiate one or more of domestic payments within the control parameters agreed with the PSU."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-OPRULES#18",
+   "source": "BERLIN-OPRULES",
+   "section": "term: third party provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "TPP: Executes services defined by [PSD2] on behalf of a PSU."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-RW#9",
+   "source": "UK-OB-RW",
+   "section": "term: third party provider",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "PSU has cancelled access given to the TPP using the ASPSPs access dashboard."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#210",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: third party provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In these cases, first an authorisation sub-resource has to be generated following the \"startAuthorisation\" link."
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-MCM#36",
+   "source": "BERLIN-MCM",
+   "section": "term: third party provider",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This is part of the consent management obligation which is between PSU and TPP, following [EBA-RTS]."
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#36",
+   "source": "BERLIN-MCM",
+   "section": "1.1 Background",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This is part of the consent management obligation which is between PSU and TPP, following [EBA-RTS].",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#37",
+   "source": "BERLIN-MCM",
+   "section": "1.1 Background",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The existing modelling mandates them to be aware of the PSU identity and to aggregate the PSU related consent details from different sources within their system",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-MCM#38",
+   "source": "BERLIN-MCM",
+   "section": "1.2 XS2A Interface Specification",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "assuming the TPP server being the client, i.e. all API calls are initiated by the TPP",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#210",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In these cases, first an authorisation sub-resource has to be generated following the \"startAuthorisation\" link.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#211",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The start authorisation process is a process which is needed for creating a new authorisation or cancellation sub-resource.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#212",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.4 Delete an Account Information Consent Object",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP can delete an account information consent object if needed with the following call:",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#213",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.1.1 Account Information Consent Flow",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "After the SCA between ASPSP and PSU, the TPP then needs to ask for the result of the transaction.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#214",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.6.1 Retrieving the Confirmation Code in Redirect SCA approach",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In preparation of sending the authorization request, the TPP shall […] create a one-time use XSRF token to be conveyed to the ASPSP in the “state” parameter and,",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#215",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.6.3 Confirmation Call Pre-Condition",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the TPP must check whether the state parameter is linked to the current session.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#216",
+   "source": "BERLIN-NGPSD2",
+   "section": "14.16 SCA Status",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the                                     authorisation resource needs a confirmation command by the TPP                                     yet.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#217",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.6 Confirmation Request",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This request is used, when in the preceding response the hyperlink of type \"confirmation\" was contained and if a redirection authentication method has been applied.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#218",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "It is not possible to upload with the first command the selected authentication method or OTP Response data",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#219",
+   "source": "BERLIN-NGPSD2",
+   "section": "8.4 Multi-level SCA for Signing Baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In these cases, first an authorisation sub-resource has to be generated following the \"startAuthorisation\" link.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#220",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The differences in the calls then are only whether to use a POST command to create the authorisation sub-resource and update the specified data at the same time or to use a PUT command to update the specified data to an already created sub-resource.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#221",
+   "source": "BERLIN-NGPSD2",
+   "section": "6.3.1.1 Consent Request on Dedicated Accounts",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "These methods shall be presented towards the PSU for selection by the TPP.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#222",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.3 Transaction Authorisation",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In case of incorrect scaAuthenticationData, the TPP needs to ask the PSU for re- entering the authentication data by repeating the SCA method first.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#223",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "the same TPP-Redirect-URI as used when creating the related resource shall be provided by the TPP.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#224",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.1 Start Authorisation Process",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This applies also to multilevel SCA, where the TPP-Redirect-URI for all authorisation processes for one transaction shall be equal.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#225",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.9 Multilevel SCA for Payments",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In these cases, first an authorisation sub-resource has to be generated following the \"startAuthorisation\" link.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#226",
+   "source": "BERLIN-NGPSD2",
+   "section": "5.1.12 Multilevel SCA Approach: Example for the Redirect SCA Approach",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "Multilevel SCA transactions are performed by using n times the Start Authorisation Request for n times SCA,",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#227",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.6.3 Confirmation Call Pre-Condition",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If the check fails, the transaction must be stopped by the TPP.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-NGPSD2#228",
+   "source": "BERLIN-NGPSD2",
+   "section": "7.3 Transaction Authorisation",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This call is only used in case of an Embedded SCA Approach.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#100",
+   "source": "BERLIN-OPRULES",
+   "section": "3.2 The roles of a TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP shall only execute one of its roles per transaction at the XS2A Interface, i.e. for all request messages used to execute a single service.",
+   "verb": "shall",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#101",
+   "source": "BERLIN-OPRULES",
+   "section": "4.12 Use case: Grouping transactions to signing baskets",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The transaction shall not be already fully authorised, i.e. at least the authorisation of one PSU shall be missing.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#102",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.2 TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This authorisation must be valid (i.e. it has not been withdrawn).",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#103",
+   "source": "BERLIN-OPRULES",
+   "section": "7.4.1 Establish consent transaction",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "This request might be needed for the TPP if the PSU has withdrawn the consent (partially or implicitly) via the PSU ASPSP interface.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#104",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3.2 Identification of the TPP at application layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "To identify the TPP at the application layer, the TPP has to sign all messages to be sent to the ASPSP.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#105",
+   "source": "BERLIN-OPRULES",
+   "section": "6.10 Validity of transactions",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "During this validity time, the TPP may address the resource of the ASPSP by means of requests permitted by this framework.",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#106",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.2 TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For each access to the XS2A interface of an ASPSP the TPP shall identify itself towards the ASPSP as required by the specification of the XS2A interface.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#107",
+   "source": "BERLIN-OPRULES",
+   "section": "6.5 Identification of the TPP and correct role",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If required by the ASPSP the TPP has to sign the request messages.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#108",
+   "source": "BERLIN-OPRULES",
+   "section": "6.5 Identification of the TPP and correct role",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP has to identify itself towards the ASPSP using a qualified certificate.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#109",
+   "source": "BERLIN-OPRULES",
+   "section": "6.5 Identification of the TPP and correct role",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP has to use a qualified certificate within the setup of the TLS-connection with the ASPSP.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#110",
+   "source": "BERLIN-OPRULES",
+   "section": "4.6 Use case: Establish account information consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "However, the TPP has to inform the PSU clearly about the rights for which the PSU has to confirm its consent.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#111",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.2 TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP shall obtain the qualified certificates to be used for its identification at the XS2A interface from a Trust Service Provider with a qualified status (QTSP) compliant with [eIDAS].",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#80",
+   "source": "BERLIN-OPRULES",
+   "section": "6.2 Consent of the PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A TPP may execute a transaction at the XS2A interface of an ASPSP if it has the necessary consent of the PSU.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#81",
+   "source": "BERLIN-OPRULES",
+   "section": "3.2 The roles of a TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A TPP may have different roles if it has the necessary authorisations from the corresponding competent authority of its home Member State.",
+   "verb": "may",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#82",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3 Identification of the TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A TPP may only access the XS2A interface of an ASPSP if the TPP identifies itself at the XS2A interface.",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#83",
+   "source": "BERLIN-OPRULES",
+   "section": "4 Use cases supported for the core services",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "A TPP may only execute a transaction according to a use case if it holds the corresponding role indicated in the column \"Role of the TPP\".",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#84",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3 Identification of the TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "According to [RTS] this identification requires a qualified certificate issued by a QTSP compliant with [eIDAS].",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#85",
+   "source": "BERLIN-OPRULES",
+   "section": "7.4.1 Establish consent transaction",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "For the Decoupled, Redirect or OAuth2 SCA Approach, there must be at least a second message pair Consent Status Request and Consent Status Response within the XS2A interface to retrieve the information whether the SCA method was successful.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#86",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.2 TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If a TPP can act using different roles, each role shall be listed in its qualified certificate.",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#87",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3.1 Identification of the TPP at transport layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If a TPP uses further technical service provider(s) to access the XS2A interface of an ASPSP the qualified certificate of the TPP must be used for the setup of the TLS-connection with the ASPSP.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#88",
+   "source": "BERLIN-OPRULES",
+   "section": "3.1 The actors",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If necessary for the service the TPP may access the account(s) of the PSU managed by an ASPSP via the XS2A interface.",
+   "verb": "may",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#89",
+   "source": "BERLIN-OPRULES",
+   "section": "5.5 Strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "If SCA is necessary as part of a transaction the TPP has to use one of the approaches supported by the ASPSP.",
+   "verb": "has to",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#90",
+   "source": "BERLIN-OPRULES",
+   "section": "4.6 Use case: Establish account information consent",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "In case of multicurrency accounts, the account access can be granted on multicurrency account level as well as on sub-account level.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#91",
+   "source": "BERLIN-OPRULES",
+   "section": "5.7 Multiple SCA of more than one PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The \"Payment initiation\" or \"Establish account information consent\" will only be executed further if the SCA of all PSU required for this account has been executed correctly.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#92",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3.1 Identification of the TPP at transport layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The certificate of a technical service provider(s) may not be used.",
+   "verb": "may not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#93",
+   "source": "BERLIN-OPRULES",
+   "section": "6.5 Identification of the TPP and correct role",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The certificate of the TPP shall contain all roles the TPP is authorised to use.",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#94",
+   "source": "BERLIN-OPRULES",
+   "section": "5.7 Multiple SCA of more than one PSU",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP (in cooperation with the PSU) accessing an account has to know all PSU whose SCA is required for accessing this account.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#95",
+   "source": "BERLIN-OPRULES",
+   "section": "6.4 Decision about strong customer authentication",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP has to follow the decision of the ASPSP.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#96",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3 Identification of the TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP must always be identified at the transport layer.",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#97",
+   "source": "BERLIN-OPRULES",
+   "section": "5.3.2 Identification of the TPP at application layer",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP needs a qualified certificate for electronic seals according to section 5 of [eIDAS] for identification.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#98",
+   "source": "BERLIN-OPRULES",
+   "section": "3.3.2 TPP",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP shall be authorised by the competent authority of its home Member State according to [PSD2].",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "BERLIN-OPRULES#99",
+   "source": "BERLIN-OPRULES",
+   "section": "6.11 Withdrawal of authorisation",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The TPP shall cease to use its qualified certificate as soon its authorisation to act as a PISP, AISP and/or PIISP is withdrawn.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-RW#39",
+   "source": "UK-OB-RW",
+   "section": "DELETE /account-access-consents/{ConsentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "TPP should also clear the Account Access Consent resources, from ASPSP's system, which are: […] Consent Resource may never be referenced by the PSU in AISP or ASPSP domain.",
+   "verb": "should",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#79",
+   "source": "UK-OB-VRP",
+   "section": "PUT /domestic-vrp-consents/{consentId}",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "This endpoint should not be used to modify content of an existing consent created on the same version.",
+   "verb": "should not",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-OB-VRP#80",
+   "source": "UK-OB-VRP",
+   "section": "OBVRPFundsConfirmationRequest",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The OBVRPFundsConfirmationRequest object must be used to request funds availability for a specific amount in the Debtor Account included in the VRP consents.",
+   "verb": "must",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "BERLIN-MCM",
+  "BERLIN-NGPSD2",
+  "BERLIN-OPRULES",
+  "UK-OB-RW",
+  "UK-OB-VRP"
+ ]
+}

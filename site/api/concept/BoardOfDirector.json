@@ -1,0 +1,290 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/BoardOfDirector",
+ "localName": "BoardOfDirector",
+ "label": "Board",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToleranceForDisruption",
+    "targetLabel": "tolerance for disruption",
+    "targetUrl": "ToleranceForDisruption.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES-C08#251",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/oversees",
+    "label": "oversees",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "targetLabel": "Senior management",
+    "targetUrl": "SeniorManagement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BCBS-OPRES#14",
+      "source": "BCBS-OPRES",
+      "section": null,
+      "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+      "quote": "Under the oversight of the board of directors, senior management should implement"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsUnderOversightOf",
+    "label": "actsUnderOversightOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "fromLabel": "Senior management",
+    "fromUrl": "SeniorManagement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/committeeOf",
+    "label": "committeeOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ItStrategyCommittee",
+    "fromLabel": "IT Strategy Committee",
+    "fromUrl": "ItStrategyCommittee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsTo",
+    "label": "reports to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SeniorManagement",
+    "fromLabel": "Senior management",
+    "fromUrl": "SeniorManagement.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-TRM#18",
+   "source": "MAS-TRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#6",
+   "source": "MAS-AIRM",
+   "section": "term: board of directors",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#53",
+   "source": "MAS-AIRM",
+   "section": "term: board",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#4",
+   "source": "RBI-ITGRCA",
+   "section": "term: Board of Directors",
+   "url": "https://www.rbi.org.in/",
+   "quote": "specifies the roles (including authority) and responsibilities of the Board of Directors (Board) / Board level Committee and Senior Management;"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#22",
+   "source": "PRA-SS1-23",
+   "section": "term: board of directors",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS1-23#19",
+   "source": "PRA-SS1-23",
+   "section": "term: board",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-TRM#18",
+   "source": "MAS-TRM",
+   "section": "term: board of directors",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "PRA-SS2-21#2",
+   "source": "PRA-SS2-21",
+   "section": "term: board",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2024/ss221-november-2024-update.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-OUTSOURCING#4",
+   "source": "MAS-OUTSOURCING",
+   "section": "term: board",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "BCBS-OPRES#1",
+   "source": "BCBS-OPRES",
+   "section": "term: board of directors",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "quote": "The board of directors should review and approve the bank’s operational resilience approach"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#37",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1 Governance",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#38",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1: Governance, paras 16-19 para 19",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "BCBS-OPRES#39",
+   "source": "BCBS-OPRES",
+   "section": "Principle 1: Governance, paras 16-19 para 16",
+   "url": "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf",
+   "verb": "should",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#55",
+   "source": "MAS-AIRM",
+   "section": "3.4(b) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#56",
+   "source": "MAS-AIRM",
+   "section": "3.4(a) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM#57",
+   "source": "MAS-AIRM",
+   "section": "3.4(c) AI Oversight",
+   "url": "https://www.mas.gov.sg/regulation/guidelines",
+   "verb": null,
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-TRM#18",
+   "source": "MAS-TRM",
+   "section": "3.1.7 Role of the Board of Directors and Senior Management",
+   "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#22",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.1 Board of directors’ responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "is expected",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#23",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.1 Board of directors’ responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#24",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.1 Board of directors’ responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "PRA-SS1-23#25",
+   "source": "PRA-SS1-23",
+   "section": "Principle 2.1 Board of directors’ responsibilities",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2023/ss123.pdf",
+   "verb": "should",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#51",
+   "source": "RBI-ITGRCA",
+   "section": "5 Role of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "Such strategies and policies shall be reviewed at least annually by the Board.",
+   "verb": "shall",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "RBI-ITGRCA#52",
+   "source": "RBI-ITGRCA",
+   "section": "5 Role of the Board",
+   "url": "https://www.rbi.org.in/",
+   "quote": "The strategies and policies related to IT, Information Assets, Business Continuity, Information Security, Cyber Security (including Incident Response and Recovery Management/ Cyber Crisis Management) shall be approved by the Board of Directors.",
+   "verb": "shall",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BCBS-OPRES",
+  "MAS-AIRM",
+  "MAS-OUTSOURCING",
+  "MAS-TRM",
+  "PRA-SS1-23",
+  "PRA-SS2-21",
+  "RBI-ITGRCA"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn522127e180",
+ "localName": "Cn522127e180",
+ "label": "Critical ICT third-party service provider",
+ "definition": "An ICT third-party service provider role whose holder is designated as critical in accordance with Article 31 of DORA",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+   "label": "Third-party provider (ICT)",
+   "url": "ThirdPartyProviderOperationalResilience.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#5",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "an exposure to individual or multiple related critical ICT third-party service providers creating a degree of dependency on such providers"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn757cab762a",
+    "fromLabel": "ICT concentration risk",
+    "fromUrl": "Cn757cab762a.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#1",
+   "source": "DORA",
+   "section": "term: critical ICT third-party service provider",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "an ICT third-party service provider designated as critical in accordance with Article 31"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

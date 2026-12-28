@@ -1,0 +1,57 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessCatalog",
+ "localName": "AccessCatalog",
+ "label": "Access catalog",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessPackage",
+    "targetLabel": "Access package",
+    "targetUrl": "AccessPackage.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MS-EM-OVERVIEW-C08#173",
+      "source": "MS-EM-OVERVIEW",
+      "section": null,
+      "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "Summary of terminology",
+   "source": "MS-EM-OVERVIEW",
+   "section": null,
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  },
+  {
+   "kind": "term",
+   "record": "MS-EM-OVERVIEW#185",
+   "source": "MS-EM-OVERVIEW",
+   "section": "term: access catalog",
+   "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview"
+  }
+ ],
+ "sources": [
+  "MS-EM-OVERVIEW"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4140563efc",
+ "localName": "Cn4140563efc",
+ "label": "Cyber security",
+ "definition": "A state in which the confidentiality, integrity and availability of information or information systems are preserved through the cyber medium",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn7bd6487d75",
+    "targetLabel": "Cyber",
+    "targetUrl": "Cn7bd6487d75.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R11#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Preservation of confidentiality, integrity and availability of information and/or information systems through the cyber medium."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R8#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "mean a cyber event that adversely affects the cyber security of an information asset"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn172e50963a",
+    "fromLabel": "Cyber incident",
+    "fromUrl": "Cn172e50963a.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#10",
+   "source": "RBI-ITGRCA",
+   "section": "term: cyber security",
+   "url": "https://www.rbi.org.in/",
+   "quote": "‘Cyber security’ - Preservation of confidentiality, integrity and availability of information and/or information systems through the cyber medium. In addition, other properties, such as authenticity,"
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

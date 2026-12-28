@@ -1,0 +1,41 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationTransparencyAndTimeStamping",
+ "localName": "ImplementationTransparencyAndTimeStamping",
+ "label": "implementation [Transparency and time-stamping]",
+ "definition": "When using X.509 certificates, support for either x5t or x5chain in the protected header is REQUIRED to implement.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#49",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#49",
+   "source": "IETF-SCITT",
+   "section": "6 Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "When using X.509 certificates, support for either x5t or x5chain in the protected header is REQUIRED to implement.",
+   "verb": "REQUIRED",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ContractOpenBankingApac",
+ "localName": "ContractOpenBankingApac",
+ "label": "contract [Open banking APAC]",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractedWith",
+    "label": "contracted with",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyServiceProvider",
+    "targetLabel": "third-party service provider",
+    "targetUrl": "ThirdPartyServiceProvider.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "HKMA-OAPI#45",
+      "source": "HKMA-OAPI",
+      "section": null,
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "HKMA-OAPI#45",
+   "source": "HKMA-OAPI",
+   "section": null,
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#45",
+   "source": "HKMA-OAPI",
+   "section": "47 Commercial contract",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "expected",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#46",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 4 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "HKMA-OAPI#47",
+   "source": "HKMA-OAPI",
+   "section": "Footnote 6 to para 47",
+   "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2018/20180718e5a2.pdf",
+   "verb": "should not",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "HKMA-OAPI"
+ ]
+}

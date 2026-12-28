@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bd6487d75",
+ "localName": "Cn7bd6487d75",
+ "label": "Cyber",
+ "definition": "An interconnected information infrastructure in which persons, processes, data and information systems interact",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RBI-ITGRCA-C08R11#13",
+      "source": "RBI-ITGRCA",
+      "section": null,
+      "url": "https://www.rbi.org.in/",
+      "quote": "Preservation of confidentiality, integrity and availability of information and/or information systems through the cyber medium."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn4140563efc",
+    "fromLabel": "Cyber security",
+    "fromUrl": "Cn4140563efc.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RBI-ITGRCA#6",
+   "source": "RBI-ITGRCA",
+   "section": "term: cyber",
+   "url": "https://www.rbi.org.in/",
+   "quote": "‘Cyber’ - Relating to, within, or through the medium of the interconnected information infrastructure of interactions among persons, processes, data, and information systems."
+  }
+ ],
+ "sources": [
+  "RBI-ITGRCA"
+ ]
+}

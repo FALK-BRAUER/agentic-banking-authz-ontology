@@ -1,0 +1,232 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenResponse",
+ "localName": "AccessTokenResponse",
+ "label": "Token response",
+ "definition": "A record in which the authorization server returns an access token, an optional refresh token and parameters such as token type, scope, authorization details or grant id",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "targetLabel": "Access token",
+    "targetUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#3",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization server issues an access token and optional refresh token, and constructs the response"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetail",
+    "targetLabel": "Authorization details",
+    "targetUrl": "AuthorizationDetail.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9396#33",
+      "source": "RFC9396",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "quote": "In addition to the token response parameters as defined in [RFC6749], the AS MUST also return the authorization_details as granted by the resource owner and assigned to the respective access token."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+    "targetLabel": "Refresh token",
+    "targetUrl": "RefreshToken.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#3",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization server issues an access token and optional refresh token, and constructs the response"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedBy",
+    "label": "issued by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "targetLabel": "Authorization server",
+    "targetUrl": "AuthorizationServer.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#3",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "The authorization server issues an access token and optional refresh token"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+    "targetLabel": "Token request",
+    "targetUrl": "AccessTokenRequest.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#17",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "the authorization server must indicate the access token's effective scope to the client in the \"scope\" response parameter value when it differs from the scope requested by the client."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/access_token",
+   "label": "access_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/error",
+   "label": "error",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/expires_in",
+   "label": "expires_in",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/refresh_token",
+   "label": "refresh_token",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope",
+   "label": "scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_type",
+   "label": "token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#3",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "OAUTH-GM#13",
+   "source": "OAUTH-GM",
+   "section": "term: token response",
+   "url": "https://openid.net/specs/oauth-v2-grant-management.html"
+  },
+  {
+   "kind": "term",
+   "record": "RFC8707#17",
+   "source": "RFC8707",
+   "section": "term: access token response",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "the authorization server must indicate the access token's effective scope to the client in the \"scope\" response parameter value when it differs from the scope requested by the client."
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-EMA#12",
+   "source": "MCP-EXT-EMA",
+   "section": "term: oauth 2 0 token response",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "The Resource Authorization Server responds with an OAuth 2.0 Token Response"
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#3",
+   "source": "RFC6749",
+   "section": "term: access token response",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "The authorization server issues an access token and optional refresh token, and constructs the response by adding the following parameters to the entity-body of the HTTP response with a 200 (OK) statu"
+  },
+  {
+   "kind": "term",
+   "record": "RFC9449#3",
+   "source": "RFC9449",
+   "section": "term: access token response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "A token_type of DPoP MUST be included in the access token response to signal to the client that the access token was bound to its DPoP key and can be used as described in Section 7.1."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9396#33",
+   "source": "RFC9396",
+   "section": "term: token response",
+   "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+   "quote": "In addition to the token response parameters as defined in [RFC6749], the AS MUST also return the authorization_details as granted by the resource owner and assigned to the respective access token."
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#43",
+   "source": "RFC9449",
+   "section": "5 DPoP Access Token Request",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "quote": "A token_type of DPoP MUST be included in the access token response to signal to the client that the access token was bound to its DPoP key and can be used as described in Section 7.1.",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MCP-EXT-EMA",
+  "OAUTH-GM",
+  "RFC6749",
+  "RFC8707",
+  "RFC9396",
+  "RFC9449"
+ ]
+}

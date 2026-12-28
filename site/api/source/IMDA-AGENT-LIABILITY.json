@@ -1,0 +1,193 @@
+{
+ "id": "IMDA-AGENT-LIABILITY",
+ "title": "IMDA Discussion Paper: Legal Responsibility for AI Agents",
+ "issuer": "IMDA",
+ "version": "Discussion Paper (May 2026)",
+ "url": "https://www.imda.gov.sg/",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ActorAiGovernance",
+   "label": "Value chain actor",
+   "url": "../concept/ActorAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#26",
+    "IMDA-AGENT-LIABILITY#27",
+    "IMDA-AGENT-LIABILITY#28",
+    "IMDA-AGENT-LIABILITY#29",
+    "IMDA-AGENT-LIABILITY#30"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgencyAiGovernance",
+   "label": "Agency",
+   "url": "../concept/AgencyAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+   "label": "AI agent",
+   "url": "../concept/AgentAiGovernanceOauth.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgenticSystem",
+   "label": "Agentic system",
+   "url": "../concept/AgenticSystem.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+   "label": "ai agent [AI governance]",
+   "url": "../concept/AiAgentAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#2",
+    "IMDA-AGENT-LIABILITY#65"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractAiGovernance",
+   "label": "contract [AI governance]",
+   "url": "../concept/ContractAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#3",
+    "IMDA-AGENT-LIABILITY#32",
+    "IMDA-AGENT-LIABILITY#33",
+    "IMDA-AGENT-LIABILITY-C08#368"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartyAiGovernance",
+   "label": "contract party [AI governance]",
+   "url": "../concept/ContractPartyAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractPartySemanticWeb",
+   "label": "Contract party",
+   "url": "../concept/ContractPartySemanticWeb.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "../concept/ContractSemanticWeb.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+   "label": "Deployer",
+   "url": "../concept/Deployer.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#12",
+    "IMDA-AGENT-LIABILITY#35",
+    "IMDA-AGENT-LIABILITY#36",
+    "IMDA-AGENT-LIABILITY#37",
+    "IMDA-AGENT-LIABILITY#38",
+    "IMDA-AGENT-LIABILITY#39",
+    "IMDA-AGENT-LIABILITY#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserAiGovernance",
+   "label": "end user [AI governance]",
+   "url": "../concept/EndUserAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#4",
+    "IMDA-AGENT-LIABILITY#43",
+    "IMDA-AGENT-LIABILITY#44",
+    "IMDA-AGENT-LIABILITY-C08#282"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/EndUserNist",
+   "label": "AI system end user",
+   "url": "../concept/EndUserNist.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Guardrail",
+   "label": "Guardrail",
+   "url": "../concept/Guardrail.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#45"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanOrLegalEntity",
+   "label": "Human or legal entity",
+   "url": "../concept/HumanOrLegalEntity.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#65"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntityAiGovernance",
+   "label": "legal entity [AI governance]",
+   "url": "../concept/LegalEntityAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LegalEntitySemanticWeb",
+   "label": "Legal entity",
+   "url": "../concept/LegalEntitySemanticWeb.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#50"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ModelDeveloper",
+   "label": "Model developer",
+   "url": "../concept/ModelDeveloper.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#5",
+    "IMDA-AGENT-LIABILITY#51",
+    "IMDA-AGENT-LIABILITY#52",
+    "IMDA-AGENT-LIABILITY#53",
+    "IMDA-AGENT-LIABILITY#54"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartyAiGovernance",
+   "label": "party [AI governance]",
+   "url": "../concept/PartyAiGovernance.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PartySemanticWeb",
+   "label": "Party",
+   "url": "../concept/PartySemanticWeb.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#59"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemProvider",
+   "label": "System provider",
+   "url": "../concept/SystemProvider.json",
+   "records": [
+    "IMDA-AGENT-LIABILITY#70"
+   ]
+  }
+ ]
+}

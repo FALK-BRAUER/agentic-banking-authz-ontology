@@ -1,0 +1,60 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Proxy",
+ "localName": "Proxy",
+ "label": "Proxy",
+ "definition": "A system role that aggregates tools from several servers for a client",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/aggregates",
+    "label": "aggregates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#7",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#7",
+   "source": "MCP-TOOLS",
+   "section": "term: proxy",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Clients or proxies that aggregate tools from multiple servers **MAY** encounter naming collisions"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#59",
+   "source": "MCP-TOOLS",
+   "section": "Tool Names",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Clients or proxies that aggregate tools from multiple servers **MAY** encounter naming collisions",
+   "verb": "MAY",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbb8eb7e6ea",
+ "localName": "Cnbb8eb7e6ea",
+ "label": "pain.001",
+ "definition": "A record that the initiating party sends to the forwarding or debtor agent to request movement of funds from the debtor account to a creditor",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentBy",
+    "label": "sent by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "targetLabel": "Initiating party",
+    "targetUrl": "InitiatingParty.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#8",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The CustomerCreditTransferInitiation message is sent by the initiating party to the forwarding agent or debtor agent."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn99e6e7f153",
+    "targetLabel": "Forwarding agent",
+    "targetUrl": "Cn99e6e7f153.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2581",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "CustomerCreditTransferInitiation message is sent CustomerCreditTransferInitiationV13 by the initiating party to the forwarding agent or debtor agent."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+    "targetLabel": "Debtor agent",
+    "targetUrl": "DebtorAgent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#8",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The CustomerCreditTransferInitiation message is sent by the initiating party to the forwarding agent or debtor agent."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#8",
+   "source": "ISO20022-PAY",
+   "section": "term: customercredittransferinitiation",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The CustomerCreditTransferInitiation message is sent by the initiating party to the forwarding agent or debtor agent. It is used to request movement of funds from the debtor account to a creditor."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn83d913d447",
+ "localName": "Cn83d913d447",
+ "label": "Voluntary claim",
+ "definition": "A claim that the client specifies as useful but not essential for the task the end-user requested",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClaimOauth",
+   "label": "Claim",
+   "url": "ClaimOauth.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OIDC-CORE#17",
+   "source": "OIDC-CORE",
+   "section": "term: voluntary claim",
+   "url": "https://openid.net/specs/openid-connect-core-1_0.html"
+  }
+ ],
+ "sources": [
+  "OIDC-CORE"
+ ]
+}

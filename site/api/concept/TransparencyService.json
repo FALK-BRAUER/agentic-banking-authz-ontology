@@ -1,0 +1,406 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransparencyService",
+ "localName": "TransparencyService",
+ "label": "Transparency service",
+ "definition": "An entity role whose holder maintains and extends the verifiable data structure and endorses its state",
+ "area": {
+  "id": "A7",
+  "name": "evidence, audit & records"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationPolicy",
+    "targetLabel": "Registration policy",
+    "targetUrl": "RegistrationPolicy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransparencyServiceState",
+    "targetLabel": "TransparencyServiceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VerifiableDataStructure",
+    "targetLabel": "Verifiable data structure",
+    "targetUrl": "VerifiableDataStructure.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#14",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Transparency Service: an entity that maintains and extends the VDS and endorses its state."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationTransparencyAndTimeStamping",
+    "targetLabel": "Registration",
+    "targetUrl": "RegistrationTransparencyAndTimeStamping.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#8",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "Registration: the process of submitting a Signed Statement to a TS, applying the TS's Registration Policy, adding to the VDS, and producing a Receipt."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cndc5e302c36",
+    "targetLabel": "Trust anchor",
+    "targetUrl": "Cndc5e302c36.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IETF-SCITT#16",
+      "source": "IETF-SCITT",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+      "quote": "TSs MUST maintain a list of trust anchors (see definition of trust anchor in [RFC4949]) in order to check the signatures of Signed Statements either separately or inside Registration Policies."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/createdBy",
+    "label": "created by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "fromLabel": "Receipt",
+    "fromUrl": "Receipt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/enforcedBy",
+    "label": "enforced by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RegistrationPolicy",
+    "fromLabel": "Registration policy",
+    "fromUrl": "RegistrationPolicy.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Receipt",
+    "fromLabel": "Receipt",
+    "fromUrl": "Receipt.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registeredIn",
+    "label": "registered in",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SignedStatement",
+    "fromLabel": "Signed statement",
+    "fromUrl": "SignedStatement.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/public_key",
+   "label": "public_key",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IETF-SCITT#14",
+   "source": "IETF-SCITT",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt"
+  },
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#14",
+   "source": "IETF-SCITT",
+   "section": "term: transparency service",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Transparency Service: an entity that maintains and extends the VDS and endorses its state."
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#100",
+   "source": "IETF-SCITT",
+   "section": "3 Terminology",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "To make the append-only property verifiable and transparent, the TS defines how Signed Statements are made available to Auditors.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#101",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.2 Auditability of Registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "At a minimum, this consists of the Signed Statements themselves, any additional collateral data required to perform their authentication, and the applicable Registration Policy at the time of Registration.",
+   "verb": "required to",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#102",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MAY validate the Signed Statement payload in order to enforce domain- specific registration policies that apply to specific content types.",
+   "verb": "MAY",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#103",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MUST check the attributes required by a Registration Policy are present in the protected headers.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#104",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MUST be able to provide a Receipt for all registered Signed Statements.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#105",
+   "source": "IETF-SCITT",
+   "section": "4 Definition of Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Transparency is implemented by providing a consistent, append-only, cryptographically verifiable, publicly available record of entries.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#106",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A TS MUST ensure that a Signed Statement is registered before releasing its Receipt.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#107",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "4. Register the Signed Statement",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#108",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.2 Auditability of Registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST ensure that for any Signed Statement they register, enough information is made available to Auditors to reproduce the Registration checks that were defined by the Registration Policies at the time of Registration.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#109",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MUST also check that the Signed Statement includes the required protected headers.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#110",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "5. Return the Receipt",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#111",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "This MAY be asynchronous from Registration.",
+   "verb": "MAY",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#112",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MUST perform signature verification per Section 4.4 of RFC 9052 [STD96] and MUST verify the signature of the Signed Statement with the signature algorithm and verification key of the Issuer per [RFC9360].",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#113",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST maintain a list of trust anchors (see definition of trust anchor in [RFC4949]) in order to check the signatures of Signed Statements either separately or inside Registration Policies.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#114",
+   "source": "IETF-SCITT",
+   "section": "6.3 Registration of Signed Statements",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "A TS MAY accept a Signed Statement with content in its unprotected header and MAY use values from that unprotected header during verification and registration policy evaluation.",
+   "verb": "MAY",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#115",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "During Registration, a TS MUST syntactically check the Issuer of the Signed Statement by cryptographically verifying the COSE signature according to [STD96].",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#116",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "When using X.509 Signed Statements, the TS MUST build and validate a complete certification path from an Issuer's certificate to one of the root certificates currently registered as a trust anchor by the TS.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#93",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "The TS MUST apply the Registration Policy that was most recently committed to the VDS at the time of Registration.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#94",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST authenticate Signed Statements as part of a Registration Policy.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#95",
+   "source": "IETF-SCITT",
+   "section": "5.1.2 Initialization and Bootstrapping",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST support at least one of the three following bootstrapping mechanisms:",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#96",
+   "source": "IETF-SCITT",
+   "section": "5.1.1.1 Mandatory Registration Checks",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "If the protected header includes multiple identifiers, all those that are registered by the TS MUST be checked.",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#97",
+   "source": "IETF-SCITT",
+   "section": "5.1 Transparency Service",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "TSs MUST produce COSE Receipts [RFC9942].",
+   "verb": "MUST",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#98",
+   "source": "IETF-SCITT",
+   "section": "4 Definition of Transparency",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Anyone with access to the TS can independently verify its consistency and review the complete list of Transparent Statements registered by each Issuer.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "IETF-SCITT#99",
+   "source": "IETF-SCITT",
+   "section": "5.1.1 Registration Policies",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "To enable auditability, TSs MUST maintain Registration Policies.",
+   "verb": "MUST",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

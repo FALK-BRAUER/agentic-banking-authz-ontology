@@ -1,0 +1,72 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn234fb76f25",
+ "localName": "Cn234fb76f25",
+ "label": "Funds confirmation request",
+ "definition": "A request object that is used to request funds availability for a specific amount in the debtor account included in the VRP consent",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#2",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBVRPFundsConfirmationRequest object must be used to request funds availability for a specific amount in the Debtor Account included in the VRP consents."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/respondsTo",
+    "label": "responds to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#3",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "The OBVRPFundsConfirmationResponse object will be used for a response to a call to:"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn7bbe7a0583",
+    "fromLabel": "Funds confirmation response",
+    "fromUrl": "Cn7bbe7a0583.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#2",
+   "source": "UK-OB-VRP",
+   "section": "term: OBVRPFundsConfirmationRequest",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "The OBVRPFundsConfirmationRequest object must be used to request funds availability for a specific amount in the Debtor Account included in the VRP consents."
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

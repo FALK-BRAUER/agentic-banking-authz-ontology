@@ -1,0 +1,60 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Fca",
+ "localName": "Fca",
+ "label": "FCA",
+ "definition": "An organisation that receives reports under the UK Payment Services Regulations 2017 and must assess each case and take the measures it considers appropriate (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reportsDenialTo",
+    "label": "reportsDenialTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+    "fromLabel": "ASPSP",
+    "fromUrl": "AccountServicingPaymentServiceProvider.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-PSRS2017#76",
+   "source": "UK-PSRS2017",
+   "section": null,
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#76",
+   "source": "UK-PSRS2017",
+   "section": "term: FCA",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "When the FCA receives a report under paragraph (8)(c), it must assess the case and take such measures as it considers appropriate."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#76",
+   "source": "UK-PSRS2017",
+   "section": "reg 71 Limits on the use of payment instruments and access to payment accounts",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "When the FCA receives a report under paragraph (8)(c), it must assess the case and take such measures as it considers appropriate.",
+   "verb": "must",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "UK-PSRS2017"
+ ]
+}

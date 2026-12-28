@@ -1,0 +1,226 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrchestration",
+ "localName": "PaymentOrchestration",
+ "label": "Payment orchestration",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentConfirmation",
+    "targetLabel": "Payment confirmation",
+    "targetUrl": "PaymentConfirmation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08R#4340",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentSettlement",
+    "targetLabel": "Payment settlement",
+    "targetUrl": "PaymentSettlement.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08R2#4340",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/instructs",
+    "label": "instructs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BIAN-SL-C08#8",
+      "source": "BIAN-SL",
+      "section": null,
+      "url": "https://bian.org/deliverables/service-landscape/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderInitiation",
+    "fromLabel": "Payment order initiation",
+    "fromUrl": "PaymentOrderInitiation.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/bank_and_regulatory_check",
+   "label": "bank_and_regulatory_check",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/counterparty_preference",
+   "label": "counterparty_preference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#19",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#19",
+   "source": "BIAN-SL",
+   "section": "term: payment orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#199",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#200",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal Role Definition",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#201",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#202",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#203",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#204",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#205",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#206",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#207",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#208",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#209",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#210",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#211",
+   "source": "BIAN-SL",
+   "section": "04-PaymentOrchestration-v14-portal / Payment Orchestration",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

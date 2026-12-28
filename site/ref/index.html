@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explorer</title>
+<link rel="stylesheet" href="../app/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">Explorer</a>
+  <a class="nav" href="#/j">Journey</a>
+  <a class="nav" href="../sparql.html">SPARQL</a>
+  <a class="nav" href="../about.html">About</a>
+  <div class="q">
+    <input id="q" type="search" placeholder="Search all areas" autocomplete="off" spellcheck="false" aria-label="Search">
+    <div id="dd" class="dd" hidden></div>
+  </div>
+  <span class="sp"></span>
+</header>
+<main id="view" class="view"><p class="loading">Loading…</p></main>
+<div id="peek" class="peek" hidden></div>
+<footer class="foot">Generated from public standards and regulations. Quoted excerpts remain © their owners; see <a href="../about.html#notices">THIRD-PARTY-NOTICES</a>. Not affiliated with or endorsed by any issuer.</footer>
+<script src="data.js"></script>
+<script src="../vendor/minisearch/minisearch-7.1.0.umd.js"></script>
+<script src="../app/model.js"></script>
+<script src="../app/app.js"></script>
+</body>
+</html>

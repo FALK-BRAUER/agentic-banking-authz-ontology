@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/KeyOauth",
+ "localName": "KeyOauth",
+ "label": "key [OAuth]",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongsTo",
+    "label": "belongs to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Issuer",
+    "targetLabel": "Issuer",
+    "targetUrl": "Issuer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/belongs_to__protectedresource",
+    "label": "belongs to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedResource",
+    "targetLabel": "Protected resource",
+    "targetUrl": "ProtectedResource.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/use",
+   "label": "use",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FAPI2-SEC#132",
+   "source": "FAPI2-SEC",
+   "section": null,
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#132",
+   "source": "FAPI2-SEC",
+   "section": "5.4.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "FAPI2-SEC#133",
+   "source": "FAPI2-SEC",
+   "section": "5.4.1 General requirements",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html",
+   "verb": "shall",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9728#48",
+   "source": "RFC9728",
+   "section": "2 Protected Resource Metadata",
+   "url": "https://www.rfc-editor.org/rfc/rfc9728.txt",
+   "quote": "When both signing and encryption keys are made available, a use (public key use) parameter value is REQUIRED for all keys in the referenced JWK Set to indicate each key's intended usage.",
+   "verb": "REQUIRED",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "RFC9728"
+ ]
+}

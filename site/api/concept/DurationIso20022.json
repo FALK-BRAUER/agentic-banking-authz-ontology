@@ -1,0 +1,46 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DurationIso20022",
+ "localName": "DurationIso20022",
+ "label": "duration [ISO 20022]",
+ "definition": "Start date of the range.",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/DurationSemanticWeb",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fromdate",
+   "label": "fromdate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/todate",
+   "label": "todate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#31",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

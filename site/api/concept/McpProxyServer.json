@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/McpProxyServer",
+ "localName": "McpProxyServer",
+ "label": "MCP proxy server",
+ "definition": "An MCP server that uses static client IDs and must obtain user consent for each dynamically registered client",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentOauth",
+    "targetLabel": "Consent (OAuth)",
+    "targetUrl": "ConsentOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#11",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP proxy servers using static client IDs MUST obtain user consent for each"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/grantedTo",
+    "label": "granted to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-AUTHZ#11",
+      "source": "MCP-AUTHZ",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "quote": "MCP proxy servers using static client IDs MUST obtain user consent for each"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentOauth",
+    "fromLabel": "Consent (OAuth)",
+    "fromUrl": "ConsentOauth.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-AUTHZ#11",
+   "source": "MCP-AUTHZ",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-AUTHZ#11",
+   "source": "MCP-AUTHZ",
+   "section": "term: MCP proxy server",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP proxy servers using static client IDs MUST obtain user consent for each"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-AUTHZ#170",
+   "source": "MCP-AUTHZ",
+   "section": "security-considerations > Confused Deputy Problem",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+   "quote": "MCP proxy servers using static client IDs **MUST** obtain user consent for each [dynamically registered client](/specification/2026-07-28/basic/authorization/client-registration#dynamic-client-registration) before forwarding to third-party authorization servers",
+   "verb": "MUST",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "MCP-AUTHZ"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/MessageAiGovernance",
+ "localName": "MessageAiGovernance",
+ "label": "Message",
+ "definition": "A message exchanged by agents that is to follow a versioned, typed schema with an explicit audience (our wording from usage)",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/audience",
+   "label": "audience",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nonce",
+   "label": "nonce",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nonce_session_identifier_timestamp",
+   "label": "nonce_session_identifier_timestamp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/session_identifier",
+   "label": "session_identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OWASP-AGENTIC-TOP10#11",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": null,
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#11",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: message",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Use versioned, typed message schemas with explicit per- message audiences."
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#136",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Digitally sign messages, hash both payload and context, and validate for hidden or modified natural-language instructions.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#137",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Protect all exchanges with nonces, session identifiers, and timestamps tied to task windows.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#138",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 Insecure Inter-Agent Communication / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Use versioned, typed message schemas with explicit per- message audiences. Reject messages that fail validation",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#139",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Reject messages that fail validation or attempt schema down-conversion without declared compatibility.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#140",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Maintain short-term message fingerprints or state hashes to detect cross- context replays.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#141",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI07 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Apply natural-language– aware sanitization and intent-diffing to detect goal, parameter tampering, hidden or modified natural-language instructions",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

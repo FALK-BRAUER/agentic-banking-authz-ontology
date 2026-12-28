@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn48a49c1f3b",
+ "localName": "Cn48a49c1f3b",
+ "label": "Mark-up",
+ "definition": "A spread or charge that may be included in the final price of a transaction to compensate the market participant for a number of considerations",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "FX-GLOBAL-CODE#9",
+   "source": "FX-GLOBAL-CODE",
+   "section": "term: Mark Up",
+   "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+   "quote": "Mark Up is the spread or charge that may be included in the final price of a transaction in order to compensate the Market Participant for a number of considerations"
+  }
+ ],
+ "sources": [
+  "FX-GLOBAL-CODE"
+ ]
+}

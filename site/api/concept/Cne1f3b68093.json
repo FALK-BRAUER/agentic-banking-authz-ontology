@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cne1f3b68093",
+ "localName": "Cne1f3b68093",
+ "label": "Domestic money transfer service",
+ "definition": "A payment service that accepts money for the purpose of executing, or arranging for the execution of, listed payment transactions",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SG-PSA-C08#1801",
+      "source": "SG-PSA",
+      "section": null,
+      "url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "quote": "where a major payment institution or licensee carries on a business of providing a domestic money transfer service"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn3fc1311c1e",
+    "fromLabel": "Licensee",
+    "fromUrl": "Cn3fc1311c1e.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-PSA#4",
+   "source": "SG-PSA",
+   "section": "term: domestic money transfer service",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“domestic money transfer service” means the service of accepting money for the purpose of executing, or arranging for the execution of, any of the following payment transactions"
+  }
+ ],
+ "sources": [
+  "SG-PSA"
+ ]
+}

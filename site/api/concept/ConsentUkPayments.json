@@ -1,0 +1,201 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+ "localName": "ConsentUkPayments",
+ "label": "Payment consent",
+ "definition": "An authority relationship in which the payer authorises a payment transaction or a series of them, in the form agreed with its payment service provider",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+    "targetLabel": "Remote payment transaction",
+    "targetUrl": "Cnee3410d5f2.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA-C08#499",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "payment transactions for which the payer has given consent to execute a batch of remote electronic payment transactions to one or several payees"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#7",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "A payment transaction is to be regarded as having been authorised by the payer for the purposes of this Part only if the payer has given its consent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payer",
+    "targetUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#7",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "authorised by the payer for the purposes of this Part only if the payer has given its consent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenVia",
+    "label": "given via",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+    "targetLabel": "PISP",
+    "targetUrl": "PaymentInitiationServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPaymentsState",
+    "targetLabel": "ConsentUkPaymentsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#6",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "These resources indicate the *consent* that the PISP claims it has been given by the PSU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderConsent",
+    "fromLabel": "Payment-order consent",
+    "fromUrl": "PaymentOrderConsent.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/scope_single_transaction_or_sery",
+   "label": "scope_single_transaction_or_sery",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/timing",
+   "label": "timing",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-PSRS2017#7",
+   "source": "UK-PSRS2017",
+   "section": null,
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#68",
+   "source": "PSD2",
+   "section": "term: Consent",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Consent to execute a payment transaction or a series of payment transactions shall be given in the form agreed between the payer and the payment service provider."
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#7",
+   "source": "UK-PSRS2017",
+   "section": "term: Consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment transaction is to be regarded as having been authorised by the payer for the purposes of this Part only if the payer has given its consent"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#72",
+   "source": "UK-PSRS2017",
+   "section": "reg 67 Consent and withdrawal of consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "must be given in the form, and in accordance with the procedure, agreed between the payer and its payment service provider; and",
+   "verb": "must",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#73",
+   "source": "UK-PSRS2017",
+   "section": "reg 67 Consent and withdrawal of consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "may be given before or, if agreed between the payer and its payment service provider, after the execution of the payment transaction;",
+   "verb": "may",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#74",
+   "source": "UK-PSRS2017",
+   "section": "reg 67 Consent and withdrawal of consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer may withdraw its consent to the execution of a series of payment transactions at any time with the effect that any future payment transactions are not regarded as authorised for the purposes of this Part.",
+   "verb": "may",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#75",
+   "source": "UK-PSRS2017",
+   "section": "reg 67 Consent and withdrawal of consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "The payer may withdraw its consent to a payment transaction at any time before the point at which the payment order can no longer be revoked under regulation 83",
+   "verb": "may",
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "PSD2",
+  "UK-PSRS2017"
+ ]
+}

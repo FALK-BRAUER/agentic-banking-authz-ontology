@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn96a6b81c61",
+ "localName": "Cn96a6b81c61",
+ "label": "Association",
+ "definition": "An assignment of responsibility to an agent for an activity, indicating that the agent had a role in the activity",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Activity",
+    "targetLabel": "Activity",
+    "targetUrl": "Activity.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PROV-O#3",
+      "source": "PROV-O",
+      "section": null,
+      "url": "https://www.w3.org/ns/prov-o.ttl",
+      "quote": "An activity association is an assignment of responsibility to an agent for an activity, indicating that the agent had a role in the activity. It further allows for a plan to be specified, which is the"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "PROV-O#3",
+   "source": "PROV-O",
+   "section": "term: association",
+   "url": "https://www.w3.org/ns/prov-o.ttl",
+   "quote": "An activity association is an assignment of responsibility to an agent for an activity, indicating that the agent had a role in the activity. It further allows for a plan to be specified, which is the"
+  }
+ ],
+ "sources": [
+  "PROV-O"
+ ]
+}

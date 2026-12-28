@@ -1,0 +1,246 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/JwtSvid",
+ "localName": "JwtSvid",
+ "label": "JWT-SVID",
+ "definition": "An SVID that is a standard JWT with a handful of restrictions applied",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Svid",
+   "label": "SVID",
+   "url": "Svid.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/WorkloadWorkloadIdentity",
+    "targetLabel": "workload [Workload identity]",
+    "targetUrl": "WorkloadWorkloadIdentity.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#134",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "JWT-SVID signing keys for a given trust domain are represented in the SPIFFE bundle as"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn79798cee1f",
+    "fromLabel": "JWT-SVID signing key",
+    "fromUrl": "Cn79798cee1f.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/alg",
+   "label": "alg",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/exp",
+   "label": "exp",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/jti",
+   "label": "jti",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/kid",
+   "label": "kid",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/typ",
+   "label": "typ",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "SPIFFE#2",
+   "source": "SPIFFE",
+   "section": null,
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards"
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#2",
+   "source": "SPIFFE",
+   "section": "term: jwt-svid",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "JWT-SVIDs are standard JWT tokens with a handful of restrictions applied."
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#55",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 7.1 Replay Protection · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Use of an aggressive value for the exp claim is recommended.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#56",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 4 Token Signing and Validation · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The `aud` and `exp` claims MUST be present and processed according to [RFC 7519][1] sections [4.1.3][3] and [4.1.4][4].",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#57",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 Audience · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "It is strongly recommended that the number of values be limited to one in normal cases.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#58",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.2 Audience · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "The values chosen are site-specific, and SHOULD be scoped to the service which it is intended to be presented to.",
+   "verb": "SHOULD",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#59",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 5.2 HTTP · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "JWT-SVIDs transmitted via HTTP SHOULD be transmitted in the “Authorization” header (“authorization” for HTTP/2) using the “Bearer” authentication scheme defined in [RFC 6750 section 2.1][6].",
+   "verb": "SHOULD",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#60",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 5.1 Serialization · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "JWT-SVIDs MUST be serialized using the Compact Serialization method described in",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#61",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 1 Introduction · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "JWT-SVIDs are JSON Web Signature (JWS) data structures utilizing JWS Compact Serialization in all cases. JWS JSON Serialization MUST NOT be used.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#62",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 2 JOSE Header · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Any header not described here, registered or private, MUST NOT be included in the JWT-SVID JOSE Header.",
+   "verb": "MUST NOT",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#63",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3 JWT Claims · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Registered claims not described in this document, in addition to private claims, MAY be used as implementers see fit.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#64",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 7.1 Replay Protection · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Being a bearer token, JWT-SVIDs are susceptible to replay attacks.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#65",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 3.3 Expiration Time · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Implementers are encouraged to keep the validity period as small as is reasonably possible, however this specification does not set any hard upper limits on its value.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SPIFFE#66",
+   "source": "SPIFFE",
+   "section": "SPIFFE · 7.2 Audience · https://github.com/spiffe/spiffe/tree/main/standards",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "Single audience JWT-SVID tokens are strongly recommended to limit the scope of replayability.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

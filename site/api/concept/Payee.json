@@ -1,0 +1,164 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Payee",
+ "localName": "Payee",
+ "label": "Payee",
+ "definition": "A party role that is held by a natural or legal person who is the intended recipient of funds that are the subject of a payment transaction",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/listedIn",
+    "label": "listedIn",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+    "targetLabel": "Trusted beneficiaries",
+    "targetUrl": "ListOfTrustedBeneficiary.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/payeeOf",
+    "label": "payee of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#11",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘payee’ means a natural or legal person who is the intended recipient of funds which have been the subject of a payment transaction"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG#6",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnac4244992d",
+    "fromLabel": "High-risk activity",
+    "fromUrl": "Cnac4244992d.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#164",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "the payee is included in a list of trusted beneficiaries previously created by the payer"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ListOfTrustedBeneficiary",
+    "fromLabel": "Trusted beneficiaries",
+    "fromUrl": "ListOfTrustedBeneficiary.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#11",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-RTS-SCA#164",
+   "source": "EU-RTS-SCA",
+   "section": "term: Payee",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+   "quote": "the payee is included in a list of trusted beneficiaries previously created by the payer"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#8",
+   "source": "SG-PSA",
+   "section": "term: Payee",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payee” means a person that is the intended recipient of money that is the subject of a payment transaction;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#11",
+   "source": "UK-PSRS2017",
+   "section": "term: Payee",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payee” means a person who is the intended recipient of funds which have been the subject of a payment transaction;"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#11",
+   "source": "PSD2",
+   "section": "term: Payee",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payee’ means a natural or legal person who is the intended recipient of funds which have been the subject of a payment transaction"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#76",
+   "source": "PSD2",
+   "section": "Article 80 Irrevocability of a payment order",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "In the case referred to in paragraphs 2 and 3, the payee’s agreement shall also be required.",
+   "verb": "shall",
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "PSD2#77",
+   "source": "PSD2",
+   "section": "Article 74 Payer’s liability for unauthorised payment transactions",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "Where the payee or the payment service provider of the payee fails to accept strong customer authentication, it shall refund the financial damage caused to the payer’s payment service provider.",
+   "verb": "shall",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#78",
+   "source": "UK-PSRS2017",
+   "section": "reg 77 Payer or payee's liability for unauthorised payment transactions",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payee or the payee's payment service provider, or both (as the case may be), must compensate the payer's payment service provider",
+   "verb": "must",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "EU-RTS-SCA",
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

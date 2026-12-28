@@ -1,0 +1,78 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ApiKeySecurityScheme",
+ "localName": "ApiKeySecurityScheme",
+ "label": "API key security scheme",
+ "definition": "An A2A security scheme that uses an API key",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+   "label": "Security scheme",
+   "url": "SecurityScheme.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_api_key_variant__apikeysecurityscheme",
+    "label": "has api key variant",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "fromLabel": "Security scheme",
+    "fromUrl": "SecurityScheme.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/location",
+   "label": "location",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#12",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#12",
+   "source": "A2A-SPEC",
+   "section": "term: api key security scheme",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Defines a security scheme using an API key."
+  }
+ ],
+ "sources": [
+  "A2A-SPEC"
+ ]
+}

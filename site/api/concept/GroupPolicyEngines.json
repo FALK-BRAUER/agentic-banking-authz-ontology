@@ -1,0 +1,80 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/GroupPolicyEngines",
+ "localName": "GroupPolicyEngines",
+ "label": "Group (Cedar)",
+ "definition": "A record in a Cedar entity hierarchy whose members are all entities that share it as parent",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasMember",
+    "label": "has member",
+    "target": "https://w3id.org/agentic-banking-authz/ref/GroupPolicyEngines",
+    "targetLabel": "Group (Cedar)",
+    "targetUrl": "GroupPolicyEngines.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/EntityPolicyEngines",
+    "targetLabel": "Cedar entity",
+    "targetUrl": "EntityPolicyEngines.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "CEDAR#9",
+      "source": "CEDAR",
+      "section": null,
+      "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+      "quote": "All entities with the same parent can be considered members of that group."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasMember",
+    "label": "has member",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/GroupPolicyEngines",
+    "fromLabel": "Group (Cedar)",
+    "fromUrl": "GroupPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "CEDAR#9",
+   "source": "CEDAR",
+   "section": null,
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#9",
+   "source": "CEDAR",
+   "section": "term: group",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "All entities with the same parent can be considered members of that group."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

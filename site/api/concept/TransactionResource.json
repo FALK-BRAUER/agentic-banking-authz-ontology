@@ -1,0 +1,53 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionResource",
+ "localName": "TransactionResource",
+ "label": "transaction resource",
+ "definition": "The default validity time of this resource is 30 minutes.",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/TransactionResourceState",
+    "targetLabel": "TransactionResourceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationSubResource",
+    "fromLabel": "Authorisation sub-resource",
+    "fromUrl": "AuthorizationSubResource.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BERLIN-OPRULES#127",
+   "source": "BERLIN-OPRULES",
+   "section": null,
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads"
+  }
+ ],
+ "sources": [
+  "BERLIN-OPRULES"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIntrospectionResponseOauth",
+ "localName": "TokenIntrospectionResponseOauth",
+ "label": "token introspection response [OAuth]",
+ "definition": "When included as a top-level member of an OAuth token introspection response, \"act\" has the same semantics and format as the claim of the same name.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/act",
+   "label": "act",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/aud",
+   "label": "aud",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/cnf",
+   "label": "cnf",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/may_act",
+   "label": "may_act",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/token_type",
+   "label": "token_type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#57",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC9449#137",
+   "source": "RFC9449",
+   "section": "6.2 JWK Thumbprint Confirmation Method in Token Introspection",
+   "url": "https://www.rfc-editor.org/rfc/rfc9449.txt",
+   "verb": "MUST",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "RFC8693",
+  "RFC9449"
+ ]
+}

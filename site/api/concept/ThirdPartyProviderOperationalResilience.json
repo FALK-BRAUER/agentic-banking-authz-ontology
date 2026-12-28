@@ -1,0 +1,129 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+ "localName": "ThirdPartyProviderOperationalResilience",
+ "label": "Third-party provider (ICT)",
+ "definition": "A party role that is held by an outside provider supplying ICT services to a financial institution, alongside outsourcing providers and group entities",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn522127e180",
+   "label": "Critical ICT third-party service provider",
+   "url": "Cn522127e180.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c10846e99",
+   "label": "ICT third-party service provider established in a third country",
+   "url": "Cn8c10846e99.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cne4c93b90c8",
+    "targetLabel": "ICT service",
+    "targetUrl": "Cne4c93b90c8.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#11",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "‘ICT third-party service provider’ means an undertaking providing ICT services;"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#10",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "an ICT risk that may arise for a financial entity in relation to its use of ICT services provided by ICT third-party service providers"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbb14c5423c",
+    "fromLabel": "ICT third-party risk",
+    "fromUrl": "Cnbb14c5423c.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA#17",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "a register of information in relation to all contractual arrangements on the use of ICT services provided by ICT third-party service providers"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn8c717d0197",
+    "fromLabel": "Register of information",
+    "fromUrl": "Cn8c717d0197.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contractsWith",
+    "label": "contracts with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+    "fromLabel": "Financial institution",
+    "fromUrl": "FinancialInstitution.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes_staff_contractors_third_parties__thirdpartyprovideroperationalresilience",
+    "label": "includes staff contractors third parties",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InformationAsset",
+    "fromLabel": "Information asset",
+    "fromUrl": "InformationAsset.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EBA-ICT-GL#4",
+   "source": "EBA-ICT-GL",
+   "section": null,
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "EBA-ICT-GL#4",
+   "source": "EBA-ICT-GL",
+   "section": "term: third party provider",
+   "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/GLs%20on%20ICT%20and%20security%20risk%20management/872936/Final%20draft%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf",
+   "quote": "providers (outsourcing providers, group entities, or third party providers)"
+  }
+ ],
+ "sources": [
+  "EBA-ICT-GL"
+ ]
+}

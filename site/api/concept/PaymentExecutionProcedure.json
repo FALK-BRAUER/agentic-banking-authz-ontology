@@ -1,0 +1,147 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentExecutionProcedure",
+ "localName": "PaymentExecutionProcedure",
+ "label": "Payment execution procedure",
+ "definition": null,
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderBankingServiceStandards",
+    "targetLabel": "Payment order (BIAN)",
+    "targetUrl": "PaymentOrderBankingServiceStandards.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/achaccessservicesessionreference",
+   "label": "achaccessservicesessionreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/correspondentservicesessionreference",
+   "label": "correspondentservicesessionreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/intermediaryaccountreference",
+   "label": "intermediaryaccountreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payeeproductinstancereference",
+   "label": "payeeproductinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/payerproductinstancereference",
+   "label": "payerproductinstancereference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentmechanismtype",
+   "label": "paymentmechanismtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymentorderreference",
+   "label": "paymentorderreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/paymenttransactioninitiatorreference",
+   "label": "paymenttransactioninitiatorreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/settlementinstruction",
+   "label": "settlementinstruction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/washaccountreference",
+   "label": "washaccountreference",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "BIAN-SL#25",
+   "source": "BIAN-SL",
+   "section": null,
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#25",
+   "source": "BIAN-SL",
+   "section": "term: payment execution procedure",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#218",
+   "source": "BIAN-SL",
+   "section": "05-PaymentExecution-v13 paths ./GatewayTransaction/Control",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#219",
+   "source": "BIAN-SL",
+   "section": "05-PaymentExecution-v13 paths ./PaymentExecution/Initiate",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "BIAN-SL#220",
+   "source": "BIAN-SL",
+   "section": "05-PaymentExecution-v13 paths ./Update",
+   "url": "https://bian.org/deliverables/service-landscape/",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

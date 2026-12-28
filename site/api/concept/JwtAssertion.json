@@ -1,0 +1,85 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/JwtAssertion",
+ "localName": "JwtAssertion",
+ "label": "JWT assertion",
+ "definition": "A JWT that a client presents to authenticate itself at the authorization server, whose aud claim must carry the server's issuer identifier",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasFormat",
+    "label": "has format",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Jwt",
+    "targetLabel": "JWT",
+    "targetUrl": "Jwt.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-EXT-CC#9",
+      "source": "MCP-EXT-CC",
+      "section": null,
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "quote": "Clients use JWT Authentication as defined in"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/identifiesRequester",
+    "label": "identifiesRequester",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "targetLabel": "client [MCP]",
+    "targetUrl": "ClientMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/sub",
+   "label": "sub",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-EXT-CC#9",
+   "source": "MCP-EXT-CC",
+   "section": null,
+   "url": "https://github.com/modelcontextprotocol/ext-auth"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-EXT-CC#9",
+   "source": "MCP-EXT-CC",
+   "section": "term: jwt assertion",
+   "url": "https://github.com/modelcontextprotocol/ext-auth",
+   "quote": "Clients use JWT Authentication as defined in"
+  },
+  {
+   "kind": "term",
+   "record": "FAPI2-SEC#9",
+   "source": "FAPI2-SEC",
+   "section": "term: client authentication assertion",
+   "url": "https://openid.net/specs/fapi-security-profile-2_0-final.html"
+  }
+ ],
+ "sources": [
+  "FAPI2-SEC",
+  "MCP-EXT-CC"
+ ]
+}

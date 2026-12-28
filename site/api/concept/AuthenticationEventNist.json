@@ -1,0 +1,142 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationEventNist",
+ "localName": "AuthenticationEventNist",
+ "label": "Authentication event",
+ "definition": "An event in which a user attempts to authenticate to an online service, ending in success or failure and, on success, satisfying an authentication context class",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6a56489017",
+   "label": "Active authentication event",
+   "url": "Cn6a56489017.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/satisfies",
+    "label": "satisfies",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+    "targetLabel": "Authentication context class",
+    "targetUrl": "AuthenticationContextClass.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#50",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/beginsWith",
+    "label": "begins with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+    "fromLabel": "Protected session",
+    "fromUrl": "AuthenticatedSessionNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/beginsWith",
+    "label": "begins with",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#24",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "A session begins with an authentication event and ends with a session termination event."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Session",
+    "fromLabel": "Session",
+    "fromUrl": "Session.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC9470#10",
+      "source": "RFC9470",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+      "quote": "The following two top-level introspection response members are defined to convey information about the user- authentication event"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+    "fromLabel": "Introspection response",
+    "fromUrl": "IntrospectionResponse.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inheritsAssuranceOf",
+    "label": "inheritsAssuranceOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+    "fromLabel": "Protected session",
+    "fromUrl": "AuthenticatedSessionNist.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/inheritsAssuranceOf",
+    "label": "inheritsAssuranceOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Session",
+    "fromLabel": "Session",
+    "fromUrl": "Session.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#9",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#9",
+   "source": "NIST-800-63-4",
+   "section": "term: authentication event",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "An attempt by a user to authenticate to an online service that ends in overall success or failure."
+  },
+  {
+   "kind": "term",
+   "record": "RFC9470#50",
+   "source": "RFC9470",
+   "section": "term: authentication event",
+   "url": "https://www.rfc-editor.org/rfc/rfc9470.txt",
+   "quote": "acr: String specifying an authentication context class reference value that identifies the authentication context class that was satisfied by the user-authentication event performed."
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4",
+  "RFC9470"
+ ]
+}

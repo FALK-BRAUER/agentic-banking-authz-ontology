@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Login",
+ "localName": "Login",
+ "label": "Login",
+ "definition": "An event that establishes an authenticated session between a person and a system",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/establishes",
+    "label": "establishes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthenticatedSessionNist",
+    "targetLabel": "Protected session",
+    "targetUrl": "AuthenticatedSessionNist.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-63-4#18",
+      "source": "NIST-800-63-4",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+      "quote": "The establishment of an authenticated session between a person and a system."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63-4#18",
+   "source": "NIST-800-63-4",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-63-4#18",
+   "source": "NIST-800-63-4",
+   "section": "term: login",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-4.pdf",
+   "quote": "The establishment of an authenticated session between a person and a system. Also known as “sign in,” “log on,” or “sign on.”"
+  }
+ ],
+ "sources": [
+  "NIST-800-63-4"
+ ]
+}

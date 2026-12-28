@@ -1,0 +1,166 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceData",
+ "localName": "RegistrationLegalEntityReferenceData",
+ "label": "Registration",
+ "definition": "A record of attributes that describe the registration of an LEI with an LOU",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/RegistrationLegalEntityReferenceDataState",
+    "targetLabel": "RegistrationLegalEntityReferenceDataState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintainedBy",
+    "label": "maintained by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Lou",
+    "targetLabel": "LOU",
+    "targetUrl": "Lou.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#3",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "An LEI Data Record describes a single LEI registration."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LeiDataRecord",
+    "fromLabel": "LEI data record",
+    "fromUrl": "LeiDataRecord.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "GLEIF-L2#7",
+      "source": "GLEIF-L2",
+      "section": null,
+      "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+      "quote": "Attributes describing the registration of this LEI with an LOU. The Registration data is maintained by the LOU."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Lou",
+    "fromLabel": "LOU",
+    "fromUrl": "Lou.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/initialregistrationdate",
+   "label": "initialregistrationdate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lastupdatedate",
+   "label": "lastupdatedate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/managinglou",
+   "label": "managinglou",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/nextrenewaldate",
+   "label": "nextrenewaldate",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/othervalidationauthority",
+   "label": "othervalidationauthority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/registrationstatus",
+   "label": "registrationstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validationauthority",
+   "label": "validationauthority",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validationsource",
+   "label": "validationsource",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "GLEIF-L2#7",
+   "source": "GLEIF-L2",
+   "section": null,
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format"
+  },
+  {
+   "kind": "term",
+   "record": "GLEIF-L2#7",
+   "source": "GLEIF-L2",
+   "section": "term: registration",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "Attributes describing the registration of this LEI with an LOU. The Registration data is maintained by the LOU."
+  },
+  {
+   "kind": "obligation",
+   "record": "GLEIF-L2#105",
+   "source": "GLEIF-L2",
+   "section": "GLEIF-L2 · / ValidationSourcesTypeEnum · https://www.gleif.org/en/about-lei/common-data-file-format",
+   "url": "https://www.gleif.org/en/about-lei/common-data-file-format",
+   "quote": "Records with this <code>ValidationSources</code> value SHALL NOT be published.",
+   "verb": "SHALL NOT",
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "GLEIF-L2"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn2b85b90c04",
+ "localName": "Cn2b85b90c04",
+ "label": "AI design actor",
+ "definition": "An AI actor role whose holders create the concept and objectives of AI systems",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "Cn1fc8a5bb6b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#4",
+   "source": "NIST-AIRMF",
+   "section": "term: AI Design actor",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "AI Design actors create the concept and objectives of AI systems"
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

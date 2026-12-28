@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn372f720c94",
+ "localName": "Cn372f720c94",
+ "label": "Orchestration and enforcement plane",
+ "definition": "A system role that centralises orchestration and enforcement so that an organisation can implement security controls across the enterprise",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#5",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: central orchestration and enforcement plane",
+   "url": "https://www.csa.gov.sg/"
+  }
+ ],
+ "sources": [
+  "SG-CSA-AGENTIC"
+ ]
+}

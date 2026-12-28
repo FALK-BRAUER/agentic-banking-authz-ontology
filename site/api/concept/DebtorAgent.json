@@ -1,0 +1,131 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DebtorAgent",
+ "localName": "DebtorAgent",
+ "label": "Debtor agent",
+ "definition": "A party role that is held by the financial institution servicing an account for the debtor",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FinancialInstitution",
+   "label": "Financial institution",
+   "url": "FinancialInstitution.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cashaccount40",
+    "targetLabel": "Cash account identification block",
+    "targetUrl": "Cashaccount40.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#4",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the debtor."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providesAccountTo",
+    "label": "provides account to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn6e4054986c",
+    "targetLabel": "Debtor",
+    "targetUrl": "Cn6e4054986c.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-MANDATE#4",
+      "source": "ISO20022-MANDATE",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Financial institution servicing an account for the debtor."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#8",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "The CustomerCreditTransferInitiation message is sent by the initiating party to the forwarding agent or debtor agent."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnbb8eb7e6ea",
+    "fromLabel": "pain.001",
+    "fromUrl": "Cnbb8eb7e6ea.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#4",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#10",
+   "source": "ISO20022-PAY",
+   "section": "term: DebtorAgent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The debtor agent is the account servicer of the debtor."
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#4",
+   "source": "ISO20022-MANDATE",
+   "section": "term: Debtor agent",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Financial institution servicing an account for the debtor."
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#14",
+   "source": "BIAN-SL",
+   "section": "term: Payer Bank",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "obligation",
+   "record": "ISO20022-PAY#133",
+   "source": "ISO20022-PAY",
+   "section": "2.1 MessageDefinition Functionality",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "The CustomerCreditTransferInitiation message must not be used by the debtor agent to execute the credit transfer instruction(s).",
+   "verb": "must not",
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "ISO20022-MANDATE",
+  "ISO20022-PAY"
+ ]
+}

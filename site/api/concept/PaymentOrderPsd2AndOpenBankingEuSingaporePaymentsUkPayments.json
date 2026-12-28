@@ -1,0 +1,314 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "localName": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "label": "Payment order",
+ "definition": "A record that is an instruction by a payer or payee to its payment service provider requesting the execution of a payment transaction",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientInstructionToTheBank",
+   "label": "Instruction",
+   "url": "ClientInstructionToTheBank.json"
+  }
+ ],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/DomesticPayment",
+   "label": "Domestic payment",
+   "url": "DomesticPayment.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/FilePayment",
+   "label": "File payment",
+   "url": "FilePayment.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/addressedTo",
+    "label": "addressedTo",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentServiceProvider",
+    "targetLabel": "PSP",
+    "targetUrl": "PaymentServiceProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenVia",
+    "label": "given via",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasAuthorizationStatus",
+    "label": "hasAuthorizationStatus",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+    "targetLabel": "Multi-authorisation",
+    "targetUrl": "Multiauthorisation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasStatus",
+    "label": "has status",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Multiauthorisation",
+    "targetLabel": "Multi-authorisation",
+    "targetUrl": "Multiauthorisation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#2",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "The MultiAuthorisation object indicates to the PISP that the payment-order requires multiple authorisations."
+     },
+     {
+      "kind": "relation",
+      "record": "UK-OB-PIS#52",
+      "source": "UK-OB-PIS",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+      "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object."
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetLabel": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#17",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘payment order’ means an instruction by a payer or payee to its payment service provider requesting the execution of a payment transaction;"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsExecutionOf",
+    "label": "requestsExecutionOf",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment transaction",
+    "targetUrl": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP-C08#263",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| **MaximumIndividualAmount** (1..1) | `ControlParameters. MaximumIndividualAmount` | Maximum amount that can be specified in a payment instruction under this VRP consent | ActiveOrHistoricCurrencyAndAmount |"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+    "fromLabel": "Control parameters",
+    "fromUrl": "ControlParameter.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#9",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The multilevel SCA Approach supports the authorisation of a payment by several users"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MultilevelSca",
+    "fromLabel": "Multilevel SCA",
+    "fromUrl": "MultilevelSca.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#38998",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "6.2.3.32 ExternalPaymentTransactionStatus1Code Definition: Specifies the status of an individual payment instructions, as published in an external payment transaction status code set."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Externalpaymenttransactionstatus1code",
+    "fromLabel": "Payment transaction status code",
+    "fromUrl": "Externalpaymenttransactionstatus1code.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payer",
+    "fromUrl": "PayerPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#16",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "used in order to initiate a payment order"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentInstrument",
+    "fromLabel": "Payment instrument",
+    "fromUrl": "PaymentInstrument.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#17",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#17",
+   "source": "UK-PSRS2017",
+   "section": "term: payment order",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment order” means any instruction by a payer or a payee to their respective payment service provider requesting the execution of a payment transaction;"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#17",
+   "source": "PSD2",
+   "section": "term: payment order",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment order’ means an instruction by a payer or payee to its payment service provider requesting the execution of a payment transaction;"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-PIS#52",
+   "source": "UK-OB-PIS",
+   "section": "term: payment order",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/",
+   "quote": "If the payment-order requires multiple authorisations the status of the multiple authorisations will be updated in the MultiAuthorisation object."
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#11",
+   "source": "SG-PSA",
+   "section": "term: payment order",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payment order” means an instruction to a payment service provider requesting for the execution of a payment transaction;"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#238",
+   "source": "BIAN-SL",
+   "section": "term: payment",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "BERLIN-NGPSD2#237",
+   "source": "BERLIN-NGPSD2",
+   "section": "term: payment",
+   "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+   "quote": "The multilevel SCA Approach supports the authorisation of a payment by several users, e.g. in a 4 eyes principle authorisation."
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#97",
+   "source": "UK-PSRS2017",
+   "section": "reg 83 Revocation of a payment order",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "a payment service user may not revoke a payment order after it has been received by the payer's payment service provider.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#98",
+   "source": "UK-PSRS2017",
+   "section": "reg 83 Revocation of a payment order",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payer may not revoke the payment order after giving consent to the payment initiation service provider to initiate the payment transaction",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#99",
+   "source": "UK-PSRS2017",
+   "section": "reg 83 Revocation of a payment order",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "the payment order may only be revoked if the revocation is— (a) agreed between the payment service user and the relevant payment service provider or providers; and",
+   "verb": null,
+   "stage": "revoke"
+  }
+ ],
+ "sources": [
+  "BERLIN-NGPSD2",
+  "BIAN-SL",
+  "PSD2",
+  "SG-PSA",
+  "UK-OB-PIS",
+  "UK-PSRS2017"
+ ]
+}

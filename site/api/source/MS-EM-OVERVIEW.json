@@ -1,0 +1,51 @@
+{
+ "id": "MS-EM-OVERVIEW",
+ "title": "What is entitlement management? - Microsoft Entra ID Governance (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-overview",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessAssignment",
+   "label": "Access assignment",
+   "url": "../concept/AccessAssignment.json",
+   "records": [
+    "MS-EM-OVERVIEW#181",
+    "Summary of terminology"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessCatalog",
+   "label": "Access catalog",
+   "url": "../concept/AccessCatalog.json",
+   "records": [
+    "MS-EM-OVERVIEW#185",
+    "MS-EM-OVERVIEW-C08#173",
+    "Summary of terminology"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessPackage",
+   "label": "Access package",
+   "url": "../concept/AccessPackage.json",
+   "records": [
+    "MS-EM-OVERVIEW#95",
+    "MS-EM-OVERVIEW-C08#125",
+    "What are access packages and what resources can I manage with them?"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssignmentPolicy",
+   "label": "Assignment policy",
+   "url": "../concept/AssignmentPolicy.json",
+   "records": [
+    "MS-EM-OVERVIEW#197",
+    "MS-EM-OVERVIEW-C08R#125",
+    "Summary of terminology"
+   ]
+  }
+ ]
+}

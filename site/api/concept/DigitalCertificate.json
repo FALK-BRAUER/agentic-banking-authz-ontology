@@ -1,0 +1,59 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/DigitalCertificate",
+ "localName": "DigitalCertificate",
+ "label": "Digital certificate",
+ "definition": null,
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/QualifiedCertificate",
+   "label": "Qualified certificate",
+   "url": "QualifiedCertificate.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exchangedBetweenBankAndClientToSecureChannel",
+    "label": "exchanged between bank and client to secure channel",
+    "target": null,
+    "targetLabel": null,
+    "targetUrl": null,
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/DigitalCertificateState",
+    "targetLabel": "DigitalCertificateState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC3161#2",
+   "source": "RFC3161",
+   "section": "term: certificate",
+   "url": "https://www.rfc-editor.org/rfc/rfc3161.txt",
+   "quote": "The corresponding certificate MUST contain only one instance of the extended key usage field extension"
+  }
+ ],
+ "sources": [
+  "RFC3161"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrationPoint",
+ "localName": "PolicyAdministrationPoint",
+ "label": "PAP",
+ "definition": "A system role that creates a policy or policy set",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Policy",
+    "targetLabel": "Policy",
+    "targetUrl": "Policy.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#19",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that creates a policy or policy set"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "targetLabel": "Policy set",
+    "targetUrl": "PolicySet.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "XACML3#19",
+      "source": "XACML3",
+      "section": null,
+      "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+      "quote": "The system entity that creates a policy or policy set"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates__policyset",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PolicySet",
+    "targetLabel": "Policy set",
+    "targetUrl": "PolicySet.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/dependsOn",
+    "label": "depends on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+    "fromLabel": "PDP",
+    "fromUrl": "PolicyDecisionPoint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "XACML3#19",
+   "source": "XACML3",
+   "section": null,
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  },
+  {
+   "kind": "term",
+   "record": "XACML3#19",
+   "source": "XACML3",
+   "section": "term: policy administration point",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "The system entity that creates a policy or policy set"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#128",
+   "source": "XACML3",
+   "section": "9.2.5 Policy identifiers",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "Since policies can be referenced by their identifiers, it is the responsibility of the PAP to ensure that these are unique.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#129",
+   "source": "XACML3",
+   "section": "5.14 Element \\<Policy\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "It is the responsibility of the PAP to ensure that no two policies visible to the PDP have the same identifier.",
+   "verb": "responsibility",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#130",
+   "source": "XACML3",
+   "section": "5.1 Element \\<PolicySet\\>",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "It is the responsibility of the PAP to ensure that no two policies visible to the PDP have the same identifier.",
+   "verb": "responsibility",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "XACML3#131",
+   "source": "XACML3",
+   "section": "3.1 Data-flow model",
+   "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+   "quote": "PAPs write policies and policy sets and make them available to the PDP.",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "XACML3"
+ ]
+}

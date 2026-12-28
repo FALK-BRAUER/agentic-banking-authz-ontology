@@ -1,0 +1,457 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+ "localName": "WorkloadOauth",
+ "label": "Workload",
+ "definition": "A running instance of software that executes for a specific purpose and communicates its identity to resources and callers",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/presents",
+    "label": "presents",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "targetLabel": "SVID",
+    "targetUrl": "Svid.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#10",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "A SPIFFE Verifiable Identity Document (SVID) is the mechanism through which a workload communicates its identity to a resource or caller."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/encompasses",
+    "label": "encompasses",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+    "fromLabel": "Trust domain",
+    "fromUrl": "TrustDomain.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "TXN-TOKENS#5",
+      "source": "TXN-TOKENS",
+      "section": null,
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "quote": "External Endpoint: A published interface to a Trust Domain that results in the invocation of a workload within the Trust Domain."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cncca3496d89",
+    "fromLabel": "External endpoint",
+    "fromUrl": "Cncca3496d89.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OIDF-AGENTIC-IAM#24",
+      "source": "OIDF-AGENTIC-IAM",
+      "section": null,
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "quote": "issuing cryptographically verifiable identity documents (SVIDs) to workloads"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Svid",
+    "fromLabel": "SVID",
+    "fromUrl": "Svid.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "TXN-TOKENS#14",
+   "source": "TXN-TOKENS",
+   "section": null,
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt"
+  },
+  {
+   "kind": "term",
+   "record": "TXN-TOKENS#14",
+   "source": "TXN-TOKENS",
+   "section": "term: workload",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Workload: A running instance of software executing for a specific purpose."
+  },
+  {
+   "kind": "term",
+   "record": "SPIFFE#10",
+   "source": "SPIFFE",
+   "section": "term: workload",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "A SPIFFE Verifiable Identity Document (SVID) is the mechanism through which a workload communicates its identity to a resource or caller."
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#125",
+   "source": "TXN-TOKENS",
+   "section": "9.2 JWT Body Claims",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A Txn-Token MUST NOT be accepted outside the Trust Domain identified by the aud claim.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#126",
+   "source": "TXN-TOKENS",
+   "section": "13.13 Transaction Tokens Are Not OAuth 2.0 Access Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A workload MUST NOT use a transaction token as an OAuth 2.0 Access Token.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#127",
+   "source": "TXN-TOKENS",
+   "section": "13.12 Transaction Tokens Are Not Authentication Credentials",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A workload MUST NOT use a transaction token to authenticate itself to another workload, service or the TTS.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#128",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A workload that receives a Txn-Token MUST evaluate the token for validity before authorizing it for activities supported by the workload.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#129",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "In addition, any outbound calls made by this workload MUST include the Txn-Token as it was received so that it is passed unmodified to any downstream workloads.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#130",
+   "source": "TXN-TOKENS",
+   "section": "12.1 \"Txn-Token\" HTTP Header",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The value of this header MUST be exactly one Txn-Token.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#131",
+   "source": "TXN-TOKENS",
+   "section": "13.9 TTS Authentication",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "the workload MUST ensure that it authenticates the TTS and only contacts instances of the TTS that is authorized to issue transaction tokens.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#132",
+   "source": "TXN-TOKENS",
+   "section": "13.7 TTS Discovery",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "To mitigate this risk, workloads SHOULD authenticate the service providing the configuration information and verify the integrity of the configuration information.",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#133",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Workloads MUST authenticate the TTS to ensure that they do not disclose sensitive information, such as OAuth access tokens, to a rogue TTS.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#134",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Workloads SHOULD authenticate to a Transaction Token Server using asymmetric (public-key based) methods or signed client authentication JWTs in accordance with [RFC7523]",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#135",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "When using https, TLS certificates MUST be checked according to Section 4.3.4 of [RFC9110].",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#136",
+   "source": "TXN-TOKENS",
+   "section": "12.1 \"Txn-Token\" HTTP Header",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A workload that invokes another workload using HTTP and needs to present a Txn-Token to the invoked workload MUST use the HTTP Header \"Txn-Token\" to communicate the Txn-Token in the HTTP Request.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#137",
+   "source": "TXN-TOKENS",
+   "section": "12 Using Txn-Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Authorization header MUST NOT be used because that may be used by the workloads for other purposes.",
+   "verb": "MUST NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#138",
+   "source": "TXN-TOKENS",
+   "section": "5.1 Creation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "If the requesting service does not have an inbound token that it can use in its request to the TTS, it MAY generate a self-signed JWT and present that in the request in place of the external authorization token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#139",
+   "source": "TXN-TOKENS",
+   "section": "9.2 JWT Body Claims",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Recipients of a Txn-Token MUST ignore any claims they do not understand.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#140",
+   "source": "TXN-TOKENS",
+   "section": "5.1 Creation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The context information provided to the TTS MUST include: […] A token which identifies the subject of the Txn-Token (e.g. an OAuth access token, a self-issued JWT, etc).",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#141",
+   "source": "TXN-TOKENS",
+   "section": "5.1 Creation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Additional contextual information MAY be provided such as: […] Additional context, such as the incoming IP address, User Agent information, or other context that can help the TTS to issue the Txn-Token.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#142",
+   "source": "TXN-TOKENS",
+   "section": "5.1 Creation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Additional contextual information MAY be provided such as: […] Parameters that are required to be integrity protected for the duration of this call.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#143",
+   "source": "TXN-TOKENS",
+   "section": "5.1 Creation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The context information provided to the TTS MUST include: […] The identification of the Trust Domain in which the issued Txn- Token is valid.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#144",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "which MAY be provisioned using mechanisms such as [SPIFFE] or other provisioning protocols.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#145",
+   "source": "TXN-TOKENS",
+   "section": "13.7 TTS Discovery",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Workloads MUST retrieve configuration information from a trusted source to minimize the risk of a threat actor providing malicious configuration data",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#146",
+   "source": "TXN-TOKENS",
+   "section": "11.2.1 Self-Signed Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "In that case, the requester MUST set the subject_token_type value to: urn:ietf:params:oauth:token-type:self_signed.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#147",
+   "source": "TXN-TOKENS",
+   "section": "11.2.2 Unsigned JSON Object Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "In that case, the requester MUST set the subject_token_type value to: urn:ietf:params:oauth:token-type:unsigned_json.",
+   "verb": "MUST",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#148",
+   "source": "TXN-TOKENS",
+   "section": "11.2.1 Self-Signed Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A requester MAY use a self-signed JWT as a subject_token value.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#149",
+   "source": "TXN-TOKENS",
+   "section": "13.5 Subject Token Types",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "In the absence of an appropriate incoming token, the requesting service MAY use a self-signed JWT, an unsigned JSON object or any other format to represent the details of the requester and the transaction to the TTS.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#150",
+   "source": "TXN-TOKENS",
+   "section": "11.2.2 Unsigned JSON Object Subject Token Type",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "A requester MAY use an unsigned JSON object as a subject_token value.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#151",
+   "source": "TXN-TOKENS",
+   "section": "11.5 Mutual Authentication of the Txn-Token Request",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Workloads SHOULD use the https scheme to secure the communication channel and authenticate the TTS.",
+   "verb": "SHOULD",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#152",
+   "source": "TXN-TOKENS",
+   "section": "13.7 TTS Discovery",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Additionally, application-layer signatures or message authentication codes MAY be used to detect any tampering with the configuration information.",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#153",
+   "source": "TXN-TOKENS",
+   "section": "12 Using Txn-Tokens",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "This section specifies the HTTP header the invoking workload MUST use to communicate the Txn-Token to the invoked workload, when the invoked workload presents an HTTP interface.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#154",
+   "source": "TXN-TOKENS",
+   "section": "13.7 TTS Discovery",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "The workload SHOULD use Transport Layer Security (TLS) to authenticate the endpoint and secure the communication channel.",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#155",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "Once the Txn-Token is determined to be valid, the workload MAY use any of the data contained in the Txn-Token to determine if the Txn- Token authorizes the requested activity.",
+   "verb": "MAY",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#156",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "To validate the Txn-Token, the workload MUST: […] Validate the Txn-Token JWS signature.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#157",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "To validate the Txn-Token, the workload MUST: […] Verify the aud claim identifies the Trust Domain of the workload.",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "TXN-TOKENS#158",
+   "source": "TXN-TOKENS",
+   "section": "12.2 Txn-Token Validation",
+   "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+   "quote": "To validate the Txn-Token, the workload MUST: […] Verify the Txn-Token is not expired.",
+   "verb": "MUST",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "SPIFFE",
+  "TXN-TOKENS"
+ ]
+}

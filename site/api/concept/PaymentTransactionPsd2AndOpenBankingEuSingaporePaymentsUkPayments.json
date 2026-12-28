@@ -1,0 +1,463 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "localName": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+ "label": "Payment transaction",
+ "definition": "An event that is an act, initiated by or for the payer or by the payee, of placing, transferring or withdrawing funds",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnee3410d5f2",
+   "label": "Remote payment transaction",
+   "url": "Cnee3410d5f2.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfdd59c30e7",
+   "label": "Unauthorised transaction",
+   "url": "Cnfdd59c30e7.json"
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/LowValueTransaction",
+   "label": "Low-value transaction",
+   "url": "LowValueTransaction.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/debits",
+    "label": "debits",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ProtectedAccount",
+    "targetLabel": "Protected account",
+    "targetUrl": "ProtectedAccount.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08R#1154",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/gives_rise_to__claimsoftwarebillofmaterials",
+    "label": "gives rise to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClaimSoftwareBillOfMaterials",
+    "targetLabel": "Claim",
+    "targetUrl": "ClaimSoftwareBillOfMaterials.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiatedBy",
+    "label": "initiated by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PayerPayee",
+    "targetLabel": "payer payee",
+    "targetUrl": "PayerPayee.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetLabel": "PaymentTransactionPsd2AndOpenBankingEuSingaporePaymentsUkPaymentsState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#8",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "governs the future execution of individual and successive payment transactions"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FrameworkContract",
+    "fromLabel": "Framework contract",
+    "fromUrl": "FrameworkContract.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC-C08#375",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/HumanApproval",
+    "fromLabel": "Human approval",
+    "fromUrl": "HumanApproval.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR-C08#419",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "fromLabel": "Mandate (agent)",
+    "fromUrl": "MandateAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-PSRS2017#7",
+      "source": "UK-PSRS2017",
+      "section": null,
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+      "quote": "A payment transaction is to be regarded as having been authorised by the payer for the purposes of this Part only if the payer has given its consent"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ConsentUkPayments",
+    "fromLabel": "Payment consent",
+    "fromUrl": "ConsentUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/NotificationPsd2AndOpenBankingEu",
+    "fromLabel": "Notification",
+    "fromUrl": "NotificationPsd2AndOpenBankingEu.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#4245",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "The refund shall consist of the full amount of the executed payment transaction."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Refund",
+    "fromLabel": "Refund",
+    "fromUrl": "Refund.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2-C08#1644",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘credit transfer’ means a payment service for crediting a payee’s payment account with a payment transaction or a series of payment transactions from a payer’s payment account"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CreditTransfer",
+    "fromLabel": "Credit transfer",
+    "fromUrl": "CreditTransfer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-RTS-SCA#7",
+      "source": "EU-RTS-SCA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2018/389/oj",
+      "quote": "a series of recurring transactions with the same amount and with the same payee"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SeriesOfRecurringTransaction",
+    "fromLabel": "Recurring transactions",
+    "fromUrl": "SeriesOfRecurringTransaction.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "BERLIN-NGPSD2#10",
+      "source": "BERLIN-NGPSD2",
+      "section": null,
+      "url": "https://www.berlin-group.org/nextgenpsd2-downloads",
+      "quote": "The optional function of grouping several transactions for one common authorisation process is supported by the signing-baskets endpoint"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SigningBasket",
+    "fromLabel": "Signing basket",
+    "fromUrl": "SigningBasket.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08#1154",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountHolderSingaporePayments",
+    "fromLabel": "Account holder (EUPG)",
+    "fromUrl": "AccountHolderSingaporePayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08R#135",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccountUser",
+    "fromLabel": "Account user (EUPG)",
+    "fromUrl": "AccountUser.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/initiates",
+    "label": "initiates",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY#17",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "Party that initiates the payment."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitiatingParty",
+    "fromLabel": "Initiating party",
+    "fromUrl": "InitiatingParty.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/payeeOf",
+    "label": "payee of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#11",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘payee’ means a natural or legal person who is the intended recipient of funds which have been the subject of a payment transaction"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Payee",
+    "fromLabel": "Payee",
+    "fromUrl": "Payee.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performs",
+    "label": "performs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC-C08#375",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requests",
+    "label": "requests",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "PSD2#17",
+      "source": "PSD2",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+      "quote": "‘payment order’ means an instruction by a payer or payee to its payment service provider requesting the execution of a payment transaction;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment order",
+    "fromUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/requestsExecutionOf",
+    "label": "requestsExecutionOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "fromLabel": "Payment order",
+    "fromUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/usedFor",
+    "label": "used for",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-EUPG-C08#140",
+      "source": "MAS-EUPG",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthenticationDevice",
+    "fromLabel": "Authentication device (EUPG)",
+    "fromUrl": "AuthenticationDevice.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/debit_date",
+   "label": "debit_date",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/notification_time_limit",
+   "label": "notification_time_limit",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "PSD2#20",
+   "source": "PSD2",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-EUPG#8",
+   "source": "MAS-EUPG",
+   "section": "term: payment transaction",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "BIAN-SL#109",
+   "source": "BIAN-SL",
+   "section": "term: payment transaction",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  },
+  {
+   "kind": "term",
+   "record": "SG-PSA#15",
+   "source": "SG-PSA",
+   "section": "term: payment transaction",
+   "url": "https://sso.agc.gov.sg/Act/PSA2019",
+   "quote": "“payment transaction” means the placing, transfer or withdrawal of money, whether for the purpose of paying for goods or services or for any other purpose"
+  },
+  {
+   "kind": "term",
+   "record": "UK-PSRS2017#20",
+   "source": "UK-PSRS2017",
+   "section": "term: payment transaction",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "“payment transaction” means an act initiated by the payer or payee, or on behalf of the payer, of placing, transferring or withdrawing funds"
+  },
+  {
+   "kind": "term",
+   "record": "PSD2#20",
+   "source": "PSD2",
+   "section": "term: payment transaction",
+   "url": "https://eur-lex.europa.eu/eli/dir/2015/2366/oj",
+   "quote": "‘payment transaction’ means an act, initiated by the payer or on his behalf or by the payee, of placing, transferring or withdrawing funds"
+  },
+  {
+   "kind": "obligation",
+   "record": "UK-PSRS2017#144",
+   "source": "UK-PSRS2017",
+   "section": "reg 67 Consent and withdrawal of consent",
+   "url": "https://www.legislation.gov.uk/uksi/2017/752/data.pdf",
+   "quote": "A payment transaction is to be regarded as having been authorised by the payer for the purposes of this Part only if the payer has given its consent to— (a) the execution of the payment transaction;",
+   "verb": null,
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "BIAN-SL",
+  "MAS-EUPG",
+  "PSD2",
+  "SG-PSA",
+  "UK-PSRS2017"
+ ]
+}

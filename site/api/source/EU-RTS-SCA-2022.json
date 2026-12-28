@@ -1,0 +1,28 @@
+{
+ "id": "EU-RTS-SCA-2022",
+ "title": "RTS on SCA amendment (Reg 2022/2360)",
+ "issuer": "EU",
+ "version": "Delegated Regulation (EU) 2022/2360, OJ L 312, 5.12.2022",
+ "url": "https://publications.europa.eu/resource/cellar/2506ba15-7440-11ed-9887-01aa75ed71a1.0006.01/DOC_1",
+ "licence": "EUR-Lex reuse notice (Decision 2011/833/EU)",
+ "policy": "quote",
+ "attribution": "© European Union, source: EUR-Lex (eur-lex.europa.eu).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "EU-RTS-SCA-2022-C08#77"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/StrongCustomerAuthenticationExemption",
+   "label": "SCA exemption",
+   "url": "../concept/StrongCustomerAuthenticationExemption.json",
+   "records": [
+    "EU-RTS-SCA-2022-C08#37"
+   ]
+  }
+ ]
+}

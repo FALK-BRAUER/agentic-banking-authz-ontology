@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/OperatorAiGovernance",
+ "localName": "OperatorAiGovernance",
+ "label": "Operator (AI Act)",
+ "definition": "A party role that covers any provider, product manufacturer, deployer, authorised representative, importer or distributor of an AI system",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Deployer",
+   "label": "Deployer",
+   "url": "Deployer.json"
+  }
+ ],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasOperator",
+    "label": "hasOperator",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Constraint",
+    "fromLabel": "Constraint",
+    "fromUrl": "Constraint.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-AIA#9",
+   "source": "EU-AIA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "kind": "term",
+   "record": "EU-AIA#9",
+   "source": "EU-AIA",
+   "section": "term: operator",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘operator’ means a provider, product manufacturer, deployer, authorised representative, importer or distributor"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

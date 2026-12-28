@@ -1,0 +1,189 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+ "localName": "PrincipalAiGovernanceOauth",
+ "label": "Delegating principal",
+ "definition": "A party role that delegates authority to an agent, which then acts on its behalf within the recorded limits and conditions (our wording: MAS SAFR uses the term in this sense but does not define it; the quote is usage)",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/HumanUser",
+   "label": "Human principal",
+   "url": "HumanUser.json"
+  }
+ ],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "targetLabel": "Delegating principal",
+    "targetUrl": "PrincipalAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorityTo",
+    "label": "delegates authority to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "targetLabel": "Delegating principal",
+    "targetUrl": "PrincipalAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/impersonates",
+    "label": "impersonates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "targetLabel": "Delegating principal",
+    "targetUrl": "PrincipalAiGovernanceOauth.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauthState",
+    "targetLabel": "PrincipalAiGovernanceOauthState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#12",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentAiGovernanceOauth",
+    "fromLabel": "AI agent",
+    "fromUrl": "AgentAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "fromLabel": "Delegating principal",
+    "fromUrl": "PrincipalAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/delegatesAuthorityTo",
+    "label": "delegates authority to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "fromLabel": "Delegating principal",
+    "fromUrl": "PrincipalAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#12",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "fromLabel": "Mandate (agent)",
+    "fromUrl": "MandateAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/impersonates",
+    "label": "impersonates",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/PrincipalAiGovernanceOauth",
+    "fromLabel": "Delegating principal",
+    "fromUrl": "PrincipalAiGovernanceOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/involves",
+    "label": "involves",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENT-LIABILITY#1",
+      "source": "IMDA-AGENT-LIABILITY",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgencyAiGovernance",
+    "fromLabel": "Agency",
+    "fromUrl": "AgencyAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/records",
+    "label": "records",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-SAFR#12",
+      "source": "MAS-SAFR",
+      "section": null,
+      "url": "https://www.mas.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MandateAiGovernance",
+    "fromLabel": "Mandate (agent)",
+    "fromUrl": "MandateAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC8693#11",
+   "source": "RFC8693",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc8693.txt"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-SAFR#12",
+   "source": "MAS-SAFR",
+   "section": "term: principal",
+   "url": "https://www.mas.gov.sg/"
+  }
+ ],
+ "sources": [
+  "MAS-SAFR",
+  "RFC8693"
+ ]
+}

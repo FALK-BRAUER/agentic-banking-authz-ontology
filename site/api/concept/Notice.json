@@ -1,0 +1,74 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Notice",
+ "localName": "Notice",
+ "label": "Notice",
+ "definition": null,
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/BankOperationalResilience",
+    "targetLabel": "Bank",
+    "targetUrl": "BankOperationalResilience.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644-C08#19",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/effective_date",
+   "label": "effective_date",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#7",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#7",
+   "source": "MAS-N644",
+   "section": "term: notice",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-N644#31",
+   "source": "MAS-N644",
+   "section": "Effective Date",
+   "url": "https://www.mas.gov.sg/regulation/notices",
+   "verb": "shall",
+   "stage": null
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

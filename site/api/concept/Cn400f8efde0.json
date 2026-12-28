@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn400f8efde0",
+ "localName": "Cn400f8efde0",
+ "label": "Organisational user",
+ "definition": "An information system user role that is held by a member of the organisation that operates the system",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+   "label": "System user",
+   "url": "UserNist.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53-C08#12759",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "Rules of behavior represent a type of access agreement for organizational users."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cnfb63c7b105",
+    "fromLabel": "Access agreement",
+    "fromUrl": "Cnfb63c7b105.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#13",
+   "source": "NIST-800-53",
+   "section": "term: organizational user",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Uniquely identify and authenticate organizational users"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

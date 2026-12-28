@@ -1,0 +1,31 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn165f14ab14",
+ "localName": "Cn165f14ab14",
+ "label": "Payment order procedure",
+ "definition": "A procedure in which work tasks are completed following a defined procedure in support of office activities and product and service delivery within Payment Order",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "BIAN-SL#27",
+   "source": "BIAN-SL",
+   "section": "term: payment order procedure",
+   "url": "https://bian.org/deliverables/service-landscape/"
+  }
+ ],
+ "sources": [
+  "BIAN-SL"
+ ]
+}

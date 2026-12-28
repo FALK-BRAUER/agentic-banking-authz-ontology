@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9d7f66d313",
+ "localName": "Cn9d7f66d313",
+ "label": "Other AI actors",
+ "definition": "An AI actor role whose holders may provide formal or quasi-formal norms or guidance for specifying and managing AI risks",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1fc8a5bb6b",
+   "label": "AI actor",
+   "url": "Cn1fc8a5bb6b.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-AIRMF#11",
+   "source": "NIST-AIRMF",
+   "section": "term: Other AI actors",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+   "quote": "may provide formal or quasi-formal norms or guidance for specifying and managing AI risks."
+  }
+ ],
+ "sources": [
+  "NIST-AIRMF"
+ ]
+}

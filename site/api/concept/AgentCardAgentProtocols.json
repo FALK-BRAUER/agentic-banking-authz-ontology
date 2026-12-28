@@ -1,0 +1,442 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AgentCardAgentProtocols",
+ "localName": "AgentCardAgentProtocols",
+ "label": "Agent card",
+ "definition": "A record that is a self-describing manifest of an agent, giving its identity, capabilities, skills, communication methods and security requirements",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares",
+    "label": "declares",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentCapability",
+    "targetLabel": "Agent capabilities",
+    "targetUrl": "AgentCapability.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares_security_requirements__securityrequirement",
+    "label": "declares security requirements",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityRequirement",
+    "targetLabel": "Security requirement",
+    "targetUrl": "SecurityRequirement.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares_security_scheme__securityscheme",
+    "label": "declares security scheme",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SecurityScheme",
+    "targetLabel": "Security scheme",
+    "targetUrl": "SecurityScheme.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares_skill__agentskill",
+    "label": "declares skill",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentSkill",
+    "targetLabel": "Agent skill",
+    "targetUrl": "AgentSkill.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentInterface",
+    "targetLabel": "Agent interface",
+    "targetUrl": "AgentInterface.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasSignature",
+    "label": "has signature",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentCardSignature",
+    "targetLabel": "Agent card signature",
+    "targetUrl": "AgentCardSignature.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityAiGovernance",
+    "targetLabel": "Agent identity",
+    "targetUrl": "AgentIdentityAiGovernance.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#4",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "metadata including the agent's identity"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cn06772efde7",
+    "targetLabel": "Extension",
+    "targetUrl": "Cn06772efde7.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1007",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Agents declare their supported extensions in the [`AgentCard`](#441-agentcard) using the `extensions` field"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/providedBy",
+    "label": "provided by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AgentProvider",
+    "targetLabel": "Agent provider",
+    "targetUrl": "AgentProvider.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/publishedBy",
+    "label": "publishedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/A2aServer",
+    "targetLabel": "a2a server",
+    "targetUrl": "A2aServer.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC-C08#1979",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "Clients can find Agent Cards through: - **Well-Known URI:** Accessing `https://{server_domain}/.well-known/agent-card.json` (see [Section 8.6](#86-caching) for caching guidance) - **Registries/Catalogs:** Querying curated catalogs of agents"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn2676728235",
+    "fromLabel": "Agent registry",
+    "fromUrl": "Cn2676728235.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/publishes",
+    "label": "publishes",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/A2aServer",
+    "fromLabel": "a2a server",
+    "fromUrl": "A2aServer.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "A2A-SPEC#6",
+      "source": "A2A-SPEC",
+      "section": null,
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "quote": "AgentCardSignature represents a JWS signature of an AgentCard."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AgentCardSignature",
+    "fromLabel": "Agent card signature",
+    "fromUrl": "AgentCardSignature.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/capability",
+   "label": "capability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/default_input_mode",
+   "label": "default_input_mode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/default_output_mode",
+   "label": "default_output_mode",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/description",
+   "label": "description",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/documentation_url",
+   "label": "documentation_url",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/icon_url",
+   "label": "icon_url",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/name",
+   "label": "name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/provider",
+   "label": "provider",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security",
+   "label": "security",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security_requirement",
+   "label": "security_requirement",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/security_scheme",
+   "label": "security_scheme",
+   "datatype": "http://www.w3.org/2001/XMLSchema#anyURI",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/signature",
+   "label": "signature",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/skill",
+   "label": "skill",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/supported_interface",
+   "label": "supported_interface",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/version",
+   "label": "version",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "A2A-SPEC#4",
+   "source": "A2A-SPEC",
+   "section": null,
+   "url": "https://a2a-protocol.org/latest/specification/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#2",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: agent card",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Require signed agent cards and continuous verification before accepting discovery or coordination messages."
+  },
+  {
+   "kind": "term",
+   "record": "A2A-SPEC#4",
+   "source": "A2A-SPEC",
+   "section": "term: agent card",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "A self-describing manifest for an agent. It provides essential // metadata including the agent's identity, capabilities, skills, supported // communication methods, and security requirements."
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#171",
+   "source": "A2A-SPEC",
+   "section": "8.4 Agent Card Signing",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Agent Cards **MAY** be digitally signed using JSON Web Signature (JWS) as defined in [RFC 7515](https://tools.ietf.org/html/rfc7515) to ensure authenticity and integrity.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#172",
+   "source": "A2A-SPEC",
+   "section": "8.4.1 Canonicalization Requirements",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Before signing, the Agent Card content **MUST** be canonicalized using the JSON Canonicalization Scheme (JCS) as defined in [RFC 8785](https://tools.ietf.org/html/rfc8785).",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#173",
+   "source": "A2A-SPEC",
+   "section": "3.6 Versioning",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Patch version numbers SHOULD NOT be used in requests, responses and Agent Cards, and MUST not be considered when clients and servers negotiate protocol versions.",
+   "verb": "SHOULD NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#174",
+   "source": "A2A-SPEC",
+   "section": "8.4 Agent Card Signing",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Signatures allow clients to verify that an Agent Card has not been tampered with and originates from the claimed provider.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#175",
+   "source": "A2A-SPEC",
+   "section": "8.3 Protocol Declaration Requirements",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The AgentCard MUST properly declare supported protocols:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#183",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The Agent Card JSON **MUST** be canonicalized according to RFC 8785, which specifies:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#184",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.3.1. Supported Interfaces Declaration · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "The `supportedInterfaces` field **SHOULD** declare all supported protocol combinations in preference order",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#185",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Fields marked with `optional` that were explicitly set to a value (even if that value matches a default) **MUST** be included in the JSON object",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#186",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Fields marked with `REQUIRED` **MUST** always be present, even if the field value matches the default.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#187",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Fields with default values **MUST** be omitted unless the field is marked as `REQUIRED` or has the `optional` keyword.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#188",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Fields marked with the `optional` keyword that were not explicitly set **MUST** be omitted from the JSON object",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "A2A-SPEC#189",
+   "source": "A2A-SPEC",
+   "section": "A2A-SPEC · 8.4.1. Canonicalization Requirements · https://a2a-protocol.org/latest/specification/",
+   "url": "https://a2a-protocol.org/latest/specification/",
+   "quote": "Before canonicalization, the JSON representation **MUST** respect Protocol Buffer field presence semantics as defined in [Section 5.7](#57-field-presence-and-optionality).",
+   "verb": "MUST",
+   "stage": "discover"
+  }
+ ],
+ "sources": [
+  "A2A-SPEC",
+  "OWASP-AGENTIC-TOP10"
+ ]
+}

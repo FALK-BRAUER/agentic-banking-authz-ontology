@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenNist",
+ "localName": "AccessTokenNist",
+ "label": "access token [NIST]",
+ "definition": "An access token (e.g., OAuth [RFC6749]) is used to allow an application to access a set of services on a subscriber's behalf following an authentication event.",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SecurityToken",
+   "label": "Security token",
+   "url": "SecurityToken.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-63B#1",
+   "source": "NIST-800-63B",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63b-4.pdf"
+  }
+ ],
+ "sources": [
+  "NIST-800-63B"
+ ]
+}

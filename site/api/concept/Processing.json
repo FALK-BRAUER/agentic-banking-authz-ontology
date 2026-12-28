@@ -1,0 +1,165 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Processing",
+ "localName": "Processing",
+ "label": "Processing",
+ "definition": "An operation or set of operations that is performed on personal data, whether or not by automated means",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/performedOn",
+    "label": "performed on",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PersonalData",
+    "targetLabel": "Personal data",
+    "targetUrl": "PersonalData.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-GDPR#5",
+      "source": "EU-GDPR",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+      "quote": "‘processing’ means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/controllerOf",
+    "label": "controllerOf",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Controller",
+    "fromLabel": "Controller",
+    "fromUrl": "Controller.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/lawful_basis",
+   "label": "lawful_basis",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/operation",
+   "label": "operation",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-GDPR#5",
+   "source": "EU-GDPR",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-GDPR#5",
+   "source": "EU-GDPR",
+   "section": "term: processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "‘processing’ means any operation or set of operations which is performed on personal data or on sets of personal data, whether or not by automated means"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#46",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] the data subject has given consent to the processing of his or her personal data for one or more specific purposes;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#47",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] processing is necessary for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#48",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] processing is necessary for compliance with a legal obligation to which the controller is subject;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#49",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] processing is necessary in order to protect the vital interests of the data subject or of another natural person;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#50",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#51",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies: […] processing is necessary for the purposes of the legitimate interests pursued by the controller or by a third party, except where such interests are overridden by the interests or fundamental rights",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#52",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies:",
+   "verb": "shall",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "EU-GDPR#53",
+   "source": "EU-GDPR",
+   "section": "Article 6 Lawfulness of processing",
+   "url": "http://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+   "quote": "Point (f) of the first subparagraph shall not apply to processing carried out by public authorities in the performance of their tasks.",
+   "verb": "shall not",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "EU-GDPR"
+ ]
+}

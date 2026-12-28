@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn06b826a829",
+ "localName": "Cn06b826a829",
+ "label": "OPA",
+ "definition": "A policy engine that is lightweight, general-purpose and can be co-located with a service",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "PolicyEngine.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "OPA#5",
+   "source": "OPA",
+   "section": "term: opa",
+   "url": "https://www.openpolicyagent.org/docs/philosophy",
+   "quote": "OPA is a lightweight general-purpose policy engine that can be co-located with your service."
+  }
+ ],
+ "sources": [
+  "OPA"
+ ]
+}

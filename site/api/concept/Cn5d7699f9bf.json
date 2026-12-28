@@ -1,0 +1,32 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5d7699f9bf",
+ "localName": "Cn5d7699f9bf",
+ "label": "Issuer",
+ "definition": "An identifier that represents an organization, device, user or entity securing statements about supply chain artifacts",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "IETF-SCITT#6",
+   "source": "IETF-SCITT",
+   "section": "term: issuer",
+   "url": "https://www.rfc-editor.org/rfc/rfc9943.txt",
+   "quote": "Issuer: an identifier representing an organization, device, user, or entity securing Statements about supply chain Artifacts."
+  }
+ ],
+ "sources": [
+  "IETF-SCITT"
+ ]
+}

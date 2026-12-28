@@ -1,0 +1,171 @@
+{
+ "id": "AU-CDR",
+ "title": "Consumer Data Right Rules (consent)",
+ "issuer": "Data Standards Body (AU Treasury)",
+ "version": "1.36.0",
+ "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+ "licence": "CC BY 4.0 (website) / MIT (OpenAPI)",
+ "policy": "quote",
+ "attribution": "© Commonwealth of Australia (Data Standards Body).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "AU-CDR#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "AU-CDR#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestOpenBankingApac",
+   "label": "authorization request [Open banking APAC]",
+   "url": "../concept/AuthorizationRequestOpenBankingApac.json",
+   "records": [
+    "AU-CDR#10",
+    "AU-CDR-C08#3724"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3423c3a1ba",
+   "label": "Data recipient",
+   "url": "../concept/Cn3423c3a1ba.json",
+   "records": [
+    "AU-CDR#4",
+    "AU-CDR-C08#2220"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn3f274248f2",
+   "label": "Software statement",
+   "url": "../concept/Cn3f274248f2.json",
+   "records": [
+    "AU-CDR-C08#4217"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn462feb9848",
+   "label": "Software product",
+   "url": "../concept/Cn462feb9848.json",
+   "records": [
+    "AU-CDR#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn914dd8962e",
+   "label": "Data holder",
+   "url": "../concept/Cn914dd8962e.json",
+   "records": [
+    "AU-CDR#3",
+    "AU-CDR-C08R#2228"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnba6aa8b2f7",
+   "label": "Secondary data holder",
+   "url": "../concept/Cnba6aa8b2f7.json",
+   "records": [
+    "AU-CDR#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnc941d4a3d5",
+   "label": "Register",
+   "url": "../concept/Cnc941d4a3d5.json",
+   "records": [
+    "AU-CDR#6",
+    "AU-CDR-C08#2352"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf39ed5950f",
+   "label": "CDR Arrangement ID",
+   "url": "../concept/Cnf39ed5950f.json",
+   "records": [
+    "AU-CDR#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfe360b529b",
+   "label": "PPID",
+   "url": "../concept/Cnfe360b529b.json",
+   "records": [
+    "AU-CDR-C08#3218"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentOpenBankingApac",
+   "label": "Consent (CDR)",
+   "url": "../concept/ConsentOpenBankingApac.json",
+   "records": [
+    "AU-CDR#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Customer",
+   "label": "Customer",
+   "url": "../concept/Customer.json",
+   "records": [
+    "AU-CDR#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "AU-CDR#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IntrospectionResponse",
+   "label": "Introspection response",
+   "url": "../concept/IntrospectionResponse.json",
+   "records": [
+    "AU-CDR#22"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "AU-CDR#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RevocationRequestOpenBankingApac",
+   "label": "Arrangement revocation request",
+   "url": "../concept/RevocationRequestOpenBankingApac.json",
+   "records": [
+    "AU-CDR#18",
+    "AU-CDR-C08#3878",
+    "AU-CDR-C08#3895",
+    "AU-CDR-C08#3897"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Scope",
+   "label": "Scope",
+   "url": "../concept/Scope.json",
+   "records": [
+    "AU-CDR#25"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIntrospectionResponseOpenBankingApac",
+   "label": "token introspection response [Open banking APAC]",
+   "url": "../concept/TokenIntrospectionResponseOpenBankingApac.json",
+   "records": [
+    "AU-CDR#22"
+   ]
+  }
+ ]
+}

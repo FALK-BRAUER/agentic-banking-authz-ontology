@@ -1,0 +1,101 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Numberoftransactionsperstatus5",
+ "localName": "Numberoftransactionsperstatus5",
+ "label": "Number of transactions per status",
+ "definition": "A set of elements that gives the number of transactions reported with a specific transaction status",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Externalpaymenttransactionstatus1code",
+    "targetLabel": "Payment transaction status code",
+    "targetUrl": "Externalpaymenttransactionstatus1code.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#2069",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "<xs:complexType name=\"NumberOfTransactionsPerStatus5\"> <xs:sequence> <xs:element name=\"DtldNbOfTxs\" type=\"Max15NumericText\"/> <xs:element name=\"DtldSts\" type=\"ExternalPaymentTransactionStatus1Code\"/>"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "ISO20022-PAY-C08#11614",
+      "source": "ISO20022-PAY",
+      "section": null,
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "quote": "OriginalGroupInformationAndStatus/NumberOfTransactionsPerStatus should only be present if GroupStatus equals 'PART'."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Originalgroupinformationandstatus",
+    "fromLabel": "Original group information and status",
+    "fromUrl": "Originalgroupinformationandstatus.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/detailedcontrolsum",
+   "label": "detailedcontrolsum",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/detailednumberoftransaction",
+   "label": "detailednumberoftransaction",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/detailedstatus",
+   "label": "detailedstatus",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#19",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#19",
+   "source": "ISO20022-PAY",
+   "section": "term: NumberOfTransactionsPerStatus5",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Definition: Set of elements used to provide detailed information on the number of transactions that are reported with a specific transaction status."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

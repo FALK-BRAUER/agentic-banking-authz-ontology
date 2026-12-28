@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn79798cee1f",
+ "localName": "Cn79798cee1f",
+ "label": "JWT-SVID signing key",
+ "definition": "A signing key of a trust domain that is represented in the SPIFFE bundle for JWT-SVIDs (our wording from usage)",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/signs",
+    "label": "signs",
+    "target": "https://w3id.org/agentic-banking-authz/ref/JwtSvid",
+    "targetLabel": "JWT-SVID",
+    "targetUrl": "JwtSvid.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "SPIFFE#134",
+      "source": "SPIFFE",
+      "section": null,
+      "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+      "quote": "JWT-SVID signing keys for a given trust domain are represented in the SPIFFE bundle as"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "SPIFFE#134",
+   "source": "SPIFFE",
+   "section": "term: JWT-SVID signing key",
+   "url": "https://github.com/spiffe/spiffe/tree/main/standards",
+   "quote": "JWT-SVID signing keys for a given trust domain are represented in the SPIFFE bundle as"
+  }
+ ],
+ "sources": [
+  "SPIFFE"
+ ]
+}

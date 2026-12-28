@@ -1,0 +1,464 @@
+{
+ "id": "MCP-AUTHZ",
+ "title": "MCP specification 2026-07-28: Authorization (index, client registration, authorization server discovery, security considerations)",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": "2026-07-28",
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "MCP-AUTHZ#1",
+    "MCP-AUTHZ#51"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenRequest",
+   "label": "Token request",
+   "url": "../concept/AccessTokenRequest.json",
+   "records": [
+    "MCP-AUTHZ#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeMcp",
+   "label": "authorization code [MCP]",
+   "url": "../concept/AuthorizationCodeMcp.json",
+   "records": [
+    "MCP-AUTHZ#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+   "label": "Authorization code",
+   "url": "../concept/AuthorizationCodeOauth.json",
+   "records": [
+    "MCP-AUTHZ#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestMcpOauth",
+   "label": "Authorization request",
+   "url": "../concept/AuthorizationRequestMcpOauth.json",
+   "records": [
+    "MCP-AUTHZ#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationResponseMcpOauth",
+   "label": "Authorization response",
+   "url": "../concept/AuthorizationResponseMcpOauth.json",
+   "records": [
+    "MCP-AUTHZ#4",
+    "MCP-AUTHZ-C08#859"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+   "label": "Authorization server",
+   "url": "../concept/AuthorizationServer.json",
+   "records": [
+    "MCP-AUTHZ#5",
+    "MCP-AUTHZ#52",
+    "MCP-AUTHZ#53",
+    "MCP-AUTHZ#54",
+    "MCP-AUTHZ#55",
+    "MCP-AUTHZ#56",
+    "MCP-AUTHZ#57",
+    "MCP-AUTHZ#58",
+    "MCP-AUTHZ#59",
+    "MCP-AUTHZ#60",
+    "MCP-AUTHZ#61",
+    "MCP-AUTHZ#62",
+    "MCP-AUTHZ#63",
+    "MCP-AUTHZ#64",
+    "MCP-AUTHZ#65",
+    "MCP-AUTHZ#66",
+    "MCP-AUTHZ#67",
+    "MCP-AUTHZ#68",
+    "MCP-AUTHZ#69",
+    "MCP-AUTHZ#70",
+    "MCP-AUTHZ#71",
+    "MCP-AUTHZ#72",
+    "MCP-AUTHZ#73",
+    "MCP-AUTHZ#74",
+    "MCP-AUTHZ#75",
+    "MCP-AUTHZ#76",
+    "MCP-AUTHZ-C08#198"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadata",
+   "label": "AS metadata",
+   "url": "../concept/AuthorizationServerMetadata.json",
+   "records": [
+    "MCP-AUTHZ#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServerMetadataDocument",
+   "label": "authorization server metadata document",
+   "url": "../concept/AuthorizationServerMetadataDocument.json",
+   "records": [
+    "MCP-AUTHZ#6",
+    "MCP-AUTHZ#78",
+    "MCP-AUTHZ-C08#196"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/CanonicalServerUri",
+   "label": "Canonical server URI",
+   "url": "../concept/CanonicalServerUri.json",
+   "records": [
+    "MCP-AUTHZ#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientCredential",
+   "label": "Client credentials",
+   "url": "../concept/ClientCredential.json",
+   "records": [
+    "MCP-AUTHZ#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientIdMetadataDocument",
+   "label": "Client ID metadata document",
+   "url": "../concept/ClientIdMetadataDocument.json",
+   "records": [
+    "MCP-AUTHZ#79",
+    "MCP-AUTHZ#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientMetadata",
+   "label": "Client metadata",
+   "url": "../concept/ClientMetadata.json",
+   "records": [
+    "MCP-AUTHZ#39"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+   "label": "Client",
+   "url": "../concept/ClientOauth.json",
+   "records": [
+    "MCP-AUTHZ#207"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ClientRegistration",
+   "label": "Client registration",
+   "url": "../concept/ClientRegistration.json",
+   "records": [
+    "MCP-AUTHZ#40"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ConsentOauth",
+   "label": "Consent (OAuth)",
+   "url": "../concept/ConsentOauth.json",
+   "records": [
+    "MCP-AUTHZ#11",
+    "MCP-AUTHZ#21"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationAgentProtocolsOauthWorkloadIdentity",
+   "label": "Implementation",
+   "url": "../concept/ImplementationAgentProtocolsOauthWorkloadIdentity.json",
+   "records": [
+    "MCP-AUTHZ#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ImplementationMcp",
+   "label": "implementation [MCP]",
+   "url": "../concept/ImplementationMcp.json",
+   "records": [
+    "MCP-AUTHZ#80",
+    "MCP-AUTHZ#81",
+    "MCP-AUTHZ#82",
+    "MCP-AUTHZ#83",
+    "MCP-AUTHZ#84",
+    "MCP-AUTHZ#85",
+    "MCP-AUTHZ#86",
+    "MCP-AUTHZ#87",
+    "MCP-AUTHZ#88",
+    "MCP-AUTHZ#89"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpClient",
+   "label": "MCP client",
+   "url": "../concept/McpClient.json",
+   "records": [
+    "MCP-AUTHZ#10",
+    "MCP-AUTHZ#100",
+    "MCP-AUTHZ#101",
+    "MCP-AUTHZ#102",
+    "MCP-AUTHZ#103",
+    "MCP-AUTHZ#104",
+    "MCP-AUTHZ#105",
+    "MCP-AUTHZ#106",
+    "MCP-AUTHZ#107",
+    "MCP-AUTHZ#108",
+    "MCP-AUTHZ#109",
+    "MCP-AUTHZ#110",
+    "MCP-AUTHZ#111",
+    "MCP-AUTHZ#112",
+    "MCP-AUTHZ#113",
+    "MCP-AUTHZ#114",
+    "MCP-AUTHZ#115",
+    "MCP-AUTHZ#116",
+    "MCP-AUTHZ#117",
+    "MCP-AUTHZ#118",
+    "MCP-AUTHZ#119",
+    "MCP-AUTHZ#120",
+    "MCP-AUTHZ#121",
+    "MCP-AUTHZ#122",
+    "MCP-AUTHZ#123",
+    "MCP-AUTHZ#124",
+    "MCP-AUTHZ#125",
+    "MCP-AUTHZ#126",
+    "MCP-AUTHZ#127",
+    "MCP-AUTHZ#128",
+    "MCP-AUTHZ#129",
+    "MCP-AUTHZ#130",
+    "MCP-AUTHZ#131",
+    "MCP-AUTHZ#132",
+    "MCP-AUTHZ#133",
+    "MCP-AUTHZ#134",
+    "MCP-AUTHZ#135",
+    "MCP-AUTHZ#136",
+    "MCP-AUTHZ#137",
+    "MCP-AUTHZ#138",
+    "MCP-AUTHZ#139",
+    "MCP-AUTHZ#140",
+    "MCP-AUTHZ#141",
+    "MCP-AUTHZ#142",
+    "MCP-AUTHZ#143",
+    "MCP-AUTHZ#144",
+    "MCP-AUTHZ#145",
+    "MCP-AUTHZ#146",
+    "MCP-AUTHZ#147",
+    "MCP-AUTHZ#148",
+    "MCP-AUTHZ#149",
+    "MCP-AUTHZ#150",
+    "MCP-AUTHZ#151",
+    "MCP-AUTHZ#152",
+    "MCP-AUTHZ#153",
+    "MCP-AUTHZ#154",
+    "MCP-AUTHZ#155",
+    "MCP-AUTHZ#156",
+    "MCP-AUTHZ#157",
+    "MCP-AUTHZ#158",
+    "MCP-AUTHZ#159",
+    "MCP-AUTHZ#160",
+    "MCP-AUTHZ#161",
+    "MCP-AUTHZ#162",
+    "MCP-AUTHZ#163",
+    "MCP-AUTHZ#164",
+    "MCP-AUTHZ#165",
+    "MCP-AUTHZ#40",
+    "MCP-AUTHZ#90",
+    "MCP-AUTHZ#91",
+    "MCP-AUTHZ#92",
+    "MCP-AUTHZ#93",
+    "MCP-AUTHZ#94",
+    "MCP-AUTHZ#95",
+    "MCP-AUTHZ#96",
+    "MCP-AUTHZ#97",
+    "MCP-AUTHZ#98",
+    "MCP-AUTHZ#99",
+    "MCP-AUTHZ-C08R#196"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpProxyServer",
+   "label": "MCP proxy server",
+   "url": "../concept/McpProxyServer.json",
+   "records": [
+    "MCP-AUTHZ#11",
+    "MCP-AUTHZ#170"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/McpServer",
+   "label": "MCP server",
+   "url": "../concept/McpServer.json",
+   "records": [
+    "MCP-AUTHZ#12",
+    "MCP-AUTHZ#171",
+    "MCP-AUTHZ#172",
+    "MCP-AUTHZ#173",
+    "MCP-AUTHZ#174",
+    "MCP-AUTHZ#175",
+    "MCP-AUTHZ#176",
+    "MCP-AUTHZ#177",
+    "MCP-AUTHZ#178",
+    "MCP-AUTHZ#179",
+    "MCP-AUTHZ#180",
+    "MCP-AUTHZ#181",
+    "MCP-AUTHZ#182",
+    "MCP-AUTHZ#183",
+    "MCP-AUTHZ#184",
+    "MCP-AUTHZ#185",
+    "MCP-AUTHZ#186",
+    "MCP-AUTHZ#187",
+    "MCP-AUTHZ#188",
+    "MCP-AUTHZ#189",
+    "MCP-AUTHZ#190",
+    "MCP-AUTHZ#191",
+    "MCP-AUTHZ#192",
+    "MCP-AUTHZ#193",
+    "MCP-AUTHZ#194",
+    "MCP-AUTHZ#195",
+    "MCP-AUTHZ#196",
+    "MCP-AUTHZ#197",
+    "MCP-AUTHZ#198",
+    "MCP-AUTHZ#199",
+    "MCP-AUTHZ#200",
+    "MCP-AUTHZ#211",
+    "MCP-AUTHZ#212"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth21Client",
+   "label": "oauth 2 1 client",
+   "url": "../concept/Oauth21Client.json",
+   "records": [
+    "MCP-AUTHZ#207"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Oauth21ResourceServer",
+   "label": "oauth 2 1 resource server",
+   "url": "../concept/Oauth21ResourceServer.json",
+   "records": [
+    "MCP-AUTHZ#211"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PerRequestRecord",
+   "label": "Per-request record",
+   "url": "../concept/PerRequestRecord.json",
+   "records": [
+    "MCP-AUTHZ#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadata",
+   "label": "Protected resource metadata",
+   "url": "../concept/ProtectedResourceMetadata.json",
+   "records": [
+    "MCP-AUTHZ#14",
+    "MCP-AUTHZ#201"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProtectedResourceMetadataDocument",
+   "label": "protected resource metadata document",
+   "url": "../concept/ProtectedResourceMetadataDocument.json",
+   "records": [
+    "MCP-AUTHZ#201"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "MCP-AUTHZ#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+   "label": "MCP resource",
+   "url": "../concept/ResourceMcp.json",
+   "records": [
+    "MCP-AUTHZ#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+   "label": "Resource owner",
+   "url": "../concept/ResourceOwner.json",
+   "records": [
+    "MCP-AUTHZ#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceServer",
+   "label": "Resource server",
+   "url": "../concept/ResourceServer.json",
+   "records": [
+    "MCP-AUTHZ#211"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Scope",
+   "label": "Scope",
+   "url": "../concept/Scope.json",
+   "records": [
+    "MCP-AUTHZ#18"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TokenRequest",
+   "label": "token request",
+   "url": "../concept/TokenRequest.json",
+   "records": [
+    "MCP-AUTHZ#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamAccessToken",
+   "label": "Upstream access token",
+   "url": "../concept/UpstreamAccessToken.json",
+   "records": [
+    "MCP-AUTHZ#20",
+    "MCP-AUTHZ#215"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamApi",
+   "label": "Upstream API",
+   "url": "../concept/UpstreamApi.json",
+   "records": [
+    "MCP-AUTHZ#212"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UpstreamAuthorizationServer",
+   "label": "Upstream AS",
+   "url": "../concept/UpstreamAuthorizationServer.json",
+   "records": [
+    "MCP-AUTHZ#215"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserConsent",
+   "label": "user consent",
+   "url": "../concept/UserConsent.json",
+   "records": [
+    "MCP-AUTHZ#21",
+    "MCP-AUTHZ-C08R#924"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WwwAuthenticateChallenge",
+   "label": "WWW-Authenticate challenge",
+   "url": "../concept/WwwAuthenticateChallenge.json",
+   "records": [
+    "MCP-AUTHZ#202",
+    "MCP-AUTHZ#22"
+   ]
+  }
+ ]
+}

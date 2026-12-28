@@ -1,0 +1,66 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Context",
+ "localName": "Context",
+ "label": "Context",
+ "definition": null,
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/includes",
+    "label": "includes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "AUTHZEN#6",
+      "source": "AUTHZEN",
+      "section": null,
+      "url": "https://openid.net/specs/authorization-api-1_0.html"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationRequestPolicyEngines",
+    "fromLabel": "Authorization request (policy engine)",
+    "fromUrl": "AuthorizationRequestPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "AUTHZEN#6",
+   "source": "AUTHZEN",
+   "section": null,
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "AUTHZEN#6",
+   "source": "AUTHZEN",
+   "section": "term: context",
+   "url": "https://openid.net/specs/authorization-api-1_0.html"
+  },
+  {
+   "kind": "term",
+   "record": "CEDAR#7",
+   "source": "CEDAR",
+   "section": "term: context",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "This additional information is called the *context*."
+  }
+ ],
+ "sources": [
+  "AUTHZEN",
+  "CEDAR"
+ ]
+}

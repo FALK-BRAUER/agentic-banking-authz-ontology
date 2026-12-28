@@ -1,0 +1,477 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ServerMcp",
+ "localName": "ServerMcp",
+ "label": "server [MCP]",
+ "definition": "Servers provide specialized context and capabilities:",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/accesses",
+    "label": "accesses",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "targetLabel": "MCP resource",
+    "targetUrl": "ResourceMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/declares",
+    "label": "declares",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CapabilityMcp",
+    "targetLabel": "MCP capability",
+    "targetUrl": "CapabilityMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceMcp",
+    "targetLabel": "MCP resource",
+    "targetUrl": "ResourceMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes__serverprimitive",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ServerPrimitive",
+    "targetLabel": "Server primitive",
+    "targetUrl": "ServerPrimitive.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/exposes__toolmcp",
+    "label": "exposes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/communicatesWith",
+    "label": "communicates with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "fromLabel": "client [MCP]",
+    "fromUrl": "ClientMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/has_1_1_relationship_with__servermcp",
+    "label": "has 1 1 relationship with",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ClientMcp",
+    "fromLabel": "client [MCP]",
+    "fromUrl": "ClientMcp.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/nameUniqueWithin",
+    "label": "nameUniqueWithin",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "fromLabel": "MCP tool",
+    "fromUrl": "ToolMcp.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/capability",
+   "label": "capability",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tool",
+   "label": "tool",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tools_listchanged",
+   "label": "tools_listchanged",
+   "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-ARCH#8",
+   "source": "MCP-ARCH",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#33",
+   "source": "MCP-ARCH",
+   "section": "Capability Negotiation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Implemented [server features](/specification/2026-07-28/server) must be advertised in the   server's capabilities",
+   "verb": "must",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#34",
+   "source": "MCP-ARCH",
+   "section": "Capability Negotiation",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "invocation requires the server to declare tool capabilities",
+   "verb": "requires",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#35",
+   "source": "MCP-ARCH",
+   "section": "Servers",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Expose resources, tools and prompts via MCP primitives",
+   "verb": "Expose",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#36",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Servers focus on specific, well-defined capabilities",
+   "verb": "focus",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#37",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Servers should not be able to read the whole conversation, nor \"see into\" other    servers",
+   "verb": "should not",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#38",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Each server maintains isolation",
+   "verb": "maintains",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#39",
+   "source": "MCP-ARCH",
+   "section": "Servers",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Must respect security constraints",
+   "verb": "Must",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#40",
+   "source": "MCP-ARCH",
+   "section": "Servers",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Operate independently with focused responsibilities",
+   "verb": "Operate",
+   "stage": null
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#41",
+   "source": "MCP-ARCH",
+   "section": "Design Principles",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Servers receive only necessary contextual information",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-ARCH#42",
+   "source": "MCP-ARCH",
+   "section": "Servers",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/architecture/index",
+   "quote": "Request client input (e.g. elicitation[^deprecated-input]) via `InputRequiredResult` within a reply",
+   "verb": "Request",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#73",
+   "source": "MCP-SCHEMA",
+   "section": "MissingRequiredClientCapabilityError",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "declare in `clientCapabilities`. For HTTP, the response status code MUST be",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#74",
+   "source": "MCP-SCHEMA",
+   "section": "RequestMetaObject",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Servers MUST NOT infer capabilities from prior requests.",
+   "verb": "MUST NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#75",
+   "source": "MCP-SCHEMA",
+   "section": "RequestMetaObject",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Servers SHOULD NOT use it to change their behavior, and SHOULD NOT rely on it for security decisions.",
+   "verb": "SHOULD NOT",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#76",
+   "source": "MCP-SCHEMA",
+   "section": "RequestMetaObject",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "For the HTTP transport, this value MUST match the `MCP-Protocol-Version`",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-SCHEMA#77",
+   "source": "MCP-SCHEMA",
+   "section": "CallToolResult",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/schema",
+   "quote": "Any errors that originate from the tool SHOULD be reported inside the result object, with `isError` set to true, _not_ as an MCP protocol-level error response.",
+   "verb": "SHOULD",
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#60",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "This set **MAY** be empty and **MAY** change over time",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#61",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers that support tools MUST declare the tools capability:",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#62",
+   "source": "MCP-TOOLS",
+   "section": "Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MUST**:    - Validate all tool inputs    - Implement proper access controls",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#63",
+   "source": "MCP-TOOLS",
+   "section": "Embedded Resources",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers that use embedded resources **SHOULD** implement the `resources` capability:",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#64",
+   "source": "MCP-TOOLS",
+   "section": "x-mcp-header",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Server developers **SHOULD NOT** mark sensitive parameters (passwords, API keys, tokens, PII) with `x-mcp-header`, as header values are visible to network intermediaries.",
+   "verb": "SHOULD NOT",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#65",
+   "source": "MCP-TOOLS",
+   "section": "List Changed Notification",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "When the list of available tools changes, servers that declared the `listChanged` capability **SHOULD** send a notification to clients that have opened a [`subscriptions/listen`](/specification/2026-07-28/basic/patterns/subscriptions) stream with `toolsListChanged: true`:",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#66",
+   "source": "MCP-TOOLS",
+   "section": "Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MUST**:    - Validate all tool inputs    - Implement proper access controls    - Rate limit tool invocations",
+   "verb": "MUST",
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#67",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "A call against an expired or unknown handle should return   a tool execution error that says so, so the model can recover by creating a   new one.",
+   "verb": "should",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#68",
+   "source": "MCP-TOOLS",
+   "section": "Input Required Tool Results",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MAY** respond to `tools/call` with an [`InputRequiredResult`](/specification/2026-07-28/basic/patterns/mrtr#inputrequiredresult) to indicate that additional input is needed before the tool call can be completed.",
+   "verb": "MAY",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#69",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "This set **MAY** be empty",
+   "verb": "MAY",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#70",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **SHOULD** return tools in a deterministic order (i.e., the same ordering across requests when the underlying set of tools has not changed).",
+   "verb": "SHOULD",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#71",
+   "source": "MCP-TOOLS",
+   "section": "Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers **MUST**:    - Validate all tool inputs    - Implement proper access controls    - Rate limit tool invocations    - Sanitize tool outputs",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#72",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Because handles outlive any single connection, the server's   retention policy should be stated in the creation tool's description (e.g.,   \"baskets expire after 24 hours of inactivity\") so the model can see it when   deciding to create state.",
+   "verb": "should",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#73",
+   "source": "MCP-TOOLS",
+   "section": "Output Schema",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers MUST provide structured results that conform to this schema.",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#74",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The set MAY vary by the authorization presented on the request — for example, returning only the tools the caller's granted scopes permit — since credentials are per-request input, not connection state.",
+   "verb": "MAY",
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#75",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "but **MUST NOT** vary per-connection or as a side effect of other requests on the connection.",
+   "verb": "MUST NOT",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#76",
+   "source": "MCP-TOOLS",
+   "section": "Capabilities",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers that declare the tools capability MUST respond to tools/list requests with the set of tools currently available to the requesting client.",
+   "verb": "MUST",
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#77",
+   "source": "MCP-TOOLS",
+   "section": "Security Considerations",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "Servers MUST: […] Validate all tool inputs",
+   "verb": "MUST",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#78",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The server should validate the caller's authorization against the handle on every call.",
+   "verb": "should",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MCP-ARCH",
+  "MCP-SCHEMA",
+  "MCP-TOOLS"
+ ]
+}

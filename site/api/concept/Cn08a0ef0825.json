@@ -1,0 +1,52 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn08a0ef0825",
+ "localName": "Cn08a0ef0825",
+ "label": "Process acting for a user",
+ "definition": "A system role in which a process accesses a system on behalf of a user, limited to the user's authorised accesses",
+ "area": {
+  "id": "A4",
+  "name": "delegation & mandate"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/actsOnBehalfOf",
+    "label": "acts on behalf of",
+    "target": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+    "targetLabel": "System user",
+    "targetUrl": "UserNist.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-53#16",
+      "source": "NIST-800-53",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+      "quote": "allowing only authorized accesses for users (or processes acting on behalf of users)"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "NIST-800-53#16",
+   "source": "NIST-800-53",
+   "section": "term: process acting on behalf of user",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+   "quote": "Employ the principle of least privilege, allowing only authorized accesses for users (or processes acting on behalf of users)"
+  }
+ ],
+ "sources": [
+  "NIST-800-53"
+ ]
+}

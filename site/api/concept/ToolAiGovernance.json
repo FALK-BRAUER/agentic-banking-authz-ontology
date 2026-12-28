@@ -1,0 +1,483 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernance",
+ "localName": "ToolAiGovernance",
+ "label": "Tool",
+ "definition": null,
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Cnae00883d18",
+    "targetLabel": "Action space",
+    "targetUrl": "Cnae00883d18.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-AGENTIC-TESTKIT#1",
+      "source": "IMDA-AGENTIC-TESTKIT",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasLeastPrivilegeProfile",
+    "label": "hasLeastPrivilegeProfile",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationPolicy",
+    "targetLabel": "Authorization policy",
+    "targetUrl": "AuthorizationPolicy.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolAiGovernanceState",
+    "targetLabel": "ToolAiGovernanceState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/restrictedBy",
+    "label": "restrictedBy",
+    "target": "https://w3id.org/agentic-banking-authz/ref/LeastPrivilegeProfile",
+    "targetLabel": "Least-privilege profile",
+    "targetUrl": "LeastPrivilegeProfile.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/attachedTo",
+    "label": "attachedTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/LeastPrivilegeProfile",
+    "fromLabel": "Least-privilege profile",
+    "fromUrl": "LeastPrivilegeProfile.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AISVS#18",
+      "source": "OWASP-AISVS",
+      "section": null,
+      "url": "https://github.com/OWASP/AISVS",
+      "quote": "Verify that tool manifests declare required privileges, resource limits, and output validation requirements."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn07d4cc43ff",
+    "fromLabel": "Tool manifest",
+    "fromUrl": "Cn07d4cc43ff.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OWASP-AGENTIC-TOP10#6",
+      "source": "OWASP-AGENTIC-TOP10",
+      "section": null,
+      "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+      "quote": "signed behavioral manifests declaring expected capabilities, tools, and goals"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn48a4fabf38",
+    "fromLabel": "Behavioral manifest",
+    "fromUrl": "Cn48a4fabf38.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/uses",
+    "label": "uses",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "IMDA-MGF-AGENTIC#14",
+      "source": "IMDA-MGF-AGENTIC",
+      "section": null,
+      "url": "https://www.imda.gov.sg/"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AiAgentAiGovernance",
+    "fromLabel": "ai agent [AI governance]",
+    "fromUrl": "AiAgentAiGovernance.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/data_scope",
+   "label": "data_scope",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fully_qualified_name_and_version_pin",
+   "label": "fully_qualified_name_and_version_pin",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/fully_qualified_tool_name",
+   "label": "fully_qualified_tool_name",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/per_tool_least_privilege_profile_scopes_maximum_rate_egress_allowlist",
+   "label": "per_tool_least_privilege_profile_scopes_maximum_rate_egress_allowlist",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/permission",
+   "label": "permission",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/usage_ceiling_cost_rate_token_budget",
+   "label": "usage_ceiling_cost_rate_token_budget",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "IMDA-AGENTIC-TESTKIT#13",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": null,
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "SG-CSA-AGENTIC#18",
+   "source": "SG-CSA-AGENTIC",
+   "section": "term: tool",
+   "url": "https://www.csa.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AGENTIC-TOP10#20",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "term: tool",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Agents can misuse legitimate tools due to prompt injection, misalignment, or unsafe delegation or ambiguous instruction"
+  },
+  {
+   "kind": "term",
+   "record": "OWASP-AISVS#78",
+   "source": "OWASP-AISVS",
+   "section": "term: tool",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that policy violations trigger automated tool containment."
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-MGF-AGENTIC#14",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "term: tool",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "IMDA-AGENTIC-TESTKIT#13",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "term: tool",
+   "url": "https://www.imda.gov.sg/"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-AGENTIC-TESTKIT#74",
+   "source": "IMDA-AGENTIC-TESTKIT",
+   "section": "3.2.3 Defining test tasks, metrics and evaluators",
+   "url": "https://www.imda.gov.sg/",
+   "verb": "can",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#74",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3.1 During design and development, use technical controls",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "IMDA-MGF-AGENTIC#75",
+   "source": "IMDA-MGF-AGENTIC",
+   "section": "2.3.1 During design and development, use technical controls",
+   "url": "https://www.imda.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#154",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI04 Agentic Supply Chain Vulnerabilities / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Allowlist and pin; scan for typosquats (PyPI, npm, LangChain, LlamaIndex); verify provenance before install or activation; auto-reject unsigned or unverified.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#155",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Apply usage ceilings (cost, rate, or token budgets) with automatic revocation or throttling when exceeded.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#156",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Continuously monitor for anomalous execution rates, unusual tool-chaining patterns (e.g., DB read followed by external transfer), and policy violations.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#157",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Define per-tool least-privilege profiles (scopes, maximum rate, and egress allowlists) and restrict agentic tool functionality and each tool’s permissions and data scope to those profiles",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#158",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Display a pre-execution plan or dry-run diff before final approval; where possible, present a dry-run or diff preview to the user before high-impact actions are approved.",
+   "verb": null,
+   "stage": "decide"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#159",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Enforce fully qualified tool names and version pins to avoid tool alias collisions or typo squatted tools",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#160",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Fail closed on ambiguous resolution and prompt for user disambiguation.",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#161",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI04 Agentic Supply Chain Vulnerabilities / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Implement emergency revocation mechanisms that can instantly disable specific tools, prompts, or agent connections across all deployments when a compromise is detected, preventing further cascading damage.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#162",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Maintain immutable logs of all tool invocations and parameter changes.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#163",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI04 Agentic Supply Chain Vulnerabilities / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "monitor behavior, privilege use, lineage, and inter-module telemetry for anomalies.",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#164",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI04 Agentic Supply Chain Vulnerabilities / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Pin prompts, tools, and configs by content hash and commit ID.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#165",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Require explicit authentication for each tool invocation and human confirmation for high-impact or destructive actions (delete, transfer, publish).",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#166",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Run tool or code execution in isolated sandboxes. Enforce outbound allowlists and deny all non-approved network destinations.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#167",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 Tool Misuse and Exploitation / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "Where possible, express these profiles as IAM or authorization policy stanzas attached to each tool, rather than relying on ad-hoc conventions.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AGENTIC-TOP10#168",
+   "source": "OWASP-AGENTIC-TOP10",
+   "section": "ASI02 / Prevention and Mitigation Guidelines",
+   "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207",
+   "quote": "validate the intended semantics of tool calls (e.g., query type or category) rather than relying on syntax alone.",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#78",
+   "source": "OWASP-AISVS",
+   "section": "9.3.8 C9.3 Component Isolation and Tool Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that policy violations trigger automated tool containment.",
+   "verb": null,
+   "stage": "revoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#79",
+   "source": "OWASP-AISVS",
+   "section": "C9.3 Component Isolation and Tool Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Tool and plugin execution, loading, and outputs must be constrained to prevent unauthorized system access and unsafe side effects.",
+   "verb": "must",
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "OWASP-AISVS#80",
+   "source": "OWASP-AISVS",
+   "section": "9.3.1 C9.3 Component Isolation and Tool Authorization",
+   "url": "https://github.com/OWASP/AISVS",
+   "quote": "Verify that each tool/plugin executes in a least-privilege sandbox or is otherwise isolated from model operations.",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#78",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 4. Operations and maintenance, 4.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#79",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 2. Development, 2.1",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "discover"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#80",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 2. Development, 2.6",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "invoke"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#81",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 2. Development, 2.7",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "authorize"
+  },
+  {
+   "kind": "obligation",
+   "record": "SG-CSA-AGENTIC#82",
+   "source": "SG-CSA-AGENTIC",
+   "section": "4.3 Treatment measures / controls: 4. Operations and maintenance, 4.3",
+   "url": "https://www.csa.gov.sg/",
+   "verb": null,
+   "stage": "record"
+  }
+ ],
+ "sources": [
+  "IMDA-AGENTIC-TESTKIT",
+  "IMDA-MGF-AGENTIC",
+  "OWASP-AGENTIC-TOP10",
+  "OWASP-AISVS",
+  "SG-CSA-AGENTIC"
+ ]
+}

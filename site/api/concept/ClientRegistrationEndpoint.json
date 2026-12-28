@@ -1,0 +1,177 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientRegistrationEndpoint",
+ "localName": "ClientRegistrationEndpoint",
+ "label": "Registration endpoint",
+ "definition": "An OAuth 2.0 endpoint through which a client can be registered at an authorisation server",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/registers",
+    "label": "registers",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientOauth",
+    "targetLabel": "Client",
+    "targetUrl": "ClientOauth.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#8",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "OAuth 2.0 endpoint through which a client can be registered at an authorization server."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizes",
+    "label": "authorizes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#13",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "used to authorize calls to the client registration endpoint."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+    "fromLabel": "Initial access token",
+    "fromUrl": "InitialAccessToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/authorizesAccessTo",
+    "label": "authorizesAccessTo",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+    "fromLabel": "Initial access token",
+    "fromUrl": "InitialAccessToken.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hosts",
+    "label": "hosts",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#8",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "OAuth 2.0 endpoint through which a client can be registered at an authorization server."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationServer",
+    "fromLabel": "Authorization server",
+    "fromUrl": "AuthorizationServer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OIDF-AGENTIC-IAM#79",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": null,
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "OIDF-AGENTIC-IAM#79",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "term: client registration endpoint",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "An unauthenticated, public registration endpoint allows clients to be created without any link to a real developer, organization, or accountable party."
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#8",
+   "source": "RFC7591",
+   "section": "term: client registration endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "OAuth 2.0 endpoint through which a client can be registered at an authorization server."
+  },
+  {
+   "kind": "obligation",
+   "record": "OIDF-AGENTIC-IAM#79",
+   "source": "OIDF-AGENTIC-IAM",
+   "section": "2.5 Dynamic Client Registration",
+   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+   "quote": "An unauthenticated, public registration endpoint allows clients to be created without any link to a real developer, organization, or accountable party.",
+   "verb": null,
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#108",
+   "source": "RFC7591",
+   "section": "3 Client Registration Endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "it MAY accept an initial access token in the form of an OAuth 2.0 access token to limit registration to only previously authorized parties.",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#109",
+   "source": "RFC7591",
+   "section": "3 Client Registration Endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The client registration endpoint MUST be protected by a transport-layer security mechanism, as described in Section 5.",
+   "verb": "MUST",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#110",
+   "source": "RFC7591",
+   "section": "3 Client Registration Endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "the client registration endpoint SHOULD allow registration requests with no authorization (which is to say, with no initial access token in the request).",
+   "verb": "SHOULD",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#111",
+   "source": "RFC7591",
+   "section": "3 Client Registration Endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The client registration endpoint MAY be an OAuth 2.0 [RFC6749] protected resource",
+   "verb": "MAY",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC7591#112",
+   "source": "RFC7591",
+   "section": "3 Client Registration Endpoint",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "These requests MAY be rate-limited or otherwise limited to prevent a denial-of-service attack on the client registration endpoint.",
+   "verb": "MAY",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "OIDF-AGENTIC-IAM",
+  "RFC7591"
+ ]
+}

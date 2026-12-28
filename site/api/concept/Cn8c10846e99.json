@@ -1,0 +1,58 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c10846e99",
+ "localName": "Cn8c10846e99",
+ "label": "ICT third-party service provider established in a third country",
+ "definition": "An ICT third-party service provider role whose holder is a legal person established in a third country",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderOperationalResilience",
+   "label": "Third-party provider (ICT)",
+   "url": "ThirdPartyProviderOperationalResilience.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/associatedWith",
+    "label": "associated with",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "DORA-C08#1719",
+      "source": "DORA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+      "quote": "that has entered into a contractual arrangement either with an ICT third-party service provider, or with an ICT third-party service provider established in a third country"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn7c7f9745e6",
+    "fromLabel": "ICT subcontractor established in a third country",
+    "fromUrl": "Cn7c7f9745e6.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "DORA#12",
+   "source": "DORA",
+   "section": "term: ICT third-party service provider established in a third country",
+   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+   "quote": "an ICT third-party service provider that is a legal person established in a third-country"
+  }
+ ],
+ "sources": [
+  "DORA"
+ ]
+}

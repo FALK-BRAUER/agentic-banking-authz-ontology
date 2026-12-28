@@ -1,0 +1,88 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RelevantIncident",
+ "localName": "RelevantIncident",
+ "label": "Relevant incident",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/compromises",
+    "label": "compromises",
+    "target": "https://w3id.org/agentic-banking-authz/ref/CustomerInformation",
+    "targetLabel": "Customer information",
+    "targetUrl": "CustomerInformation.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/is_a__systemmalfunction",
+    "label": "is a",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SystemMalfunction",
+    "targetLabel": "System malfunction",
+    "targetUrl": "SystemMalfunction.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-N644#9",
+      "source": "MAS-N644",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/notices"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RootCauseAndImpactAnalysisReport",
+    "fromLabel": "Root cause and impact analysis report",
+    "fromUrl": "RootCauseAndImpactAnalysisReport.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/reports_on__relevantincident",
+    "label": "reports on",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RootCauseAndImpactAnalysisReport",
+    "fromLabel": "Root cause and impact analysis report",
+    "fromUrl": "RootCauseAndImpactAnalysisReport.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-N644#8",
+   "source": "MAS-N644",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-N644#8",
+   "source": "MAS-N644",
+   "section": "term: relevant incident",
+   "url": "https://www.mas.gov.sg/regulation/notices"
+  }
+ ],
+ "sources": [
+  "MAS-N644"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn30b31a5332",
+ "localName": "Cn30b31a5332",
+ "label": "Intended purpose",
+ "definition": "A use for which an AI system is intended by the provider",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/defines",
+    "label": "defines",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#7",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘intended purpose’ means the use for which an AI system is intended by the provider"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ProviderAiGovernance",
+    "fromLabel": "Provider",
+    "fromUrl": "ProviderAiGovernance.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/deviatesFrom",
+    "label": "deviates from",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-AIA#11",
+      "source": "EU-AIA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "quote": "‘reasonably foreseeable misuse’ means the use of an AI system in a way that is not in accordance with its intended purpose"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn80bf7a8a2d",
+    "fromLabel": "Reasonably foreseeable misuse",
+    "fromUrl": "Cn80bf7a8a2d.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "EU-AIA#7",
+   "source": "EU-AIA",
+   "section": "term: intended purpose",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "quote": "‘intended purpose’ means the use for which an AI system is intended by the provider"
+  }
+ ],
+ "sources": [
+  "EU-AIA"
+ ]
+}

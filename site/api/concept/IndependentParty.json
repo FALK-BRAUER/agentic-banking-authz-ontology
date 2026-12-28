@@ -1,0 +1,37 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IndependentParty",
+ "localName": "IndependentParty",
+ "label": "independent party",
+ "definition": "add semantics to the definition of independent party, making it a direct subclass of autonomous agent (rather than inferred only) and making person and organization direct subclasses (rather than infe",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn376ef383e3",
+   "label": "Autonomous agent",
+   "url": "Cn376ef383e3.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "FIBO-ROLES#4",
+   "source": "FIBO-ROLES",
+   "section": null,
+   "url": "https://spec.edmcouncil.org/fibo/ontology/master/latest/FND/Parties/Parties.rdf"
+  }
+ ],
+ "sources": [
+  "FIBO-ROLES"
+ ]
+}

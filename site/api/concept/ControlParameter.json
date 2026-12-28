@@ -1,0 +1,180 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+ "localName": "ControlParameter",
+ "label": "Control parameters",
+ "definition": "A constraint that sets limits, such as the maximum amount per payment instruction, under which payments may be initiated within a variable recurring payment consent",
+ "area": {
+  "id": "A2",
+  "name": "API banking, open banking & TPP"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments",
+    "targetLabel": "Payment order",
+    "targetUrl": "PaymentOrderPsd2AndOpenBankingEuSingaporePaymentsUkPayments.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP-C08#263",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| **MaximumIndividualAmount** (1..1) | `ControlParameters. MaximumIndividualAmount` | Maximum amount that can be specified in a payment instruction under this VRP consent | ActiveOrHistoricCurrencyAndAmount |"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "targetLabel": "VRP consent",
+    "targetUrl": "VrpConsent.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP#9",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "Maximum amount that can be specified in a payment instruction under this VRP consent"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "target": "https://w3id.org/agentic-banking-authz/ref/VrpInitiation",
+    "targetLabel": "VRP initiation",
+    "targetUrl": "VrpInitiation.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "UK-OB-VRP-C08#263",
+      "source": "UK-OB-VRP",
+      "section": null,
+      "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+      "quote": "| **MaximumIndividualAmount** (1..1) | `ControlParameters. MaximumIndividualAmount` | Maximum amount that can be specified in a payment instruction under this VRP consent | ActiveOrHistoricCurrencyAndAmount |"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/operatesUnder",
+    "label": "operatesUnder",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+    "fromLabel": "VRP consent",
+    "fromUrl": "VrpConsent.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/maximumindividualamount",
+   "label": "maximumindividualamount",
+   "datatype": "http://www.w3.org/2001/XMLSchema#float",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/periodalignment",
+   "label": "periodalignment",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/periodiclimit",
+   "label": "periodiclimit",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/periodtype",
+   "label": "periodtype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psuauthenticationmethod",
+   "label": "psuauthenticationmethod",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/psuinteractiontype",
+   "label": "psuinteractiontype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+   "min": null,
+   "max": null
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validfromdatetime",
+   "label": "validfromdatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/validtodatetime",
+   "label": "validtodatetime",
+   "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/vrptype",
+   "label": "vrptype",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": null
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "UK-OB-VRP#9",
+   "source": "UK-OB-VRP",
+   "section": null,
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/"
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#33",
+   "source": "UK-OB-VRP",
+   "section": "term: OBDomesticVRPControlParameters",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "A number of monetary units specified in an active currency where the unit of currency is explicit and compliant with ISO 4217."
+  },
+  {
+   "kind": "term",
+   "record": "UK-OB-VRP#9",
+   "source": "UK-OB-VRP",
+   "section": "term: Control parameters",
+   "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+   "quote": "Maximum amount that can be specified in a payment instruction under this VRP consent"
+  }
+ ],
+ "sources": [
+  "UK-OB-VRP"
+ ]
+}

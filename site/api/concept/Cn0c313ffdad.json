@@ -1,0 +1,119 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0c313ffdad",
+ "localName": "Cn0c313ffdad",
+ "label": "Authorization grant",
+ "definition": "An authority relationship that the resource owner issues to a client and that tokens and authorization codes represent",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/givenBy",
+    "label": "given by",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ResourceOwner",
+    "targetLabel": "Resource owner",
+    "targetUrl": "ResourceOwner.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7009#2",
+      "source": "RFC7009",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+      "quote": "A token is a string representing an authorization grant issued by the resource owner to the client."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#1",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An access token is a string representing an authorization issued to the client."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+    "fromLabel": "Access token",
+    "fromUrl": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC8707#3",
+      "source": "RFC8707",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+      "quote": "an intermediate representation of the authorization grant (the authorization code)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationCodeOauth",
+    "fromLabel": "Authorization code",
+    "fromUrl": "AuthorizationCodeOauth.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/represents",
+    "label": "represents",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC6749#5",
+      "source": "RFC6749",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc6749",
+      "quote": "An authorization grant is a credential representing the resource owner's authorization (to access its protected resources)"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AuthorizationGrant",
+    "fromLabel": "Authorization grant",
+    "fromUrl": "AuthorizationGrant.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8707#4",
+   "source": "RFC8707",
+   "section": "term: authorization grant",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "In the code flow (Section 4.1 of OAuth 2.0 [RFC6749]) where an intermediate representation of the authorization grant (the authorization code) is returned from the authorization endpoint"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7009#2",
+   "source": "RFC7009",
+   "section": "term: authorization grant",
+   "url": "https://www.rfc-editor.org/rfc/rfc7009.txt",
+   "quote": "A token is a string representing an authorization grant issued by the resource owner to the client."
+  }
+ ],
+ "sources": [
+  "RFC7009",
+  "RFC8707"
+ ]
+}

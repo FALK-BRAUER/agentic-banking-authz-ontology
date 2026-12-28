@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn49df8f5afa",
+ "localName": "Cn49df8f5afa",
+ "label": "Bearer token",
+ "definition": "An OAuth access token that grants access to the associated resources to any party in possession of it, without proof of a bound key",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "RFC8707#7",
+   "source": "RFC8707",
+   "section": "term: bearer token",
+   "url": "https://www.rfc-editor.org/rfc/rfc8707.txt",
+   "quote": "Bearer tokens, currently the most commonly utilized type of OAuth access token, allow any party in possession of a token to get access to the associated resources."
+  }
+ ],
+ "sources": [
+  "RFC8707"
+ ]
+}

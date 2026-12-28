@@ -1,0 +1,207 @@
+{
+ "id": "TXN-TOKENS",
+ "title": "OAuth Transaction Tokens (IETF draft)",
+ "issuer": "IETF OAuth WG",
+ "version": "draft-ietf-oauth-transaction-tokens-11",
+ "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments",
+   "label": "Access token",
+   "url": "../concept/AccessTokenAiGovernanceMcpOauthOpenBankingApacOperationalResilienceUkPayments.json",
+   "records": [
+    "TXN-TOKENS#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthorizationContextOauth",
+   "label": "Authorization context",
+   "url": "../concept/AuthorizationContextOauth.json",
+   "records": [
+    "TXN-TOKENS#3",
+    "TXN-TOKENS#44"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1028548e56",
+   "label": "Self-signed JWT",
+   "url": "../concept/Cn1028548e56.json",
+   "records": [
+    "TXN-TOKENS#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn1b1d98f063",
+   "label": "Txn-Token",
+   "url": "../concept/Cn1b1d98f063.json",
+   "records": [
+    "TXN-TOKENS#29",
+    "TXN-TOKENS#8",
+    "TXN-TOKENS#9",
+    "TXN-TOKENS-C08#1204",
+    "TXN-TOKENS-C08#266"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn964f83228a",
+   "label": "Txn-Token request",
+   "url": "../concept/Cn964f83228a.json",
+   "records": [
+    "TXN-TOKENS#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn9a0a9cb86e",
+   "label": "Txn-Token response",
+   "url": "../concept/Cn9a0a9cb86e.json",
+   "records": [
+    "TXN-TOKENS#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb6895515d0",
+   "label": "Call chain",
+   "url": "../concept/Cnb6895515d0.json",
+   "records": [
+    "TXN-TOKENS#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnb7fa987538",
+   "label": "Unsigned JSON object",
+   "url": "../concept/Cnb7fa987538.json",
+   "records": [
+    "TXN-TOKENS#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncca3496d89",
+   "label": "External endpoint",
+   "url": "../concept/Cncca3496d89.json",
+   "records": [
+    "TXN-TOKENS#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnf303fa83b9",
+   "label": "Txn-Token header",
+   "url": "../concept/Cnf303fa83b9.json",
+   "records": [
+    "TXN-TOKENS#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RefreshToken",
+   "label": "Refresh token",
+   "url": "../concept/RefreshToken.json",
+   "records": [
+    "TXN-TOKENS#47",
+    "TXN-TOKENS#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TransactionTokenService",
+   "label": "Transaction token service",
+   "url": "../concept/TransactionTokenService.json",
+   "records": [
+    "TXN-TOKENS#56",
+    "TXN-TOKENS#57",
+    "TXN-TOKENS#58",
+    "TXN-TOKENS#59",
+    "TXN-TOKENS#60",
+    "TXN-TOKENS#61",
+    "TXN-TOKENS#62",
+    "TXN-TOKENS#63",
+    "TXN-TOKENS#64",
+    "TXN-TOKENS#65",
+    "TXN-TOKENS#66",
+    "TXN-TOKENS#67",
+    "TXN-TOKENS#68",
+    "TXN-TOKENS#69",
+    "TXN-TOKENS#70",
+    "TXN-TOKENS#71",
+    "TXN-TOKENS#72",
+    "TXN-TOKENS#73",
+    "TXN-TOKENS#74",
+    "TXN-TOKENS#75",
+    "TXN-TOKENS#76",
+    "TXN-TOKENS#77",
+    "TXN-TOKENS#78",
+    "TXN-TOKENS#79",
+    "TXN-TOKENS#80",
+    "TXN-TOKENS#81",
+    "TXN-TOKENS#82",
+    "TXN-TOKENS#83",
+    "TXN-TOKENS#84",
+    "TXN-TOKENS#85",
+    "TXN-TOKENS#86",
+    "TXN-TOKENS#87",
+    "TXN-TOKENS#88",
+    "TXN-TOKENS#89",
+    "TXN-TOKENS#9",
+    "TXN-TOKENS#90",
+    "TXN-TOKENS#91",
+    "TXN-TOKENS#92",
+    "TXN-TOKENS#93",
+    "TXN-TOKENS#94",
+    "TXN-TOKENS#95",
+    "TXN-TOKENS#96"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/TrustDomain",
+   "label": "Trust domain",
+   "url": "../concept/TrustDomain.json",
+   "records": [
+    "TXN-TOKENS#10",
+    "TXN-TOKENS#97",
+    "TXN-TOKENS#98"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/WorkloadOauth",
+   "label": "Workload",
+   "url": "../concept/WorkloadOauth.json",
+   "records": [
+    "TXN-TOKENS#125",
+    "TXN-TOKENS#126",
+    "TXN-TOKENS#127",
+    "TXN-TOKENS#128",
+    "TXN-TOKENS#129",
+    "TXN-TOKENS#130",
+    "TXN-TOKENS#131",
+    "TXN-TOKENS#132",
+    "TXN-TOKENS#133",
+    "TXN-TOKENS#134",
+    "TXN-TOKENS#135",
+    "TXN-TOKENS#136",
+    "TXN-TOKENS#137",
+    "TXN-TOKENS#138",
+    "TXN-TOKENS#139",
+    "TXN-TOKENS#14",
+    "TXN-TOKENS#140",
+    "TXN-TOKENS#141",
+    "TXN-TOKENS#142",
+    "TXN-TOKENS#143",
+    "TXN-TOKENS#144",
+    "TXN-TOKENS#145",
+    "TXN-TOKENS#146",
+    "TXN-TOKENS#147",
+    "TXN-TOKENS#148",
+    "TXN-TOKENS#149",
+    "TXN-TOKENS#150",
+    "TXN-TOKENS#151",
+    "TXN-TOKENS#152",
+    "TXN-TOKENS#153",
+    "TXN-TOKENS#154",
+    "TXN-TOKENS#155",
+    "TXN-TOKENS#156",
+    "TXN-TOKENS#157",
+    "TXN-TOKENS#158"
+   ]
+  }
+ ]
+}

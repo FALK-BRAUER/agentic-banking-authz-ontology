@@ -1,0 +1,109 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncident",
+ "localName": "IctRelatedIncident",
+ "label": "ICT-related incident",
+ "definition": "An event affecting ICT that a financial entity describes in its reports and classifies, and may reclassify, as major or non-major (our wording from usage)",
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/IctRelatedIncidentState",
+    "targetLabel": "IctRelatedIncidentState",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about__ictrelatedincident",
+    "label": "contains information about ictrelatedincident",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/FinalReport",
+    "fromLabel": "Final report",
+    "fromUrl": "FinalReport.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about__ictrelatedincident",
+    "label": "contains information about ictrelatedincident",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialNotification",
+    "fromLabel": "Initial notification",
+    "fromUrl": "InitialNotification.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/contains_information_about__ictrelatedincident",
+    "label": "contains information about ictrelatedincident",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/IntermediateReport",
+    "fromLabel": "Intermediate report",
+    "fromUrl": "IntermediateReport.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/describes",
+    "label": "describes",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "EU-DORA-INC-RTS#6",
+      "source": "EU-DORA-INC-RTS",
+      "section": null,
+      "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+      "quote": "a description of the ICT-related incident;"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/MajorIncidentReport",
+    "fromLabel": "Major incident report",
+    "fromUrl": "MajorIncidentReport.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "EU-DORA-INC-ITS#147",
+   "source": "EU-DORA-INC-ITS",
+   "section": null,
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-ITS#147",
+   "source": "EU-DORA-INC-ITS",
+   "section": "term: ICT-related incident",
+   "url": "http://publications.europa.eu/resource/cellar/e91f75d5-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "it has reclassified the ICT-related incident from major to non- major"
+  },
+  {
+   "kind": "term",
+   "record": "EU-DORA-INC-RTS#6",
+   "source": "EU-DORA-INC-RTS",
+   "section": "term: ICT-related incident",
+   "url": "http://publications.europa.eu/resource/cellar/36795cde-ef2b-11ef-981b-01aa75ed71a1.0006.01/DOC_1",
+   "quote": "a description of the ICT-related incident;"
+  }
+ ],
+ "sources": [
+  "EU-DORA-INC-ITS",
+  "EU-DORA-INC-RTS"
+ ]
+}

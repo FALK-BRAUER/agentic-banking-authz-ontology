@@ -1,0 +1,71 @@
+{
+ "id": "RFC8176",
+ "title": "RFC 8176 Authentication Method Reference Values",
+ "issuer": "IETF",
+ "version": "RFC 8176",
+ "url": "https://www.rfc-editor.org/rfc/rfc8176.txt",
+ "licence": "IETF Trust Legal Provisions 5.0 (BCP 78)",
+ "policy": "quote",
+ "attribution": "Excerpts from IETF documents; © IETF Trust and the persons identified as the document authors. Identify the RFC/draft; text unmodified.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AcrClaimRequest",
+   "label": "acr claim request",
+   "url": "../concept/AcrClaimRequest.json",
+   "records": [
+    "RFC8176#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationContextClass",
+   "label": "Authentication context class",
+   "url": "../concept/AuthenticationContextClass.json",
+   "records": [
+    "RFC8176#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationMethodReference",
+   "label": "amr",
+   "url": "../concept/AuthenticationMethodReference.json",
+   "records": [
+    "RFC8176#2",
+    "RFC8176#32",
+    "RFC8176#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuthenticationRequest",
+   "label": "Authentication request",
+   "url": "../concept/AuthenticationRequest.json",
+   "records": [
+    "RFC8176#28"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdToken",
+   "label": "ID token",
+   "url": "../concept/IdToken.json",
+   "records": [
+    "RFC8176#3",
+    "RFC8176#35"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/IdentityProviderNist",
+   "label": "IdP",
+   "url": "../concept/IdentityProviderNist.json",
+   "records": [
+    "RFC8176#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RelyingPartyOauth",
+   "label": "Relying party",
+   "url": "../concept/RelyingPartyOauth.json",
+   "records": [
+    "RFC8176#5"
+   ]
+  }
+ ]
+}

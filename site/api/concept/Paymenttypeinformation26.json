@@ -1,0 +1,79 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation26",
+ "localName": "Paymenttypeinformation26",
+ "label": "Category purpose (proprietary)",
+ "definition": "A record that states the category purpose of a payment in a proprietary form",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": true,
+ "replacedBy": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation",
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/lifecycle_state",
+    "label": "lifecycle state",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Paymenttypeinformation26State",
+    "targetLabel": "Paymenttypeinformation26State",
+    "targetUrl": null,
+    "min": null,
+    "max": null,
+    "evidence": []
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/categorypurpose_proprietary",
+   "label": "categorypurpose_proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/localinstrument",
+   "label": "localinstrument",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/localinstrument_code",
+   "label": "localinstrument_code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/localinstrument_proprietary",
+   "label": "localinstrument_proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#98",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#98",
+   "source": "ISO20022-PAY",
+   "section": "term: PaymentTypeInformation26",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Category purpose, in a proprietary form."
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

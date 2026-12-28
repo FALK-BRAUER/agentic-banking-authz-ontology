@@ -1,0 +1,39 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Capacity",
+ "localName": "Capacity",
+ "label": "Capacity",
+ "definition": "A constraint that is an ability to act bounded by upper limits on resources, including time, within a context",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "OMG-COMMONS#11",
+   "source": "OMG-COMMONS",
+   "section": null,
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons"
+  },
+  {
+   "kind": "term",
+   "record": "OMG-COMMONS#11",
+   "source": "OMG-COMMONS",
+   "section": "term: Capacity",
+   "url": "https://www.omg.org/spec/Commons/1.3/About-Commons",
+   "quote": "In contrast with capability, the concept of capacity is constrained by upper limits on resources including time and within some context"
+  }
+ ],
+ "sources": [
+  "OMG-COMMONS"
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Object",
+ "localName": "Object",
+ "label": "object",
+ "definition": "An object is a system resource for which access is managed by the ABAC system,",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AuthorizationDetailsType",
+    "targetLabel": "Authorization details type",
+    "targetUrl": "AuthorizationDetailsType.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasType",
+    "label": "has type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Type",
+    "targetLabel": "Type",
+    "targetUrl": "Type.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162-C08#638",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "IBAC employs mechanisms such as access control lists (ACLs) to capture the identities of those allowed to access the object."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/AccessControlList",
+    "fromLabel": "access control list",
+    "fromUrl": "AccessControlList.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/can_be_related_to__object",
+    "label": "can be related to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/UserPolicyEngines",
+    "fromLabel": "Relationship user",
+    "fromUrl": "UserPolicyEngines.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "OPENFGA-C08#305",
+      "source": "OPENFGA",
+      "section": null,
+      "url": "https://openfga.dev/docs/concepts",
+      "quote": "A **list objects request** is a call to the OpenFGA list objects endpoint that returns all objects of a given type that a user has a specified relationship with."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Cn06771238fd",
+    "fromLabel": "List objects request",
+    "fromUrl": "Cn06771238fd.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/hasObject",
+    "label": "hasObject",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/RelationshipPolicyEngines",
+    "fromLabel": "Relationship",
+    "fromUrl": "RelationshipPolicyEngines.json"
+   }
+  ]
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/identifier",
+   "label": "identifier",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/type",
+   "label": "type",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-162#13",
+   "source": "NIST-800-162",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#40",
+   "source": "NIST-800-162",
+   "section": "2.3 Basic ABAC concepts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Each object within the system must be assigned specific object attributes that characterize the object.",
+   "verb": "must",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "NIST-800-162#41",
+   "source": "NIST-800-162",
+   "section": "2.3 Basic ABAC concepts",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Every object within the system must have at least one policy that defines the access rules for the allowable",
+   "verb": "must",
+   "stage": "authorize"
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}

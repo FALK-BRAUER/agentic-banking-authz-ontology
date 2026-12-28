@@ -1,0 +1,89 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/LanguageModel",
+ "localName": "LanguageModel",
+ "label": "Language model",
+ "definition": "A model that can invoke tools that MCP servers expose (our wording from usage)",
+ "area": {
+  "id": "A6",
+  "name": "agentic workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/invokes",
+    "label": "invokes",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ToolMcp",
+    "targetLabel": "MCP tool",
+    "targetUrl": "ToolMcp.json",
+    "min": null,
+    "max": 1,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS#6",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/sentTo",
+    "label": "sent to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MCP-TOOLS-C08#790",
+      "source": "MCP-TOOLS",
+      "section": null,
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+      "quote": "Clients **SHOULD** provide tool execution errors to language models"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/ToolExecutionError",
+    "fromLabel": "Tool execution error",
+    "fromUrl": "ToolExecutionError.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MCP-TOOLS#6",
+   "source": "MCP-TOOLS",
+   "section": null,
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+  },
+  {
+   "kind": "term",
+   "record": "MCP-TOOLS#6",
+   "source": "MCP-TOOLS",
+   "section": "term: language model",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The Model Context Protocol (MCP) allows servers to expose tools that can be invoked by language models."
+  },
+  {
+   "kind": "obligation",
+   "record": "MCP-TOOLS#58",
+   "source": "MCP-TOOLS",
+   "section": "Stateful Tools",
+   "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+   "quote": "The model is responsible for carrying `basket_id` forward; the server stores the cart contents under that key and looks them up on each call.",
+   "verb": null,
+   "stage": "invoke"
+  }
+ ],
+ "sources": [
+  "MCP-TOOLS"
+ ]
+}

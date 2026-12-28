@@ -1,0 +1,325 @@
+{
+ "id": "NIST-800-53",
+ "title": "NIST SP 800-53 Rev 5 AC family",
+ "issuer": "NIST",
+ "version": "SP 800-53 Rev 5 incl. updates 2020-12-10",
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyNist",
+   "label": "Access control policy",
+   "url": "../concept/AccessControlPolicyNist.json",
+   "records": [
+    "NIST-800-53#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountManager",
+   "label": "Account manager",
+   "url": "../concept/AccountManager.json",
+   "records": [
+    "NIST-800-53#39",
+    "NIST-800-53#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountNist",
+   "label": "System account",
+   "url": "../concept/AccountNist.json",
+   "records": [
+    "NIST-800-53#34",
+    "NIST-800-53#35",
+    "NIST-800-53#36",
+    "NIST-800-53#37",
+    "NIST-800-53#38",
+    "NIST-800-53#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AuditTrail",
+   "label": "Audit trail",
+   "url": "../concept/AuditTrail.json",
+   "records": [
+    "NIST-800-53-C08#5996"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Authenticator",
+   "label": "Authenticator",
+   "url": "../concept/Authenticator.json",
+   "records": [
+    "NIST-800-53#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn086ffa6fd8",
+   "label": "Dual authorisation",
+   "url": "../concept/Cn086ffa6fd8.json",
+   "records": [
+    "NIST-800-53#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn08a0ef0825",
+   "label": "Process acting for a user",
+   "url": "../concept/Cn08a0ef0825.json",
+   "records": [
+    "NIST-800-53#16"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn400f8efde0",
+   "label": "Organisational user",
+   "url": "../concept/Cn400f8efde0.json",
+   "records": [
+    "NIST-800-53#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn489fd3b4c5",
+   "label": "Audit information",
+   "url": "../concept/Cn489fd3b4c5.json",
+   "records": [
+    "NIST-800-53#6",
+    "NIST-800-53-C08#5743"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8752cea236",
+   "label": "System identifier",
+   "url": "../concept/Cn8752cea236.json",
+   "records": [
+    "NIST-800-53#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cna098f82615",
+   "label": "Duty (job)",
+   "url": "../concept/Cna098f82615.json",
+   "records": [
+    "NIST-800-53#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbaaa1b50eb",
+   "label": "Override",
+   "url": "../concept/Cnbaaa1b50eb.json",
+   "records": [
+    "NIST-800-53#14",
+    "NIST-800-53-C08#2940"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbc6942c4db",
+   "label": "Shared account",
+   "url": "../concept/Cnbc6942c4db.json",
+   "records": [
+    "NIST-800-53#20"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+   "label": "Audit record",
+   "url": "../concept/Cne3d6541222.json",
+   "records": [
+    "NIST-800-53#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnfb63c7b105",
+   "label": "Access agreement",
+   "url": "../concept/Cnfb63c7b105.json",
+   "records": [
+    "NIST-800-53#1",
+    "NIST-800-53-C08#12759",
+    "NIST-800-53-C08#14394"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Decision",
+   "label": "Policy decision",
+   "url": "../concept/Decision.json",
+   "records": [
+    "NIST-800-53#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Duty",
+   "label": "Duty",
+   "url": "../concept/Duty.json",
+   "records": [
+    "NIST-800-53#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/GroupNist",
+   "label": "Group",
+   "url": "../concept/GroupNist.json",
+   "records": [
+    "NIST-800-53#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationNist",
+   "label": "organization [NIST]",
+   "url": "../concept/OrganizationNist.json",
+   "records": [
+    "NIST-800-53#41",
+    "NIST-800-53#42",
+    "NIST-800-53#43",
+    "NIST-800-53#44",
+    "NIST-800-53#45",
+    "NIST-800-53#46",
+    "NIST-800-53#47",
+    "NIST-800-53#48",
+    "NIST-800-53#49",
+    "NIST-800-53#50",
+    "NIST-800-53#51",
+    "NIST-800-53#52",
+    "NIST-800-53#53",
+    "NIST-800-53#54",
+    "NIST-800-53#55",
+    "NIST-800-53#56",
+    "NIST-800-53#57",
+    "NIST-800-53#58",
+    "NIST-800-53#59",
+    "NIST-800-53#60",
+    "NIST-800-53#61",
+    "NIST-800-53#62",
+    "NIST-800-53#63",
+    "NIST-800-53#64",
+    "NIST-800-53#65",
+    "NIST-800-53#66",
+    "NIST-800-53#67",
+    "NIST-800-53#68",
+    "NIST-800-53#69",
+    "NIST-800-53#70",
+    "NIST-800-53#71",
+    "NIST-800-53#72",
+    "NIST-800-53#73",
+    "NIST-800-53#74",
+    "NIST-800-53#75",
+    "NIST-800-53#76",
+    "NIST-800-53#77",
+    "NIST-800-53#78",
+    "NIST-800-53#79",
+    "NIST-800-53#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/OrganizationSemanticWeb",
+   "label": "Organisation",
+   "url": "../concept/OrganizationSemanticWeb.json",
+   "records": [
+    "NIST-800-53#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonnelTermination",
+   "label": "personnel termination",
+   "url": "../concept/PersonnelTermination.json",
+   "records": [
+    "NIST-800-53-C08#14306",
+    "PS-4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PersonnelTransfer",
+   "label": "personnel transfer",
+   "url": "../concept/PersonnelTransfer.json",
+   "records": [
+    "PS-5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedAccount",
+   "label": "Privileged account",
+   "url": "../concept/PrivilegedAccount.json",
+   "records": [
+    "NIST-800-53#15",
+    "NIST-800-53#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PrivilegedUser",
+   "label": "Privileged user",
+   "url": "../concept/PrivilegedUser.json",
+   "records": [
+    "NIST-800-53#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ProcessNist",
+   "label": "Process",
+   "url": "../concept/ProcessNist.json",
+   "records": [
+    "NIST-800-53#103"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/RoleAiGovernanceNistPolicyEngines",
+   "label": "Role (access control)",
+   "url": "../concept/RoleAiGovernanceNistPolicyEngines.json",
+   "records": [
+    "NIST-800-53#17"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ServiceNist",
+   "label": "Service",
+   "url": "../concept/ServiceNist.json",
+   "records": [
+    "NIST-800-53#19"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "NIST-800-53#31"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemNist",
+   "label": "system [NIST]",
+   "url": "../concept/SystemNist.json",
+   "records": [
+    "NIST-800-53#84"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SystemOperationalResilience",
+   "label": "System",
+   "url": "../concept/SystemOperationalResilience.json",
+   "records": [
+    "NIST-800-53#84",
+    "NIST-800-53#85",
+    "NIST-800-53#86",
+    "NIST-800-53#87",
+    "NIST-800-53#88",
+    "NIST-800-53#89",
+    "NIST-800-53#90",
+    "NIST-800-53#91",
+    "NIST-800-53#92",
+    "NIST-800-53#93",
+    "NIST-800-53#94",
+    "NIST-800-53#95",
+    "NIST-800-53#96",
+    "NIST-800-53#97"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/UserNist",
+   "label": "System user",
+   "url": "../concept/UserNist.json",
+   "records": [
+    "NIST-800-53#98",
+    "NIST-800-53-C08#25840"
+   ]
+  }
+ ]
+}

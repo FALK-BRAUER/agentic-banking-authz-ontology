@@ -1,0 +1,51 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/TokenIssuer",
+ "localName": "TokenIssuer",
+ "label": "token issuer",
+ "definition": "'issuer' means a natural or legal person, or other undertaking, who issues crypto-assets",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ReserveAssets",
+    "targetLabel": "reserve assets",
+    "targetUrl": "ReserveAssets.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "READER-MICA-C08#2379",
+      "source": "READER-MICA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114",
+      "quote": "Issuers of asset-referenced tokens shall constitute and at all times maintain a reserve of assets."
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+   "source": "MiCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+  }
+ ],
+ "sources": [
+  "MiCA"
+ ]
+}

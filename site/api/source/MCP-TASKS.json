@@ -1,0 +1,20 @@
+{
+ "id": "MCP-TASKS",
+ "title": "MCP specification 2026-07-28: tasks utility",
+ "issuer": "Model Context Protocol project (Linux Foundation / Agentic AI Foundation)",
+ "version": null,
+ "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/utilities/tasks.md",
+ "licence": "Apache-2.0 / MIT; documentation CC BY 4.0",
+ "policy": "quote",
+ "attribution": "Model Context Protocol project; licence notice in THIRD-PARTY-NOTICES.md.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Requestmetaobject",
+   "label": "Request meta object",
+   "url": "../concept/Requestmetaobject.json",
+   "records": [
+    "MCP-TASKS-C08#265"
+   ]
+  }
+ ]
+}

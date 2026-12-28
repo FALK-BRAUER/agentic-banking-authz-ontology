@@ -1,0 +1,190 @@
+{
+ "id": "NIST-800-207",
+ "title": "NIST SP 800-207 Zero Trust Architecture",
+ "issuer": "NIST",
+ "version": "SP 800-207",
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AssetNist",
+   "label": "asset [NIST]",
+   "url": "../concept/AssetNist.json",
+   "records": [
+    "NIST-800-207#27"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn053236bc5c",
+   "label": "Resource requirements",
+   "url": "../concept/Cn053236bc5c.json",
+   "records": [
+    "NIST-800-207#10",
+    "NIST-800-207-C08#1237"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn14e6d45c79",
+   "label": "CDM system",
+   "url": "../concept/Cn14e6d45c79.json",
+   "records": [
+    "NIST-800-207#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19762a1804",
+   "label": "ID management system",
+   "url": "../concept/Cn19762a1804.json",
+   "records": [
+    "NIST-800-207#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn6279264188",
+   "label": "Access request",
+   "url": "../concept/Cn6279264188.json",
+   "records": [
+    "NIST-800-207#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7fb5dd68d1",
+   "label": "Activity log source",
+   "url": "../concept/Cn7fb5dd68d1.json",
+   "records": [
+    "NIST-800-207#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn852e85ae25",
+   "label": "Trust algorithm",
+   "url": "../concept/Cn852e85ae25.json",
+   "records": [
+    "NIST-800-207#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbaaf54243f",
+   "label": "Data access policy",
+   "url": "../concept/Cnbaaf54243f.json",
+   "records": [
+    "NIST-800-207#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncaa188afcf",
+   "label": "Policy engine (PE)",
+   "url": "../concept/Cncaa188afcf.json",
+   "records": [
+    "NIST-800-207#14",
+    "NIST-800-207#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cncc5e616b5e",
+   "label": "Subject database",
+   "url": "../concept/Cncc5e616b5e.json",
+   "records": [
+    "NIST-800-207#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnd9badca455",
+   "label": "Asset database",
+   "url": "../concept/Cnd9badca455.json",
+   "records": [
+    "NIST-800-207#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnda9e0ec4ac",
+   "label": "Threat intelligence feed",
+   "url": "../concept/Cnda9e0ec4ac.json",
+   "records": [
+    "NIST-800-207#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "NIST-800-207#17",
+    "NIST-800-207#45",
+    "NIST-800-207#46"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyAdministrator",
+   "label": "Policy administrator (PA)",
+   "url": "../concept/PolicyAdministrator.json",
+   "records": [
+    "NIST-800-207#47",
+    "NIST-800-207#48",
+    "NIST-800-207#49",
+    "NIST-800-207#50",
+    "NIST-800-207#51",
+    "NIST-800-207#52",
+    "NIST-800-207#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyDecisionPoint",
+   "label": "PDP",
+   "url": "../concept/PolicyDecisionPoint.json",
+   "records": [
+    "NIST-800-207-C08#794"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEnforcementPoint",
+   "label": "PEP",
+   "url": "../concept/PolicyEnforcementPoint.json",
+   "records": [
+    "NIST-800-207#44",
+    "NIST-800-207#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PolicyEngine",
+   "label": "Policy engine",
+   "url": "../concept/PolicyEngine.json",
+   "records": [
+    "NIST-800-207#13",
+    "NIST-800-207#53",
+    "NIST-800-207#54",
+    "NIST-800-207#55",
+    "NIST-800-207#56",
+    "NIST-800-207-C08#811"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourceNist",
+   "label": "resource [NIST]",
+   "url": "../concept/ResourceNist.json",
+   "records": [
+    "NIST-800-207#58"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "NIST-800-207#58"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "NIST-800-207#20",
+    "NIST-800-207#64",
+    "NIST-800-207#65"
+   ]
+  }
+ ]
+}

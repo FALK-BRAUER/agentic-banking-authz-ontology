@@ -1,0 +1,54 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ChannelIso20022",
+ "localName": "ChannelIso20022",
+ "label": "Channel",
+ "definition": "A code from an external ISO 20022 code set that expresses the authentication channel",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/code",
+   "label": "code",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/proprietary",
+   "label": "proprietary",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": 1,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-MANDATE#29",
+   "source": "ISO20022-MANDATE",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-MANDATE#29",
+   "source": "ISO20022-MANDATE",
+   "section": "term: channel",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "Authentication channel expressed as an external ISO 20022 code."
+  }
+ ],
+ "sources": [
+  "ISO20022-MANDATE"
+ ]
+}

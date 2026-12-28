@@ -1,0 +1,114 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/RiskMaterialityAssessment",
+ "localName": "RiskMaterialityAssessment",
+ "label": "Risk materiality assessment",
+ "definition": null,
+ "area": {
+  "id": "A8",
+  "name": "legal & regulatory"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/concerns",
+    "label": "concerns",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "targetLabel": "AI use case",
+    "targetUrl": "AiUseCase.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#10",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/evaluates",
+    "label": "evaluates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/AiUseCase",
+    "targetLabel": "AI use case",
+    "targetUrl": "AiUseCase.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "MAS-AIRM#10",
+      "source": "MAS-AIRM",
+      "section": null,
+      "url": "https://www.mas.gov.sg/regulation/guidelines"
+     }
+    ]
+   }
+  ],
+  "in": []
+ },
+ "fields": [
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/impact",
+   "label": "impact",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/reliance",
+   "label": "reliance",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  },
+  {
+   "property": "https://w3id.org/agentic-banking-authz/ref/tool_and_system_access",
+   "label": "tool_and_system_access",
+   "datatype": "http://www.w3.org/2001/XMLSchema#string",
+   "min": null,
+   "max": 1
+  }
+ ],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MAS-AIRM#10",
+   "source": "MAS-AIRM",
+   "section": null,
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM-RTF#18",
+   "source": "MAS-AIRM-RTF",
+   "section": "term: risk materiality assessment",
+   "url": "https://www.mas.gov.sg/"
+  },
+  {
+   "kind": "term",
+   "record": "MAS-AIRM#10",
+   "source": "MAS-AIRM",
+   "section": "term: risk materiality assessment",
+   "url": "https://www.mas.gov.sg/regulation/guidelines"
+  },
+  {
+   "kind": "obligation",
+   "record": "MAS-AIRM-RTF#43",
+   "source": "MAS-AIRM-RTF",
+   "section": "7.6 MAS Response",
+   "url": "https://www.mas.gov.sg/",
+   "verb": "may",
+   "stage": "decide"
+  }
+ ],
+ "sources": [
+  "MAS-AIRM",
+  "MAS-AIRM-RTF"
+ ]
+}

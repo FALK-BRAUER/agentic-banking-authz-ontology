@@ -1,0 +1,56 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ForeignExchangeContract",
+ "localName": "ForeignExchangeContract",
+ "label": "Foreign exchange contract",
+ "definition": "A contract for foreign exchange that is agreed between the initiating party or creditor and the debtor agent and referenced in the payment (our wording from usage)",
+ "area": {
+  "id": "A5",
+  "name": "payments & approval workflows"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ContractSemanticWeb",
+   "label": "Contract",
+   "url": "ContractSemanticWeb.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/references",
+    "label": "references",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/Exchangerateinformation",
+    "fromLabel": "Exchange rate information",
+    "fromUrl": "Exchangerateinformation.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "ISO20022-PAY#165",
+   "source": "ISO20022-PAY",
+   "section": null,
+   "url": "https://www.iso20022.org/iso-20022-message-definitions"
+  },
+  {
+   "kind": "term",
+   "record": "ISO20022-PAY#165",
+   "source": "ISO20022-PAY",
+   "section": "term: foreign exchange contract",
+   "url": "https://www.iso20022.org/iso-20022-message-definitions",
+   "quote": "reference to the foreign exchange contract agreed between the initiating party/creditor and the debtor agent"
+  }
+ ],
+ "sources": [
+  "ISO20022-PAY"
+ ]
+}

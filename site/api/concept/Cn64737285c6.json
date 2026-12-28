@@ -1,0 +1,38 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/Cn64737285c6",
+ "localName": "Cn64737285c6",
+ "label": "Static policy",
+ "definition": "A constraint that is a standalone, complete policy ready for authorization decisions without further processing",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn19957dbd2f",
+   "label": "Cedar policy",
+   "url": "Cn19957dbd2f.json"
+  }
+ ],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": []
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "term",
+   "record": "CEDAR#18",
+   "source": "CEDAR",
+   "section": "term: Static policy",
+   "url": "https://docs.cedarpolicy.com/overview/terminology.html",
+   "quote": "**Static policies** – Standalone, complete policies that require no additional processing and are ready to be used in authorization decisions by Cedar."
+  }
+ ],
+ "sources": [
+  "CEDAR"
+ ]
+}

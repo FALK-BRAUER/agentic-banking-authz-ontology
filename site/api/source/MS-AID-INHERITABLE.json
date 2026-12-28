@@ -1,0 +1,20 @@
+{
+ "id": "MS-AID-INHERITABLE",
+ "title": "Inheritable permissions for Microsoft Entra Agent ID (Microsoft Learn)",
+ "issuer": "Microsoft",
+ "version": null,
+ "url": "https://learn.microsoft.com/en-us/entra/agent-id/concept-inheritable-permissions",
+ "licence": "not licensed for reproduction (reference only)",
+ "policy": "ref-only",
+ "attribution": "Reference only: record id, section and link; no text reproduced.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AgentIdentityTemplate",
+   "label": "agent identity template",
+   "url": "../concept/AgentIdentityTemplate.json",
+   "records": [
+    "MS-AID-INHERITABLE-C08R#69"
+   ]
+  }
+ ]
+}

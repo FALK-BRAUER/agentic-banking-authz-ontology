@@ -1,0 +1,119 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ClientDeveloper",
+ "localName": "ClientDeveloper",
+ "label": "Client developer",
+ "definition": "A party role in which a person or organisation builds a client software package, prepares it for distribution and registers it",
+ "area": {
+  "id": "A3",
+  "name": "identity, credentials & authentication"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/builds",
+    "label": "builds",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientSoftware",
+    "targetLabel": "Client software",
+    "targetUrl": "ClientSoftware.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/creates",
+    "label": "creates",
+    "target": "https://w3id.org/agentic-banking-authz/ref/ClientSoftware",
+    "targetLabel": "Client software",
+    "targetUrl": "ClientSoftware.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "RFC7591#3",
+      "source": "RFC7591",
+      "section": null,
+      "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+      "quote": "The person or organization that builds a client software package and prepares it for distribution."
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/issuedTo",
+    "label": "issued to",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/InitialAccessToken",
+    "fromLabel": "Initial access token",
+    "fromUrl": "InitialAccessToken.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "RFC6749#10",
+   "source": "RFC6749",
+   "section": null,
+   "url": "https://www.rfc-editor.org/rfc/rfc6749"
+  },
+  {
+   "kind": "term",
+   "record": "RFC7591#3",
+   "source": "RFC7591",
+   "section": "term: client developer",
+   "url": "https://www.rfc-editor.org/rfc/rfc7591.txt",
+   "quote": "The person or organization that builds a client software package and prepares it for distribution."
+  },
+  {
+   "kind": "term",
+   "record": "RFC6749#10",
+   "source": "RFC6749",
+   "section": "term: client developer",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "When registering a client, the client developer SHALL:"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#104",
+   "source": "RFC6749",
+   "section": "2 Client Registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "When registering a client, the client developer SHALL: […] include any other information required by the authorization server (e.g., application name, website, description, logo image, the acceptance of legal terms).",
+   "verb": "SHALL",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#105",
+   "source": "RFC6749",
+   "section": "2 Client Registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "When registering a client, the client developer SHALL: […] specify the client type as described in Section 2.1,",
+   "verb": "SHALL",
+   "stage": "register"
+  },
+  {
+   "kind": "obligation",
+   "record": "RFC6749#106",
+   "source": "RFC6749",
+   "section": "2 Client Registration",
+   "url": "https://www.rfc-editor.org/rfc/rfc6749",
+   "quote": "When registering a client, the client developer SHALL: […] provide its client redirection URIs as described in Section 3.1.2, and",
+   "verb": "SHALL",
+   "stage": "register"
+  }
+ ],
+ "sources": [
+  "RFC6749",
+  "RFC7591"
+ ]
+}

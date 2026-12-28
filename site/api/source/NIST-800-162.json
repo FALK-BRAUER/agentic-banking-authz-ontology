@@ -1,0 +1,206 @@
+{
+ "id": "NIST-800-162",
+ "title": "NIST SP 800-162 ABAC",
+ "issuer": "NIST",
+ "version": "SP 800-162 incl. updates 2019-02-08",
+ "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+ "licence": "US public domain (17 USC 105)",
+ "policy": "quote",
+ "attribution": "Source: National Institute of Standards and Technology (NIST).",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlList",
+   "label": "access control list",
+   "url": "../concept/AccessControlList.json",
+   "records": [
+    "NIST-800-162-C08#638"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlPolicyOauth",
+   "label": "Digital policy",
+   "url": "../concept/AccessControlPolicyOauth.json",
+   "records": [
+    "NIST-800-162#7"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccessControlRule",
+   "label": "Access control rule",
+   "url": "../concept/AccessControlRule.json",
+   "records": [
+    "NIST-800-162#22",
+    "NIST-800-162#23",
+    "NIST-800-162#24",
+    "NIST-800-162#25",
+    "NIST-800-162#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+   "label": "Attribute",
+   "url": "../concept/Attribute.json",
+   "records": [
+    "NIST-800-162#33",
+    "NIST-800-162#34",
+    "NIST-800-162#4"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+   "label": "Attribute authority",
+   "url": "../concept/AttributeAuthority.json",
+   "records": [
+    "NIST-800-162#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn05850ceca2",
+   "label": "Metapolicy",
+   "url": "../concept/Cn05850ceca2.json",
+   "records": [
+    "NIST-800-162#11"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn0f75bc232f",
+   "label": "ABAC",
+   "url": "../concept/Cn0f75bc232f.json",
+   "records": [
+    "NIST-800-162#1"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn107d8a958b",
+   "label": "Operation",
+   "url": "../concept/Cn107d8a958b.json",
+   "records": [
+    "NIST-800-162#14"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn4547763fb2",
+   "label": "Environment condition",
+   "url": "../concept/Cn4547763fb2.json",
+   "records": [
+    "NIST-800-162#9"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn548c525efa",
+   "label": "Access control mechanism",
+   "url": "../concept/Cn548c525efa.json",
+   "records": [
+    "NIST-800-162#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn57b891a35c",
+   "label": "Digital policy management",
+   "url": "../concept/Cn57b891a35c.json",
+   "records": [
+    "NIST-800-162#8"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn5d17108b26",
+   "label": "Metaattribute",
+   "url": "../concept/Cn5d17108b26.json",
+   "records": [
+    "NIST-800-162#10"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnacdc8d9c1b",
+   "label": "Natural language policy",
+   "url": "../concept/Cnacdc8d9c1b.json",
+   "records": [
+    "NIST-800-162#12"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cnbeaac12b1a",
+   "label": "APS",
+   "url": "../concept/Cnbeaac12b1a.json",
+   "records": [
+    "NIST-800-162#6"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cndb81ff878e",
+   "label": "Human subject",
+   "url": "../concept/Cndb81ff878e.json",
+   "records": [
+    "NIST-800-162#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cne3d6541222",
+   "label": "Audit record",
+   "url": "../concept/Cne3d6541222.json",
+   "records": [
+    "NIST-800-162-C08#1854"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Object",
+   "label": "object",
+   "url": "../concept/Object.json",
+   "records": [
+    "NIST-800-162#13",
+    "NIST-800-162#40",
+    "NIST-800-162#41"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Policy",
+   "label": "Policy",
+   "url": "../concept/Policy.json",
+   "records": [
+    "NIST-800-162#15"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ResourcePolicyEngines",
+   "label": "Resource",
+   "url": "../concept/ResourcePolicyEngines.json",
+   "records": [
+    "NIST-800-162#13"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Stakeholder",
+   "label": "Stakeholder",
+   "url": "../concept/Stakeholder.json",
+   "records": [
+    "NIST-800-162#71"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+   "label": "Subject attribute",
+   "url": "../concept/SubjectAttribute.json",
+   "records": [
+    "NIST-800-162#20",
+    "NIST-800-162#60",
+    "NIST-800-162#61",
+    "NIST-800-162#62",
+    "NIST-800-162#63",
+    "NIST-800-162#64",
+    "NIST-800-162#65",
+    "NIST-800-162#66",
+    "NIST-800-162#67"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/SubjectNistPolicyEnginesSemanticWeb",
+   "label": "Subject",
+   "url": "../concept/SubjectNistPolicyEnginesSemanticWeb.json",
+   "records": [
+    "NIST-800-162#16",
+    "NIST-800-162#58",
+    "NIST-800-162#59"
+   ]
+  }
+ ]
+}

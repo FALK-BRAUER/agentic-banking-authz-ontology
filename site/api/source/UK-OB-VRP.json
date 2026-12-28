@@ -1,0 +1,118 @@
+{
+ "id": "UK-OB-VRP",
+ "title": "UK Open Banking Domestic VRP Consents",
+ "issuer": "OBIE",
+ "version": "v4.0",
+ "url": "https://openbankinguk.github.io/read-write-api-site3/v4.0/",
+ "licence": "MIT (Open Banking Limited Open Licence)",
+ "policy": "quote",
+ "attribution": "Copyright 2023 Open Banking Limited; MIT licence.",
+ "concepts": [
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/AccountServicingPaymentServiceProvider",
+   "label": "ASPSP",
+   "url": "../concept/AccountServicingPaymentServiceProvider.json",
+   "records": [
+    "UK-OB-VRP#1",
+    "UK-OB-VRP#59",
+    "UK-OB-VRP#60",
+    "UK-OB-VRP#61",
+    "UK-OB-VRP#62",
+    "UK-OB-VRP#63",
+    "UK-OB-VRP#64",
+    "UK-OB-VRP#65",
+    "UK-OB-VRP#66",
+    "UK-OB-VRP#67",
+    "UK-OB-VRP#68",
+    "UK-OB-VRP#69",
+    "UK-OB-VRP#70",
+    "UK-OB-VRP#71",
+    "UK-OB-VRP#72",
+    "UK-OB-VRP#73",
+    "UK-OB-VRP#74",
+    "UK-OB-VRP#75",
+    "UK-OB-VRP#76"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn234fb76f25",
+   "label": "Funds confirmation request",
+   "url": "../concept/Cn234fb76f25.json",
+   "records": [
+    "UK-OB-VRP#2"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn7bbe7a0583",
+   "label": "Funds confirmation response",
+   "url": "../concept/Cn7bbe7a0583.json",
+   "records": [
+    "UK-OB-VRP#3"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Cn8c7f4cb421",
+   "label": "PSU (open banking)",
+   "url": "../concept/Cn8c7f4cb421.json",
+   "records": [
+    "UK-OB-VRP#5"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ControlParameter",
+   "label": "Control parameters",
+   "url": "../concept/ControlParameter.json",
+   "records": [
+    "UK-OB-VRP#33",
+    "UK-OB-VRP#9",
+    "UK-OB-VRP-C08#263"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/Obdomesticvrpcontrolparameter",
+   "label": "OB domestic VRP control parameter",
+   "url": "../concept/Obdomesticvrpcontrolparameter.json",
+   "records": [
+    "UK-OB-VRP#33"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/PaymentInitiationServiceProvider",
+   "label": "PISP",
+   "url": "../concept/PaymentInitiationServiceProvider.json",
+   "records": [
+    "UK-OB-VRP#4",
+    "UK-OB-VRP#77",
+    "UK-OB-VRP#78"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments",
+   "label": "TPP",
+   "url": "../concept/ThirdPartyProviderPsd2AndOpenBankingEuUkPayments.json",
+   "records": [
+    "UK-OB-VRP#6",
+    "UK-OB-VRP#79",
+    "UK-OB-VRP#80"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VrpConsent",
+   "label": "VRP consent",
+   "url": "../concept/VrpConsent.json",
+   "records": [
+    "UK-OB-VRP#7",
+    "UK-OB-VRP#81",
+    "UK-OB-VRP#82"
+   ]
+  },
+  {
+   "iri": "https://w3id.org/agentic-banking-authz/ref/VrpInitiation",
+   "label": "VRP initiation",
+   "url": "../concept/VrpInitiation.json",
+   "records": [
+    "UK-OB-VRP#57"
+   ]
+  }
+ ]
+}

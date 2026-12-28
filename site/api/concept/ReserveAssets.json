@@ -1,0 +1,70 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/ReserveAssets",
+ "localName": "ReserveAssets",
+ "label": "reserve assets",
+ "definition": "'reserve of assets' means the basket of reserve assets securing the claim against the issuer",
+ "area": {
+  "id": "unplaced",
+  "name": "Unplaced"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/appliesTo",
+    "label": "applies to",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "READER-MICA-C08#235",
+      "source": "READER-MICA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114",
+      "quote": "on the custody arrangements for the reserve assets"
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/CustodyArrangement",
+    "fromLabel": "custody arrangement",
+    "fromUrl": "CustodyArrangement.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/maintains",
+    "label": "maintains",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "READER-MICA-C08#2379",
+      "source": "READER-MICA",
+      "section": null,
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114",
+      "quote": "Issuers of asset-referenced tokens shall constitute and at all times maintain a reserve of assets."
+     }
+    ],
+    "from": "https://w3id.org/agentic-banking-authz/ref/TokenIssuer",
+    "fromLabel": "token issuer",
+    "fromUrl": "TokenIssuer.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "MiCA · https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+   "source": "MiCA",
+   "section": null,
+   "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+  }
+ ],
+ "sources": [
+  "MiCA"
+ ]
+}

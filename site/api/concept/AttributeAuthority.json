@@ -1,0 +1,90 @@
+{
+ "iri": "https://w3id.org/agentic-banking-authz/ref/AttributeAuthority",
+ "localName": "AttributeAuthority",
+ "label": "Attribute authority",
+ "definition": "A party role that provisions subject attributes for which it is authoritative",
+ "area": {
+  "id": "A1",
+  "name": "entitlement & authorisation"
+ },
+ "deprecated": false,
+ "replacedBy": null,
+ "superclasses": [],
+ "subclasses": [],
+ "relations": {
+  "out": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/multiple_per_attribute_type__attribute",
+    "label": "multiple per attribute type",
+    "target": "https://w3id.org/agentic-banking-authz/ref/Attribute",
+    "targetLabel": "Attribute",
+    "targetUrl": "Attribute.json",
+    "min": null,
+    "max": 1,
+    "evidence": []
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provides",
+    "label": "provides",
+    "target": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+    "targetLabel": "Subject attribute",
+    "targetUrl": "SubjectAttribute.json",
+    "min": null,
+    "max": null,
+    "evidence": [
+     {
+      "kind": "relation",
+      "record": "NIST-800-162#5",
+      "source": "NIST-800-162",
+      "section": null,
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+      "quote": "Subject attributes are provisioned by attribute authorities"
+     }
+    ]
+   }
+  ],
+  "in": [
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/managedBy",
+    "label": "managed by",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+    "fromLabel": "Subject attribute",
+    "fromUrl": "SubjectAttribute.json"
+   },
+   {
+    "property": "https://w3id.org/agentic-banking-authz/ref/provisionedBy",
+    "label": "provisionedBy",
+    "min": null,
+    "max": 1,
+    "evidence": [],
+    "from": "https://w3id.org/agentic-banking-authz/ref/SubjectAttribute",
+    "fromLabel": "Subject attribute",
+    "fromUrl": "SubjectAttribute.json"
+   }
+  ]
+ },
+ "fields": [],
+ "evidence": [
+  {
+   "kind": "definition",
+   "record": "NIST-800-162#5",
+   "source": "NIST-800-162",
+   "section": null,
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf"
+  },
+  {
+   "kind": "term",
+   "record": "NIST-800-162#5",
+   "source": "NIST-800-162",
+   "section": "term: Attribute authority",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf",
+   "quote": "Subject attributes are provisioned by attribute authorities—typically authoritative for the type of attribute that is provided"
+  }
+ ],
+ "sources": [
+  "NIST-800-162"
+ ]
+}
